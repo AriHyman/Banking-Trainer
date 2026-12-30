@@ -1738,6 +1738,62 @@
      "why": "The test for the convertible is the share price against the conversion price. Above it, holders would take the shares."
     },
     {
+     "t": "dial",
+     "id": "dcf-7-d1",
+     "q": "Equity costs 11% and debt 6%, with tax at 25%. Your target is a WACC of 9% or less. Lenders stop at 40% debt. What is the least debt that works? (This simple version keeps both costs fixed.)",
+     "inputs": [
+      {
+       "cell": "B1",
+       "label": "Debt, share of capital",
+       "min": 0,
+       "max": 60,
+       "step": 1,
+       "start": 10,
+       "unit": "%"
+      }
+     ],
+     "cells": {
+      "B2": "=(100-B1)/100*11",
+      "B3": "=B1/100*6*0.75",
+      "B4": "=B2+B3"
+     },
+     "out": [
+      {
+       "cell": "B2",
+       "label": "From equity",
+       "unit": "%"
+      },
+      {
+       "cell": "B3",
+       "label": "From debt",
+       "unit": "%"
+      },
+      {
+       "cell": "B4",
+       "label": "WACC",
+       "unit": "%"
+      }
+     ],
+     "checks": [
+      {
+       "label": "WACC is 9% or less",
+       "f": "=IF(B4<=9,1,0)"
+      },
+      {
+       "label": "Debt is at most 40%",
+       "f": "=IF(B1<=40,1,0)"
+      },
+      {
+       "label": "No more debt than needed",
+       "f": "=IF(B1<=31,1,0)"
+      }
+     ],
+     "answer": [
+      31
+     ],
+     "why": "31%. In real life the cost of equity rises as you borrow, so the gain is smaller than this slider suggests. That is why you unlever and relever beta."
+    },
+    {
      "t": "intern",
      "id": "dcf-7-e9",
      "claim": "Unlevered free cash flow ignores capital structure, but WACC depends on it. So using them together must be a mistake.",
@@ -2390,6 +2446,42 @@
      }
     },
     {
+     "t": "dial",
+     "id": "dcf-9-d1",
+     "q": "Year 5 cash flow is $100M and WACC is 9%. A colleague shows a terminal value of about $2,180M. What long-term growth did they use?",
+     "inputs": [
+      {
+       "cell": "B1",
+       "label": "Growth forever",
+       "min": 0,
+       "max": 7,
+       "step": 0.1,
+       "start": 2,
+       "unit": "%"
+      }
+     ],
+     "cells": {
+      "B2": "=100*(1+B1/100)/((9-B1)/100)"
+     },
+     "out": [
+      {
+       "cell": "B2",
+       "label": "Terminal value",
+       "unit": "$M"
+      }
+     ],
+     "checks": [
+      {
+       "label": "Terminal value is within $15M of $2,180M",
+       "f": "=IF(ABS(B2-2180)<=15,1,0)"
+      }
+     ],
+     "answer": [
+      4.2
+     ],
+     "why": "4.2%. That is faster than many economies grow over the long run, so the company would slowly swallow the country. Ask for 2% to 3%."
+    },
+    {
      "t": "intern",
      "id": "dcf-9-e10",
      "claim": "The first terminal cash flow comes in Year 11, so I discounted the terminal value by 11 years.",
@@ -2670,6 +2762,52 @@
       ]
      ],
      "why": "Neither is right on its own. In theory the growth method is cleaner. In practice bankers often lead with multiples, so be fluent in both and in the link between them."
+    },
+    {
+     "t": "dial",
+     "id": "dcf-10-d1",
+     "q": "Year 5 EBITDA is $150M, year 5 cash flow $80M, and WACC 9%. Find an exit multiple whose implied growth is between 2% and 3%.",
+     "inputs": [
+      {
+       "cell": "B1",
+       "label": "Exit multiple",
+       "min": 5,
+       "max": 14,
+       "step": 0.1,
+       "start": 12,
+       "unit": "x"
+      }
+     ],
+     "cells": {
+      "B2": "=150*B1",
+      "B3": "=(B2*0.09-80)/(B2+80)*100"
+     },
+     "out": [
+      {
+       "cell": "B2",
+       "label": "Terminal value",
+       "unit": "$M"
+      },
+      {
+       "cell": "B3",
+       "label": "Implied growth forever",
+       "unit": "%"
+      }
+     ],
+     "checks": [
+      {
+       "label": "Implied growth is at least 2%",
+       "f": "=IF(B3>=2,1,0)"
+      },
+      {
+       "label": "Implied growth is at most 3%",
+       "f": "=IF(B3<=3,1,0)"
+      }
+     ],
+     "answer": [
+      8.5
+     ],
+     "why": "From about 7.8x to 9.1x. At 12x the implied growth is 4.4%. Peers may trade there, but your forecast then says something else."
     },
     {
      "t": "chain",
@@ -3534,6 +3672,67 @@
       "pmt": "10",
       "fv": "0"
      }
+    },
+    {
+     "t": "dial",
+     "id": "dcf-12-d1",
+     "q": "A DCF has value today of $300M for the forecast years and a year 5 cash flow of $90M. Which is the smaller step to reach $1,500M: a lower WACC or higher growth? Find one combination that you could defend.",
+     "inputs": [
+      {
+       "cell": "B1",
+       "label": "WACC",
+       "min": 7,
+       "max": 11,
+       "step": 0.1,
+       "start": 9,
+       "unit": "%"
+      },
+      {
+       "cell": "B2",
+       "label": "Growth forever",
+       "min": 1,
+       "max": 4,
+       "step": 0.1,
+       "start": 2,
+       "unit": "%"
+      }
+     ],
+     "cells": {
+      "B3": "=90*(1+B2/100)/((B1-B2)/100)/(1+B1/100)^5",
+      "B4": "=300+B3",
+      "B5": "=B3/B4*100"
+     },
+     "out": [
+      {
+       "cell": "B4",
+       "label": "Enterprise value",
+       "unit": "$M"
+      },
+      {
+       "cell": "B5",
+       "label": "From terminal value",
+       "unit": "%"
+      }
+     ],
+     "checks": [
+      {
+       "label": "Enterprise value is at least $1,500M",
+       "f": "=IF(B4>=1500,1,0)"
+      },
+      {
+       "label": "Growth is at most 2.5%",
+       "f": "=IF(B2<=2.5,1,0)"
+      },
+      {
+       "label": "WACC is at least 7.5%",
+       "f": "=IF(B1>=7.5,1,0)"
+      }
+     ],
+     "answer": [
+      7.6,
+      2.4
+     ],
+     "why": "Both work through the gap between them. Shrinking that gap by a point adds hundreds of millions, so show a table of both. (The $300M is held fixed to keep this simple.)"
     },
     {
      "t": "chain",

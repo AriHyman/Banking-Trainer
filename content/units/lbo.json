@@ -1006,6 +1006,52 @@
      "why": "2.2x in 3 years is 30.1%. 2.7x in 5 years is 22.0%. The extra 0.5x arrived too slowly. The fund still might wait if it has nowhere good to reinvest."
     },
     {
+     "t": "dial",
+     "id": "lbo-4-d1",
+     "q": "You invest $200M and sell for $500M. What is the longest you can hold it and still earn 20% a year?",
+     "inputs": [
+      {
+       "cell": "B1",
+       "label": "Years",
+       "min": 2,
+       "max": 10,
+       "step": 0.5,
+       "start": 8,
+       "unit": "years"
+      }
+     ],
+     "cells": {
+      "B2": "=500/200",
+      "B3": "=(B2^(1/B1)-1)*100"
+     },
+     "out": [
+      {
+       "cell": "B2",
+       "label": "Money multiple",
+       "unit": "x"
+      },
+      {
+       "cell": "B3",
+       "label": "IRR",
+       "unit": "%"
+      }
+     ],
+     "checks": [
+      {
+       "label": "IRR is at least 20%",
+       "f": "=IF(B3>=20,1,0)"
+      },
+      {
+       "label": "As long as possible",
+       "f": "=IF(B1>=5,1,0)"
+      }
+     ],
+     "answer": [
+      5
+     ],
+     "why": "Five years, at 20.1%. The money multiple is 2.5x at every point. Only time changed the IRR."
+    },
+    {
      "t": "num",
      "id": "lbo-4-e9",
      "q": "To earn 20% a year for 5 years, what MoM multiple do you need?",
@@ -1787,6 +1833,62 @@
       "Cash it can use: 80 - 36 = 44"
      ],
      "why": "Take only the cash above what the business needs in a bad month. Drain more and the company starts its new life short."
+    },
+    {
+     "t": "dial",
+     "id": "lbo-7-d1",
+     "q": "A company with $100M of EBITDA costs 10x, plus $30M of fees. Your fund has $450M. Lenders give at most 6x EBITDA. How much debt do you need?",
+     "inputs": [
+      {
+       "cell": "B1",
+       "label": "Debt, times EBITDA",
+       "min": 3,
+       "max": 7,
+       "step": 0.1,
+       "start": 4,
+       "unit": "x"
+      }
+     ],
+     "cells": {
+      "B2": "=100*10+30",
+      "B3": "=B1*100",
+      "B4": "=B2-B3"
+     },
+     "out": [
+      {
+       "cell": "B2",
+       "label": "Uses",
+       "unit": "$M"
+      },
+      {
+       "cell": "B3",
+       "label": "Debt",
+       "unit": "$M"
+      },
+      {
+       "cell": "B4",
+       "label": "Equity check",
+       "unit": "$M"
+      }
+     ],
+     "checks": [
+      {
+       "label": "Equity is at most $450M",
+       "f": "=IF(B4<=450,1,0)"
+      },
+      {
+       "label": "Debt is at most 6x",
+       "f": "=IF(B1<=6,1,0)"
+      },
+      {
+       "label": "No more debt than needed",
+       "f": "=IF(B1<=5.8,1,0)"
+      }
+     ],
+     "answer": [
+      5.8
+     ],
+     "why": "5.8x, very near the limit. If the seller asks for half a turn more, you have no room left. Either the price falls or you find a partner."
     },
     {
      "t": "event",
@@ -2746,6 +2848,58 @@
      "why": "Free cash flow after interest depends on how the deal is funded. EBITDA does not. It is still a rough measure, so check capex and working capital before you trust it."
     },
     {
+     "t": "dial",
+     "id": "lbo-10-d1",
+     "q": "EBITDA is $120M, capex $25M, D&A $20M and tax 25%. Debt is $600M. What is the highest interest rate at which at least $20M is left each year to repay debt?",
+     "inputs": [
+      {
+       "cell": "B1",
+       "label": "Interest rate",
+       "min": 5,
+       "max": 14,
+       "step": 0.1,
+       "start": 12,
+       "unit": "%"
+      }
+     ],
+     "cells": {
+      "B2": "=600*B1/100",
+      "B3": "=IF(120-20-B2>0,(120-20-B2)*0.25,0)",
+      "B4": "=120-25-B2-B3"
+     },
+     "out": [
+      {
+       "cell": "B2",
+       "label": "Interest",
+       "unit": "$M"
+      },
+      {
+       "cell": "B3",
+       "label": "Tax",
+       "unit": "$M"
+      },
+      {
+       "cell": "B4",
+       "label": "Left to repay debt",
+       "unit": "$M"
+      }
+     ],
+     "checks": [
+      {
+       "label": "At least $20M is left",
+       "f": "=IF(B4>=20,1,0)"
+      },
+      {
+       "label": "The rate is as high as that allows",
+       "f": "=IF(B1>=11.1,1,0)"
+      }
+     ],
+     "answer": [
+      11.1
+     ],
+     "why": "11.1%. Here is a comfort: each extra dollar of interest saves 25 cents of tax. Section 163(j) can take that comfort away when interest passes 30% of EBITDA, as the tax code measures it."
+    },
+    {
      "t": "mcq",
      "id": "lbo-10-e9",
      "q": "Debt / EBITDA falls from 5.5x to 3.0x in two years. What does that suggest to the PE firm?",
@@ -3336,6 +3490,72 @@
       "Total: 730"
      ],
      "why": "Usually you add cash and subtract debt at exit. Cash the business needs to run stays behind, so the seller does not get paid for it."
+    },
+    {
+     "t": "dial",
+     "id": "lbo-12-d1",
+     "q": "You buy at 9x EBITDA of $100M with $500M of debt and $400M of equity. In five years you repay $200M. You need 2.5x your money. EBITDA can reach $130M. What exit multiple do you need?",
+     "inputs": [
+      {
+       "cell": "B1",
+       "label": "Exit EBITDA",
+       "min": 100,
+       "max": 130,
+       "step": 5,
+       "start": 110,
+       "unit": "$M"
+      },
+      {
+       "cell": "B2",
+       "label": "Exit multiple",
+       "min": 7,
+       "max": 12,
+       "step": 0.1,
+       "start": 9,
+       "unit": "x"
+      }
+     ],
+     "cells": {
+      "B3": "=B1*B2",
+      "B4": "=B3-300",
+      "B5": "=B4/400"
+     },
+     "out": [
+      {
+       "cell": "B3",
+       "label": "Exit enterprise value",
+       "unit": "$M"
+      },
+      {
+       "cell": "B4",
+       "label": "Exit equity",
+       "unit": "$M"
+      },
+      {
+       "cell": "B5",
+       "label": "Money multiple",
+       "unit": "x"
+      }
+     ],
+     "checks": [
+      {
+       "label": "At least 2.5x",
+       "f": "=IF(B5>=2.5,1,0)"
+      },
+      {
+       "label": "EBITDA is at most $130M",
+       "f": "=IF(B1<=130,1,0)"
+      },
+      {
+       "label": "Exit multiple is at most 10.0x",
+       "f": "=IF(B2<=10,1,0)"
+      }
+     ],
+     "answer": [
+      130,
+      10
+     ],
+     "why": "It needs $130M of EBITDA **and** 10.0x, a full turn above what you paid. That is a plan built on hope. A careful fund assumes that it sells at the multiple it paid."
     },
     {
      "t": "lab",

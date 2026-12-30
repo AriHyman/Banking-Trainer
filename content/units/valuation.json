@@ -709,6 +709,54 @@
      "why": "You cannot know the future EV, and today's EV already reflects expected growth. For a growing company, forward multiples step down."
     },
     {
+     "t": "dial",
+     "id": "valuation-3-d1",
+     "q": "Peers trade at a median of 9x EBITDA. Your company has EBITDA of $80M, debt of $200M, cash of $40M and 25M shares. The stock is at $19. What multiple does the market pay now?",
+     "inputs": [
+      {
+       "cell": "B1",
+       "label": "EV / EBITDA",
+       "min": 5,
+       "max": 12,
+       "step": 0.1,
+       "start": 9,
+       "unit": "x"
+      }
+     ],
+     "cells": {
+      "B2": "=B1*80",
+      "B3": "=B2-200+40",
+      "B4": "=B3/25"
+     },
+     "out": [
+      {
+       "cell": "B2",
+       "label": "Enterprise value",
+       "unit": "$M"
+      },
+      {
+       "cell": "B3",
+       "label": "Equity value",
+       "unit": "$M"
+      },
+      {
+       "cell": "B4",
+       "label": "Value per share",
+       "unit": "$"
+      }
+     ],
+     "checks": [
+      {
+       "label": "The share value is within $0.20 of $19",
+       "f": "=IF(ABS(B4-19)<=0.2,1,0)"
+      }
+     ],
+     "answer": [
+      7.9
+     ],
+     "why": "About 7.9x, below the 9x of its peers. At 9x a share would be worth $22.40. Whether that gap is a bargain or a warning is the next question."
+    },
+    {
      "t": "intern",
      "id": "valuation-3-e6",
      "q": "What do you tell Sam?",
@@ -973,6 +1021,62 @@
       "$540M / $60M = 9.0x"
      ],
      "why": "Using $360M directly gives 7.0x, because it compares part of the equity with all of the EBITDA."
+    },
+    {
+     "t": "dial",
+     "id": "valuation-4-d1",
+     "q": "A target trades at $40 with 50M shares and $300M of net debt. EBITDA is $250M. Past deals were done at 11.4x to 13x. The seller wants a premium of at least 25%. Find the lowest offer that satisfies both.",
+     "inputs": [
+      {
+       "cell": "B1",
+       "label": "Premium",
+       "min": 0,
+       "max": 60,
+       "step": 1,
+       "start": 10,
+       "unit": "%"
+      }
+     ],
+     "cells": {
+      "B2": "=40*(1+B1/100)",
+      "B3": "=B2*50+300",
+      "B4": "=B3/250"
+     },
+     "out": [
+      {
+       "cell": "B2",
+       "label": "Offer per share",
+       "unit": "$"
+      },
+      {
+       "cell": "B3",
+       "label": "Enterprise value",
+       "unit": "$M"
+      },
+      {
+       "cell": "B4",
+       "label": "EV / EBITDA",
+       "unit": "x"
+      }
+     ],
+     "checks": [
+      {
+       "label": "Premium is at least 25%",
+       "f": "=IF(B1>=25,1,0)"
+      },
+      {
+       "label": "The multiple is at least 11.4x",
+       "f": "=IF(B4>=11.4,1,0)"
+      },
+      {
+       "label": "You offer no more than needed",
+       "f": "=IF(B1<=30,1,0)"
+      }
+     ],
+     "answer": [
+      28
+     ],
+     "why": "Around 28% to 30%, or a little over $51 a share. Here a 25% premium alone is too low, because the company trades cheaply today. Sellers will quote whichever measure is higher."
     },
     {
      "t": "num",
@@ -4698,6 +4802,60 @@
       ]
      ],
      "why": "Expensive shares are good to spend and bad to buy. A 30% premium would mean paying about $75 for something you value near $39."
+    },
+    {
+     "t": "dial",
+     "id": "valuation-11-d1",
+     "q": "Your football field for one share: peers $38 to $46, past deals $44 to $54, DCF $41 to $52. Pick a range that all three methods support, as wide as possible.",
+     "inputs": [
+      {
+       "cell": "B1",
+       "label": "Low end",
+       "min": 36,
+       "max": 54,
+       "step": 1,
+       "start": 38,
+       "unit": "$"
+      },
+      {
+       "cell": "B2",
+       "label": "High end",
+       "min": 36,
+       "max": 54,
+       "step": 1,
+       "start": 54,
+       "unit": "$"
+      }
+     ],
+     "cells": {
+      "B3": "=B2-B1"
+     },
+     "out": [
+      {
+       "cell": "B3",
+       "label": "Width of the range",
+       "unit": "$"
+      }
+     ],
+     "checks": [
+      {
+       "label": "The low end is inside every method",
+       "f": "=IF(B1>=44,1,0)"
+      },
+      {
+       "label": "The high end is inside every method",
+       "f": "=IF(B2<=46,1,0)"
+      },
+      {
+       "label": "The range is as wide as it can be",
+       "f": "=IF(B3=2,1,0)"
+      }
+     ],
+     "answer": [
+      44,
+      46
+     ],
+     "why": "$44 to $46 is where all three overlap. It is narrow, so also show the wider picture. A committee wants to see where the methods disagree, and why."
     },
     {
      "t": "order",

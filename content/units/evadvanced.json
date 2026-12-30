@@ -574,6 +574,72 @@
      "why": "The lenders' money cannot raise equity value, and the dividend sends real assets out of the door."
     },
     {
+     "t": "dial",
+     "id": "evadvanced-3-d1",
+     "q": "Equity value is $900M, debt $200M, cash $100M. Raise debt and pay a dividend so that equity value falls to $750M and at least $60M of cash stays. Borrow no more than you need.",
+     "inputs": [
+      {
+       "cell": "B1",
+       "label": "New debt",
+       "min": 0,
+       "max": 300,
+       "step": 10,
+       "start": 0,
+       "unit": "$M"
+      },
+      {
+       "cell": "B2",
+       "label": "Dividend",
+       "min": 0,
+       "max": 300,
+       "step": 10,
+       "start": 0,
+       "unit": "$M"
+      }
+     ],
+     "cells": {
+      "B3": "=900-B2",
+      "B4": "=100+B1-B2",
+      "B5": "=B3+200+B1-B4"
+     },
+     "out": [
+      {
+       "cell": "B3",
+       "label": "Equity value",
+       "unit": "$M"
+      },
+      {
+       "cell": "B4",
+       "label": "Cash",
+       "unit": "$M"
+      },
+      {
+       "cell": "B5",
+       "label": "Enterprise value",
+       "unit": "$M"
+      }
+     ],
+     "checks": [
+      {
+       "label": "Equity value is $750M",
+       "f": "=IF(B3=750,1,0)"
+      },
+      {
+       "label": "Cash is at least $60M",
+       "f": "=IF(B4>=60,1,0)"
+      },
+      {
+       "label": "You borrow at most $110M",
+       "f": "=IF(B1<=110,1,0)"
+      }
+     ],
+     "answer": [
+      110,
+      150
+     ],
+     "why": "Only the dividend moved equity value. Borrowing did not. Enterprise value stayed at $1,000M throughout."
+    },
+    {
      "t": "spot",
      "id": "evadvanced-3-e8",
      "q": "An analyst filled in this grid for right after each event. One cell is wrong.",
@@ -1273,6 +1339,42 @@
      "why": "It is profit per dollar of price, not cash in your hand. The company decides how much to pay out."
     },
     {
+     "t": "dial",
+     "id": "evadvanced-6-d1",
+     "q": "A business trades at 20x next year's cash flow, and investors want 9%. What growth, forever, does that price assume?",
+     "inputs": [
+      {
+       "cell": "B1",
+       "label": "Growth forever",
+       "min": 0,
+       "max": 8,
+       "step": 0.5,
+       "start": 1,
+       "unit": "%"
+      }
+     ],
+     "cells": {
+      "B2": "=1/((9-B1)/100)"
+     },
+     "out": [
+      {
+       "cell": "B2",
+       "label": "Fair multiple",
+       "unit": "x"
+      }
+     ],
+     "checks": [
+      {
+       "label": "The multiple is 20x",
+       "f": "=IF(ABS(B2-20)<0.01,1,0)"
+      }
+     ],
+     "answer": [
+      4
+     ],
+     "why": "4%. Move it to 6% and the multiple is 33x. High multiples rest on small changes in a guess about forever."
+    },
+    {
      "t": "match",
      "id": "evadvanced-6-e7",
      "q": "You plot EV / EBITDA for 12 peers against several metrics. Match each metric with what you expect.",
@@ -1667,6 +1769,58 @@
       "1,500 / 97.5 = 15.4x"
      ],
      "why": "Same business and debt load. The 3% coupon adds $30M of after-tax profit. The hidden cost of a convert is dilution, which basic P / E does not show."
+    },
+    {
+     "t": "dial",
+     "id": "evadvanced-8-d1",
+     "q": "A company is worth $1,000M and earns $100M of EBIT. Debt costs 6% and tax is 25%. How much debt makes its P/E look like 10x or lower?",
+     "inputs": [
+      {
+       "cell": "B1",
+       "label": "Debt",
+       "min": 0,
+       "max": 700,
+       "step": 20,
+       "start": 0,
+       "unit": "$M"
+      }
+     ],
+     "cells": {
+      "B2": "=1000-B1",
+      "B3": "=(100-0.06*B1)*0.75",
+      "B4": "=B2/B3"
+     },
+     "out": [
+      {
+       "cell": "B2",
+       "label": "Equity value",
+       "unit": "$M"
+      },
+      {
+       "cell": "B3",
+       "label": "Net income",
+       "unit": "$M"
+      },
+      {
+       "cell": "B4",
+       "label": "P / E",
+       "unit": "x"
+      }
+     ],
+     "checks": [
+      {
+       "label": "P/E is 10x or lower",
+       "f": "=IF(B4<=10,1,0)"
+      },
+      {
+       "label": "You use no more debt than needed",
+       "f": "=IF(B1<=460,1,0)"
+      }
+     ],
+     "answer": [
+      460
+     ],
+     "why": "$460M. The business did not get cheaper. EV / EBIT is 10x at every point on that slider."
     },
     {
      "t": "event",
@@ -2568,6 +2722,59 @@
       ]
      ],
      "why": "Each one fixes a distortion or measures the real driver. EBITDAX exists because companies account for exploration in different ways."
+    },
+    {
+     "t": "dial",
+     "id": "evadvanced-12-d1",
+     "q": "A company needs $1,000M of capital. EBIT is $140M, tax 25%, and debt costs 6%. The board wants an ROE of 14%, with interest covered at least 4 times. How much debt works?",
+     "inputs": [
+      {
+       "cell": "B1",
+       "label": "Debt",
+       "min": 0,
+       "max": 800,
+       "step": 25,
+       "start": 0,
+       "unit": "$M"
+      }
+     ],
+     "cells": {
+      "B2": "=(140-0.06*B1)*0.75",
+      "B3": "=B2/(1000-B1)*100",
+      "B4": "=IF(B1>0,140/(0.06*B1),99)",
+      "B5": "=140*0.75/1000*100"
+     },
+     "out": [
+      {
+       "cell": "B3",
+       "label": "ROE",
+       "unit": "%"
+      },
+      {
+       "cell": "B4",
+       "label": "EBIT / interest",
+       "unit": "x"
+      },
+      {
+       "cell": "B5",
+       "label": "ROIC",
+       "unit": "%"
+      }
+     ],
+     "checks": [
+      {
+       "label": "ROE is at least 14%",
+       "f": "=IF(B3>=14,1,0)"
+      },
+      {
+       "label": "Interest is covered at least 4 times",
+       "f": "=IF(B4>=4,1,0)"
+      }
+     ],
+     "answer": [
+      475
+     ],
+     "why": "Between $375M and $575M. ROE moved and ROIC did not. Debt changed who earns what, not how good the business is."
     },
     {
      "t": "bucket",

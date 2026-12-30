@@ -572,6 +572,72 @@
      ]
     },
     {
+     "t": "dial",
+     "id": "markets-5-d1",
+     "q": "A company needs $200M. Investors value it at $1,000M after the raise, and its owners hold 40M shares. Owners want to sell no more than 20%. Find an IPO discount that investors like, 10% or more, and still keeps the owners happy.",
+     "inputs": [
+      {
+       "cell": "B1",
+       "label": "IPO discount",
+       "min": 0,
+       "max": 30,
+       "step": 1,
+       "start": 2,
+       "unit": "%"
+      },
+      {
+       "cell": "B2",
+       "label": "New money",
+       "min": 100,
+       "max": 300,
+       "step": 10,
+       "start": 200,
+       "unit": "$M"
+      }
+     ],
+     "cells": {
+      "B3": "=1000*(1-B1/100)",
+      "B4": "=(B3-B2)/40",
+      "B5": "=B2/B3*100"
+     },
+     "out": [
+      {
+       "cell": "B3",
+       "label": "Value after the raise",
+       "unit": "$M"
+      },
+      {
+       "cell": "B4",
+       "label": "Price per share",
+       "unit": "$"
+      },
+      {
+       "cell": "B5",
+       "label": "Sold to new investors",
+       "unit": "%"
+      }
+     ],
+     "checks": [
+      {
+       "label": "Discount is at least 10%",
+       "f": "=IF(B1>=10,1,0)"
+      },
+      {
+       "label": "Owners sell at most 20%",
+       "f": "=IF(B5<=20,1,0)"
+      },
+      {
+       "label": "At least $180M is raised",
+       "f": "=IF(B2>=180,1,0)"
+      }
+     ],
+     "answer": [
+      10,
+      180
+     ],
+     "why": "Only a 10% discount and $180M do it. Everybody gives a little: the company raises $20M less, and the investors take the smallest discount they accept."
+    },
+    {
      "t": "num",
      "id": "markets-5-e7",
      "q": "Google sold 19.6M shares at $85 and they closed at $100.34. How much first-day value went to the buyers?",
@@ -1759,6 +1825,52 @@
       "upgrade"
      ],
      "why": "Existing fixed-rate coupons stay put unless they contain a step-up clause. The pain arrives at the next refinancing."
+    },
+    {
+     "t": "dial",
+     "id": "markets-4-d1",
+     "q": "A loan says that debt may not pass 5.0x EBITDA. Debt is $400M and EBITDA is $100M. How far can EBITDA fall before the covenant breaks?",
+     "inputs": [
+      {
+       "cell": "B1",
+       "label": "EBITDA falls by",
+       "min": 0,
+       "max": 50,
+       "step": 1,
+       "start": 5,
+       "unit": "%"
+      }
+     ],
+     "cells": {
+      "B2": "=100*(1-B1/100)",
+      "B3": "=400/B2"
+     },
+     "out": [
+      {
+       "cell": "B2",
+       "label": "EBITDA",
+       "unit": "$M"
+      },
+      {
+       "cell": "B3",
+       "label": "Debt / EBITDA",
+       "unit": "x"
+      }
+     ],
+     "checks": [
+      {
+       "label": "Still within 5.0x",
+       "f": "=IF(B3<=5.0001,1,0)"
+      },
+      {
+       "label": "The fall is as large as possible",
+       "f": "=IF(B1>=20,1,0)"
+      }
+     ],
+     "answer": [
+      20
+     ],
+     "why": "20%. That is the cushion. Compare it with the worst year this industry has seen. If sales fell 30% in 2009, 20% is not enough."
     }
    ]
   },
@@ -1958,6 +2070,42 @@
      "why": "Cash is 490 of proceeds less 5 of fees. Fees reduce the debt's carrying amount rather than sitting as an asset. Nothing hits income yet."
     },
     {
+     "t": "dial",
+     "id": "markets-9-d1",
+     "q": "A five-year bond pays $6 a year on $100. It trades at about $92. What yield do buyers get if they hold it to the end?",
+     "inputs": [
+      {
+       "cell": "B1",
+       "label": "Yield to maturity",
+       "min": 3,
+       "max": 12,
+       "step": 0.1,
+       "start": 6,
+       "unit": "%"
+      }
+     ],
+     "cells": {
+      "B2": "=6*(1-(1+B1/100)^(0-5))/(B1/100)+100/(1+B1/100)^5"
+     },
+     "out": [
+      {
+       "cell": "B2",
+       "label": "Price at that yield",
+       "unit": "$"
+      }
+     ],
+     "checks": [
+      {
+       "label": "The price is within $0.20 of $92",
+       "f": "=IF(ABS(B2-92)<=0.2,1,0)"
+      }
+     ],
+     "answer": [
+      8
+     ],
+     "why": "8%. The coupon is $6, and buyers also gain $8 at the end. You just did by hand what the TVM calculator does when it solves for I."
+    },
+    {
      "t": "stmt",
      "id": "markets-9-e10",
      "q": "Year one on those notes: 8% coupon paid in cash, $15M discount and fees amortized straight-line over 5 years, 25% tax rate paid in cash. Enter each change.",
@@ -2144,6 +2292,46 @@
       "flatter"
      ],
      "why": "'For a given maturity' matters. Match two portfolios on *duration* instead, and the zero actually has less convexity than one with spread-out cash flows."
+    },
+    {
+     "t": "dial",
+     "id": "markets-10-d1",
+     "q": "You hold $500M of bonds and may lose at most $20M if rates rise by 1 point. What is the longest duration you can hold?",
+     "inputs": [
+      {
+       "cell": "B1",
+       "label": "Duration, in years",
+       "min": 1,
+       "max": 10,
+       "step": 0.5,
+       "start": 7,
+       "unit": ""
+      }
+     ],
+     "cells": {
+      "B2": "=500*B1/100"
+     },
+     "out": [
+      {
+       "cell": "B2",
+       "label": "Loss if rates rise 1 point",
+       "unit": "$M"
+      }
+     ],
+     "checks": [
+      {
+       "label": "The loss is at most $20M",
+       "f": "=IF(B2<=20,1,0)"
+      },
+      {
+       "label": "Duration is as long as possible",
+       "f": "=IF(B1>=4,1,0)"
+      }
+     ],
+     "answer": [
+      4
+     ],
+     "why": "Four years. SVB held a duration of about six in a rising market, with deposits that could leave in a day."
     },
     {
      "t": "lab",

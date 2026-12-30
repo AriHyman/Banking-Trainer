@@ -987,6 +987,58 @@
      "why": "Convert yields to multiples: 5% is 20x and 9% is about 11x. The 30x buyer still wins since 28x already includes the premium."
     },
     {
+     "t": "dial",
+     "id": "merger-4-d1",
+     "q": "The buyer has 100M shares at $50 and earns $250M. It pays $1,000M for a target that earns $60M, using debt and stock. Debt costs 8% before 25% tax. Find a mix with EPS of at least $2.55 with no more than 60% paid in stock.",
+     "inputs": [
+      {
+       "cell": "B1",
+       "label": "Paid in stock",
+       "min": 0,
+       "max": 100,
+       "step": 5,
+       "start": 100,
+       "unit": "%"
+      }
+     ],
+     "cells": {
+      "B2": "=1000*(1-B1/100)",
+      "B3": "=1000*B1/100/50",
+      "B4": "=(250+60-B2*0.06)/(100+B3)"
+     },
+     "out": [
+      {
+       "cell": "B2",
+       "label": "New debt",
+       "unit": "$M"
+      },
+      {
+       "cell": "B3",
+       "label": "New shares",
+       "unit": "M shares"
+      },
+      {
+       "cell": "B4",
+       "label": "EPS",
+       "unit": "$"
+      }
+     ],
+     "checks": [
+      {
+       "label": "EPS is at least $2.55",
+       "f": "=IF(B4>=2.55,1,0)"
+      },
+      {
+       "label": "Stock is at most 60% of the price",
+       "f": "=IF(B1<=60,1,0)"
+      }
+     ],
+     "answer": [
+      60
+     ],
+     "why": "At 60% stock EPS is $2.55. The buyer trades at 20 times earnings and pays 16.7 times, so its shares are a strong currency here. Debt at 6% after tax buys earnings that yield 6%, so it adds almost nothing."
+    },
+    {
      "t": "tf",
      "id": "merger-4-e6",
      "q": "Halden Corp trades at 28x and buys a seller at 17x. You know nothing else. True or false: you can say it is accretive.",
@@ -1818,6 +1870,58 @@
       "+ 15 of fees = $715M"
      ],
      "why": "Purchase enterprise value is 600 + 150 - 90 = $660M, and it is not the bill. The buyer could not use all the cash, and fees are real."
+    },
+    {
+     "t": "dial",
+     "id": "merger-7-d1",
+     "q": "You pay $1,200M for a company with pre-tax synergies of $40M a year. Its shares were worth $1,000M before. Tax is 25%, and savings are worth 10 times their yearly after-tax amount. How far can the price go before the deal destroys value for your own shareholders?",
+     "inputs": [
+      {
+       "cell": "B1",
+       "label": "Price paid",
+       "min": 1000,
+       "max": 1500,
+       "step": 20,
+       "start": 1400,
+       "unit": "$M"
+      }
+     ],
+     "cells": {
+      "B2": "=B1-1000",
+      "B3": "=40*0.75*10",
+      "B4": "=B3-B2"
+     },
+     "out": [
+      {
+       "cell": "B2",
+       "label": "Premium paid",
+       "unit": "$M"
+      },
+      {
+       "cell": "B3",
+       "label": "Value of the synergies",
+       "unit": "$M"
+      },
+      {
+       "cell": "B4",
+       "label": "Left for your shareholders",
+       "unit": "$M"
+      }
+     ],
+     "checks": [
+      {
+       "label": "Your shareholders do not lose",
+       "f": "=IF(B4>=0,1,0)"
+      },
+      {
+       "label": "The price is as high as that allows",
+       "f": "=IF(B1>=1300,1,0)"
+      }
+     ],
+     "answer": [
+      1300
+     ],
+     "why": "$1,300M. At $1,200M you keep $100M and give $200M to the sellers. Whoever gets the synergies gets the deal."
     },
     {
      "t": "spot",
@@ -3304,6 +3408,52 @@
      "why": "Before closing it is price, terms and permission. After closing it is people, performance and integration."
     },
     {
+     "t": "dial",
+     "id": "merger-12-d1",
+     "q": "A buyer pays $2,000M. The target's after-tax operating profit is $110M. The buyer's cost of capital is 9%. Tax is 25%. How large must yearly pre-tax synergies be for ROIC to reach it?",
+     "inputs": [
+      {
+       "cell": "B1",
+       "label": "Synergies before tax",
+       "min": 0,
+       "max": 150,
+       "step": 5,
+       "start": 20,
+       "unit": "$M"
+      }
+     ],
+     "cells": {
+      "B2": "=110+0.75*B1",
+      "B3": "=B2/2000*100"
+     },
+     "out": [
+      {
+       "cell": "B2",
+       "label": "After-tax operating profit",
+       "unit": "$M"
+      },
+      {
+       "cell": "B3",
+       "label": "ROIC",
+       "unit": "%"
+      }
+     ],
+     "checks": [
+      {
+       "label": "ROIC is at least 9%",
+       "f": "=IF(B3>=9,1,0)"
+      },
+      {
+       "label": "No more than needed",
+       "f": "=IF(B1<=95,1,0)"
+      }
+     ],
+     "answer": [
+      95
+     ],
+     "why": "$95M a year. The deal may be accretive with far less, since debt is cheap. EPS says yes long before the economics do."
+    },
+    {
      "t": "event",
      "title": "Kraft Heinz writes down its brands",
      "year": 2019,
@@ -3892,6 +4042,58 @@
       "pmt": "0",
       "fv": "48"
      }
+    },
+    {
+     "t": "dial",
+     "id": "merger-13-d1",
+     "q": "The target's holders own 100M shares and will get 0.5 of your shares each. Your stock is at $60. They want at least $27 per share even if your stock falls by 15%. What exchange ratio gives them that?",
+     "inputs": [
+      {
+       "cell": "B1",
+       "label": "Your shares per target share",
+       "min": 0.4,
+       "max": 0.7,
+       "step": 0.01,
+       "start": 0.5,
+       "unit": ""
+      }
+     ],
+     "cells": {
+      "B2": "=B1*60",
+      "B3": "=B1*60*0.85",
+      "B4": "=B1*100"
+     },
+     "out": [
+      {
+       "cell": "B2",
+       "label": "Worth today",
+       "unit": "$"
+      },
+      {
+       "cell": "B3",
+       "label": "Worth after a 15% fall",
+       "unit": "$"
+      },
+      {
+       "cell": "B4",
+       "label": "Shares you issue",
+       "unit": "M shares"
+      }
+     ],
+     "checks": [
+      {
+       "label": "At least $27 after the fall",
+       "f": "=IF(B3>=27,1,0)"
+      },
+      {
+       "label": "The ratio is no higher than needed",
+       "f": "=IF(B1<=0.531,1,0)"
+      }
+     ],
+     "answer": [
+      0.53
+     ],
+     "why": "0.53, and that costs you 3M more shares. The other way is a collar: keep 0.50 and promise to adjust only if the stock falls far."
     },
     {
      "t": "stmt",
