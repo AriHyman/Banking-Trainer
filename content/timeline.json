@@ -504,6 +504,27 @@
   "deal": "hca"
  },
  {
+  "year": 2011,
+  "title": "A bank on both sides",
+  "text": "Del Monte Foods was sold to a group of private equity funds. Its own bank, Barclays, also wanted to lend money to the buyers. A Delaware judge found, at an early stage, that the bank had pursued that role without telling the board in time. Del Monte and Barclays agreed to pay shareholders **$89.4M** to settle.",
+  "point": "A seller's advisor can lend to the buyer only if the board knows early and agrees. Today boards ask about it at the start, and often hire a second bank with no loan to sell.",
+  "lesson": "sellside-6",
+  "lessonTitle": "The second round",
+  "units": [
+   "sellside"
+  ],
+  "sources": [
+   {
+    "title": "Harvard Law School Forum: Del Monte settlement",
+    "url": "https://corpgov.law.harvard.edu/2011/10/21/del-monte-settlement-highlights-risk-of-conflicts-in-buyout-financing/"
+   },
+   {
+    "title": "Insurance Journal: Del Monte, Barclays to pay $89.4M",
+    "url": "https://insurancejournal.com/news/national/2011/10/07/219001.htm"
+   }
+  ]
+ },
+ {
   "year": 2012,
   "title": "When a government bond was not risk-free",
   "text": "Greece used the euro, just like Germany. In January 2010 its 10-year bonds yielded about 6%. By February 2012 the monthly average was 29.24%, the highest in the series, as private lenders prepared to take losses in a debt restructuring.\n\nA Greek company's DCF could not call 29% a risk-free rate. That yield was mostly payment for default risk.",
@@ -1152,6 +1173,23 @@
   "deal": "carnival"
  },
  {
+  "year": 2020,
+  "title": "Same ring, lower price",
+  "text": "LVMH agreed in 2019 to buy the jeweler Tiffany for **$135** a share. In September 2020, with stores hit by the pandemic, LVMH said it could not close on time. Tiffany sued. In October they settled at **$131.50** a share and ended the lawsuits. The total was about $15.8 billion, and LVMH saved roughly $425 million.",
+  "point": "Even a signed price can be reopened. Tiffany gave up about 2.6% to swap a court fight for near certainty.",
+  "lesson": "sellside-8",
+  "lessonTitle": "The highest bid, or the surest?",
+  "units": [
+   "sellside"
+  ],
+  "sources": [
+   {
+    "title": "CNBC: LVMH and Tiffany agree on lower price",
+    "url": "https://www.cnbc.com/2020/10/29/lvmh-and-tiffany-agree-on-lower-price-for-16-bln-takeover.html"
+   }
+  ]
+ },
+ {
   "year": 2022,
   "title": "Over 200 biotechs worth less than their cash",
   "text": "In mid-2022, after biotech shares had fallen about 40% in the year, analysts at Evercore ISI counted more than 200 public biotechs valued below the cash they held. About 30 had enterprise values at least $100 million below zero. That group held roughly $14 billion of cash against about $8 billion of market value. Galapagos was the most extreme, at around negative $1.4 billion.",
@@ -1207,6 +1245,23 @@
    {
     "title": "Bloomberg Opinion: Austria's century bonds have cost investors dearly",
     "url": "https://www.bloomberg.com/opinion/articles/2023-07-10/austria-s-century-bonds-have-cost-investors-dearly"
+   }
+  ]
+ },
+ {
+  "year": 2022,
+  "title": "Signed is signed",
+  "text": "Twitter agreed in April 2022 to be bought for **$54.20** a share, about $44 billion. Tech shares then fell sharply. In July the buyer, Elon Musk, said he was ending the deal and blamed Twitter's data on fake accounts. Twitter sued to force him to close. Shortly before the trial he agreed to go ahead, and the deal closed on October 27 at the full $54.20.",
+  "point": "The market fell, yet the price did not. The contract let the seller ask a court to make the buyer finish the purchase. That right is called **specific performance**.",
+  "lesson": "sellside-7",
+  "lessonTitle": "The contract behind the price",
+  "units": [
+   "sellside"
+  ],
+  "sources": [
+   {
+    "title": "Harvard Business Law Review: From Public to Private",
+    "url": "https://journals.law.harvard.edu/hblr/from-public-to-private-a-moguls-acquisition-of-twitter"
    }
   ]
  },
@@ -1322,6 +1377,23 @@
    {
     "title": "Grant Thornton: OBBBA restores previous 163(j) benefits",
     "url": "https://www.grantthornton.com/insights/alerts/tax/2025/legislative-updates/obbba-restores-previous-163-benefits-adds-some-new-limitations"
+   }
+  ]
+ },
+ {
+  "year": 2025,
+  "title": "Certainty wins a bidding war",
+  "text": "Pfizer agreed in September 2025 to buy the obesity drug maker Metsera for $47.50 a share up front. Novo Nordisk then offered much more, using an unusual structure. A contest followed. In November Pfizer won with **$65.60** in cash plus up to **$20.65** if later goals are met. The board pointed to value **and certainty of closing**. It said Novo's offer carried unacceptably high legal and regulatory risks.",
+  "point": "Competition added billions. Then the board weighed the chance that regulators would undo the other deal.",
+  "lesson": "sellside-8",
+  "lessonTitle": "The highest bid, or the surest?",
+  "units": [
+   "sellside"
+  ],
+  "sources": [
+   {
+    "title": "BioPharma Dive: Metsera accepts Pfizer offer",
+    "url": "https://www.biopharmadive.com/news/metsera-pfizer-accept-offer-novo-ftc-obesity-drugs/805080/?.tsrc=rss"
    }
   ]
  },

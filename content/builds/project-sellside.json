@@ -1,0 +1,278 @@
+{
+ "id": "project-sellside",
+ "kind": "project",
+ "unit": "sellside",
+ "title": "Choose the buyer",
+ "minutes": 20,
+ "blurb": "Three bids for Osprey Hearing. Turn price, stock, risk and time into one number, then advise the founders.",
+ "intro": "**Osprey Hearing** has three final bids: a rival, a private equity fund, and a supplier that wants to own its customer.\n\nThe rival offers the most. Your job is to find out which bid is worth the most to the founders, and what to do next.\n\nEvery input is an opinion you can change. Try it when you finish.",
+ "rows": 33,
+ "cols": 4,
+ "cells": {
+  "A1": "Reported EBITDA, $M",
+  "B1": "27",
+  "A2": "Moving costs, one time",
+  "B2": "2",
+  "A3": "Missing founder pay",
+  "B3": "-1.2",
+  "A4": "Adjusted EBITDA",
+  "A6": "The bids, $M",
+  "B6": "Rival",
+  "C6": "Fund",
+  "D6": "Supplier",
+  "A7": "Headline price",
+  "B7": "330",
+  "C7": "310",
+  "D7": "322",
+  "A8": "Share paid in stock",
+  "B8": "40%",
+  "C8": "0%",
+  "D8": "0%",
+  "A9": "Chance of closing",
+  "B9": "75%",
+  "C9": "95%",
+  "D9": "85%",
+  "A10": "Months to close",
+  "B10": "10",
+  "C10": "2",
+  "D10": "5",
+  "A11": "Fee to us if it fails",
+  "B11": "15",
+  "C11": "0",
+  "D11": "10",
+  "A13": "Discount on the stock",
+  "B13": "10%",
+  "A14": "Value if a sale fails",
+  "B14": "240",
+  "A15": "Cost of waiting, a year",
+  "B15": "10%",
+  "A17": "Price / EBITDA",
+  "A18": "Price in cash terms",
+  "A19": "If it fails, we have",
+  "A20": "Average result",
+  "A21": "Worth today",
+  "A22": "Best of the three",
+  "A23": "Chance rival would need",
+  "A25": "Fund: exit equity",
+  "B25": "420",
+  "A26": "Fund: return it needs",
+  "B26": "20%",
+  "A27": "Fund: debt it can raise",
+  "B27": "150",
+  "A28": "Most the fund can pay",
+  "A30": "Osprey debt",
+  "B30": "40",
+  "A31": "Osprey cash",
+  "B31": "12",
+  "A32": "Working capital shortfall",
+  "B32": "3",
+  "A33": "To the founders"
+ },
+ "fmt": {},
+ "steps": [
+  {
+   "at": "B4",
+   "f": "=SUM(B1:B3)",
+   "title": "What it really earns",
+   "teach": "Add the cost that will not come back. Take off the pay a new owner would have to spend.",
+   "do": "find adjusted EBITDA.",
+   "hint": "Add the three lines. The missing pay is already negative.",
+   "why": "$27.8M. This is the profit every bidder will argue about.",
+   "fmt": "n1"
+  },
+  {
+   "at": "B17",
+   "f": "=B7/$B$4",
+   "title": "Put the bids on one scale",
+   "teach": "A multiple lets you compare each bid with past deals. Lock the EBITDA cell so it stays put when you copy.",
+   "do": "find price / EBITDA for the rival, then copy it across.",
+   "hint": "Headline price divided by adjusted EBITDA. Lock B4.",
+   "why": "All three are between 11x and 12x, near what similar suppliers have sold for.",
+   "fmt": "x",
+   "fill": "D17"
+  },
+  {
+   "at": "B18",
+   "f": "=B7*(1-B8*$B$13)",
+   "title": "Not every dollar is a dollar",
+   "teach": "Stock can fall before the founders are allowed to sell it. Take a discount on the stock part only.",
+   "do": "find the price in cash terms, then copy it across.",
+   "hint": "Price times (1 minus the stock share times the discount). Lock B13.",
+   "why": "The rival drops to $316.8M. The two cash bids do not change.",
+   "fmt": "n1",
+   "fill": "D18"
+  },
+  {
+   "ex": {
+    "t": "mcq",
+    "id": "project-sellside-q1",
+    "q": "A bid of $330M is 40% stock. The founders must hold the stock for a year. Why value that part below its face value?",
+    "choices": [
+     "Stock always falls after a deal.",
+     "The founders cannot sell it now, and its price may drop while they wait.",
+     "Stock cannot be used to pay for a private company.",
+     "The tax on stock is always higher than on cash."
+    ],
+    "answer": 1,
+    "why": "The discount is for risk and for waiting. If the founders believed in the rival and could sell sooner, it would be smaller. With stock, tax may even be due later than with cash."
+   }
+  },
+  {
+   "at": "B19",
+   "f": "=$B$14+B11",
+   "title": "When a deal falls apart",
+   "teach": "A failed sale leaves a damaged company, plus any fee the buyer has to pay.",
+   "do": "find what the founders have if the bid fails, then copy it across.",
+   "hint": "The failed value plus the fee. Lock B14.",
+   "why": "The rival's fee softens the fall by $15M.",
+   "fmt": "n1",
+   "fill": "D19"
+  },
+  {
+   "at": "B20",
+   "f": "=B9*B18+(1-B9)*B19",
+   "title": "Weigh the two endings",
+   "teach": "Each bid ends in one of two ways. Weight each ending by its chance.",
+   "do": "find the average result, then copy it across.",
+   "hint": "Chance times cash value, plus (1 - chance) times the failed value.",
+   "why": "$301M, $307M and $311M. The highest headline price is now last.",
+   "fmt": "n1",
+   "fill": "D20"
+  },
+  {
+   "at": "B21",
+   "f": "=B20/(1+$B$15)^(B10/12)",
+   "title": "Money later is worth less",
+   "teach": "Discount each result for the months until closing. Months divided by 12 gives years.",
+   "do": "find what each bid is worth today, then copy it across.",
+   "hint": "Average result / (1 + yearly rate) ^ (months / 12). Lock B15.",
+   "why": "$278M, $302M and $299M. The fund's two-month closing puts it ahead of the supplier.",
+   "fmt": "n1",
+   "fill": "D21"
+  },
+  {
+   "at": "B22",
+   "f": "=MAX(B21:D21)",
+   "title": "Find the leader",
+   "teach": "When there are three bids you can see the winner. When there are thirty, let the sheet find it.",
+   "do": "find the highest value today.",
+   "hint": "Use MAX over the three results.",
+   "why": "The fund, by under $3M. That is close enough for one phone call to change.",
+   "fmt": "n1"
+  },
+  {
+   "at": "B23",
+   "f": "=(C21*(1+$B$15)^(B10/12)-B19)/(B18-B19)",
+   "title": "What would the rival need?",
+   "teach": "Turn the comparison around. Find the chance of closing that would make the rival's bid equal to the fund's.",
+   "do": "find the chance the rival needs to match the fund.",
+   "hint": "Grow the fund's value for 10 months, subtract the failed value, and divide by the gap between success and failure.",
+   "why": "About 116%, which is impossible. Even a certain closing would not be enough at this price. The rival has to pay more or move faster.",
+   "fmt": "pct"
+  },
+  {
+   "at": "B28",
+   "f": "=B25/(1+B26)^5+B27",
+   "title": "How far can the fund go?",
+   "teach": "Run the buyout backward: discount the equity it expects in five years at the return it needs, then add its debt.",
+   "do": "find the most the fund can pay.",
+   "hint": "Exit equity / (1 + return)^5, plus debt.",
+   "why": "About $319M. It bid $310M, so it has room.",
+   "fmt": "n1"
+  },
+  {
+   "ex": {
+    "t": "mcq",
+    "id": "project-sellside-q2",
+    "q": "The fund offers $310M, and you estimate that it can pay about $319M. The supplier is $3M behind on your sheet. What do you do next?",
+    "choices": [
+     "Accept $310M today, before the fund changes its mind.",
+     "Tell the fund that you know its limit is exactly $319M.",
+     "Drop the supplier, so that the fund feels secure.",
+     "Tell both that they are close, and ask each to improve its price or its terms by Friday."
+    ],
+    "answer": 3,
+    "why": "You have two real bidders and proof that one has room. This is the moment when the auction pays off. You never need to reveal your estimate."
+   }
+  },
+  {
+   "at": "B33",
+   "f": "=C7-B30+B31-B32",
+   "title": "What the founders receive",
+   "teach": "The sale is cash-free and debt-free, and working capital is a little short of the target.",
+   "do": "find what the founders receive from the fund's bid, before fees and tax.",
+   "hint": "Price minus debt, plus cash, minus the shortfall.",
+   "why": "$279M. Owners often hear $310M and forget this step, so explain it early.",
+   "fmt": "n1"
+  },
+  {
+   "say": {
+    "id": "project-sellside-say",
+    "q": "The three founders are on the phone. Recommend a buyer, using the numbers on your sheet.",
+    "level": "advanced",
+    "topic": "Project",
+    "points": [
+     {
+      "p": "Names a buyer first",
+      "k": [
+       "i recommend",
+       "i would take"
+      ]
+     },
+     {
+      "p": "Explains why the highest price loses",
+      "k": [
+       "rival"
+      ]
+     },
+     {
+      "p": "Certainty of closing",
+      "k": [
+       "chance",
+       "certain"
+      ]
+     },
+     {
+      "p": "Time",
+      "k": [
+       "months",
+       "sooner"
+      ]
+     },
+     {
+      "p": "What they receive",
+      "k": [
+       "279",
+       "receive"
+      ]
+     },
+     {
+      "p": "The next move",
+      "k": [
+       "ask both",
+       "improve",
+       "before we sign"
+      ]
+     }
+    ],
+    "answer": "I recommend the fund at $310M, as things stand. The rival offers $330M, but 40% of that is stock, it needs ten months, and there is a 25% chance that regulators stop it. On our numbers it is worth about $278M today, against $302M for the fund, which has a 95% chance of closing in two months. After debt, cash and working capital you would receive about $279M before fees and tax. The supplier is only $3M behind and we think the fund can pay up to $319M, so I would ask both to improve their offers before we sign anything.",
+    "follow": [
+     {
+      "q": "What if you could take only the headline price?",
+      "a": "Then I would ask for a large fee if the deal is blocked, and a promise to sell whatever regulators ask."
+     }
+    ]
+   }
+  }
+ ],
+ "end": {
+  "start": "B9",
+  "text": "The highest price came last. You can show why, line by line.",
+  "say": "The rival bid $20M more and is worth about $23M less today.",
+  "play": [
+   "Raise the supplier's price in D7 to $330M. Does the leader change?",
+   "Set the rival's chance in B9 to 95% and its months in B10 to 3. What wins now?",
+   "Lower the cost of waiting in B15 to 0%. Which bid gains the most?"
+  ]
+ }
+}

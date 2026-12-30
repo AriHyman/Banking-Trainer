@@ -1,0 +1,2792 @@
+{
+ "id": "sellside",
+ "title": "How a Company Gets Sold",
+ "short": "Sell-side",
+ "blurb": "Run a sale from the owner's first question to money in the bank, and learn why the highest bid can be the wrong one.",
+ "mode": "understand",
+ "lessons": [
+  {
+   "id": "sellside-1",
+   "title": "What does the owner want?",
+   "goal": "Name the four things a seller weighs, and see why the highest price is not always the best sale.",
+   "use": "Interviewers ask how you would run a sale. A strong answer starts with the seller, before any list of steps.",
+   "story": true,
+   "steps": [
+    {
+     "t": "teach",
+     "stage": "The decision",
+     "title": "Nadia wants to sell",
+     "body": "You are an analyst at a small bank. Nadia Brandt built **Brightwater Pools** over 26 years. It cleans and repairs pools for hotels, schools and gyms.\n\n- Revenue: **$250M**\n- EBITDA: about **$40M**\n- 900 employees, many of them there for ten years\n\nShe is 64 and her children do not want the business. She asks your boss: \"What should I do first?\""
+    },
+    {
+     "t": "teach",
+     "stage": "Work it out",
+     "title": "It is more than price",
+     "body": "When you advise the owner, you are on the **sell side**. Ask what a good result looks like before you call anyone. Sellers weigh four things.",
+     "visual": {
+      "type": "table",
+      "head": [
+       "Goal",
+       "What it means"
+      ],
+      "rows": [
+       [
+        "Value",
+        "The most money"
+       ],
+       [
+        "Speed",
+        "Done soon, before things change"
+       ],
+       [
+        "Certainty",
+        "A deal that will really close"
+       ],
+       [
+        "Confidentiality",
+        "Staff, customers and rivals do not find out early"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "teach",
+     "stage": "Work it out",
+     "title": "They pull against each other",
+     "body": "Call fifty buyers and you may find the one who pays most. You also raise the odds that somebody talks.\n\nImagine a hotel chain hears that Brightwater is for sale. It delays renewing its contract until it knows who the new owner is. Now the company you are selling is **worth less**, because of the sale itself.\n\nSo the four goals are a set of trade-offs, and only the owner can rank them."
+    },
+    {
+     "t": "teach",
+     "stage": "Work it out",
+     "title": "What a leak can cost",
+     "body": "Put a number on it. Brightwater might sell for 10x EBITDA. Suppose a leak makes customers with $4M of EBITDA walk away.\n\nThe loss is not $4M. Buyers pay for **every future year**, so it is $4M x 10 = **$40M** of price. A buyer may also cut the multiple, because the rest now looks risky.\n\nThat is why bankers guard a sale so closely."
+    },
+    {
+     "t": "num",
+     "id": "sellside-1-e1",
+     "stage": "Your turn",
+     "q": "A company sells for 9x EBITDA. News of the sale leaks and customers worth $5M of EBITDA leave. How much price is lost, in $M, if the multiple stays the same?",
+     "answer": 45,
+     "tol": 0.1,
+     "unit": "$M",
+     "steps": [
+      "Lost EBITDA = $5M a year",
+      "$5M x 9 = $45M"
+     ],
+     "why": "A sale can damage the thing being sold. That is why confidentiality is a goal and not a formality."
+    },
+    {
+     "t": "num",
+     "id": "sellside-1-e2",
+     "stage": "Your turn",
+     "q": "After that leak, buyers of a company with $50M of EBITDA see $45M instead, and they now pay 8x, not 9x. How much price is lost in total, in $M?",
+     "answer": 90,
+     "tol": 0.1,
+     "unit": "$M",
+     "steps": [
+      "Before: $50M x 9 = $450M",
+      "After: $45M x 8 = $360M",
+      "Lost: $90M"
+     ],
+     "why": "Half comes from lost profit and half from lost trust. Damage to the story and damage to the numbers usually arrive together."
+    },
+    {
+     "t": "match",
+     "id": "sellside-1-e3",
+     "stage": "Your turn",
+     "q": "Match what an owner says to the goal behind it.",
+     "pairs": [
+      [
+       "\"My health is poor. I want this finished by summer.\"",
+       "Speed"
+      ],
+      [
+       "\"My biggest rival must not learn my prices.\"",
+       "Confidentiality"
+      ],
+      [
+       "\"My last buyer pulled out in the final week.\"",
+       "Certainty"
+      ],
+      [
+       "\"I have waited thirty years for this. I can wait another.\"",
+       "Value"
+      ]
+     ],
+     "why": "Owners rarely use the textbook words. Listening for the goal is part of the job."
+    },
+    {
+     "t": "bucket",
+     "id": "sellside-1-e4",
+     "stage": "A new situation",
+     "q": "A family is selling a bakery chain. Which goal does each choice mostly help?",
+     "buckets": [
+      "Value",
+      "Speed",
+      "Confidentiality"
+     ],
+     "items": [
+      [
+       "Contacting twenty more buyers",
+       0
+      ],
+      [
+       "Speaking to one buyer who already knows the business",
+       1
+      ],
+      [
+       "Hiding the company's name in the first document",
+       2
+      ],
+      [
+       "Waiting for a strong year to finish before starting",
+       0
+      ],
+      [
+       "Telling only the finance chief and two directors",
+       2
+      ]
+     ],
+     "why": "Every choice that helps one goal usually costs you another. More buyers means more people who know."
+    },
+    {
+     "t": "mcq",
+     "id": "sellside-1-e5",
+     "stage": "A new situation",
+     "q": "A software firm's largest customer contract ends in five months and will probably be renewed. The owner wants the best price. What do you suggest?",
+     "choices": [
+      "Start today, because speed protects value.",
+      "Renew first, then sell. Buyers discount a contract that may not be there.",
+      "Start today, and say nothing about the contract.",
+      "Sell only the part of the business without that customer."
+     ],
+     "answer": 1,
+     "why": "Timing is a tool. Removing one large doubt before you start can be worth more than months saved. Hiding it would fail later, when buyers check."
+    },
+    {
+     "t": "intern",
+     "id": "sellside-1-e6",
+     "stage": "A new situation",
+     "q": "What do you tell Sam?",
+     "claim": "Our job is to get the highest bid. Everything else is a detail.",
+     "choices": [
+      "Right. Our fee depends on the price, so price comes first.",
+      "Right, as long as the highest bidder is a large company.",
+      "It matters a lot, but a high bid that leaks, drags on or falls apart can leave the owner worse off.",
+      "No. Price hardly matters compared with speed."
+     ],
+     "answer": 2,
+     "why": "A failed sale is not free. Staff leave, customers worry, and the next buyer asks what went wrong."
+    },
+    {
+     "t": "explain",
+     "id": "sellside-1-e7",
+     "stage": "In your own words",
+     "q": "Nadia asks: \"Why not just call everyone and take the best price?\" Answer her.",
+     "answer": "Calling everyone might find a higher price, but it also makes a leak more likely. If hotels hear you are selling, some will delay their contracts, and every $1M of EBITDA we lose costs you about $10M of price. We should first decide what matters most to you: price, speed, certainty, or keeping this quiet. Then we choose how many buyers to call.",
+     "look": [
+      "Said that more buyers raise the chance of a leak",
+      "Explained that a leak lowers the price",
+      "Asked the owner to rank her goals"
+     ]
+    },
+    {
+     "t": "teach",
+     "stage": "Back to the decision",
+     "title": "Nadia ranks them",
+     "body": "She thinks for a while. **Value** first. **Certainty** a close second, because she has seen a friend's sale collapse. **Confidentiality** third. She is in no rush.\n\nNow you know what you are solving for. Next question: how many buyers should you call?"
+    },
+    {
+     "t": "teach",
+     "stage": "Where interviewers use this",
+     "title": "Open with the client",
+     "body": "\"How would you sell this company?\" is a common question. Many candidates list documents. Start with: \"First I would ask what the owner cares about most: value, speed, certainty or confidentiality. That decides how many buyers we approach.\" It shows that you understand **why** the steps exist."
+    }
+   ]
+  },
+  {
+   "id": "sellside-2",
+   "title": "How many buyers do you call?",
+   "goal": "Choose between a broad auction, a targeted auction and a negotiated sale.",
+   "use": "You will be asked to compare them. The good answer depends on the company, so learn what drives the choice.",
+   "story": true,
+   "steps": [
+    {
+     "t": "teach",
+     "stage": "The decision",
+     "title": "Fifty, ten or one",
+     "body": "Your team has found 60 companies and funds that could buy Brightwater. Your boss drops the list on your desk: \"Tell me how many we should call, and why.\""
+    },
+    {
+     "t": "teach",
+     "stage": "Work it out",
+     "title": "Why competition works",
+     "body": "Think about selling a car. With one buyer you guess what they would pay. With three, they find out for you.\n\nAn **auction** creates **competitive tension**. Each bidder fears losing, so each one shows more of what the company is worth to them. It also gives the owner proof that the price was fair."
+    },
+    {
+     "t": "teach",
+     "stage": "Work it out",
+     "title": "Broad or targeted",
+     "body": "A **broad auction** contacts many buyers, often dozens. A **targeted auction** contacts a chosen few who fit well and can pay.",
+     "visual": {
+      "type": "compare",
+      "left": {
+       "title": "Broad auction",
+       "items": [
+        "Most competition",
+        "Best chance of a surprise buyer",
+        "More leaks and disruption",
+        "Weak buyers waste time",
+        "Some serious buyers refuse to join"
+       ]
+      },
+      "right": {
+       "title": "Targeted auction",
+       "items": [
+        "Easier to keep quiet",
+        "Less strain on managers",
+        "Every buyer can really pay",
+        "May miss the best buyer",
+        "Less proof of a full price"
+       ]
+      }
+     }
+    },
+    {
+     "t": "teach",
+     "stage": "Work it out",
+     "title": "Or just one",
+     "body": "In a **negotiated sale** you talk to a single buyer. It is quiet and often the fastest to sign. The danger is leaving money on the table, because nobody else pushes the price up.\n\nIt fits when one buyer is the clear best match and has large synergies. Even then, the seller can keep the **threat** of an auction alive.\n\nSometimes a buyer offers a high price early to stop an auction from starting. That is a **preemptive bid**."
+    },
+    {
+     "t": "teach",
+     "stage": "Work it out",
+     "title": "Three questions that decide it",
+     "body": "1. **How bad is a leak?** Businesses that live on trust and staff suffer most.\n2. **How many buyers truly fit?** If only four can pay, calling forty adds noise.\n3. **How much does the owner need proof?** A public board often wants to show it tested the market.\n\nThe answers point to a number. There is no best method on its own."
+    },
+    {
+     "t": "bucket",
+     "id": "sellside-2-e1",
+     "stage": "Your turn",
+     "q": "Which kind of sale does each point describe best?",
+     "buckets": [
+      "Broad auction",
+      "Targeted auction",
+      "Negotiated sale"
+     ],
+     "items": [
+      [
+       "Finds a buyer nobody had thought of",
+       0
+      ],
+      [
+       "One buyer with obvious synergies asks to talk",
+       2
+      ],
+      [
+       "Eight names, each checked for cash and fit",
+       1
+      ],
+      [
+       "Least proof that the price was the best available",
+       2
+      ],
+      [
+       "Hardest to keep quiet",
+       0
+      ]
+     ],
+     "why": "More buyers means more proof and more noise. Fewer means the opposite."
+    },
+    {
+     "t": "num",
+     "id": "sellside-2-e2",
+     "stage": "Your turn",
+     "q": "An owner has a private offer of $300M today. In an auction you expect a 50% chance of $340M, a 30% chance of $310M, and a 20% chance that it leaks and fetches $240M. What is the average auction result, in $M?",
+     "answer": 311.0,
+     "tol": 0.5,
+     "unit": "$M",
+     "steps": [
+      "0.50 x $340M = $170M",
+      "0.30 x $310M = $93M",
+      "0.20 x $240M = $48M",
+      "Total = $311M"
+     ],
+     "why": "The auction is worth $11M more on average, but one time in five the owner ends up $60M behind the offer in hand. The average alone does not settle it. How she feels about the bad case matters too."
+    },
+    {
+     "t": "num",
+     "id": "sellside-2-e3",
+     "stage": "Your turn",
+     "q": "Same offer of $300M. The auction gives $340M if it works and $240M if it leaks. How likely must success be for the auction to match the offer, on average?",
+     "answer": 60,
+     "tol": 0.5,
+     "unit": "%",
+     "steps": [
+      "Let p be the chance of success",
+      "340p + 240(1 - p) = 300",
+      "100p = 60, so p = 60%"
+     ],
+     "why": "Turn an argument into a number people can debate. \"Do we think it works at least six times in ten?\" is a much better question than \"should we run an auction?\""
+    },
+    {
+     "t": "mcq",
+     "id": "sellside-2-e4",
+     "stage": "A new situation",
+     "q": "A hospital staffing firm depends on 200 nurses who can quit at any time. Only six buyers have the licenses to own it. What do you suggest?",
+     "choices": [
+      "A targeted auction with those six.",
+      "A broad auction with sixty names, to be sure of the best price.",
+      "A negotiated sale with the first buyer who calls.",
+      "No sale, since nurses can always quit."
+     ],
+     "answer": 0,
+     "why": "Few real buyers and a high cost of leaking both point the same way. The six still compete with each other."
+    },
+    {
+     "t": "mcq",
+     "id": "sellside-2-e5",
+     "stage": "A new situation",
+     "q": "A buyer offers a rich price for a toy maker if the owner signs within ten days and speaks to nobody else. What is the smartest first step?",
+     "choices": [
+      "Refuse, because an auction always finds more.",
+      "Accept, because rich offers never return.",
+      "Work out what an auction would probably bring, after its risks, and use that to answer.",
+      "Tell other buyers about the offer at once."
+     ],
+     "answer": 2,
+     "why": "A preemptive bid is worth taking when it beats the likely auction result after risk. You need your own valuation before you can know. The time limit is meant to stop you doing that work."
+    },
+    {
+     "t": "multi",
+     "id": "sellside-2-e6",
+     "stage": "A new situation",
+     "q": "When does a negotiated sale with one buyer make the most sense?",
+     "choices": [
+      "One buyer has far larger synergies than anyone else.",
+      "The owner needs to prove that the whole market was tested.",
+      "A leak would badly hurt the business.",
+      "Twenty funds have already asked to bid.",
+      "The buyer already knows the company well."
+     ],
+     "answers": [
+      0,
+      2,
+      4
+     ],
+     "why": "Clear fit, a fragile business and an informed buyer all favor one conversation. Wide interest, or a need for proof, favors an auction."
+    },
+    {
+     "t": "explain",
+     "id": "sellside-2-e7",
+     "stage": "In your own words",
+     "q": "Your boss asks how many buyers to call for Brightwater, and why.",
+     "answer": "I would run a targeted auction with about ten to twelve buyers. Nadia puts price first, so she needs real competition. But she also cares about certainty and keeping it quiet, and hotels may leave if they hear about a sale. Ten well chosen buyers who can pay give us tension without telling the whole industry. The cost is that we could miss a surprise buyer.",
+     "look": [
+      "Chose a type of process and a rough number",
+      "Tied it to the owner's goals",
+      "Named what you give up"
+     ]
+    },
+    {
+     "t": "teach",
+     "stage": "Back to the decision",
+     "title": "Twelve calls",
+     "body": "You recommend a targeted auction: five companies in the industry and seven private equity funds. Nadia agrees.\n\nYour boss smiles. \"Good. Before we call anyone, we need to find every problem a buyer will find.\""
+    },
+    {
+     "t": "teach",
+     "stage": "Where interviewers use this",
+     "title": "Give the trade-off",
+     "body": "When asked \"auction or negotiated sale?\", say what each one buys you and what it costs, then ask about the company. Finish with a choice: \"For a people business with six real buyers, I would run a targeted auction.\""
+    }
+   ]
+  },
+  {
+   "id": "sellside-3",
+   "title": "Find the problems first",
+   "goal": "Prepare clean numbers, test the forecast, and build a buyer list.",
+   "use": "Adjusted EBITDA is where many sale prices are really decided, and interviewers like to test which adjustments are fair.",
+   "story": true,
+   "steps": [
+    {
+     "t": "teach",
+     "stage": "The decision",
+     "title": "Reported EBITDA is $34M",
+     "body": "Nadia told you Brightwater earns \"about 40.\" Her accounts say **$34M**. Both may be honest.\n\nAt 10x, that $6M gap is **$60M** of price. You need to know which number is right before a buyer asks."
+    },
+    {
+     "t": "teach",
+     "stage": "Work it out",
+     "title": "What would the new owner earn?",
+     "body": "Buyers pay for profit that will continue. So you **normalize** EBITDA: take out items that will not repeat, or that exist only because of this owner.\n\nThe result is **adjusted EBITDA**, and each change is an **add-back** (or a deduction).",
+     "visual": {
+      "type": "table",
+      "head": [
+       "",
+       "$M"
+      ],
+      "rows": [
+       [
+        "Reported EBITDA",
+        "34.0"
+       ],
+       [
+        "Owner pay above a normal CEO's",
+        "2.0"
+       ],
+       [
+        "One lawsuit, now settled",
+        "3.0"
+       ],
+       [
+        "Family cars and a boat",
+        "1.0"
+       ],
+       [
+        "Adjusted EBITDA",
+        "40.0"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "teach",
+     "stage": "Work it out",
+     "title": "Which add-backs survive?",
+     "body": "A buyer will attack every line. Ask one question of each: **would the next owner really be free of this cost?**\n\n- The lawsuit: yes, if it is over and was unusual\n- Nadia's pay: only the part above what a new CEO would cost\n- \"One-time\" repairs that appear every year: no, they are a normal cost\n\nAdjustments go both ways. If Nadia's family lets the company use a warehouse rent free, a normal rent must be **deducted**."
+    },
+    {
+     "t": "teach",
+     "stage": "Work it out",
+     "title": "Pressure-test the forecast",
+     "body": "You also check the five-year plan. If managers forecast 12% growth and then miss it halfway through the sale, buyers lower the price or leave.\n\nSo ask how many customers must be won, by whom, and at what price. A forecast the team can **beat** is worth more than one that impresses. Many sellers pay accountants for an independent check, called a **quality of earnings** report."
+    },
+    {
+     "t": "teach",
+     "stage": "Work it out",
+     "title": "Who could buy it?",
+     "body": "Two kinds of buyer, checked in different ways.",
+     "visual": {
+      "type": "compare",
+      "left": {
+       "title": "Strategic buyers",
+       "items": [
+        "Does it fit their plan?",
+        "Are there synergies?",
+        "Can they afford it?",
+        "Would antitrust regulators object?"
+       ]
+      },
+      "right": {
+       "title": "Private equity funds",
+       "items": [
+        "Is it the right size for the fund?",
+        "Is there money left to invest?",
+        "Do they own something it could join?",
+        "Can it carry enough debt?"
+       ]
+      }
+     }
+    },
+    {
+     "t": "num",
+     "id": "sellside-3-e1",
+     "stage": "Your turn",
+     "q": "A company reports $18M of EBITDA. The owner is paid $1.5M, and a hired CEO would cost $0.5M. A flood that insurance did not cover cost $1.2M. What is adjusted EBITDA, in $M?",
+     "answer": 20.2,
+     "tol": 0.05,
+     "unit": "$M",
+     "steps": [
+      "Extra owner pay = $1.5M - $0.5M = $1.0M",
+      "$18M + $1.0M + $1.2M = $20.2M"
+     ],
+     "why": "Only the pay above a normal salary comes back. Somebody still has to run the company."
+    },
+    {
+     "t": "num",
+     "id": "sellside-3-e2",
+     "stage": "Your turn",
+     "q": "A company reports $25M of EBITDA. A $2M legal cost will not repeat. It also uses a building owned by the family for free, and market rent would be $1.5M. At 8x, what is the company worth, in $M?",
+     "answer": 204.0,
+     "tol": 0.5,
+     "unit": "$M",
+     "steps": [
+      "Adjusted EBITDA = $25M + $2M - $1.5M = $25.5M",
+      "$25.5M x 8 = $204M"
+     ],
+     "why": "The free building is easy to miss. A careful buyer will find it, so it is better that you raise it first."
+    },
+    {
+     "t": "bucket",
+     "id": "sellside-3-e3",
+     "stage": "Your turn",
+     "q": "You are cleaning up the profit of a hotel group. What should happen to each cost?",
+     "buckets": [
+      "Add it back",
+      "Leave it in",
+      "Deduct more"
+     ],
+     "items": [
+      [
+       "Damage from a rare earthquake",
+       0
+      ],
+      [
+       "\"Restructuring\" charges in each of the last five years",
+       1
+      ],
+      [
+       "The owner's private plane",
+       0
+      ],
+      [
+       "The owner takes no salary at all",
+       2
+      ],
+      [
+       "Replacing worn carpets every year",
+       1
+      ]
+     ],
+     "why": "If it happens every year, it is a normal cost whatever it is called. If the owner works for free, the next one will not."
+    },
+    {
+     "t": "chain",
+     "id": "sellside-3-e4",
+     "stage": "Your turn",
+     "q": "A buyer proves that $2M of your add-backs repeat every year. The multiple stays the same. What happens?",
+     "links": [
+      {
+       "label": "Adjusted EBITDA",
+       "choices": [
+        "up",
+        "down",
+        "no change"
+       ],
+       "answer": 1,
+       "note": "The $2M is a real, repeating cost."
+      },
+      {
+       "label": "The price the buyer offers",
+       "choices": [
+        "up",
+        "down",
+        "no change"
+       ],
+       "answer": 1,
+       "note": "At 10x, that is $20M less."
+      },
+      {
+       "label": "How far the buyer trusts your other add-backs",
+       "choices": [
+        "up",
+        "down",
+        "no change"
+       ],
+       "answer": 1,
+       "note": "One bad number makes every number suspect."
+      },
+      {
+       "label": "The company's real cash flow",
+       "choices": [
+        "up",
+        "down",
+        "no change"
+       ],
+       "answer": 2,
+       "note": "Nothing changed in the business. Only the description did."
+      }
+     ],
+     "why": "A weak add-back costs you twice: once in the math and once in trust."
+    },
+    {
+     "t": "multi",
+     "id": "sellside-3-e5",
+     "stage": "A new situation",
+     "q": "You are picking private equity buyers for a $400M company. Which funds should stay on the list?",
+     "choices": [
+      "A $1.2B fund, two years old, with most of its money still to invest.",
+      "A $90M fund that buys small restaurants.",
+      "A $900M fund that owns a similar company and wants to add to it.",
+      "A $2B fund in its final year that has stopped making new investments.",
+      "A $30B fund whose smallest deal is $2B."
+     ],
+     "answers": [
+      0,
+      2
+     ],
+     "why": "A fund needs the right size and money left to spend, and it needs to be early enough in its life to hold a company for years. The big and the tired funds would only take your documents."
+    },
+    {
+     "t": "spot",
+     "id": "sellside-3-e6",
+     "stage": "A new situation",
+     "q": "One sentence in this note to a seller of dental clinics is bad advice. Tap it.",
+     "sentences": [
+      "We should adjust for the owner's above-market salary.",
+      "We should show the free office space as a cost.",
+      "We should forecast 20% growth so that bidders start high.",
+      "We should ask an accountant to check the adjustments."
+     ],
+     "answer": 2,
+     "fix": "Forecast what the team expects to reach or beat during the sale.",
+     "why": "The sale takes months, and buyers see each month's results as it goes. Missing your own forecast is the fastest way to lose price."
+    },
+    {
+     "t": "intern",
+     "id": "sellside-3-e7",
+     "stage": "A new situation",
+     "q": "What do you tell Sam?",
+     "claim": "The lawsuit cost $3M, so if we leave it in, Nadia loses $3M.",
+     "choices": [
+      "Yes, and we should add it back to be fair.",
+      "At 10x she loses about $30M, because buyers would treat it as a cost in every future year.",
+      "No. She loses nothing, because the lawsuit is over.",
+      "Yes, unless the buyer pays in stock."
+     ],
+     "answer": 1,
+     "why": "The multiple turns a yearly amount into a price. That makes every $1M of adjusted EBITDA worth an argument."
+    },
+    {
+     "t": "explain",
+     "id": "sellside-3-e8",
+     "stage": "In your own words",
+     "q": "Explain to Nadia why buyers will use $40M of EBITDA when her accounts show $34M.",
+     "answer": "Buyers pay for the profit they will earn after you leave. Your $34M includes a $3M lawsuit that is finished, $1M of family cars and a boat, and about $2M of pay above what a new chief executive would cost. A new owner would not have those costs, so the business really earns about $40M. We need proof for each one, because at 10 times, every $1M we cannot defend costs you $10M.",
+     "look": [
+      "Said buyers pay for profit that continues",
+      "Named the adjustments",
+      "Said each one needs proof"
+     ]
+    },
+    {
+     "t": "teach",
+     "stage": "Back to the decision",
+     "title": "Ready for questions",
+     "body": "You can defend $40M line by line. You also found two issues: one hotel chain is 15% of revenue, and the software for scheduling is old. Nadia wants to hide them.\n\nYour boss shakes her head. \"Buyers always find it. We tell them, and we tell them what we are doing about it.\""
+    },
+    {
+     "t": "teach",
+     "stage": "Where interviewers use this",
+     "title": "The test hidden in \"adjusted\"",
+     "body": "You may hear: \"A company adds back restructuring charges every year. What do you think?\" Say that a cost that returns every year is part of running the business, so you would leave it in. Then ask to see the last five years. That one habit separates careful analysts from trusting ones."
+    }
+   ]
+  },
+  {
+   "id": "sellside-4",
+   "title": "The papers that sell a company",
+   "goal": "Know what a teaser, a confidentiality agreement and a CIM each do, and in what order.",
+   "use": "First-year analysts spend months on these documents. Knowing why each exists makes \"walk me through a sale\" easy.",
+   "story": true,
+   "steps": [
+    {
+     "t": "teach",
+     "stage": "The decision",
+     "title": "You cannot just send the numbers",
+     "body": "Twelve buyers are on the list. One of them, **Halden Services**, is Brightwater's largest rival.\n\nIf you send Halden the customer list and the deal then dies, Nadia has handed her rival a map. How do you interest buyers without giving the company away?"
+    },
+    {
+     "t": "teach",
+     "stage": "Work it out",
+     "title": "Tell them a little at a time",
+     "body": "The answer is to reveal information in steps. At each step the buyer commits a bit more, and learns a bit more.",
+     "visual": {
+      "type": "flow",
+      "steps": [
+       "Teaser: no name, one or two pages",
+       "Confidentiality agreement signed",
+       "CIM: the full story, 50 pages or more",
+       "First bids",
+       "Data room: the evidence"
+      ]
+     }
+    },
+    {
+     "t": "teach",
+     "stage": "Work it out",
+     "title": "The teaser",
+     "body": "A **teaser** is a short profile that does **not name the company**. \"Leading provider of commercial pool services, $250M of revenue, 16% EBITDA margin, contracts of three years on average.\"\n\nIts only job is to make the right buyer say \"tell me more.\" If a reader could guess the name, you wrote too much."
+    },
+    {
+     "t": "teach",
+     "stage": "Work it out",
+     "title": "The confidentiality agreement",
+     "body": "Before the name comes the **confidentiality agreement**, or **CA**. Many people say **NDA**. It covers more than secrecy:\n\n- **Use:** the information may be used only to study this deal\n- **Non-solicitation:** no hiring Brightwater's staff for a set time\n- **Standstill:** for a public target, no buying its shares behind the board's back\n- **No teaming up:** bidders may not join forces without permission\n\nThat last one protects the competition you worked to create."
+    },
+    {
+     "t": "teach",
+     "stage": "Work it out",
+     "title": "The CIM",
+     "body": "The **confidential information memorandum**, or **CIM**, is the full sales document: the business, the industry, customers, managers, past results and a **five-year forecast**.\n\nIt is honest, and it is also an argument. Each section answers a doubt. Fear that hotels leave? Show that 94% renew.\n\nMost funds build their first model from the CIM alone. A number you cannot support here will come back later."
+    },
+    {
+     "t": "teach",
+     "stage": "Work it out",
+     "title": "How long it takes",
+     "body": "A normal auction runs about **four to eight months** from the first meeting to the money arriving. Regulators can add much more.",
+     "visual": {
+      "type": "table",
+      "head": [
+       "Stage",
+       "Typical weeks"
+      ],
+      "rows": [
+       [
+        "Prepare the numbers and papers",
+        "2 to 4"
+       ],
+       [
+        "First round",
+        "4 to 6"
+       ],
+       [
+        "Second round",
+        "6 to 8"
+       ],
+       [
+        "Negotiate and sign",
+        "2 to 4"
+       ],
+       [
+        "Approvals and closing",
+        "4 to 8, often more"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "order",
+     "id": "sellside-4-e1",
+     "stage": "Your turn",
+     "q": "You are selling a chain of vet clinics. Put these in the order they reach a buyer.",
+     "items": [
+      "A one-page profile with no name",
+      "A signed confidentiality agreement",
+      "A long memorandum with a five-year forecast",
+      "A letter asking for first bids",
+      "Access to contracts in the data room"
+     ],
+     "why": "Each step reveals more and asks for more commitment. Contracts come last, once only serious bidders remain."
+    },
+    {
+     "t": "spot",
+     "id": "sellside-4-e2",
+     "stage": "Your turn",
+     "q": "One line does not belong in a teaser for a coffee supplier. Tap it.",
+     "sentences": [
+      "Supplies offices in eleven US states.",
+      "Revenue of $120M with an 18% EBITDA margin.",
+      "Founded in Dayton by the Ruiz family, whose name is on every bag.",
+      "Customers stay for six years on average."
+     ],
+     "answer": 2,
+     "fix": "Remove anything that lets a reader guess the company.",
+     "why": "The teaser goes out before anyone has promised to keep a secret."
+    },
+    {
+     "t": "match",
+     "id": "sellside-4-e3",
+     "stage": "Your turn",
+     "q": "Match each promise in a confidentiality agreement to the problem it prevents.",
+     "pairs": [
+      [
+       "Non-solicitation",
+       "A bidder loses the auction, then hires the best managers"
+      ],
+      [
+       "Standstill",
+       "A bidder starts buying a public company's shares without the board"
+      ],
+      [
+       "No teaming up",
+       "Two bidders agree to make one low offer together"
+      ],
+      [
+       "Limits on use",
+       "A rival uses the price list to win customers"
+      ]
+     ],
+     "why": "None of these is legal decoration. Each one guards either the business or the competition."
+    },
+    {
+     "t": "mcq",
+     "id": "sellside-4-e4",
+     "stage": "A new situation",
+     "q": "A direct rival signs the confidentiality agreement and asks for prices by customer before its first bid. What do you do?",
+     "choices": [
+      "Send them, because it signed.",
+      "Remove the rival from the process for asking.",
+      "Send them to every bidder, so that it is fair.",
+      "Say that this comes later, and give totals or ranges without names for now."
+     ],
+     "answer": 3,
+     "why": "A signature helps, but nobody can unlearn a price list. Sensitive items are held back from rivals until late, or shown only to outside advisors."
+    },
+    {
+     "t": "mcq",
+     "id": "sellside-4-e5",
+     "stage": "A new situation",
+     "q": "A CIM for a clothing brand should cover the fact that one store chain buys 40% of its output. How?",
+     "choices": [
+      "Leave it out and hope nobody asks.",
+      "State it, then show the length of the contract and the plan to add customers.",
+      "Mention it only in a footnote on the last page.",
+      "Say that no customer matters much."
+     ],
+     "answer": 1,
+     "why": "Buyers will find it in the data room. If you raised it with a plan, it is a risk they can price. If they discover it, they wonder what else you hid."
+    },
+    {
+     "t": "num",
+     "id": "sellside-4-e6",
+     "stage": "A new situation",
+     "q": "A sale takes 3 weeks to prepare, 5 for the first round, 7 for the second, 3 to sign and 8 to close. About how many months is that, at 4.33 weeks a month?",
+     "answer": 6.0046,
+     "tol": 0.15,
+     "unit": "",
+     "steps": [
+      "3 + 5 + 7 + 3 + 8 = 26 weeks",
+      "26 / 4.33 = 6.0 months"
+     ],
+     "why": "Half a year, with nothing going wrong. Managers must run the company and sell it at the same time, which is why results often slip during a sale."
+    },
+    {
+     "t": "explain",
+     "id": "sellside-4-e7",
+     "stage": "In your own words",
+     "q": "Explain why a bank sends a teaser before a CIM.",
+     "answer": "The teaser creates interest without giving anything away. It describes the business in a page or two but leaves out the name, because nobody has signed anything yet. Buyers who like it sign a confidentiality agreement, and only then get the CIM with the name, the customers and the forecast. That way the full story reaches only people who have promised to protect it.",
+     "look": [
+      "The teaser has no name",
+      "The agreement comes in between",
+      "The CIM holds the detail"
+     ]
+    },
+    {
+     "t": "teach",
+     "stage": "Back to the decision",
+     "title": "Ten say yes",
+     "body": "You send twelve teasers. Ten buyers sign, Halden among them, and receive the CIM. Halden's copy says \"Customer A\" and \"Customer B\" where the others see the kind of hotel.\n\nThen you send a letter: first bids are due in five weeks."
+    },
+    {
+     "t": "teach",
+     "stage": "Where interviewers use this",
+     "title": "Walk me through a sale",
+     "body": "Say it as a story of rising trust: teaser, agreement, CIM, first bids, management meetings and data room, final bids, signing, approvals, closing. Add **why** at two points, for example: \"The teaser has no name because nobody has signed yet.\" That is what makes it sound understood and not memorized."
+    }
+   ]
+  },
+  {
+   "id": "sellside-5",
+   "title": "Reading the first bids",
+   "goal": "Compare bids that look alike, and see why buyers pay different prices for the same company.",
+   "use": "\"Who would pay more, a company or a private equity fund?\" is asked constantly. Here you find out why, and when the answer flips.",
+   "story": true,
+   "steps": [
+    {
+     "t": "teach",
+     "stage": "The decision",
+     "title": "Five envelopes",
+     "body": "Ten buyers read the CIM. Five send a first bid. None of these is binding yet.\n\nYou may invite three or four to the next round. The table looks easy to rank. It is not.",
+     "visual": {
+      "type": "table",
+      "head": [
+       "Bidder",
+       "Kind",
+       "Enterprise value, $M"
+      ],
+      "rows": [
+       [
+        "Halden",
+        "Rival company",
+        "440 to 480"
+       ],
+       [
+        "Marlow",
+        "PE fund",
+        "420 to 450"
+       ],
+       [
+        "Crestline",
+        "PE fund",
+        "400 to 430"
+       ],
+       [
+        "Orrin",
+        "Cleaning company",
+        "380 to 410"
+       ],
+       [
+        "Vantor",
+        "PE fund",
+        "300 to 500"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "teach",
+     "stage": "Work it out",
+     "title": "What you asked for",
+     "body": "Your **bid procedures letter** told buyers exactly what to include, so bids can be compared:\n\n- Price, and whether it is cash or stock\n- The main assumptions behind it\n- Where the money comes from\n- What is left to check, and how long that takes\n- Plans for managers and staff\n- Approvals they need\n\nThis first bid is an **indication of interest**. It is a statement of intent, and it can change."
+    },
+    {
+     "t": "teach",
+     "stage": "Work it out",
+     "title": "What can a fund pay?",
+     "body": "A fund works backward from the return it needs. Say Crestline wants 20% a year, holds five years, and expects to receive **$550M** of equity at the end.\n\nToday it can put in $550M / 1.20^5 = **$221M**. If lenders provide $200M, it can pay about **$421M**.\n\nSo a fund's limit depends on its target return, on lenders and on the exit price. When borrowing gets easier, its bids rise."
+    },
+    {
+     "t": "teach",
+     "stage": "Work it out",
+     "title": "What can a rival pay?",
+     "body": "Halden can close duplicate offices and save **$6M** a year. At 10x, those **synergies** are worth up to $60M to Halden and nothing to a fund.\n\nHalden is also public, so it will test **accretion**: does the deal raise its earnings per share?\n\nThat is why companies often outbid funds. It flips when a fund already owns a similar business, because then it has synergies too."
+    },
+    {
+     "t": "teach",
+     "stage": "Work it out",
+     "title": "Which bids are real?",
+     "body": "Ask what stands behind each number.\n\n- Did they name their lenders, or only say \"we will arrange financing\"?\n- Have their senior people spent time on it?\n- Does the range mean something? **$300M to $500M** says they have not done the work\n- Have they cut their price late in earlier deals? That is a **re-trade**\n\nSome bidders only want a free look at a rival's numbers."
+    },
+    {
+     "t": "num",
+     "id": "sellside-5-e1",
+     "stage": "Your turn",
+     "q": "A fund needs 25% a year for five years. It expects $600M of equity at the exit, and lenders will provide $180M. What is the most it can pay today, in $M?",
+     "answer": 376.608,
+     "tol": 1.5,
+     "unit": "$M",
+     "steps": [
+      "1.25^5 = 3.052",
+      "$600M / 3.052 = $196.6M of equity",
+      "$196.6M + $180M = $376.6M"
+     ],
+     "why": "You just ran a leveraged buyout backward. Sell-side bankers do this for every fund, so that they know when a bidder still has room."
+    },
+    {
+     "t": "num",
+     "id": "sellside-5-e2",
+     "stage": "Your turn",
+     "q": "Lenders grow nervous and offer that same fund $140M instead of $180M. Nothing else changes, including the $600M exit equity. How much less can it pay, in $M?",
+     "answer": 40,
+     "tol": 0.5,
+     "unit": "$M",
+     "steps": [
+      "Equity it can invest stays $196.6M",
+      "Total falls from $376.6M to $336.6M",
+      "$40M less"
+     ],
+     "why": "Every dollar of lost debt comes off the price. In real life less debt also leaves more equity at the exit, so the fall would be a bit smaller. The company did not get worse. The lending market did."
+    },
+    {
+     "t": "num",
+     "id": "sellside-5-e3",
+     "stage": "Your turn",
+     "q": "A rival could save $8M a year by combining offices with a target that is worth 9x its $30M of EBITDA on its own. If the rival counts all savings at 9x, what is the target worth to it, in $M?",
+     "answer": 342,
+     "tol": 0.5,
+     "unit": "$M",
+     "steps": [
+      "On its own: $30M x 9 = $270M",
+      "Savings: $8M x 9 = $72M",
+      "$270M + $72M = $342M"
+     ],
+     "why": "That is the ceiling, and a sensible rival will not pay all of it. If it did, every dollar of savings would go to the seller. The seller's job is to get it to share."
+    },
+    {
+     "t": "mcq",
+     "id": "sellside-5-e4",
+     "stage": "A new situation",
+     "q": "Which first bid for a printing company would you trust most?",
+     "choices": [
+      "$210M in cash from a buyer who has met two lenders and lists three open questions.",
+      "$180M to $260M, subject to all reviews and to financing.",
+      "$235M from a buyer who has not named its source of money.",
+      "$240M from a rival that lowered its price in its last three deals."
+     ],
+     "answer": 0,
+     "why": "A bid is a number and a likelihood. Named lenders and short, exact questions show that work was done."
+    },
+    {
+     "t": "mcq",
+     "id": "sellside-5-e5",
+     "stage": "A new situation",
+     "q": "A fund that already owns 40 dental clinics bids more than a large health company for a clinic chain. Why might that make sense?",
+     "choices": [
+      "Funds always have cheaper money than companies.",
+      "The fund does not care about its return on this deal.",
+      "Its own clinics can share buying and offices with the new ones, so it has synergies too.",
+      "The health company must have made a mistake in its model."
+     ],
+     "answer": 2,
+     "why": "\"Strategics pay more\" is shorthand for \"buyers with synergies can pay more.\" A fund that owns a similar business has them."
+    },
+    {
+     "t": "multi",
+     "id": "sellside-5-e6",
+     "stage": "A new situation",
+     "q": "Which of these would raise what private equity funds can pay for a company?",
+     "choices": [
+      "Lenders offer more debt on the same terms.",
+      "The target's founder is popular in the local press.",
+      "Funds accept a 17% return where they used to want 20%.",
+      "The seller hires a second bank.",
+      "Similar companies are now sold at higher multiples."
+     ],
+     "answers": [
+      0,
+      2,
+      4
+     ],
+     "why": "More debt, a lower required return and a better exit price each raise the most a fund can pay. The other two change nothing in the math."
+    },
+    {
+     "t": "explain",
+     "id": "sellside-5-e7",
+     "stage": "In your own words",
+     "q": "Explain why Halden can bid more than Crestline for the same company.",
+     "answer": "Both see the same $40M of EBITDA. But Halden is a rival, so it can close duplicate offices and save about $6M a year. At 10 times that is worth up to $60M, which Crestline cannot get. Crestline is limited by the 20% return its investors want and by how much lenders will provide. If Crestline already owned a pool company, it could have savings too, and the gap might close.",
+     "look": [
+      "Synergies raise what the rival can pay",
+      "The fund is limited by its return and its debt",
+      "Said when the answer could change"
+     ]
+    },
+    {
+     "t": "teach",
+     "stage": "Back to the decision",
+     "title": "Three go through",
+     "body": "You advise Nadia to invite **Halden**, **Marlow** and **Crestline**. Vantor's range shows no work. Orrin is serious but low, so you keep it warm in case someone drops out.\n\nNadia asks why Crestline stays when it is third. You answer: \"It named two lenders and asked the best questions. It may move up.\""
+    },
+    {
+     "t": "teach",
+     "stage": "Where interviewers use this",
+     "title": "Strategic or sponsor?",
+     "body": "The standard answer is that strategic buyers can usually pay more, because of synergies. Go one step further and say when it flips: a fund with a similar company already, very easy debt markets, or a rival that regulators would block. The exception is what interviewers remember."
+    }
+   ]
+  },
+  {
+   "id": "sellside-6",
+   "title": "The second round",
+   "goal": "Let buyers check everything, without letting them take over the process.",
+   "use": "Due diligence and the data room are where new analysts live. This is what the work is for.",
+   "story": true,
+   "steps": [
+    {
+     "t": "teach",
+     "stage": "The decision",
+     "title": "They want to see everything",
+     "body": "Three bidders remain. Each will soon be asked for a **binding** offer of more than $400M. They want contracts, tax returns, safety records and time with the managers.\n\nBrightwater's finance chief sighs: \"I also have a company to run.\" How do you give buyers enough to pay full price, and keep Brightwater working?"
+    },
+    {
+     "t": "teach",
+     "stage": "Work it out",
+     "title": "Three ways to check",
+     "body": "**Due diligence** means checking that what you were told is true. Bidders do it in three places.\n\n- **Management presentation:** managers explain the business and take questions. Buyers judge the people as much as the slides\n- **Site visits:** they walk the depots and warehouses\n- **Data room:** a secure website with the documents\n\nBankers rehearse the presentation many times. A shaky answer from the chief executive can cost millions."
+    },
+    {
+     "t": "teach",
+     "stage": "Work it out",
+     "title": "Inside the data room",
+     "body": "A good data room is organized before the first bidder logs in: financial statements, customer and supplier contracts, leases, debt agreements, staff, taxes, insurance, lawsuits.\n\nTwo details matter. **Access can differ.** Halden, the rival, does not see prices by customer until the end, or only its outside lawyers do. And you can **see who reads what**. A bidder who has not opened the contracts is not about to pay $450M."
+    },
+    {
+     "t": "teach",
+     "stage": "Work it out",
+     "title": "A loan that comes with the sale",
+     "body": "The seller's bank may arrange a ready-made loan package that any winning bidder can use. It is called **stapled financing**, because it was once stapled to the back of the papers.\n\nIt tells funds how much debt the company can carry, and it lifts the lowest bids. Nobody has to use it.\n\nIt also creates a problem. The bank now advises the seller **and** earns fees from lending to the buyer. Whose side is it on?"
+    },
+    {
+     "t": "event",
+     "stage": "It really happened",
+     "title": "A bank on both sides",
+     "year": 2011,
+     "body": "Del Monte Foods was sold to a group of private equity funds. Its own bank, Barclays, also wanted to lend money to the buyers. A Delaware judge found, at an early stage, that the bank had pursued that role without telling the board in time. Del Monte and Barclays agreed to pay shareholders **$89.4M** to settle.",
+     "point": "A seller's advisor can lend to the buyer only if the board knows early and agrees. Today boards ask about it at the start, and often hire a second bank with no loan to sell.",
+     "sources": [
+      {
+       "title": "Harvard Law School Forum: Del Monte settlement",
+       "url": "https://corpgov.law.harvard.edu/2011/10/21/del-monte-settlement-highlights-risk-of-conflicts-in-buyout-financing/"
+      },
+      {
+       "title": "Insurance Journal: Del Monte, Barclays to pay $89.4M",
+       "url": "https://insurancejournal.com/news/national/2011/10/07/219001.htm"
+      }
+     ]
+    },
+    {
+     "t": "teach",
+     "stage": "Work it out",
+     "title": "Asking for the final bid",
+     "body": "The **final bid procedures letter** asks for much more than the first one:\n\n- One price, with no range\n- **Binding** until a set date\n- Signed letters from lenders\n- The draft contract, marked with the changes they want\n- Confirmation that checking is finished\n\nYou send the **draft contract** first, written by the seller's lawyers. Whoever writes the first draft sets the starting point on hundreds of small terms."
+    },
+    {
+     "t": "match",
+     "id": "sellside-6-e1",
+     "stage": "Your turn",
+     "q": "A bidder is studying a trucking company. Where will it get the best answer?",
+     "pairs": [
+      [
+       "Does the boss know why drivers quit?",
+       "Management presentation"
+      ],
+      [
+       "Are the trucks as new as claimed?",
+       "Site visit"
+      ],
+      [
+       "Can the largest customer cancel if the owner changes?",
+       "Data room: contracts"
+      ],
+      [
+       "Is there a lawsuit about an old accident?",
+       "Data room: legal"
+      ]
+     ],
+     "why": "Documents show what was agreed. Visits and meetings show whether the people and the equipment match the story."
+    },
+    {
+     "t": "bucket",
+     "id": "sellside-6-e2",
+     "stage": "Your turn",
+     "q": "Which letter would ask a bidder for each of these?",
+     "buckets": [
+      "First bid letter",
+      "Final bid letter"
+     ],
+     "items": [
+      [
+       "A price range",
+       0
+      ],
+      [
+       "Signed commitment letters from lenders",
+       1
+      ],
+      [
+       "The draft contract with the bidder's changes",
+       1
+      ],
+      [
+       "A list of what is still to be checked",
+       0
+      ],
+      [
+       "An offer the seller can accept and hold you to",
+       1
+      ]
+     ],
+     "why": "The first round asks \"are you interested, and roughly at what price?\" The second asks \"will you sign this?\""
+    },
+    {
+     "t": "mcq",
+     "id": "sellside-6-e3",
+     "stage": "Your turn",
+     "q": "Halfway through round two, the data room log shows that a bidder has opened 4 of 600 files. What does it suggest?",
+     "choices": [
+      "It is confident and will bid high.",
+      "It is probably not serious, so do not count on it when you negotiate with the others.",
+      "It must be reading the paper copies.",
+      "Its lenders have already approved the loan."
+     ],
+     "answer": 1,
+     "why": "Activity is evidence. If you treat a quiet bidder as real tension, you may push the serious ones too far with nobody behind them."
+    },
+    {
+     "t": "mcq",
+     "id": "sellside-6-e4",
+     "stage": "A new situation",
+     "q": "The bank selling a hotel group also wants to lend to whoever buys it. What should the board do?",
+     "choices": [
+      "Forbid it, since it is always illegal.",
+      "Ignore it, since lending is a separate department.",
+      "Allow it if the bank offers the lowest interest rate.",
+      "Ask about it at the start, decide openly, and consider a second bank with no loan at stake."
+     ],
+     "answer": 3,
+     "why": "It is allowed when it is disclosed and agreed. The harm comes when the board finds out late. Banks also keep a separate team for the loan."
+    },
+    {
+     "t": "chain",
+     "id": "sellside-6-e5",
+     "stage": "A new situation",
+     "q": "You offer stapled financing on a car wash chain. It gives funds more debt than they expected to get. Follow the effects.",
+     "links": [
+      {
+       "label": "How much funds can bid",
+       "choices": [
+        "up",
+        "down",
+        "no change"
+       ],
+       "answer": 0,
+       "note": "Every extra dollar of debt can go into the price."
+      },
+      {
+       "label": "Speed of the final round",
+       "choices": [
+        "up",
+        "down",
+        "no change"
+       ],
+       "answer": 0,
+       "note": "The lending work is partly done."
+      },
+      {
+       "label": "The number of conflicts the board must manage",
+       "choices": [
+        "up",
+        "down",
+        "no change"
+       ],
+       "answer": 0,
+       "note": "The seller's bank now earns fees from the buyer's loan."
+      },
+      {
+       "label": "What the car washes earn before interest",
+       "choices": [
+        "up",
+        "down",
+        "no change"
+       ],
+       "answer": 2,
+       "note": "Financing does not change EBITDA."
+      }
+     ],
+     "why": "Useful and awkward at once. That is why it needs the board's approval."
+    },
+    {
+     "t": "intern",
+     "id": "sellside-6-e6",
+     "stage": "A new situation",
+     "q": "What do you tell Sam?",
+     "claim": "Halden is our highest bidder, so give it everything it asks for today.",
+     "choices": [
+      "Agreed. The highest bidder deserves the most information.",
+      "No. Remove Halden, because rivals should never be allowed to bid.",
+      "Give it most files, but hold prices by customer until late, or show them only to its outside lawyers.",
+      "Agreed, but ask Halden to promise verbally that it will not use them."
+     ],
+     "answer": 2,
+     "why": "If this sale fails, Halden goes back to competing with Brightwater. There are also antitrust rules against rivals sharing prices before a deal closes."
+    },
+    {
+     "t": "explain",
+     "id": "sellside-6-e7",
+     "stage": "In your own words",
+     "q": "Explain stapled financing, and why it can be a problem.",
+     "answer": "It is a loan package that the seller's bank prepares and offers to every bidder. It shows funds how much debt the company can support, speeds things up and can raise the low bids. The problem is that the bank advises the seller and would also earn fees from the buyer's loan, so it might favor a buyer who borrows from it. The board has to know early and agree, and often gets a second opinion.",
+     "look": [
+      "A loan arranged by the seller's bank",
+      "It helps funds bid",
+      "The bank has a conflict, so the board must know"
+     ]
+    },
+    {
+     "t": "teach",
+     "stage": "Back to the decision",
+     "title": "Two serious bidders",
+     "body": "Marlow visits two depots and goes quiet. Its people say the scheduling software would cost more to replace than they thought. It drops out.\n\nHalden and Crestline stay. Both have read almost every file. Final bids are due on Friday, along with their changes to the contract."
+    },
+    {
+     "t": "teach",
+     "stage": "Where interviewers use this",
+     "title": "What would you check?",
+     "body": "\"What due diligence would you do on this company?\" is a favorite. Do not recite a list. Ask what could make you **wrong about the price**: do customers stay, is the profit real, what must be spent soon, what could a court or regulator do. Then say where you would look for each answer."
+    }
+   ]
+  },
+  {
+   "id": "sellside-7",
+   "title": "The contract behind the price",
+   "goal": "Read the parts of a merger agreement that decide who carries the risk.",
+   "use": "Two bids at the same price can be worth very different amounts. The difference is in the contract.",
+   "story": true,
+   "steps": [
+    {
+     "t": "teach",
+     "stage": "The decision",
+     "title": "What happens in between",
+     "body": "Suppose Nadia signs in June and the money arrives in September. In July a large hotel client goes bankrupt. Who takes the loss?\n\nThe **definitive agreement** decides that. It is often more than 80 pages, and the lawyers write it. You need to understand the six parts that move value."
+    },
+    {
+     "t": "teach",
+     "stage": "Work it out",
+     "title": "Promises about today",
+     "body": "**Representations and warranties** are statements each side swears are true. \"The accounts are correct.\" \"There are no lawsuits except those listed.\"\n\nThey do three jobs. They make the seller **reveal** problems. They let the buyer **leave** if something important turns out false before closing. In a private sale, they may let the buyer **claim money back** afterward."
+    },
+    {
+     "t": "teach",
+     "stage": "Work it out",
+     "title": "Promises about the gap",
+     "body": "**Covenants** say how both sides behave between signing and closing. The seller runs the business as usual: no big loans, no sudden bonuses, no giant contracts without asking.\n\nThe buyer promises to work for approvals. How hard is negotiated. The strongest version says it will sell off whatever regulators demand. Lawyers call that **hell or high water**."
+    },
+    {
+     "t": "teach",
+     "stage": "Work it out",
+     "title": "Ways out",
+     "body": "**Closing conditions** are the things that must be true for the deal to finish: approvals given, promises still true, no court order against it.\n\nA buyer may also leave after a **material adverse change**, or **MAC**: a serious, lasting blow to the business. Courts set a **very high bar**. One bad quarter, or a weak economy, is usually not enough. Buyers want the list of conditions long. Sellers want it short."
+    },
+    {
+     "t": "teach",
+     "stage": "Work it out",
+     "title": "Paying for a failed deal",
+     "body": "If the deal ends early, a fee may be due.\n\n- **Termination fee**, or breakup fee: the seller pays, for example when a public target takes a better offer. The median in US deals was about **2.6%** of deal value in 2024\n- **Reverse termination fee**: the buyer pays, for example when its loan or an approval fails. The median was about **3.8%**"
+    },
+    {
+     "t": "teach",
+     "stage": "Work it out",
+     "title": "After the money moves",
+     "body": "In private sales, **indemnification** lets the buyer recover losses when a promise proves false. It usually has two limits.\n\n- A **deductible**: small losses are the buyer's own problem\n- A **cap**: the most the seller can ever owe\n\nPart of the price may wait in **escrow**, an account neither side controls. Many buyers now buy **insurance** for this instead. In public deals there is usually nobody to claim from, since the shareholders are paid and gone."
+    },
+    {
+     "t": "num",
+     "id": "sellside-7-e1",
+     "stage": "Your turn",
+     "q": "A buyer pays $300M. The contract has a deductible of 1% of the price, above which the seller pays, up to a cap of 10%. A false promise costs the buyer $8M. How much can it recover, in $M?",
+     "answer": 5,
+     "tol": 0.05,
+     "unit": "$M",
+     "steps": [
+      "Deductible = 1% x $300M = $3M",
+      "$8M - $3M = $5M",
+      "The cap is $30M, so it does not bind"
+     ],
+     "why": "Some contracts pay from the first dollar once the threshold is passed. That is called a tipping basket, and here it would give $8M. One word in the contract is worth $3M."
+    },
+    {
+     "t": "num",
+     "id": "sellside-7-e2",
+     "stage": "Your turn",
+     "q": "Same $300M contract, with a 1% deductible and a 10% cap. A hidden tax bill costs the buyer $45M. How much can it recover, in $M?",
+     "answer": 30,
+     "tol": 0.05,
+     "unit": "$M",
+     "steps": [
+      "$45M - $3M deductible = $42M",
+      "Cap = 10% x $300M = $30M",
+      "It recovers $30M"
+     ],
+     "why": "The buyer eats $15M. That is why buyers check so hard, and why the size of the cap is argued about as much as the price."
+    },
+    {
+     "t": "match",
+     "id": "sellside-7-e3",
+     "stage": "Your turn",
+     "q": "Match the problem to the part of the contract that deals with it.",
+     "pairs": [
+      [
+       "The seller hid a lawsuit",
+       "Representations and warranties"
+      ],
+      [
+       "The seller doubles everyone's pay a week before closing",
+       "Covenants"
+      ],
+      [
+       "A regulator has not approved the deal",
+       "Closing conditions"
+      ],
+      [
+       "The buyer's loan falls through",
+       "Reverse termination fee"
+      ]
+     ],
+     "why": "Think in time: what is true today, how you behave until closing, what must happen first, and who pays if it does not."
+    },
+    {
+     "t": "event",
+     "stage": "It really happened",
+     "title": "Signed is signed",
+     "year": 2022,
+     "body": "Twitter agreed in April 2022 to be bought for **$54.20** a share, about $44 billion. Tech shares then fell sharply. In July the buyer, Elon Musk, said he was ending the deal and blamed Twitter's data on fake accounts. Twitter sued to force him to close. Shortly before the trial he agreed to go ahead, and the deal closed on October 27 at the full $54.20.",
+     "point": "The market fell, yet the price did not. The contract let the seller ask a court to make the buyer finish the purchase. That right is called **specific performance**.",
+     "sources": [
+      {
+       "title": "Harvard Business Law Review: From Public to Private",
+       "url": "https://journals.law.harvard.edu/hblr/from-public-to-private-a-moguls-acquisition-of-twitter"
+      }
+     ]
+    },
+    {
+     "t": "mcq",
+     "id": "sellside-7-e4",
+     "stage": "A new situation",
+     "q": "After signing to buy a restaurant chain, the buyer sees sales fall 8% in one quarter because of a cold winter. Can it leave by claiming a material adverse change?",
+     "choices": [
+      "Yes. Any fall in sales is enough.",
+      "Yes, if its bank agrees.",
+      "Probably not. Courts look for a serious and lasting blow to this company.",
+      "No. Nothing can ever let a buyer leave."
+     ],
+     "answer": 2,
+     "why": "Weather passes, and it hits rivals too. In the one famous Delaware case a buyer won, EBITDA had fallen 86% over a year and the seller had broken other promises as well."
+    },
+    {
+     "t": "mcq",
+     "id": "sellside-7-e5",
+     "stage": "A new situation",
+     "q": "You are advising a seller of a bus company. Which bidder's contract change should worry you most?",
+     "choices": [
+      "It asks for office furniture to be included in the sale.",
+      "It adds a condition that its bank must approve the loan before closing.",
+      "It wants the closing held in New York and not in Chicago.",
+      "It asks to read the monthly results until closing."
+     ],
+     "answer": 1,
+     "why": "A **financing condition** gives the buyer a free exit. The seller would carry the risk of a loan it does not control. Sellers now rarely accept one."
+    },
+    {
+     "t": "bucket",
+     "id": "sellside-7-e6",
+     "stage": "A new situation",
+     "q": "Who does each contract term help more?",
+     "buckets": [
+      "Buyer",
+      "Seller"
+     ],
+     "items": [
+      [
+       "A long list of closing conditions",
+       0
+      ],
+      [
+       "A low cap on claims after closing",
+       1
+      ],
+      [
+       "A large reverse termination fee",
+       1
+      ],
+      [
+       "A vague, broad definition of material adverse change",
+       0
+      ],
+      [
+       "The right to force the other side to close",
+       1
+      ]
+     ],
+     "why": "Every one of these moves risk from one side to the other. Risk has a price, so each can be traded for dollars."
+    },
+    {
+     "t": "explain",
+     "id": "sellside-7-e7",
+     "stage": "In your own words",
+     "q": "Explain to Nadia why the contract matters as much as the price.",
+     "answer": "The price only counts if the deal closes and you keep the money. The contract decides when the buyer can walk away, who pays if it does, and whether it can claim money back afterward. For example, a bid that depends on the bank approving a loan could collapse in September, and you would have spent the summer for nothing. I would accept a slightly lower price for fewer ways out and a small cap on claims.",
+     "look": [
+      "Said that a deal can fail after signing",
+      "Gave an example of a way out or a claim",
+      "Weighed terms against price"
+     ]
+    },
+    {
+     "t": "teach",
+     "stage": "Back to the decision",
+     "title": "Friday arrives",
+     "body": "Two marked-up contracts land in your inbox. Crestline changed very little. Halden sent 40 pages of changes, and it wants the right to leave if regulators ask it to sell any depot.\n\nThe prices are different too. Now Nadia has to choose."
+    },
+    {
+     "t": "teach",
+     "stage": "Where interviewers use this",
+     "title": "One clause, well explained",
+     "body": "If asked about a merger agreement, explain one idea clearly: \"Between signing and closing, somebody carries the risk. The MAC clause, the conditions and the termination fees decide who.\" Then give the Twitter example. It beats listing sections."
+    }
+   ]
+  },
+  {
+   "id": "sellside-8",
+   "title": "The highest bid, or the surest?",
+   "goal": "Turn price and risk into one number, then say what that number leaves out.",
+   "use": "This is the judgment sellers pay for. It is also a good case question, because the obvious answer is often wrong.",
+   "story": true,
+   "steps": [
+    {
+     "t": "teach",
+     "stage": "The decision",
+     "title": "Two offers",
+     "body": "Final bids are in.\n\n**Halden** is the rival. A regulator will look closely, because the two together would clean most hotel pools in three states.",
+     "visual": {
+      "type": "table",
+      "head": [
+       "",
+       "Halden",
+       "Crestline"
+      ],
+      "rows": [
+       [
+        "Price, $M",
+        "460",
+        "436"
+       ],
+       [
+        "Form",
+        "Cash",
+        "Cash"
+       ],
+       [
+        "Lenders",
+        "Signed",
+        "Signed"
+       ],
+       [
+        "Time to close",
+        "9 months",
+        "6 weeks"
+       ],
+       [
+        "Main risk",
+        "Antitrust",
+        "Small"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "teach",
+     "stage": "Work it out",
+     "title": "What if it fails?",
+     "body": "Ask what Brightwater is worth if a signed deal falls apart. Staff have left, hotels are nervous, and every buyer wonders what went wrong. Your team says about **$340M**.\n\nYou also judge the odds of closing: **70%** for Halden and **95%** for Crestline. These are opinions. Ask the lawyers, and look at how similar cases ended."
+    },
+    {
+     "t": "teach",
+     "stage": "Work it out",
+     "title": "One number for each",
+     "body": "Weight each result by its chance.\n\nHalden: 70% x $460M + 30% x $340M = **$424M**\nCrestline: 95% x $436M + 5% x $340M = **$431M**\n\nThe lower bid is worth more on average. It also pays seven and a half months sooner, and money sooner is worth more."
+    },
+    {
+     "t": "teach",
+     "stage": "Work it out",
+     "title": "Use the number to negotiate",
+     "body": "Do not simply reject Halden. Tell it what would change your mind:\n\n- A **higher price**\n- A **reverse termination fee** if regulators say no\n- A promise to sell depots if asked\n\nThis is why you keep two bidders alive to the end. The day Crestline hears that it is alone, its price stops rising."
+    },
+    {
+     "t": "teach",
+     "stage": "Work it out",
+     "title": "Watch for the re-trade",
+     "body": "Once a buyer has **exclusivity**, meaning you have promised to talk to nobody else, power shifts to it. It may \"find\" a problem and cut the price. That is the **re-trade**.\n\nYou reduce the risk by keeping the exclusive period short, having the contract nearly final before it starts, and choosing buyers with a record of keeping their word."
+    },
+    {
+     "t": "teach",
+     "stage": "Work it out",
+     "title": "From price to Nadia's bank account",
+     "body": "Private companies are sold **cash-free and debt-free**. The seller keeps the cash and repays the debt.\n\nBuyers also expect a normal level of working capital in the business. The contract sets a target, often called the **peg**. If less is there at closing, the price falls by the gap.",
+     "visual": {
+      "type": "table",
+      "head": [
+       "Crestline's offer",
+       "$M"
+      ],
+      "rows": [
+       [
+        "Enterprise value",
+        "436"
+       ],
+       [
+        "Less debt",
+        "(60)"
+       ],
+       [
+        "Plus cash",
+        "10"
+       ],
+       [
+        "Working capital $3M under target",
+        "(3)"
+       ],
+       [
+        "To Nadia, before fees and tax",
+        "383"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "num",
+     "id": "sellside-8-e1",
+     "stage": "Your turn",
+     "q": "A bid of $520M has a 65% chance of closing. If it fails, the company is worth $400M. What is the bid worth on average, in $M?",
+     "answer": 478.0,
+     "tol": 0.5,
+     "unit": "$M",
+     "steps": [
+      "0.65 x $520M = $338M",
+      "0.35 x $400M = $140M",
+      "Total = $478M"
+     ],
+     "why": "Any near-certain bid above $478M beats it. You have just given your client a walk-away number."
+    },
+    {
+     "t": "num",
+     "id": "sellside-8-e2",
+     "stage": "Your turn",
+     "q": "Halden offers $460M with a 70% chance of closing. If it fails, Brightwater is worth $340M. Halden now adds a $25M fee that it pays if regulators block the deal. What is the bid worth on average, in $M?",
+     "answer": 431.5,
+     "tol": 0.5,
+     "unit": "$M",
+     "steps": [
+      "If it fails: $340M + $25M = $365M",
+      "0.70 x $460M = $322M",
+      "0.30 x $365M = $109.5M",
+      "Total = $431.5M"
+     ],
+     "why": "The fee lifts the bid by $7.5M on average, level with Crestline. The fee also gives Halden a reason to fight harder for approval, which may raise the 70%."
+    },
+    {
+     "t": "num",
+     "id": "sellside-8-e3",
+     "stage": "Your turn",
+     "q": "What chance of closing would make Halden's $460M equal to a sure $431M, if a failed deal leaves $340M? No fee.",
+     "answer": 75.8333,
+     "tol": 0.6,
+     "unit": "%",
+     "steps": [
+      "460p + 340(1 - p) = 431",
+      "120p = 91",
+      "p = 75.8%"
+     ],
+     "why": "So the whole choice turns on one question: do we believe Halden closes more than about 76% of the time? Now you know what to ask the lawyers."
+    },
+    {
+     "t": "num",
+     "id": "sellside-8-e4",
+     "stage": "Your turn",
+     "q": "A private company is sold for $250M, cash-free and debt-free. It has $45M of debt and $8M of cash. Working capital at closing is $2M above the target. What does the owner receive before fees and tax, in $M?",
+     "answer": 215,
+     "tol": 0.1,
+     "unit": "$M",
+     "steps": [
+      "$250M - $45M + $8M = $213M",
+      "Plus $2M of extra working capital = $215M"
+     ],
+     "why": "It works in both directions. An owner who squeezes customers for cash before closing gets more cash and less working capital, so the trick gains nothing."
+    },
+    {
+     "t": "event",
+     "stage": "It really happened",
+     "title": "Same ring, lower price",
+     "year": 2020,
+     "body": "LVMH agreed in 2019 to buy the jeweler Tiffany for **$135** a share. In September 2020, with stores hit by the pandemic, LVMH said it could not close on time. Tiffany sued. In October they settled at **$131.50** a share and ended the lawsuits. The total was about $15.8 billion, and LVMH saved roughly $425 million.",
+     "point": "Even a signed price can be reopened. Tiffany gave up about 2.6% to swap a court fight for near certainty.",
+     "sources": [
+      {
+       "title": "CNBC: LVMH and Tiffany agree on lower price",
+       "url": "https://www.cnbc.com/2020/10/29/lvmh-and-tiffany-agree-on-lower-price-for-16-bln-takeover.html"
+      }
+     ]
+    },
+    {
+     "t": "event",
+     "stage": "It really happened",
+     "title": "Certainty wins a bidding war",
+     "year": 2025,
+     "body": "Pfizer agreed in September 2025 to buy the obesity drug maker Metsera for $47.50 a share up front. Novo Nordisk then offered much more, using an unusual structure. A contest followed. In November Pfizer won with **$65.60** in cash plus up to **$20.65** if later goals are met. The board pointed to value **and certainty of closing**. It said Novo's offer carried unacceptably high legal and regulatory risks.",
+     "point": "Competition added billions. Then the board weighed the chance that regulators would undo the other deal.",
+     "sources": [
+      {
+       "title": "BioPharma Dive: Metsera accepts Pfizer offer",
+       "url": "https://www.biopharmadive.com/news/metsera-pfizer-accept-offer-novo-ftc-obesity-drugs/805080/?.tsrc=rss"
+      }
+     ]
+    },
+    {
+     "t": "mcq",
+     "id": "sellside-8-e5",
+     "stage": "A new situation",
+     "q": "A family selling a bottling company says: \"We trust our own choice. We will tell the second bidder it lost, then finish the contract with the first.\" What is wrong with that?",
+     "choices": [
+      "The first bidder learns it is alone and can push the price down before signing.",
+      "The second bidder could sue the family for wasting its time.",
+      "The contract would have to be written again from the start.",
+      "Nothing. It is polite and saves time."
+     ],
+     "answer": 0,
+     "why": "Until a contract is signed, you have no deal. Keep the second bidder close until the ink is dry."
+    },
+    {
+     "t": "fill",
+     "id": "sellside-8-e6",
+     "stage": "A new situation",
+     "q": "Complete the advice to a seller.",
+     "text": "The day we grant {{0}}, our power falls. A buyer may then {{1}} the price. So we judge each bid by its price and its {{2}}, and keep a second bidder alive.",
+     "answers": [
+      "exclusivity",
+      "re-trade",
+      "certainty"
+     ],
+     "distractors": [
+      "a teaser",
+      "staple",
+      "goodwill"
+     ],
+     "why": "Your strength is the other bidder. Give it up only when the contract is nearly final and the buyer has earned your trust."
+    },
+    {
+     "t": "explain",
+     "id": "sellside-8-e7",
+     "stage": "In your own words",
+     "q": "Tell Nadia which offer to take, and what would change your mind.",
+     "answer": "As the bids stand, I would take Crestline at $436M. Halden offers $24M more, but it is a rival, and we think there is a 30% chance regulators stop it. If it fails, the company may be worth only $340M. On average Halden is worth about $424M and Crestline about $431M, and Crestline closes in six weeks. I would switch if Halden raised its price, or promised to sell depots and pay a large fee if it is blocked.",
+     "look": [
+      "Weighed price against the odds of closing",
+      "Said what happens if the deal fails",
+      "Named what would change the answer"
+     ]
+    },
+    {
+     "t": "teach",
+     "stage": "Back to the decision",
+     "title": "Nadia decides",
+     "body": "You call Halden first. It will add a $25M fee but will not promise to sell depots. You call Crestline. Knowing it has competition, it goes to **$442M**.\n\nNadia signs with Crestline. She remembers what she told you on the first day: value first, **certainty a close second**."
+    },
+    {
+     "t": "teach",
+     "stage": "Where interviewers use this",
+     "title": "A trick question",
+     "body": "\"You have bids at $500M and $480M. Which do you take?\" Do not pick one. Ask about financing, regulators, conditions and time. Then say: \"I would weigh each price by its chance of closing and by what the company is worth if the deal fails.\""
+    }
+   ]
+  },
+  {
+   "id": "sellside-9",
+   "title": "When the seller is public",
+   "goal": "Follow a public company from board vote to closing: fairness opinion, shareholder vote, tender offer and antitrust review.",
+   "use": "Most deals you read about have public targets. The steps differ, and several rules have changed since older books were written.",
+   "story": true,
+   "steps": [
+    {
+     "t": "teach",
+     "stage": "The decision",
+     "title": "A company with 40,000 owners",
+     "body": "Next month your team advises **Tarn Software**, a public company. It has 100M shares at $24. A buyer has offered **$30 in cash**.\n\nNadia could simply say yes. Tarn has thousands of owners who were never in the room. Who decides for them, and how do they know the price is fair?"
+    },
+    {
+     "t": "teach",
+     "stage": "Work it out",
+     "title": "The board has a duty",
+     "body": "Directors must act for the shareholders, carefully and without a personal interest. That is their **fiduciary duty**. When a company is being sold for cash, Delaware courts expect the board to seek the best value reasonably available.\n\nSo a board keeps a record: who was contacted, what was offered, why it chose this bid. Many announced deals get a lawsuit, and the record is the defense."
+    },
+    {
+     "t": "teach",
+     "stage": "Work it out",
+     "title": "The fairness opinion",
+     "body": "The board usually asks a bank for a **fairness opinion**: a letter saying the price is **fair, from a financial point of view**. The bank supports it with the same work you know: comparable companies, precedent deals and a DCF.\n\nKnow its limits. It says the price falls in a fair range. It does **not** say that it is the best price, or that shareholders should vote yes. And the bank often earns more if the deal closes, so boards sometimes add a second bank on a fixed fee."
+    },
+    {
+     "t": "teach",
+     "stage": "Work it out",
+     "title": "Leaving a door open",
+     "body": "After signing, a public board must usually be able to accept a clearly better offer. The first buyer wants protection. The compromise:\n\n- **No-shop:** the board will not go looking for other bids\n- **Fiduciary out:** it may still take a superior one\n- **Match right:** the first buyer may equal it\n- **Breakup fee:** paid to the first buyer if it loses\n\nA rare version, the **go-shop**, lets the board look for a better bid for a few weeks."
+    },
+    {
+     "t": "teach",
+     "stage": "Work it out",
+     "title": "Two ways to get the shares",
+     "body": "A **one-step merger**: shareholders vote, usually needing a majority of all shares. Mailing the proxy and holding the meeting takes two to four months.\n\nA **tender offer**: the buyer asks each owner to sell directly. It must stay open **at least 20 business days**, so it can be done in five or six weeks. Then a second step brings in those who did not reply.\n\nOlder books say you need **90%** for a quick second step. Since 2013 Delaware lets most friendly deals finish without a vote once the buyer holds a **majority**."
+    },
+    {
+     "t": "teach",
+     "stage": "Work it out",
+     "title": "The regulators",
+     "body": "In the US, larger deals must be reported to the government before closing under the **Hart-Scott-Rodino Act (HSR)**. In 2026 the basic size threshold is **$133.9M**, and it changes every year.\n\nThen comes a wait: normally **30 days**, or 15 for a cash tender offer. If the agencies worry about competition, they send a **second request** for documents, which can add many months. Deals between two rivals get the closest look. Lawyers call that a **horizontal** deal. One between a supplier and its customer is **vertical**."
+    },
+    {
+     "t": "num",
+     "id": "sellside-9-e1",
+     "stage": "Your turn",
+     "q": "A public company has 100M shares. A buyer offers $30 a share in cash. The breakup fee is 2.6% of the equity value. How much is the fee, in $M?",
+     "answer": 78,
+     "tol": 0.2,
+     "unit": "$M",
+     "steps": [
+      "Equity value = 100M x $30 = $3,000M",
+      "2.6% x $3,000M = $78M"
+     ],
+     "why": "That is $0.78 a share. It makes a rival's bid a little dearer, but it should not be so large that nobody would try."
+    },
+    {
+     "t": "num",
+     "id": "sellside-9-e2",
+     "stage": "Your turn",
+     "q": "A second bidder wants to beat a $30 cash offer for a company with 100M shares, where a $78M breakup fee is owed to the first buyer. It offers $32 a share. What does winning really cost it for each share?",
+     "answer": 32.78,
+     "tol": 0.02,
+     "unit": "$",
+     "steps": [
+      "The company pays the $78M fee, and the new owner bears it",
+      "$78M / 100M = $0.78 a share",
+      "$32.00 + $0.78 = $32.78"
+     ],
+     "why": "Shareholders receive $32.00 and the bidder bears $32.78. The fee protects the first buyer by exactly that gap."
+    },
+    {
+     "t": "num",
+     "id": "sellside-9-e3",
+     "stage": "Your turn",
+     "q": "A listed buyer with 250M shares will issue 45M new shares to pay for a target. US exchanges make the buyer's own shareholders vote when new shares reach 20% of the old total. What percent is it issuing?",
+     "answer": 18,
+     "tol": 0.1,
+     "unit": "%",
+     "steps": [
+      "45M / 250M = 18%"
+     ],
+     "why": "Under 20%, so no vote by the buyer's owners. Many deals use a bit of cash to land just below the line, because a vote adds time and doubt."
+    },
+    {
+     "t": "order",
+     "id": "sellside-9-e4",
+     "stage": "Your turn",
+     "q": "A public drug maker is sold in a one-step merger. Put the steps in order.",
+     "items": [
+      "The bank gives its fairness opinion",
+      "The board approves and the contract is signed",
+      "The proxy goes to shareholders",
+      "Shareholders vote",
+      "The buyer pays and the deal closes"
+     ],
+     "why": "The opinion supports the board's vote, so it comes first. The antitrust filing runs alongside, from soon after signing."
+    },
+    {
+     "t": "bucket",
+     "id": "sellside-9-e5",
+     "stage": "A new situation",
+     "q": "Which route does each fact point to?",
+     "buckets": [
+      "One-step merger",
+      "Tender offer"
+     ],
+     "items": [
+      [
+       "The buyer pays in cash and wants to own it in six weeks",
+       1
+      ],
+      [
+       "Regulators will need nine months anyway",
+       0
+      ],
+      [
+       "The offer goes to each owner, with no meeting",
+       1
+      ],
+      [
+       "Owners receive a proxy and vote at a meeting",
+       0
+      ]
+     ],
+     "why": "If approval takes most of a year, a fast tender offer saves nothing. Speed is only worth having when nothing else is slower."
+    },
+    {
+     "t": "mcq",
+     "id": "sellside-9-e6",
+     "stage": "A new situation",
+     "q": "A newspaper writes: \"The bank said $30 is fair, so shareholders are getting the best price.\" What is wrong?",
+     "choices": [
+      "The bank's opinion is only valid for one day.",
+      "Fair means within a reasonable range. It does not mean the best price.",
+      "Banks may not comment on price in public deals.",
+      "Nothing. That is what the opinion says."
+     ],
+     "answer": 1,
+     "why": "A range of $27 to $36 can make $30 fair. Whether more was available depends on how the board ran the sale."
+    },
+    {
+     "t": "multi",
+     "id": "sellside-9-e7",
+     "stage": "A new situation",
+     "q": "Which deals would you expect antitrust agencies to study most closely?",
+     "choices": [
+      "The two largest egg producers in the country combine.",
+      "A family fund buys a chain of car washes, its first.",
+      "A maker of hospital beds buys the only supplier of a part its rivals need.",
+      "A shoe company buys an insurance broker.",
+      "Two of three airlines on the same routes merge."
+     ],
+     "answers": [
+      0,
+      2,
+      4
+     ],
+     "why": "Rivals combining can raise prices. A supplier deal can cut rivals off. A buyer with no link to the industry changes little about competition."
+    },
+    {
+     "t": "intern",
+     "id": "sellside-9-e8",
+     "stage": "A new situation",
+     "q": "What do you tell Sam?",
+     "claim": "We found a book that says a tender offer needs 90% of the shares to finish without a vote.",
+     "choices": [
+      "The book is right, and we should warn the client.",
+      "The book is right, but only for deals paid in stock.",
+      "The book is wrong, because tender offers always need a vote.",
+      "That was the usual rule before 2013. Now a majority is enough in most friendly Delaware deals."
+     ],
+     "answer": 3,
+     "why": "Section 251(h) of the Delaware code changed it. The 90% route still exists, but few friendly deals need it. Always check the date on a rule."
+    },
+    {
+     "t": "explain",
+     "id": "sellside-9-e9",
+     "stage": "In your own words",
+     "q": "A shareholder asks what a fairness opinion tells her, and what it does not.",
+     "answer": "It tells you that a bank looked at the price with the usual methods, like comparable companies, past deals and a DCF, and found it fair from a financial point of view. That means it is inside a reasonable range. It does not promise that it is the highest price possible, and it does not tell you how to vote. You should also know who paid the bank, and whether it earns more if the deal closes.",
+     "look": [
+      "Fair from a financial point of view",
+      "A range, and not the best price",
+      "Mentioned the bank's own interest"
+     ]
+    },
+    {
+     "t": "teach",
+     "stage": "Back to the decision",
+     "title": "Tarn signs",
+     "body": "The board compares $30 with the bank's range of $26 to $34, records its reasons, and signs. The buyer launches a tender offer. After 20 business days, 71% of the shares are in. The second step closes the same day."
+    },
+    {
+     "t": "teach",
+     "stage": "Where interviewers use this",
+     "title": "Know the clock",
+     "body": "Interviewers like \"how long does a public deal take to close?\" Say: \"A cash tender offer can take five or six weeks. A merger with a vote takes two to four months. If antitrust agencies ask for more, it can be a year.\" Then name which one applies to a deal you follow."
+    }
+   ]
+  },
+  {
+   "id": "sellside-10",
+   "title": "Run a sale from the start",
+   "goal": "Use the whole process on a company you have never seen.",
+   "use": "If you can plan this sale out loud, you can answer almost any question about how deals happen.",
+   "story": true,
+   "steps": [
+    {
+     "t": "teach",
+     "stage": "The decision",
+     "title": "A maker of hearing aids",
+     "body": "**Osprey Hearing** makes parts for hearing aids. Three founders own it.\n\n- Revenue $180M, reported EBITDA **$27M**\n- One customer buys 35% of its output, under a contract that ends in 14 months\n- Its engineers get weekly calls from recruiters\n- The founders disagree. Two want the best price. One wants it done this year\n\nYou have the first meeting tomorrow."
+    },
+    {
+     "t": "teach",
+     "stage": "Work it out",
+     "title": "Make a plan before you calculate",
+     "body": "Go through it in the order you learned.\n\n1. What do the owners want, and how do we settle the disagreement?\n2. How many buyers, and why?\n3. What does it really earn, and what will buyers worry about?\n4. What do we reveal, and when?\n5. How do we compare the bids?\n6. Which contract terms matter most here?"
+    },
+    {
+     "t": "teach",
+     "stage": "Work it out",
+     "title": "What the review turns up",
+     "body": "Your team finds:\n\n- $2.0M of moving costs, from one factory move that is finished\n- The founders pay themselves $0.4M in total. Three hired managers would cost **$1.6M**\n- $1.0M a year of \"special\" quality repairs, in each of the last four years\n\nHearing aid suppliers have sold for about 11x EBITDA."
+    },
+    {
+     "t": "num",
+     "id": "sellside-10-e1",
+     "stage": "Your turn",
+     "q": "Osprey reports $27M of EBITDA. It had $2.0M of moving costs that will not repeat. The founders are paid $0.4M, and replacements would cost $1.6M. \"Special\" repairs of $1.0M happen every year. What is adjusted EBITDA, in $M?",
+     "answer": 27.8,
+     "tol": 0.05,
+     "unit": "$M",
+     "steps": [
+      "$27M + $2.0M moving costs = $29.0M",
+      "Less $1.2M of missing pay = $27.8M",
+      "Repairs happen every year, so leave them in"
+     ],
+     "why": "Two adjustments, in opposite directions, and one you refuse. A buyer who finds all three already handled will trust the rest of your numbers."
+    },
+    {
+     "t": "mcq",
+     "id": "sellside-10-e2",
+     "stage": "Your turn",
+     "q": "A customer that buys 35% of a parts maker's output has a contract ending in 14 months. The sale will take about seven. What is the best plan?",
+     "choices": [
+      "Hide the end date until the final round.",
+      "Drop the customer, so that no buyer worries.",
+      "Try to extend the contract before buyers bid, and disclose it either way.",
+      "Lower the price now to make up for it."
+     ],
+     "answer": 2,
+     "why": "An extension could be worth more than any clever negotiation. If it fails, buyers will still see the contract, so say it early."
+    },
+    {
+     "t": "mcq",
+     "id": "sellside-10-e3",
+     "stage": "Your turn",
+     "q": "Engineers are being called by recruiters each week, and only eight buyers in the world understand this kind of part. Which process fits best?",
+     "choices": [
+      "A targeted auction with those eight.",
+      "A broad auction with seventy names.",
+      "A public announcement, so that all buyers have the same chance.",
+      "A tender offer to the three founders."
+     ],
+     "answer": 0,
+     "why": "A fragile team and a short list of real buyers point to a small, quiet contest. A tender offer is for public shares."
+    },
+    {
+     "t": "num",
+     "id": "sellside-10-e4",
+     "stage": "A new situation",
+     "q": "Bidder one offers $330M for a parts maker. It is a rival, and lawyers see a 75% chance of approval. Bidder two is a fund that offers $310M with a 95% chance. A failed sale leaves the company worth $240M. On average, how far ahead is the rival's bid, in $M?",
+     "answer": 1.0,
+     "tol": 0.4,
+     "unit": "$M",
+     "steps": [
+      "Rival: 0.75 x $330M + 0.25 x $240M = $307.5M",
+      "Fund: 0.95 x $310M + 0.05 x $240M = $306.5M",
+      "The rival is $1.0M ahead"
+     ],
+     "why": "That is almost a tie, although the headline prices are $20M apart. When the averages are that close, the owners' other goals should decide. One founder wants it done this year, and a fund closes faster."
+    },
+    {
+     "t": "multi",
+     "id": "sellside-10-e5",
+     "stage": "A new situation",
+     "q": "The rival wins the bidding for a parts maker. Which contract terms should the sellers fight for?",
+     "choices": [
+      "A fee if regulators block the deal.",
+      "A condition that the buyer's bank approves the loan.",
+      "A promise to sell a product line if regulators ask.",
+      "A wide definition of material adverse change.",
+      "A low cap on claims after closing."
+     ],
+     "answers": [
+      0,
+      2,
+      4
+     ],
+     "why": "The main risk is approval, so aim there first. The other two would hand the buyer extra ways out."
+    },
+    {
+     "t": "spot",
+     "id": "sellside-10-e6",
+     "stage": "A new situation",
+     "q": "One step in this plan for a parts maker is a mistake. Tap it.",
+     "sentences": [
+      "Send a teaser without the name to eight buyers.",
+      "Send the CIM to all who sign the agreement.",
+      "Give the rival bidder prices by customer with the CIM.",
+      "Invite the best three bidders to meet the managers."
+     ],
+     "answer": 2,
+     "fix": "Hold prices by customer until the end, or show them only to outside advisors.",
+     "why": "If the sale fails, the rival keeps what it learned."
+    },
+    {
+     "t": "order",
+     "id": "sellside-10-e7",
+     "stage": "A new situation",
+     "q": "You are selling a parts maker. Put your own to-do list in order.",
+     "items": [
+      "Ask the owners to rank their goals",
+      "Clean up EBITDA and test the forecast",
+      "Send teasers and collect signed agreements",
+      "Compare first bids and invite the best",
+      "Open the data room and hold management meetings",
+      "Weigh final bids by price and certainty"
+     ],
+     "why": "Look at what each step needs from the one before. You cannot judge bids until you know what the owners value."
+    },
+    {
+     "t": "explain",
+     "id": "sellside-10-e8",
+     "stage": "In your own words",
+     "q": "Your first meeting with the Osprey founders starts now. Tell them, in about a minute, how you would sell the company.",
+     "answer": "First I would like the three of you to agree on what matters most, because two of you want the best price and one wants to be done this year. I suggest a targeted auction with about eight buyers. Your engineers are being recruited, so we need to keep it quiet. Before we call anyone, we should try to extend your largest contract, and we should show a clean EBITDA of $27.8M that we can defend. Then we go through two rounds of bids. At the end we compare price and certainty, since a rival may pay more but could be stopped by regulators.",
+     "look": [
+      "Started with the owners' goals",
+      "Chose a process and gave a reason",
+      "Dealt with the big customer",
+      "Compared bids on price and certainty"
+     ]
+    },
+    {
+     "t": "teach",
+     "stage": "Back to the decision",
+     "title": "You did the whole job",
+     "body": "On the first day you were asked what an owner should do first. Now you can take a company from that question to money in the bank, and explain why each step is there.\n\nThe project for this unit gives you a sheet with three bids for Osprey. Build the comparison yourself."
+    },
+    {
+     "t": "teach",
+     "stage": "Where interviewers use this",
+     "title": "Use it on a real deal",
+     "body": "Pick a deal announced this month. Find the press release and answer five questions: who was the seller, was there an auction, what must happen before closing, who pays if it fails, and what could stop it. For a public target, the proxy has a section called **Background of the Merger** that tells the whole story, week by week. Few candidates read it."
+    }
+   ]
+  }
+ ],
+ "recite": [
+  {
+   "id": "sellside-r1",
+   "q": "Walk me through how you would sell a company.",
+   "level": "basic",
+   "topic": "the process",
+   "points": [
+    {
+     "p": "Start with the owner's goals",
+     "k": [
+      "goals",
+      "owner wants",
+      "matters most"
+     ]
+    },
+    {
+     "p": "Prepare numbers and buyer list",
+     "k": [
+      "buyer list",
+      "clean",
+      "adjusted ebitda"
+     ]
+    },
+    {
+     "p": "Teaser, agreement, CIM",
+     "k": [
+      "teaser"
+     ]
+    },
+    {
+     "p": "First bids",
+     "k": [
+      "first bids",
+      "first round"
+     ]
+    },
+    {
+     "p": "Data room and management meetings",
+     "k": [
+      "data room"
+     ]
+    },
+    {
+     "p": "Choose on price and certainty",
+     "k": [
+      "certainty"
+     ]
+    },
+    {
+     "p": "Sign, approvals, close",
+     "k": [
+      "approvals",
+      "close"
+     ]
+    }
+   ],
+   "answer": "I start with the owner's goals: value, speed, certainty and confidentiality. Then I prepare a clean adjusted EBITDA, a tested forecast and a buyer list. Buyers get a teaser without the name, sign a confidentiality agreement and receive the CIM. After the first bids, I invite the best few to meet managers and use the data room. Final bids come with a marked-up contract. I compare them on price and certainty, then we sign, get approvals and close. It usually takes four to eight months.",
+   "follow": [
+    {
+     "q": "Why does the teaser have no name?",
+     "a": "Nobody has signed anything yet, and a leak could make customers and staff leave."
+    }
+   ]
+  },
+  {
+   "id": "sellside-r2",
+   "q": "Broad auction, targeted auction or negotiated sale: how do you choose?",
+   "level": "basic",
+   "topic": "the process",
+   "points": [
+    {
+     "p": "Broad gives most competition",
+     "k": [
+      "broad"
+     ]
+    },
+    {
+     "p": "Targeted is quieter",
+     "k": [
+      "targeted"
+     ]
+    },
+    {
+     "p": "Negotiated is one buyer",
+     "k": [
+      "negotiated",
+      "one buyer"
+     ]
+    },
+    {
+     "p": "Depends on leaks, real buyers and need for proof",
+     "k": [
+      "leak"
+     ]
+    }
+   ],
+   "answer": "A broad auction brings the most competition, but it is hard to keep quiet. A targeted auction uses a short list of buyers who fit and can pay. A negotiated sale has one buyer, so it is fast and private, but may leave money on the table. I ask how much a leak would hurt, how many buyers truly fit, and how much proof of price the owner needs.",
+   "follow": [
+    {
+     "q": "When would you sell to just one buyer?",
+     "a": "When it has far larger synergies than anyone else and a leak would be costly. I would still keep the threat of an auction."
+    }
+   ]
+  },
+  {
+   "id": "sellside-r3",
+   "q": "Who can pay more, a strategic buyer or a private equity fund?",
+   "level": "basic",
+   "topic": "buyers",
+   "points": [
+    {
+     "p": "Strategic, because of synergies",
+     "k": [
+      "synergies"
+     ]
+    },
+    {
+     "p": "Fund limited by its return",
+     "k": [
+      "return"
+     ]
+    },
+    {
+     "p": "Fund limited by debt",
+     "k": [
+      "debt",
+      "lenders"
+     ]
+    },
+    {
+     "p": "When it flips",
+     "k": [
+      "already owns",
+      "flips",
+      "regulators"
+     ]
+    }
+   ],
+   "answer": "Usually the strategic buyer, because synergies make the company worth more to it. A fund is limited by the return it needs and by how much debt lenders will give. It flips when the fund already owns a similar business, when debt is very easy to get, or when regulators would block the strategic buyer.",
+   "follow": [
+    {
+     "q": "How do you estimate the most a fund can pay?",
+     "a": "Take the exit equity, discount it at the fund's target return, and add the debt it can raise."
+    }
+   ]
+  },
+  {
+   "id": "sellside-r4",
+   "q": "What is in a CIM, and what is it for?",
+   "level": "basic",
+   "topic": "documents",
+   "points": [
+    {
+     "p": "Full description of the business",
+     "k": [
+      "business",
+      "company"
+     ]
+    },
+    {
+     "p": "Past results and forecast",
+     "k": [
+      "forecast"
+     ]
+    },
+    {
+     "p": "Sent after a signed agreement",
+     "k": [
+      "agreement",
+      "nda"
+     ]
+    },
+    {
+     "p": "Bidders use it for first bids",
+     "k": [
+      "first bid"
+     ]
+    }
+   ],
+   "answer": "The CIM is the main sales document. It describes the business, its industry, customers and managers, and gives past results and a five-year forecast. Buyers get it only after signing a confidentiality agreement, and they use it to build a model and make a first bid. It should raise the big risks openly, because buyers will find them later.",
+   "follow": [
+    {
+     "q": "How is a teaser different?",
+     "a": "It is one or two pages with no company name, sent before anyone signs."
+    }
+   ]
+  },
+  {
+   "id": "sellside-r5",
+   "q": "What is adjusted EBITDA, and which add-backs would you reject?",
+   "level": "advanced",
+   "topic": "preparation",
+   "points": [
+    {
+     "p": "Profit that will continue",
+     "k": [
+      "continue",
+      "new owner",
+      "next owner"
+     ]
+    },
+    {
+     "p": "Remove one-time items",
+     "k": [
+      "one-time",
+      "will not repeat"
+     ]
+    },
+    {
+     "p": "Owner pay adjusted to normal",
+     "k": [
+      "pay",
+      "salary"
+     ]
+    },
+    {
+     "p": "Reject costs that come back every year",
+     "k": [
+      "every year"
+     ]
+    }
+   ],
+   "answer": "It is EBITDA changed to show what the next owner would earn. I add back costs that will not repeat, such as a finished lawsuit, and I set the owner's pay to a normal salary. I reject costs that come back every year, even if they are called restructuring. Adjustments go both ways, so free rent from the owner's family would be deducted.",
+   "follow": [
+    {
+     "q": "Why does it matter so much?",
+     "a": "The price is a multiple of it. At 10x, each $1M moves the price by $10M."
+    }
+   ]
+  },
+  {
+   "id": "sellside-r6",
+   "q": "You have two bids, $500M and $480M. Which one do you take?",
+   "level": "advanced",
+   "topic": "choosing a bid",
+   "points": [
+    {
+     "p": "It depends on certainty",
+     "k": [
+      "certainty",
+      "chance of closing"
+     ]
+    },
+    {
+     "p": "Financing",
+     "k": [
+      "financing",
+      "lenders"
+     ]
+    },
+    {
+     "p": "Regulators and conditions",
+     "k": [
+      "regulators",
+      "antitrust"
+     ]
+    },
+    {
+     "p": "Value if the deal fails",
+     "k": [
+      "fails",
+      "falls apart"
+     ]
+    },
+    {
+     "p": "Time",
+     "k": [
+      "time",
+      "sooner",
+      "months"
+     ]
+    }
+   ],
+   "answer": "I cannot say from the price alone. I would look at the chance of closing: is the financing signed, would regulators object, and how many conditions are there. I also ask what the company is worth if the deal fails. If the $500M bid has a 70% chance and a failure leaves $400M, it is worth $470M on average, less than a near-certain $480M. Time matters too, since money sooner is worth more.",
+   "follow": [
+    {
+     "q": "How could the higher bidder fix that?",
+     "a": "Offer a reverse termination fee, or promise to sell whatever regulators ask."
+    }
+   ]
+  },
+  {
+   "id": "sellside-r7",
+   "q": "What is a material adverse change clause?",
+   "level": "advanced",
+   "topic": "the contract",
+   "points": [
+    {
+     "p": "Lets the buyer leave",
+     "k": [
+      "leave",
+      "walk away"
+     ]
+    },
+    {
+     "p": "Between signing and closing",
+     "k": [
+      "signing"
+     ]
+    },
+    {
+     "p": "Serious and lasting",
+     "k": [
+      "lasting"
+     ]
+    },
+    {
+     "p": "High bar in court",
+     "k": [
+      "high bar",
+      "hard to prove",
+      "rarely"
+     ]
+    }
+   ],
+   "answer": "It lets a buyer walk away between signing and closing if something seriously harms the target. Courts set a high bar: the damage must be severe and lasting, and general market falls usually do not count. In the Akorn case in 2018, EBITDA had fallen 86% and the seller had broken other promises too. So in practice it is often used to negotiate a lower price.",
+   "follow": [
+    {
+     "q": "What else can protect a buyer in that period?",
+     "a": "Covenants on how the seller runs the business, and closing conditions."
+    }
+   ]
+  },
+  {
+   "id": "sellside-r8",
+   "q": "What is the difference between a termination fee and a reverse termination fee?",
+   "level": "basic",
+   "topic": "the contract",
+   "points": [
+    {
+     "p": "Termination fee is paid by the seller",
+     "k": [
+      "target pays",
+      "seller pays"
+     ]
+    },
+    {
+     "p": "Often for a better offer",
+     "k": [
+      "better offer",
+      "superior"
+     ]
+    },
+    {
+     "p": "Reverse is paid by the buyer",
+     "k": [
+      "buyer pays"
+     ]
+    },
+    {
+     "p": "For failed financing or approval",
+     "k": [
+      "financing",
+      "approval"
+     ]
+    }
+   ],
+   "answer": "With a termination fee, the seller pays the buyer, usually because it accepted a better offer. The median is around 2.6% of deal value. With a reverse termination fee, the buyer pays the seller, for example if its financing or an antitrust approval fails. That one is often larger, around 4%.",
+   "follow": [
+    {
+     "q": "Why not set the breakup fee at 15%?",
+     "a": "It would scare off better bids, and a court could find that it hurts shareholders."
+    }
+   ]
+  },
+  {
+   "id": "sellside-r9",
+   "q": "What does a fairness opinion say?",
+   "level": "basic",
+   "topic": "public deals",
+   "points": [
+    {
+     "p": "Fair from a financial point of view",
+     "k": [
+      "financial point of view"
+     ]
+    },
+    {
+     "p": "Within a range",
+     "k": [
+      "range"
+     ]
+    },
+    {
+     "p": "Not the best price",
+     "k": [
+      "best price",
+      "highest"
+     ]
+    },
+    {
+     "p": "Uses standard valuation methods",
+     "k": [
+      "dcf",
+      "comparable"
+     ]
+    }
+   ],
+   "answer": "It is a letter from a bank to the board saying that the price is fair from a financial point of view. The bank uses comparable companies, precedent deals and a DCF, and checks that the price is within a reasonable range. It does not say that it is the best price or how to vote.",
+   "follow": [
+    {
+     "q": "What is the conflict of interest?",
+     "a": "The bank often earns most of its fee only if the deal closes, so boards may add a second bank on a fixed fee."
+    }
+   ]
+  },
+  {
+   "id": "sellside-r10",
+   "q": "Compare a tender offer with a one-step merger.",
+   "level": "advanced",
+   "topic": "public deals",
+   "points": [
+    {
+     "p": "Tender goes directly to shareholders",
+     "k": [
+      "directly",
+      "each shareholder"
+     ]
+    },
+    {
+     "p": "Open at least 20 business days",
+     "k": [
+      "20 business days"
+     ]
+    },
+    {
+     "p": "Merger needs a vote",
+     "k": [
+      "vote"
+     ]
+    },
+    {
+     "p": "Tender is faster unless regulators are slow",
+     "k": [
+      "faster",
+      "weeks"
+     ]
+    }
+   ],
+   "answer": "In a one-step merger, shareholders vote at a meeting, which takes two to four months. In a tender offer, the buyer asks each shareholder directly to sell. It must stay open at least 20 business days, so it is faster, about five or six weeks. A second step then takes in the rest, and in most friendly Delaware deals a majority is enough. If antitrust review takes a year, the speed is worth nothing.",
+   "follow": [
+    {
+     "q": "What was the old 90% rule?",
+     "a": "Before 2013, a buyer usually needed 90% to skip the vote in the second step. That route still exists but is rarely needed."
+    }
+   ]
+  },
+  {
+   "id": "sellside-r11",
+   "q": "What is stapled financing, and what is the risk?",
+   "level": "advanced",
+   "topic": "financing",
+   "points": [
+    {
+     "p": "Loan package from the seller's bank",
+     "k": [
+      "loan",
+      "financing package"
+     ]
+    },
+    {
+     "p": "Offered to all bidders",
+     "k": [
+      "bidders",
+      "any buyer"
+     ]
+    },
+    {
+     "p": "Helps funds bid",
+     "k": [
+      "bid"
+     ]
+    },
+    {
+     "p": "Conflict of interest",
+     "k": [
+      "conflict"
+     ]
+    }
+   ],
+   "answer": "It is a loan package that the seller's bank arranges and offers to all bidders. It shows private equity funds how much debt the company can carry and can help them bid more, faster. The risk is a conflict of interest, because the bank earns fees from the buyer's loan while it advises the seller. The board needs to know early and agree. In the Del Monte sale it led to an $89.4M settlement.",
+   "follow": [
+    {
+     "q": "How do banks reduce the conflict?",
+     "a": "They use a separate team for the loan, tell the board early, and the board may hire a second advisor."
+    }
+   ]
+  },
+  {
+   "id": "sellside-r12",
+   "q": "Why would a seller accept a lower price?",
+   "level": "basic",
+   "topic": "choosing a bid",
+   "points": [
+    {
+     "p": "More certain to close",
+     "k": [
+      "certain",
+      "certainty"
+     ]
+    },
+    {
+     "p": "Faster",
+     "k": [
+      "faster",
+      "sooner",
+      "speed"
+     ]
+    },
+    {
+     "p": "Cost of a failed sale",
+     "k": [
+      "failed",
+      "fails",
+      "falls apart"
+     ]
+    },
+    {
+     "p": "Better terms",
+     "k": [
+      "terms",
+      "claims",
+      "conditions"
+     ]
+    }
+   ],
+   "answer": "Because the price only counts if the deal closes. A lower bid can be more certain, with signed lenders and no antitrust problem, and it can be faster. A failed sale is costly, since staff and customers leave and later buyers are suspicious. The terms may also be better, with fewer conditions or a lower limit on claims afterward.",
+   "follow": [
+    {
+     "q": "Is there a real example?",
+     "a": "In 2025 Metsera's board backed Pfizer partly for its certainty of closing, after a rival offered a structure with regulatory risk."
+    }
+   ]
+  }
+ ],
+ "glossary": [
+  {
+   "term": "Sell side",
+   "def": "In M&A, the side that advises the owner of the company for sale."
+  },
+  {
+   "term": "Broad auction",
+   "def": "A sale process that contacts many possible buyers."
+  },
+  {
+   "term": "Targeted auction",
+   "def": "A sale process with a short, chosen list of buyers."
+  },
+  {
+   "term": "Negotiated sale",
+   "def": "A sale worked out with one buyer."
+  },
+  {
+   "term": "Preemptive bid",
+   "def": "A high early offer meant to stop an auction."
+  },
+  {
+   "term": "Adjusted EBITDA",
+   "def": "EBITDA without one-time or owner-related items, to show what a new owner would earn."
+  },
+  {
+   "term": "Quality of earnings report",
+   "def": "An accountant's check of how real and repeatable the profit is."
+  },
+  {
+   "term": "Teaser",
+   "def": "A one or two page profile that does not name the company."
+  },
+  {
+   "term": "Confidentiality agreement (CA, NDA)",
+   "def": "A contract that limits how a bidder may use what it learns."
+  },
+  {
+   "term": "Standstill",
+   "def": "A promise not to buy a public target's shares without its board."
+  },
+  {
+   "term": "CIM",
+   "def": "Confidential information memorandum. The full sales document, with a forecast."
+  },
+  {
+   "term": "Bid procedures letter",
+   "def": "Tells buyers when to bid and exactly what to include."
+  },
+  {
+   "term": "Indication of interest",
+   "def": "A first bid. It is not binding and is often a range."
+  },
+  {
+   "term": "Data room",
+   "def": "A secure website with the company's documents."
+  },
+  {
+   "term": "Stapled financing",
+   "def": "A loan package that the seller's bank offers to all bidders."
+  },
+  {
+   "term": "Re-trade",
+   "def": "When a buyer lowers its price late in the process."
+  },
+  {
+   "term": "Exclusivity",
+   "def": "A promise to talk to only one buyer for a set time."
+  },
+  {
+   "term": "Definitive agreement",
+   "def": "The binding sale contract."
+  },
+  {
+   "term": "Representations and warranties",
+   "def": "Statements in the contract that each side swears are true."
+  },
+  {
+   "term": "Material adverse change (MAC, MAE)",
+   "def": "A severe and lasting blow that may let a buyer leave."
+  },
+  {
+   "term": "Specific performance",
+   "def": "A court order that makes a party finish the deal."
+  },
+  {
+   "term": "Reverse termination fee",
+   "def": "A fee the buyer pays if it cannot close, for example when a loan or an approval fails."
+  },
+  {
+   "term": "Indemnification",
+   "def": "The seller pays the buyer back for losses from a false promise, within limits."
+  },
+  {
+   "term": "Working capital peg",
+   "def": "The normal level of working capital the buyer expects at closing."
+  },
+  {
+   "term": "Fairness opinion",
+   "def": "A bank's letter saying that a price is fair from a financial point of view."
+  },
+  {
+   "term": "Go-shop",
+   "def": "A period after signing when the target may look for better bids."
+  },
+  {
+   "term": "HSR filing",
+   "def": "The US report that larger deals must make to antitrust agencies before closing."
+  },
+  {
+   "term": "Second request",
+   "def": "A demand by antitrust agencies for much more information. It can add many months."
+  }
+ ],
+ "formulas": [
+  {
+   "name": "Value of a bid",
+   "formula": "chance x price + (1 - chance) x value if it fails",
+   "note": "The chance is a judgment. Say who made it"
+  },
+  {
+   "name": "Chance needed to match a sure bid",
+   "formula": "(sure price - failed value) / (risky price - failed value)",
+   "note": "Turns the choice into one question"
+  },
+  {
+   "name": "Most a fund can pay",
+   "formula": "exit equity / (1 + target return)^years + debt",
+   "note": "A buyout run backward"
+  },
+  {
+   "name": "Seller proceeds, private company",
+   "formula": "enterprise value - debt + cash +/- working capital against the target",
+   "note": "Before fees and tax"
+  },
+  {
+   "name": "What a topping bid really costs",
+   "formula": "offer per share + breakup fee / shares",
+   "note": "The new owner bears the fee"
+  }
+ ]
+}

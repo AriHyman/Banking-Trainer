@@ -171,6 +171,15 @@
   "steps": 16
  },
  {
+  "id": "project-sellside",
+  "kind": "project",
+  "title": "Choose the buyer",
+  "unit": "sellside",
+  "minutes": 20,
+  "blurb": "Three bids for Osprey Hearing. Turn price, stock, risk and time into one number, then advise the founders.",
+  "steps": 13
+ },
+ {
   "id": "capstone",
   "kind": "capstone",
   "title": "Kestrel Coffee: the whole deal",
