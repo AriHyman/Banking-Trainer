@@ -2886,37 +2886,68 @@
    ]
   },
   {
-   "id": "accounting-5",
+   "id": "accounting-s5",
    "title": "The walk-through script",
-   "goal": "Answer any what-happens-if question in the same calm order.",
+   "goal": "Answer any \"what happens if\" question in the same calm order.",
+   "use": "This is the question that decides many first rounds. The order does the work, so your head is free for the thinking.",
+   "story": true,
    "steps": [
     {
-     "t": "predict",
-     "id": "accounting-5-e1",
-     "q": "Depreciation goes up by $20 and the tax rate is 25%. What happens to cash?",
-     "min": -20,
-     "max": 20,
-     "step": 1,
-     "unit": "$",
-     "answer": 5,
-     "close": 1,
-     "reveal": "Cash goes **up by $5**. The $20 is not paid to anyone, but it does cut taxable profit by $20, which saves $20 x 25% = $5 of tax. Most people guess down on the first try."
+     "t": "teach",
+     "stage": "The decision",
+     "title": "\"Depreciation goes up by $20\"",
+     "body": "You are eleven minutes into your first real interview. The banker leans back: \"Depreciation goes up by **$20**. Walk me through the three statements.\"\n\nThen silence. Your mind offers you six facts at the same time.\n\nMost people who fail here know accounting. They start in the middle and get lost. What you need is a path."
     },
     {
      "t": "teach",
-     "title": "Always the same order",
-     "body": "- **State the tax rate** and that book tax equals cash tax.\n- **Income statement:** change in pre-tax income, then net income.\n- **Cash flow statement:** net income, reverse anything non-cash, other flows, change in cash.\n- **Balance sheet:** assets first, then liabilities and equity, then say that it balances.\n- **Why:** one sentence of intuition.\n\nSkip operating income. Pre-tax to net income is enough.",
+     "stage": "Work it out",
+     "title": "First, think like the owner",
+     "body": "Forget the statements for a moment. An oven wears out a little faster on paper. What really happened today?\n\nNobody was paid. No customer noticed. But profit is $20 lower, so the tax bill is lower. At a 25% tax rate that saves **$5**.\n\nSo the whole story is: **we keep $5 of cash that we would have paid in tax.** Now you know the ending. The statements only have to get you there."
+    },
+    {
+     "t": "teach",
+     "stage": "Work it out",
+     "title": "Then walk it, always in this order",
+     "body": "**1. Income statement.** Pre-tax income falls $20. At 25% tax, net income falls **$15**.\n\n**2. Cash flow statement.** Start with -$15. Nobody was paid the $20, so add it back. Cash rises **$5**.\n\n**3. Balance sheet.** Assets: cash +$5, PP&E -$20, so -$15. Other side: retained earnings **-$15**. It balances.\n\n**4. One sentence why.** \"A non-cash cost saved us some tax.\"",
      "visual": {
-      "type": "flow",
-      "steps": [
-       "Tax rate",
-       "Income statement",
-       "Cash flow",
-       "Balance sheet",
-       "Intuition"
+      "type": "table",
+      "head": [
+       "Step",
+       "Change"
+      ],
+      "rows": [
+       [
+        "Pre-tax income",
+        "-20"
+       ],
+       [
+        "Net income",
+        "-15"
+       ],
+       [
+        "Add back depreciation",
+        "+20"
+       ],
+       [
+        "**Cash**",
+        "**+5**"
+       ],
+       [
+        "PP&E",
+        "-20"
+       ],
+       [
+        "Retained earnings",
+        "-15"
+       ]
       ]
-     },
-     "say": "Income statement, cash flow, balance sheet, then the reason in one line."
+     }
+    },
+    {
+     "t": "teach",
+     "stage": "Work it out",
+     "title": "Say your assumption first",
+     "body": "Before you begin, say: \"I will assume a **25% tax rate**, and that tax in the books equals tax in cash.\"\n\nIt sounds like a detail. It is the sentence that experienced people listen for, because real tax rules often differ. You also gain three seconds.\n\nSkip operating income. Going straight from pre-tax income to net income leaves one step fewer to stumble on."
     },
     {
      "t": "stmt",
@@ -2957,7 +2988,8 @@
       }
      ],
      "check": "Assets -30 (Cash -30) = L+E -30 (Retained earnings -30)",
-     "why": "Nothing is non-cash, so net income, cash and retained earnings all fall by the same $30. The government absorbs the other $10 through lower tax."
+     "why": "Nothing is non-cash, so net income, cash and retained earnings all fall by the same $30. The government absorbs the other $10 through lower tax.",
+     "stage": "Your turn"
     },
     {
      "t": "stmt",
@@ -3009,7 +3041,8 @@
       }
      ],
      "check": "Assets -30 (Cash +10, PP&E -40) = L+E -30 (Retained earnings -30)",
-     "why": "Same income statement as the wage question, but no cash leaves. You keep the $10 of tax saved. PP&E falls by the full $40, not the after-tax amount."
+     "why": "Same income statement as the wage question, but no cash leaves. You keep the $10 of tax saved. PP&E falls by the full $40, not the after-tax amount.",
+     "stage": "Your turn"
     },
     {
      "t": "chain",
@@ -3067,59 +3100,14 @@
        "note": "The asset has been used up a little more."
       }
      ],
-     "why": "If you get stuck, ask one thing: who was actually paid? Nobody, except that the tax office was paid less."
-    },
-    {
-     "t": "intern",
-     "id": "accounting-5-e5",
-     "q": "Sam, summer analyst, says this. How do you reply?",
-     "claim": "Depreciation went up $40 and cash went up, so depreciation generates cash. Companies should buy more machines to depreciate.",
-     "choices": [
-      "Exactly, and that is why growing companies tend to spend so heavily on equipment each year.",
-      "Partly right, but the cash effect is the full $40, so the case is even stronger than you say.",
-      "It only trims tax by $10. Buying the machine cost far more cash than depreciation ever saves.",
-      "Wrong direction, because depreciation lowers cash by reducing the net income of the business."
-     ],
-     "answer": 2,
-     "why": "Over its life, a $100 machine saves $25 of tax. You are always out $75. Depreciation is a tax shield, not a source of money."
-    },
-    {
-     "t": "event",
-     "title": "Waste Management stretches its trucks",
-     "year": 1998,
-     "body": "In February 1998 Waste Management restated its results from 1992 through the third quarter of 1997. It had overstated pre-tax profit by about **$1.7 billion**, the largest restatement up to then. The SEC said executives had avoided depreciation by giving garbage trucks longer lives and inflated resale values without support.",
-     "point": "Depreciation is an estimate: cost less salvage value, spread over useful life. Changing either guess changes profit without changing pre-tax cash, so compare a company's assumptions with its peers.",
-     "sources": [
-      {
-       "title": "SEC Litigation Release 17435",
-       "url": "https://www.sec.gov/litigation/litreleases/lr17435.htm"
-      }
-     ]
-    },
-    {
-     "t": "num",
-     "id": "accounting-5-e6",
-     "q": "A truck costs $200,000 with a $20,000 salvage value and an 8-year life. Management switches the assumptions to 12 years and $56,000. By how much does annual straight-line depreciation fall?",
-     "answer": 10500,
-     "tol": 1,
-     "unit": "$",
-     "steps": [
-      "Before: (200,000 - 20,000) / 8 = 22,500",
-      "After: (200,000 - 56,000) / 12 = 12,000",
-      "Fall: 22,500 - 12,000 = 10,500"
-     ],
-     "why": "Both changes push the same way. Longer life spreads the cost further, and higher salvage means less cost to spread. Pre-tax profit rises $10,500 per truck and nothing about the truck changed."
-    },
-    {
-     "t": "gen",
-     "id": "accounting-5-e7",
-     "gen": "dep-flow"
+     "why": "If you get stuck, ask one thing: who was actually paid? Nobody, except that the tax office was paid less.",
+     "stage": "Your turn"
     },
     {
      "t": "teach",
-     "title": "The non-cash family",
-     "body": "Depreciation is a pattern, not a special case. In each one, pre-tax income falls, the full charge is added back, and one matching balance sheet line moves:\n\n- **Depreciation:** PP&E down\n- **Amortization:** intangible assets down\n- **Write-down or impairment:** that asset down\n- **Stock-based compensation:** common stock and APIC **up**\n\nWith book tax equal to cash tax, cash rises by the charge times the tax rate.",
-     "say": "Non-cash charge: cash up by the tax saved, and one other line takes the hit."
+     "stage": "Work it out",
+     "title": "One pattern, four questions",
+     "body": "Depreciation is not a special case. Each of these lowers profit, pays nobody and moves one matching line.\n\n- **Depreciation**: PP&E falls\n- **Amortization**: intangible assets fall\n- **Write-down**: that asset falls\n- **Stock-based compensation**: nothing falls. Employees received shares, so **common stock and APIC rises**\n\nLearn the reason and you have four answers for the price of one."
     },
     {
      "t": "stmt",
@@ -3171,7 +3159,132 @@
       }
      ],
      "check": "Assets +20 (Cash +20) = L+E +20 (Common stock and APIC +80, Retained earnings -60)",
-     "why": "Assets rise $20 from the tax saving. On the other side APIC rises $80 and retained earnings fall $60. Unlike depreciation, no asset falls, because the staff were paid with ownership."
+     "why": "Assets rise $20 from the tax saving. On the other side APIC rises $80 and retained earnings fall $60. Unlike depreciation, no asset falls, because the staff were paid with ownership.",
+     "stage": "Your turn"
+    },
+    {
+     "t": "multi",
+     "id": "accounting-5-e11",
+     "q": "For which charges does a balance sheet **asset** fall by the full pre-tax amount?",
+     "choices": [
+      "Depreciation",
+      "Stock-based compensation",
+      "Amortization of a customer list",
+      "Write-down of obsolete machinery",
+      "Higher cash rent"
+     ],
+     "answers": [
+      0,
+      2,
+      3
+     ],
+     "why": "Stock compensation raises APIC and touches no asset but cash. Cash rent lowers cash by the after-tax amount only.",
+     "stage": "Your turn"
+    },
+    {
+     "t": "fill",
+     "id": "accounting-5-e12",
+     "q": "Finish the spoken answer. Depreciation up $20, tax rate 25%.",
+     "text": "Pre-tax income falls {{0}} and net income falls {{1}}. On cash flow I add back the charge, so cash rises {{2}}. With PP&E down by the full charge, total assets fall by the same amount as {{3}}, so it balances.",
+     "answers": [
+      "$20",
+      "$15",
+      "$5",
+      "retained earnings"
+     ],
+     "distractors": [
+      "$25",
+      "long-term debt"
+     ],
+     "why": "Cash +5 and PP&E -20 make assets -15, which matches retained earnings. Say the total for each side out loud. The listener is waiting to hear both land on the same number.",
+     "stage": "Your turn"
+    },
+    {
+     "t": "num",
+     "id": "accounting-s5-e1",
+     "stage": "Your turn",
+     "q": "Amortization rises by $60. The tax rate is 25%. By how much does cash change?",
+     "answer": 15,
+     "tol": 0.1,
+     "unit": "$",
+     "steps": [
+      "Net income: -$60 x 0.75 = -$45",
+      "Add back $60",
+      "Cash: +$15"
+     ],
+     "why": "The charge times the tax rate. You can check any non-cash question that way before you speak."
+    },
+    {
+     "t": "dial",
+     "id": "accounting-s5-e2",
+     "stage": "Your turn",
+     "q": "A company pays 25% tax and wants to keep $30 more cash this year without selling anything more. How much extra depreciation would do it, and what does it cost in net income?",
+     "inputs": [
+      {
+       "cell": "B1",
+       "label": "Extra depreciation",
+       "min": 0,
+       "max": 200,
+       "step": 10,
+       "start": 20,
+       "unit": "$"
+      }
+     ],
+     "cells": {
+      "B2": "=-B1*0.75",
+      "B3": "=B2+B1"
+     },
+     "out": [
+      {
+       "cell": "B2",
+       "label": "Change in net income",
+       "unit": "$"
+      },
+      {
+       "cell": "B3",
+       "label": "Change in cash",
+       "unit": "$"
+      }
+     ],
+     "checks": [
+      {
+       "label": "Cash rises by exactly $30",
+       "f": "=IF(ABS(B3-30)<0.01,1,0)"
+      }
+     ],
+     "answer": [
+      120
+     ],
+     "why": "$120 of extra expense, $90 less profit, $30 more cash. The tax office helps a little. It does not make you rich."
+    },
+    {
+     "t": "event",
+     "title": "Waste Management stretches its trucks",
+     "year": 1998,
+     "body": "In February 1998 Waste Management restated its results from 1992 through the third quarter of 1997. It had overstated pre-tax profit by about **$1.7 billion**, the largest restatement up to then. The SEC said executives had avoided depreciation by giving garbage trucks longer lives and inflated resale values without support.",
+     "point": "Depreciation is an estimate: cost less salvage value, spread over useful life. Changing either guess changes profit without changing pre-tax cash, so compare a company's assumptions with its peers.",
+     "sources": [
+      {
+       "title": "SEC Litigation Release 17435",
+       "url": "https://www.sec.gov/litigation/litreleases/lr17435.htm"
+      }
+     ],
+     "stage": "It really happened"
+    },
+    {
+     "t": "num",
+     "id": "accounting-5-e6",
+     "q": "A truck costs $200,000 with a $20,000 salvage value and an 8-year life. Management switches the assumptions to 12 years and $56,000. By how much does annual straight-line depreciation fall?",
+     "answer": 10500,
+     "tol": 1,
+     "unit": "$",
+     "steps": [
+      "Before: (200,000 - 20,000) / 8 = 22,500",
+      "After: (200,000 - 56,000) / 12 = 12,000",
+      "Fall: 22,500 - 12,000 = 10,500"
+     ],
+     "why": "Both changes push the same way. Longer life spreads the cost further, and higher salvage means less cost to spread. Pre-tax profit rises $10,500 per truck and nothing about the truck changed.",
+     "stage": "A new situation"
     },
     {
      "t": "stmt",
@@ -3223,7 +3336,23 @@
       }
      ],
      "check": "Assets +85 (Cash +85) = L+E +85 (Common stock and APIC +100, Retained earnings -15)",
-     "why": "Total expense is only $20 higher, so net income falls $15. But the whole $100 is now non-cash. Cash improves by the $80 salary not paid plus $5 less tax."
+     "why": "Total expense is only $20 higher, so net income falls $15. But the whole $100 is now non-cash. Cash improves by the $80 salary not paid plus $5 less tax.",
+     "stage": "A new situation"
+    },
+    {
+     "t": "intern",
+     "id": "accounting-5-e5",
+     "q": "Sam, summer analyst, says this. How do you reply?",
+     "claim": "Depreciation went up $40 and cash went up, so depreciation generates cash. Companies should buy more machines to depreciate.",
+     "choices": [
+      "Exactly, and that is why growing companies tend to spend so heavily on equipment each year.",
+      "Partly right, but the cash effect is the full $40, so the case is even stronger than you say.",
+      "It only trims tax by $10. Buying the machine cost far more cash than depreciation ever saves.",
+      "Wrong direction, because depreciation lowers cash by reducing the net income of the business."
+     ],
+     "answer": 2,
+     "why": "Over its life, a $100 machine saves $25 of tax. You are always out $75. Depreciation is a tax shield, not a source of money.",
+     "stage": "A new situation"
     },
     {
      "t": "intern",
@@ -3237,67 +3366,109 @@
       "It does not cut taxes at all, because stock pay never appears on any income statement line."
      ],
      "answer": 1,
-     "why": "The accounting is non-cash, but dilution is real. Many valuation professionals treat stock pay as a true expense in free cash flow for that reason. The timing of the actual tax deduction also differs, usually landing when shares vest or options are exercised."
+     "why": "The accounting is non-cash, but dilution is real. Many valuation professionals treat stock pay as a true expense in free cash flow for that reason. The timing of the actual tax deduction also differs, usually landing when shares vest or options are exercised.",
+     "stage": "A new situation"
     },
     {
-     "t": "multi",
-     "id": "accounting-5-e11",
-     "q": "For which charges does a balance sheet **asset** fall by the full pre-tax amount?",
+     "t": "gen",
+     "id": "accounting-5-e7",
+     "gen": "dep-flow",
+     "stage": "A new situation"
+    },
+    {
+     "t": "mcq",
+     "id": "accounting-s5-e3",
+     "stage": "A new situation",
+     "q": "The interviewer changes one thing: \"The company pays **no tax** this year.\" Depreciation rises by $20. What happens to cash?",
      "choices": [
-      "Depreciation",
-      "Stock-based compensation",
-      "Amortization of a customer list",
-      "Write-down of obsolete machinery",
-      "Higher cash rent"
+      "Up $20",
+      "Up $5",
+      "Nothing",
+      "Down $20"
      ],
-     "answers": [
-      0,
-      2,
-      3
-     ],
-     "why": "Stock compensation raises APIC and touches no asset but cash. Cash rent lowers cash by the after-tax amount only."
+     "answer": 2,
+     "why": "The only real cash effect was the tax saving. Take away the tax, and depreciation is just a number on paper. This follow-up catches everybody who learned the script by heart."
     },
     {
-     "t": "fill",
-     "id": "accounting-5-e12",
-     "q": "Finish the spoken answer. Depreciation up $20, tax rate 25%.",
-     "text": "Pre-tax income falls {{0}} and net income falls {{1}}. On cash flow I add back the charge, so cash rises {{2}}. With PP&E down by the full charge, total assets fall by the same amount as {{3}}, so it balances.",
-     "answers": [
-      "$20",
-      "$15",
-      "$5",
-      "retained earnings"
-     ],
-     "distractors": [
-      "$25",
-      "long-term debt"
-     ],
-     "why": "Cash +5 and PP&E -20 make assets -15, which matches retained earnings. Say the total for each side out loud. The listener is waiting to hear both land on the same number."
+     "t": "explain",
+     "id": "accounting-s5-e4",
+     "stage": "In your own words",
+     "q": "Explain to a friend why cash goes up when depreciation goes up. Do not use the words \"add back\".",
+     "answer": "Depreciation is a cost on paper. Nobody gets paid when it rises, because the machine was bought long ago. But the tax office accepts it as a cost, so taxable profit is lower and the tax bill is smaller. The cash that goes up is only that tax saving. With $20 more depreciation and 25% tax, it is $5.",
+     "look": [
+      "Said nobody is paid",
+      "Named the tax saving as the only cash",
+      "Used a number"
+     ]
+    },
+    {
+     "t": "teach",
+     "stage": "Back to the decision",
+     "title": "Back in the chair",
+     "body": "\"I will assume a 25% tax rate, with book tax equal to cash tax. Pre-tax income falls $20, net income falls $15...\"\n\nForty seconds later you are at \"and it balances, because we saved $5 of tax.\"\n\nThe banker nods and asks: \"And if they pay no tax?\" You smile, because you have been there."
+    },
+    {
+     "t": "teach",
+     "stage": "Where interviewers use this",
+     "title": "When you get lost",
+     "body": "You will, once. Do not guess. Say: \"Let me go back to net income.\" The order is a handrail. Interviewers forgive a pause. They do not forgive a balance sheet that does not balance and a candidate who did not notice."
     }
    ]
   },
   {
-   "id": "accounting-6",
+   "id": "accounting-s6",
    "title": "Receivables and inventory",
    "goal": "See why a profitable sale can drain cash, and why buying stock is not an expense.",
+   "use": "Working capital questions sound harder than depreciation. One question about delivery solves all of them.",
+   "story": true,
    "steps": [
     {
-     "t": "predict",
-     "id": "accounting-6-e1",
-     "q": "Copperline Cycles sells $200 of bikes on credit. Ignore the cost of the bikes. Tax rate 25%, and tax is due now. What happens to cash today?",
-     "min": -200,
-     "max": 200,
-     "step": 10,
-     "unit": "$",
-     "answer": -50,
-     "close": 10,
-     "reveal": "Cash **falls $50**. The customer has paid nothing, but the sale counts as profit, so tax of $200 x 25% is owed. You are paying tax on money you have not seen."
+     "t": "teach",
+     "stage": "The decision",
+     "title": "The best order ever",
+     "body": "**Copperline Cycles** gets a call from a chain of sports shops. They want **$200,000** of bikes, now. They will pay in two months.\n\nEveryone in the office cheers. The bookkeeper does not. \"Tax on the profit is due this quarter,\" she says. \"With what?\"\n\nHow can the best order ever leave you with **less** money than no order at all?"
     },
     {
      "t": "teach",
+     "stage": "Work it out",
+     "title": "Follow the money, not the bike",
+     "body": "Take a simple case: a sale of $200, no costs, 25% tax.\n\nThe bikes left the building, so the sale counts. Profit before tax is $200. The tax office wants $50.\n\nThe customer has paid **nothing**. So today: $50 out, $0 in.\n\nCash falls by **$50** on a sale of $200. In two months $200 arrives, and the story ends well. If you are still open."
+    },
+    {
+     "t": "teach",
+     "stage": "Work it out",
      "title": "The delivery question",
-     "body": "For any operating balance sheet item, ask: **has something been delivered or used up?**\n\nIf yes, the income statement moves. If no, it is only cash and the balance sheet.\n\nSo the two directions of the same account look different. Receivables going up means you delivered, so revenue moves. Receivables going down means a check arrived, so nothing on the income statement moves.",
-     "say": "Delivered or used up? Income statement. If not, it is only cash and the balance sheet."
+     "body": "For any item like this, ask: **has something been delivered or used up?**\n\n- **Yes**: the income statement moves\n- **No**: only cash and the balance sheet move\n\nThis is why the same account behaves in two ways. Receivables go **up** because you delivered: revenue. Receivables go **down** because a check arrived: no revenue at all, since you already counted it.",
+     "visual": {
+      "type": "table",
+      "head": [
+       "Event",
+       "Delivered?",
+       "Income statement"
+      ],
+      "rows": [
+       [
+        "Ship bikes, paid later",
+        "Yes",
+        "Moves"
+       ],
+       [
+        "Customer pays",
+        "No",
+        "Does not move"
+       ],
+       [
+        "Buy frames",
+        "No",
+        "Does not move"
+       ],
+       [
+        "Sell those frames",
+        "Yes",
+        "Moves"
+       ]
+      ]
+     }
     },
     {
      "t": "stmt",
@@ -3349,7 +3520,8 @@
       }
      ],
      "check": "Assets +150 (Cash -50, Accounts receivable +200) = L+E +150 (Retained earnings +150)",
-     "why": "Net income is up $150 but none of the $200 arrived, so cash is down by the $50 of tax. Assets rise $150: receivables plus 200, cash minus 50."
+     "why": "Net income is up $150 but none of the $200 arrived, so cash is down by the $50 of tax. Assets rise $150: receivables plus 200, cash minus 50.",
+     "stage": "Your turn"
     },
     {
      "t": "stmt",
@@ -3385,71 +3557,14 @@
       }
      ],
      "check": "Assets 0 (Cash +200, Accounts receivable -200) = L+E 0 (nothing moves)",
-     "why": "The revenue was already booked, so profit does not move. One asset turns into another. Over both steps, cash is up $150, which is the after-tax profit."
+     "why": "The revenue was already booked, so profit does not move. One asset turns into another. Over both steps, cash is up $150, which is the after-tax profit.",
+     "stage": "Your turn"
     },
     {
      "t": "teach",
-     "title": "When customers never pay",
-     "body": "Companies expect some customers to default. They record **bad debt expense** early and build an **allowance** that reduces receivables.\n\nThe estimate hits the income statement. Later, when a specific customer goes bust, the company uses the allowance: gross receivables and the allowance both fall. No new expense.\n\nReal tax rules usually wait for the actual write-off, which creates a deferred tax asset. Interviewers normally assume tax follows the books."
-    },
-    {
-     "t": "stmt",
-     "id": "accounting-6-e4",
-     "q": "Copperline now expects $20 of its receivables will never be paid and records a bad debt expense. Tax rate 25%, book tax equals cash tax.",
-     "lines": [
-      {
-       "s": "IS",
-       "label": "Pre-tax income",
-       "answer": -20
-      },
-      {
-       "s": "IS",
-       "label": "Net income",
-       "answer": -15
-      },
-      {
-       "s": "CFS",
-       "label": "Net income (top line)",
-       "answer": -15
-      },
-      {
-       "s": "CFS",
-       "label": "Bad debt add-back",
-       "answer": 20
-      },
-      {
-       "s": "CFS",
-       "label": "Net change in cash",
-       "answer": 5
-      },
-      {
-       "s": "BS",
-       "label": "Cash",
-       "answer": 5,
-       "side": "A"
-      },
-      {
-       "s": "BS",
-       "label": "Accounts receivable, net",
-       "answer": -20,
-       "side": "A"
-      },
-      {
-       "s": "BS",
-       "label": "Retained earnings",
-       "answer": -15,
-       "side": "LE"
-      }
-     ],
-     "check": "Assets -15 (Cash +5, Accounts receivable, net -20) = L+E -15 (Retained earnings -15)",
-     "why": "It behaves like a small write-down. No cash leaves, tax falls $5, and net receivables fall $20."
-    },
-    {
-     "t": "tf",
-     "id": "accounting-6-e5",
-     "q": "Copperline set up a $20 allowance last year. Today a customer owing $20 goes bankrupt and the balance is written off against the allowance. Net income falls today.",
-     "answer": false,
-     "why": "The expense was taken when the loss was estimated. Today gross receivables fall $20 and the allowance falls $20, so net receivables, profit and cash do not move."
+     "stage": "Work it out",
+     "title": "Buying is not using",
+     "body": "Copperline buys frames for $120. Is it poorer? It has $120 less cash and $120 more frames. It swapped one thing for another.\n\nNothing was used up, so there is **no expense**. The frames wait as **inventory**.\n\nThe day they are sold as bikes, the $120 becomes **cost of goods sold**. On that day no cash leaves for frames, because it left months ago.\n\nBuy first, expense when sold. If you hold that thought, inventory has no more surprises."
     },
     {
      "t": "stmt",
@@ -3485,7 +3600,8 @@
       }
      ],
      "check": "Assets 0 (Cash -120, Inventory +120) = L+E 0 (nothing moves)",
-     "why": "Nothing has been sold, so there is no expense. One asset becomes another. The common mistake is to run the purchase through COGS."
+     "why": "Nothing has been sold, so there is no expense. One asset becomes another. The common mistake is to run the purchase through COGS.",
+     "stage": "Your turn"
     },
     {
      "t": "stmt",
@@ -3542,7 +3658,8 @@
       }
      ],
      "check": "Assets +45 (Cash +165, Inventory -120) = L+E +45 (Retained earnings +45)",
-     "why": "Pre-tax profit is 180 - 120 = 60. COGS was not a cash cost now, so inventory's fall adds back $120. Across both steps cash is 165 - 120 = $45, the after-tax profit."
+     "why": "Pre-tax profit is 180 - 120 = 60. COGS was not a cash cost now, so inventory's fall adds back $120. Across both steps cash is 165 - 120 = $45, the after-tax profit.",
+     "stage": "Your turn"
     },
     {
      "t": "chain",
@@ -3590,7 +3707,29 @@
        "note": "No profit or loss was recorded."
       }
      ],
-     "why": "This is the cleanest example of spending that is not an expense."
+     "why": "This is the cleanest example of spending that is not an expense.",
+     "stage": "Your turn"
+    },
+    {
+     "t": "spot",
+     "id": "accounting-6-e10",
+     "q": "Walk-through of buying $300 of inventory with cash. Tap the wrong sentence.",
+     "sentences": [
+      "On the income statement, nothing changes.",
+      "On the cash flow statement, inventory is up, so cash falls by $300.",
+      "On the balance sheet, retained earnings fall by $300.",
+      "Cash is down and inventory is up, so total assets do not change."
+     ],
+     "answer": 2,
+     "fix": "Retained earnings do not change, because there was no expense.",
+     "why": "Retained earnings move only through net income and dividends. A purchase that is still on the shelf affects neither.",
+     "stage": "Your turn"
+    },
+    {
+     "t": "teach",
+     "stage": "Work it out",
+     "title": "When it never sells, or never pays",
+     "body": "**Frames nobody wants.** New models arrive and $40 of old frames are worth nothing. The value is gone, so it is used up: a **write-down**, usually inside COGS. No cash moves, apart from tax.\n\n**Customers who will not pay.** Copperline knows that some will fail. It does not wait to find out who. It records **bad debt expense** now and builds an **allowance** against its receivables.\n\nWhen a certain customer does go bankrupt, the allowance absorbs it. No second expense. The bad news was already told."
     },
     {
      "t": "stmt",
@@ -3642,35 +3781,122 @@
       }
      ],
      "check": "Assets -30 (Cash +10, Inventory -40) = L+E -30 (Retained earnings -30)",
-     "why": "It is the depreciation pattern on a different asset. The charge usually runs through COGS. Cash is up $10 from tax, but the $40 spent on those frames is gone for good."
+     "why": "It is the depreciation pattern on a different asset. The charge usually runs through COGS. Cash is up $10 from tax, but the $40 spent on those frames is gone for good.",
+     "stage": "Your turn"
     },
     {
-     "t": "spot",
-     "id": "accounting-6-e10",
-     "q": "Walk-through of buying $300 of inventory with cash. Tap the wrong sentence.",
-     "sentences": [
-      "On the income statement, nothing changes.",
-      "On the cash flow statement, inventory is up, so cash falls by $300.",
-      "On the balance sheet, retained earnings fall by $300.",
-      "Cash is down and inventory is up, so total assets do not change."
+     "t": "stmt",
+     "id": "accounting-6-e4",
+     "q": "Copperline now expects $20 of its receivables will never be paid and records a bad debt expense. Tax rate 25%, book tax equals cash tax.",
+     "lines": [
+      {
+       "s": "IS",
+       "label": "Pre-tax income",
+       "answer": -20
+      },
+      {
+       "s": "IS",
+       "label": "Net income",
+       "answer": -15
+      },
+      {
+       "s": "CFS",
+       "label": "Net income (top line)",
+       "answer": -15
+      },
+      {
+       "s": "CFS",
+       "label": "Bad debt add-back",
+       "answer": 20
+      },
+      {
+       "s": "CFS",
+       "label": "Net change in cash",
+       "answer": 5
+      },
+      {
+       "s": "BS",
+       "label": "Cash",
+       "answer": 5,
+       "side": "A"
+      },
+      {
+       "s": "BS",
+       "label": "Accounts receivable, net",
+       "answer": -20,
+       "side": "A"
+      },
+      {
+       "s": "BS",
+       "label": "Retained earnings",
+       "answer": -15,
+       "side": "LE"
+      }
      ],
-     "answer": 2,
-     "fix": "Retained earnings do not change, because there was no expense.",
-     "why": "Retained earnings move only through net income and dividends. A purchase that is still on the shelf affects neither."
+     "check": "Assets -15 (Cash +5, Accounts receivable, net -20) = L+E -15 (Retained earnings -15)",
+     "why": "It behaves like a small write-down. No cash leaves, tax falls $5, and net receivables fall $20.",
+     "stage": "Your turn"
     },
     {
-     "t": "intern",
-     "id": "accounting-6-e11",
-     "q": "Sam, summer analyst, says this. How do you reply?",
-     "claim": "Receivables fell by $30 this quarter, so sales must have fallen by $30.",
-     "choices": [
-      "A fall means more was collected than was newly billed. Sales could be up, down or flat.",
-      "Correct, because receivables are just another name for the revenue line on a one-month delay.",
-      "Correct, unless the company has also changed the price of its products during the same quarter.",
-      "It is the other way round: a fall of $30 in receivables means that sales grew by exactly $30."
+     "t": "tf",
+     "id": "accounting-6-e5",
+     "q": "Copperline set up a $20 allowance last year. Today a customer owing $20 goes bankrupt and the balance is written off against the allowance. Net income falls today.",
+     "answer": false,
+     "why": "The expense was taken when the loss was estimated. Today gross receivables fall $20 and the allowance falls $20, so net receivables, profit and cash do not move.",
+     "stage": "Your turn"
+    },
+    {
+     "t": "dial",
+     "id": "accounting-s6-e1",
+     "stage": "A new situation",
+     "q": "Back to the big order. The bikes cost Copperline $120,000, paid at once, and tax at 25% is due now. How much of the $200,000 must the shops pay in advance so that Copperline's cash does not fall?",
+     "inputs": [
+      {
+       "cell": "B1",
+       "label": "Paid in advance",
+       "min": 0,
+       "max": 100,
+       "step": 1,
+       "start": 20,
+       "unit": "%"
+      }
      ],
-     "answer": 0,
-     "why": "The balance moves with new credit sales minus collections. You cannot read revenue from the change alone."
+     "cells": {
+      "B2": "=200000*B1/100",
+      "B3": "=(200000-120000)*0.25",
+      "B4": "=B2-120000-B3"
+     },
+     "out": [
+      {
+       "cell": "B2",
+       "label": "Cash from the shops",
+       "unit": "$"
+      },
+      {
+       "cell": "B3",
+       "label": "Tax due",
+       "unit": "$"
+      },
+      {
+       "cell": "B4",
+       "label": "Change in cash today",
+       "unit": "$"
+      }
+     ],
+     "checks": [
+      {
+       "label": "Cash does not fall",
+       "f": "=IF(B4>=0,1,0)"
+      },
+      {
+       "label": "You ask for no more than you need",
+       "f": "=IF(B1<=70,1,0)"
+      }
+     ],
+     "answer": [
+      70
+     ],
+     "why": "70%. If the shops refuse, a bank can lend against the unpaid invoice. Either way, you asked before you signed."
     },
     {
      "t": "mcq",
@@ -3683,7 +3909,8 @@
       "It rises, because receivables are an asset and assets add to cash flow"
      ],
      "answer": 0,
-     "why": "Revenue is the same but receivables swell. If the plans later win enough new buyers, extra profit can outweigh the delay. That second half is what makes an interview answer strong."
+     "why": "Revenue is the same but receivables swell. If the plans later win enough new buyers, extra profit can outweigh the delay. That second half is what makes an interview answer strong.",
+     "stage": "A new situation"
     },
     {
      "t": "num",
@@ -3697,37 +3924,105 @@
       "Collected: 3 x 100 = 300",
       "Still owed: 1,200 - 300 = 900"
      ],
-     "why": "All $1,200 of revenue was recorded at delivery. The uncollected part stays in receivables, which is why reported sales run ahead of cash."
+     "why": "All $1,200 of revenue was recorded at delivery. The uncollected part stays in receivables, which is why reported sales run ahead of cash.",
+     "stage": "A new situation"
+    },
+    {
+     "t": "intern",
+     "id": "accounting-6-e11",
+     "q": "Sam, summer analyst, says this. How do you reply?",
+     "claim": "Receivables fell by $30 this quarter, so sales must have fallen by $30.",
+     "choices": [
+      "A fall means more was collected than was newly billed. Sales could be up, down or flat.",
+      "Correct, because receivables are just another name for the revenue line on a one-month delay.",
+      "Correct, unless the company has also changed the price of its products during the same quarter.",
+      "It is the other way round: a fall of $30 in receivables means that sales grew by exactly $30."
+     ],
+     "answer": 0,
+     "why": "The balance moves with new credit sales minus collections. You cannot read revenue from the change alone.",
+     "stage": "A new situation"
     },
     {
      "t": "gen",
      "id": "accounting-6-e14",
-     "gen": "nwc-cash"
+     "gen": "nwc-cash",
+     "stage": "A new situation"
+    },
+    {
+     "t": "explain",
+     "id": "accounting-s6-e2",
+     "stage": "In your own words",
+     "q": "Why is buying $120 of inventory not an expense? Tell someone who runs a shop.",
+     "answer": "You did not lose anything yet. You had $120 of money, and now you have $120 of goods on the shelf. It becomes a cost on the day a customer takes it home, because then it is gone and you were paid for it. If it never sells and you throw it away, it becomes a cost then.",
+     "look": [
+      "Swapped one thing for another",
+      "Said when it becomes a cost",
+      "Mentioned goods that never sell"
+     ]
+    },
+    {
+     "t": "teach",
+     "stage": "Back to the decision",
+     "title": "What Copperline answers",
+     "body": "\"We would love to. We need 70% when you order, or we can send the bikes in three deliveries.\"\n\nThe shops choose three deliveries. Each one pays for the next. The bookkeeper cheers too."
+    },
+    {
+     "t": "teach",
+     "stage": "Where interviewers use this",
+     "title": "Two halves, one word",
+     "body": "When an interviewer gives you two steps, such as \"they buy inventory, then they sell it\", ask: \"**Only the second step, or both together?**\" Half of all wrong answers here are right answers to the other question."
     }
    ]
   },
   {
-   "id": "accounting-7",
+   "id": "accounting-s7",
    "title": "Prepaids, payables and deferred revenue",
    "goal": "Handle the four accounts where paying and using happen at different times.",
+   "use": "These four accounts are the same idea seen from two sides. See it once and you will not need a table.",
+   "story": true,
    "steps": [
     {
-     "t": "predict",
-     "id": "accounting-7-e1",
-     "q": "Brightwell Dental receives a $60 marketing invoice for work already done and will pay next month. Tax rate 25%. What happens to cash this month?",
-     "min": -60,
-     "max": 60,
-     "step": 5,
-     "unit": "$",
-     "answer": 15,
-     "close": 5,
-     "reveal": "Cash is **up $15** compared with having no expense. The $60 is booked, so tax falls $15, and nobody has been paid yet. It reverses hard next month when $60 goes out."
+     "t": "teach",
+     "stage": "The decision",
+     "title": "Dr. Bell opens a clinic",
+     "body": "**Brightwell Dental** opens in January. In the first week, four things happen:\n\n- An agency sends an invoice for **$60** of advertising that has already run. Pay next month\n- The insurance company wants **$48** today, for the whole year\n- A patient pays **$240** today for twelve monthly visits\n- Dentists work a week that will be paid in February\n\nDr. Bell asks you: \"Which of these are costs? Which are income? I only see money going in all directions.\""
     },
     {
      "t": "teach",
+     "stage": "Work it out",
+     "title": "Two questions, again",
+     "body": "**Used or delivered?** decides about profit. **Paid?** decides about cash. Go through her list.\n\n- Advertising: used, not paid\n- Insurance: paid, not used\n- Twelve visits: paid to her, not delivered\n- Wages: used, not paid\n\nEach time, exactly one of the two has happened. What has not happened yet waits on the balance sheet.",
+     "visual": {
+      "type": "table",
+      "head": [
+       "",
+       "She owes or waits",
+       "Name"
+      ],
+      "rows": [
+       [
+        "Used, not paid",
+        "She owes money",
+        "**Accounts payable**, **accrued expenses**"
+       ],
+       [
+        "Paid, not used",
+        "She has something coming",
+        "**Prepaid expenses**"
+       ],
+       [
+        "Received, not delivered",
+        "She owes visits",
+        "**Deferred revenue**"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "teach",
+     "stage": "Work it out",
      "title": "Use now, pay later",
-     "body": "**Accounts payable** and **accrued expenses** rise when you have used something and not paid.\n\n- **Up:** an expense hits the income statement. The unpaid part is added back.\n- **Down:** you finally pay. Only cash and the liability move.\n\nWhile unpaid, the expense acts just like a non-cash charge.",
-     "say": "Payable up: expense, no cash. Payable down: cash, no expense."
+     "body": "The advertising has run. It is a cost **now**, even if she pays in February. So profit falls by $60, and tax by $15.\n\nBut cash did not move, except for the tax. So cash is **$15 higher** than without the advertising. For a month, the agency is lending her $60 without interest.\n\nIn February she pays. Profit does not move: the cost was already counted. Only cash and the payable fall."
     },
     {
      "t": "stmt",
@@ -3779,7 +4074,8 @@
       }
      ],
      "check": "Assets +15 (Cash +15) = L+E +15 (Accrued expenses +60, Retained earnings -45)",
-     "why": "Cash rises by the $15 of tax saved. On the right, the new $60 liability and the $45 drop in retained earnings net to 15."
+     "why": "Cash rises by the $15 of tax saved. On the right, the new $60 liability and the $45 drop in retained earnings net to 15.",
+     "stage": "Your turn"
     },
     {
      "t": "stmt",
@@ -3815,7 +4111,8 @@
       }
      ],
      "check": "Assets -60 (Cash -60) = L+E -60 (Accrued expenses -60)",
-     "why": "The expense was recorded when the work was done. Recording it again on payday would count it twice."
+     "why": "The expense was recorded when the work was done. Recording it again on payday would count it twice.",
+     "stage": "Your turn"
     },
     {
      "t": "stmt",
@@ -3862,13 +4159,14 @@
       }
      ],
      "check": "Assets +50 (Cash 0, Inventory +50) = L+E +50 (Accounts payable +50)",
-     "why": "Payables usually come with an expense, but not here, because the supplies are still on the shelf. The supplier is funding the inventory."
+     "why": "Payables usually come with an expense, but not here, because the supplies are still on the shelf. The supplier is funding the inventory.",
+     "stage": "Your turn"
     },
     {
      "t": "teach",
+     "stage": "Work it out",
      "title": "Pay now, use later",
-     "body": "**Prepaid expenses** are the reverse. You pay for insurance or rent in advance.\n\n- **Up:** cash leaves. Nothing is on the income statement, because nothing has been used.\n- **Down:** time passes, the expense is recorded, and no new cash leaves.\n\nInventory follows the same pattern: pay first, expense when sold.",
-     "say": "Prepaid up: cash, no expense. Prepaid down: expense, no cash."
+     "body": "The insurance is the mirror image. $48 leaves today. Has she used any insurance? Not yet. So: **no expense**, and a **prepaid** of $48.\n\nEach month $4 of it is used. Then it is a cost, and no cash leaves.\n\nYou have met this before. Inventory works like that: pay first, cost when it goes. Even a building does, only over thirty years. It is always the same idea."
     },
     {
      "t": "stmt",
@@ -3904,7 +4202,8 @@
       }
      ],
      "check": "Assets 0 (Cash -48, Prepaid expenses +48) = L+E 0 (nothing moves)",
-     "why": "No coverage has been used yet, so there is no expense. Cash turns into another asset."
+     "why": "No coverage has been used yet, so there is no expense. Cash turns into another asset.",
+     "stage": "Your turn"
     },
     {
      "t": "stmt",
@@ -3956,27 +4255,14 @@
       }
      ],
      "check": "Assets -9 (Cash +3, Prepaid expenses -12) = L+E -9 (Retained earnings -9)",
-     "why": "The $12 left the bank months ago, so it is non-cash today. Only the $3 of tax saving shows up in cash."
-    },
-    {
-     "t": "num",
-     "id": "accounting-7-e7",
-     "q": "Rent is $30 a month. The landlord offers 10% off if Brightwell pays 12 months today. How much more cash leaves in month one than with monthly rent?",
-     "answer": 294,
-     "tol": 0.5,
-     "unit": "$",
-     "steps": [
-      "Prepaid amount: 12 x 30 x 90% = 324",
-      "Normal month: 30",
-      "Extra outflow: 324 - 30 = 294"
-     ],
-     "why": "The discount saves $36 over the year, but month one is far worse. Prepaying is better in total and worse in timing."
+     "why": "The $12 left the bank months ago, so it is non-cash today. Only the $3 of tax saving shows up in cash.",
+     "stage": "Your turn"
     },
     {
      "t": "teach",
+     "stage": "Work it out",
      "title": "Get paid now, deliver later",
-     "body": "**Deferred revenue** appears when customers pay before you deliver.\n\n- **Up:** cash arrives, and you record a liability. No revenue yet.\n- **Down:** you deliver, and the liability becomes revenue. No new cash.\n\nInterviewers assume tax is due when revenue is recorded, so delivery makes cash fall by the tax. In reality, US tax on advance payments often comes earlier than book revenue.",
-     "say": "Deferred revenue up: cash, no revenue. Deferred revenue down: revenue, no cash."
+     "body": "The patient's $240 feels like income. But if Dr. Bell closes tomorrow, she must give it back. So she **owes** something: twelve visits. It is a **liability**, called deferred revenue.\n\nWith each visit, $20 moves from \"owed\" to \"earned\". Revenue rises, no new cash comes.\n\nInterviewers normally assume that tax is due when revenue is earned. In reality the US often taxes advance payments earlier. Say your assumption."
     },
     {
      "t": "stmt",
@@ -4012,7 +4298,8 @@
       }
      ],
      "check": "Assets +240 (Cash +240) = L+E +240 (Deferred revenue +240)",
-     "why": "Nothing has been delivered, so there is no revenue and no profit. Larkspur has $240 of cash and owes a year of service."
+     "why": "Nothing has been delivered, so there is no revenue and no profit. Larkspur has $240 of cash and owes a year of service.",
+     "stage": "Your turn"
     },
     {
      "t": "stmt",
@@ -4064,7 +4351,8 @@
       }
      ],
      "check": "Assets -5 (Cash -5) = L+E -5 (Deferred revenue -20, Retained earnings +15)",
-     "why": "A twelfth is $20. Profit rises $15, but no customer pays today, so cash drops by the $5 of tax. Both sides are down 5."
+     "why": "A twelfth is $20. Profit rises $15, but no customer pays today, so cash drops by the $5 of tax. Both sides are down 5.",
+     "stage": "Your turn"
     },
     {
      "t": "bucket",
@@ -4104,7 +4392,90 @@
        1
       ]
      ],
-     "why": "Ask what was delivered or used in this step. Cash moving on its own never creates income or expense."
+     "why": "Ask what was delivered or used in this step. Cash moving on its own never creates income or expense.",
+     "stage": "Your turn"
+    },
+    {
+     "t": "dial",
+     "id": "accounting-s7-e1",
+     "stage": "A new situation",
+     "q": "Dr. Bell has $1,500 a month of costs to pay and no other income yet. How many patients must buy the $240 plan in January so that she can pay for three months?",
+     "inputs": [
+      {
+       "cell": "B1",
+       "label": "Patients who pay in January",
+       "min": 0,
+       "max": 60,
+       "step": 1,
+       "start": 5,
+       "unit": ""
+      }
+     ],
+     "cells": {
+      "B2": "=240*B1",
+      "B3": "=B2/1500",
+      "B4": "=20*B1"
+     },
+     "out": [
+      {
+       "cell": "B2",
+       "label": "Cash in January",
+       "unit": "$"
+      },
+      {
+       "cell": "B3",
+       "label": "Months she can pay for",
+       "unit": "x"
+      },
+      {
+       "cell": "B4",
+       "label": "Revenue earned each month",
+       "unit": "$"
+      }
+     ],
+     "checks": [
+      {
+       "label": "Three months are covered",
+       "f": "=IF(B3>=3,1,0)"
+      },
+      {
+       "label": "No more patients than needed",
+       "f": "=IF(B1<=19,1,0)"
+      }
+     ],
+     "answer": [
+      19
+     ],
+     "why": "19 patients. Look at the last number, though: she earns only $380 a month from them. The cash is there and the profit is not. A gym that forgets this closes in autumn."
+    },
+    {
+     "t": "num",
+     "id": "accounting-7-e7",
+     "q": "Rent is $30 a month. The landlord offers 10% off if Brightwell pays 12 months today. How much more cash leaves in month one than with monthly rent?",
+     "answer": 294,
+     "tol": 0.5,
+     "unit": "$",
+     "steps": [
+      "Prepaid amount: 12 x 30 x 90% = 324",
+      "Normal month: 30",
+      "Extra outflow: 324 - 30 = 294"
+     ],
+     "why": "The discount saves $36 over the year, but month one is far worse. Prepaying is better in total and worse in timing.",
+     "stage": "A new situation"
+    },
+    {
+     "t": "mcq",
+     "id": "accounting-7-e13",
+     "q": "Why might a customer agree to pay a full year in advance?",
+     "choices": [
+      "Paying early lets the customer record the full expense at once",
+      "Accounting rules require annual contracts to be paid upfront",
+      "The seller offers a discount or has the market power to insist",
+      "The customer can then show the payment as deferred revenue"
+     ],
+     "answer": 2,
+     "why": "Sellers want cash early because it funds the business, so they pay for it with discounts or demand it. The buyer books a prepaid asset and expenses it month by month.",
+     "stage": "A new situation"
     },
     {
      "t": "intern",
@@ -4118,7 +4489,8 @@
       "No refund. The service was delivered, so $20 became revenue, and tax on it was paid."
      ],
      "answer": 3,
-     "why": "A liability can be settled by doing the work. The original cash came in months ago. Today's only cash effect is tax."
+     "why": "A liability can be settled by doing the work. The original cash came in months ago. Today's only cash effect is tax.",
+     "stage": "A new situation"
     },
     {
      "t": "spot",
@@ -4153,45 +4525,108 @@
       1
      ],
      "fix": "A fall in deferred revenue is -9 on the cash flow statement.",
-     "why": "A liability falling uses cash or reverses cash counted before. Here net income includes 9 of revenue with no new cash, so 9 must come out."
+     "why": "A liability falling uses cash or reverses cash counted before. Here net income includes 9 of revenue with no new cash, so 9 must come out.",
+     "stage": "A new situation"
     },
     {
-     "t": "mcq",
-     "id": "accounting-7-e13",
-     "q": "Why might a customer agree to pay a full year in advance?",
+     "t": "intern",
+     "id": "accounting-s7-e2",
+     "stage": "A new situation",
+     "q": "What do you tell Sam?",
+     "claim": "Dr. Bell's payables doubled. That is great. More cash!",
      "choices": [
-      "Paying early lets the customer record the full expense at once",
-      "Accounting rules require annual contracts to be paid upfront",
-      "The seller offers a discount or has the market power to insist",
-      "The customer can then show the payment as deferred revenue"
+      "Right. Payables are free money.",
+      "It helped cash this month. Then ask why: better terms are good, but bills she cannot pay are not.",
+      "No. Payables lower cash when they rise.",
+      "Right, if the tax rate is above 20%."
      ],
-     "answer": 2,
-     "why": "Sellers want cash early because it funds the business, so they pay for it with discounts or demand it. The buyer books a prepaid asset and expenses it month by month."
+     "answer": 1,
+     "why": "The line goes up in both cases. A supplier who gives you 60 days and a supplier who is losing patience look the same on paper."
+    },
+    {
+     "t": "explain",
+     "id": "accounting-s7-e3",
+     "stage": "In your own words",
+     "q": "Explain to Dr. Bell why the $240 is not income yet.",
+     "answer": "You have the money, but you have not done the work. The patient paid for twelve visits, and you still owe all of them. If you closed the clinic, you would have to give it back. After each visit you have earned $20 of it. So today it is a debt that you pay with your time.",
+     "look": [
+      "Said what she still owes",
+      "Said when it becomes income"
+     ]
+    },
+    {
+     "t": "teach",
+     "stage": "Back to the decision",
+     "title": "Dr. Bell's list",
+     "body": "You hand it back with two columns. **Costs this month**: advertising $60, wages, and $4 of insurance. **Income this month**: $20 per patient seen.\n\nThen a third column that she did not ask for: **what you still owe**. She pins that one to the wall."
+    },
+    {
+     "t": "teach",
+     "stage": "Where interviewers use this",
+     "title": "Name the direction",
+     "body": "In a walk-through, begin with: \"Accrued wages go **up**, so the work was done and not yet paid.\" That sentence already contains the answer. If you cannot say it, ask yourself what happened in the real world."
     }
    ]
   },
   {
-   "id": "accounting-8",
+   "id": "accounting-s8",
    "title": "Funding, spending and returning cash",
    "goal": "Walk through debt, equity, capex, investments, dividends and buybacks.",
+   "use": "Deals are made of these six events. You will use them every day in merger and buyout models.",
+   "story": true,
    "steps": [
     {
-     "t": "predict",
-     "id": "accounting-8-e1",
-     "q": "Sable Airlines borrows $500M. On the day the loan arrives, by how much does net income change?",
-     "min": -500,
-     "max": 500,
-     "step": 25,
-     "unit": "$M",
-     "answer": 0,
-     "close": 25,
-     "reveal": "Zero. A loan is not income, and repaying it is not an expense. Only the **interest** touches the income statement, and that takes time to build up."
+     "t": "teach",
+     "stage": "The decision",
+     "title": "Sable Airlines has a big day",
+     "body": "On one Monday, **Sable Airlines** borrows **$500M**, sells **$150M** of new shares, orders a plane and pays its owners a dividend.\n\nA journalist writes: \"Sable had a wild day. What did it do to profits?\"\n\nYour answer is one word, and it surprises people: **nothing**. Why? And if nothing happened to profit, when will it?"
     },
     {
      "t": "teach",
-     "title": "The easy category",
-     "body": "Some changes never touch the income statement on day one. Cash moves, and one other balance sheet line moves:\n\n- Issue or repay **debt:** debt\n- Issue **shares:** common stock and APIC\n- Buy back **shares:** treasury stock\n- Pay **dividends:** retained earnings\n- **Capex:** PP&E\n- Buy or sell **securities at cost:** investments\n\nThe income statement effects come later, as interest, depreciation or investment income.",
-     "say": "Funding and buying are day-one balance sheet events. The cost shows up later."
+     "stage": "Work it out",
+     "title": "Moving money is not earning it",
+     "body": "If you borrow $500 from a friend, did you have a good day? You have $500, and you owe $500. You are not richer.\n\nProfit asks: did we do something for a customer, and what did it use up? On Monday no passenger flew because of any of this.\n\nEach event moves cash and **one other line**.",
+     "visual": {
+      "type": "table",
+      "head": [
+       "Event",
+       "Cash",
+       "The other line"
+      ],
+      "rows": [
+       [
+        "Borrow",
+        "up",
+        "Debt up"
+       ],
+       [
+        "Sell shares",
+        "up",
+        "Common stock and APIC up"
+       ],
+       [
+        "Buy a plane",
+        "down",
+        "PP&E up"
+       ],
+       [
+        "Pay a dividend",
+        "down",
+        "Retained earnings down"
+       ],
+       [
+        "Buy back shares",
+        "down",
+        "Treasury stock (a minus) grows"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "teach",
+     "stage": "Work it out",
+     "title": "The bill comes later",
+     "body": "Money has a price, and the price arrives with time.\n\n- **Debt**: interest, every year. It is a cost, so it lowers tax\n- **The plane**: depreciation, as it wears out\n- **Shares**: no cost on the income statement, ever. But the profit is now shared with more people\n\nSo when someone says \"they borrow $500 at 8%\", ask: \"**Day one, or after a year?**\" Day one is $500 in, $500 owed. After a year it is $40 of interest too."
     },
     {
      "t": "stmt",
@@ -4227,7 +4662,8 @@
       }
      ],
      "check": "Assets +500 (Cash +500) = L+E +500 (Debt +500)",
-     "why": "Cash and debt both rise. No equity is created, because Sable owes back every dollar."
+     "why": "Cash and debt both rise. No equity is created, because Sable owes back every dollar.",
+     "stage": "Your turn"
     },
     {
      "t": "stmt",
@@ -4279,12 +4715,125 @@
       }
      ],
      "check": "Assets -80 (Cash -80) = L+E -80 (Debt -50, Retained earnings -30)",
-     "why": "Interest of $40 costs $30 after tax. Principal is not deductible, so all $50 leaves at full cost. Do not add interest back, because it was paid in cash."
+     "why": "Interest of $40 costs $30 after tax. Principal is not deductible, so all $50 leaves at full cost. Do not add interest back, because it was paid in cash.",
+     "stage": "Your turn"
+    },
+    {
+     "t": "stmt",
+     "id": "accounting-8-e6",
+     "q": "Sable issues $150 of new shares for cash. Tax rate 25%.",
+     "lines": [
+      {
+       "s": "IS",
+       "label": "Net income",
+       "answer": 0
+      },
+      {
+       "s": "CFS",
+       "label": "Shares issued",
+       "answer": 150
+      },
+      {
+       "s": "CFS",
+       "label": "Net change in cash",
+       "answer": 150
+      },
+      {
+       "s": "BS",
+       "label": "Cash",
+       "answer": 150,
+       "side": "A"
+      },
+      {
+       "s": "BS",
+       "label": "Common stock and APIC",
+       "answer": 150,
+       "side": "LE"
+      }
+     ],
+     "check": "Assets +150 (Cash +150) = L+E +150 (Common stock and APIC +150)",
+     "why": "Equity sales are not revenue. There is no interest and no repayment date, but existing owners now hold a smaller share.",
+     "stage": "Your turn"
+    },
+    {
+     "t": "stmt",
+     "id": "accounting-8-e7",
+     "q": "Sable pays a $30 cash dividend. Tax rate 25%.",
+     "lines": [
+      {
+       "s": "IS",
+       "label": "Net income",
+       "answer": 0
+      },
+      {
+       "s": "CFS",
+       "label": "Dividends paid",
+       "answer": -30
+      },
+      {
+       "s": "CFS",
+       "label": "Net change in cash",
+       "answer": -30
+      },
+      {
+       "s": "BS",
+       "label": "Cash",
+       "answer": -30,
+       "side": "A"
+      },
+      {
+       "s": "BS",
+       "label": "Retained earnings",
+       "answer": -30,
+       "side": "LE"
+      }
+     ],
+     "check": "Assets -30 (Cash -30) = L+E -30 (Retained earnings -30)",
+     "why": "Dividends are a payout of profit, not a cost of earning it. Net income is unchanged, there is no tax saving, and retained earnings fall by the full $30.",
+     "stage": "Your turn"
+    },
+    {
+     "t": "stmt",
+     "id": "accounting-8-e8",
+     "q": "Sable buys back $100 of its own stock. Tax rate 25%.",
+     "lines": [
+      {
+       "s": "IS",
+       "label": "Net income",
+       "answer": 0
+      },
+      {
+       "s": "CFS",
+       "label": "Shares repurchased",
+       "answer": -100
+      },
+      {
+       "s": "CFS",
+       "label": "Net change in cash",
+       "answer": -100
+      },
+      {
+       "s": "BS",
+       "label": "Cash",
+       "answer": -100,
+       "side": "A"
+      },
+      {
+       "s": "BS",
+       "label": "Treasury stock (negative equity line)",
+       "answer": -100,
+       "side": "LE"
+      }
+     ],
+     "check": "Assets -100 (Cash -100) = L+E -100 (Treasury stock (negative equity line) -100)",
+     "why": "Total equity falls just as with a dividend, but through treasury stock. The other difference is fewer shares outstanding.",
+     "stage": "Your turn"
     },
     {
      "t": "teach",
-     "title": "Interest you pay with more debt",
-     "body": "**PIK (paid-in-kind) interest** is added to the loan balance instead of being paid in cash. It is still an expense, so it lowers taxable profit.\n\nThe pattern is the non-cash one: expense, add back, and the matching line is **debt, going up**.\n\nNext year you owe interest on a bigger balance. Relief now, a heavier bill later."
+     "stage": "Work it out",
+     "title": "Interest that you do not pay",
+     "body": "Some loans let you skip the interest and add it to what you owe. It is called **PIK**, paid in kind.\n\nIs it a cost? Yes, you used the money for a year. Did cash leave? No. So it works like depreciation: a cost, added back. And the matching line? **Debt goes up.**\n\nNext year you pay interest on the interest. A small loan left alone at 10% has doubled in a bit over seven years."
     },
     {
      "t": "stmt",
@@ -4336,7 +4885,8 @@
       }
      ],
      "check": "Assets +5 (Cash +5) = L+E +5 (Debt +20, Retained earnings -15)",
-     "why": "The $20 is an expense nobody paid, so cash rises by the $5 of tax saved. The lender is not out of pocket on paper: its claim grows to $220."
+     "why": "The $20 is an expense nobody paid, so cash rises by the $5 of tax saved. The lender is not out of pocket on paper: its claim grows to $220.",
+     "stage": "Your turn"
     },
     {
      "t": "num",
@@ -4357,165 +4907,8 @@
       "pv": "200",
       "pmt": "0",
       "fv": ""
-     }
-    },
-    {
-     "t": "stmt",
-     "id": "accounting-8-e6",
-     "q": "Sable issues $150 of new shares for cash. Tax rate 25%.",
-     "lines": [
-      {
-       "s": "IS",
-       "label": "Net income",
-       "answer": 0
-      },
-      {
-       "s": "CFS",
-       "label": "Shares issued",
-       "answer": 150
-      },
-      {
-       "s": "CFS",
-       "label": "Net change in cash",
-       "answer": 150
-      },
-      {
-       "s": "BS",
-       "label": "Cash",
-       "answer": 150,
-       "side": "A"
-      },
-      {
-       "s": "BS",
-       "label": "Common stock and APIC",
-       "answer": 150,
-       "side": "LE"
-      }
-     ],
-     "check": "Assets +150 (Cash +150) = L+E +150 (Common stock and APIC +150)",
-     "why": "Equity sales are not revenue. There is no interest and no repayment date, but existing owners now hold a smaller share."
-    },
-    {
-     "t": "stmt",
-     "id": "accounting-8-e7",
-     "q": "Sable pays a $30 cash dividend. Tax rate 25%.",
-     "lines": [
-      {
-       "s": "IS",
-       "label": "Net income",
-       "answer": 0
-      },
-      {
-       "s": "CFS",
-       "label": "Dividends paid",
-       "answer": -30
-      },
-      {
-       "s": "CFS",
-       "label": "Net change in cash",
-       "answer": -30
-      },
-      {
-       "s": "BS",
-       "label": "Cash",
-       "answer": -30,
-       "side": "A"
-      },
-      {
-       "s": "BS",
-       "label": "Retained earnings",
-       "answer": -30,
-       "side": "LE"
-      }
-     ],
-     "check": "Assets -30 (Cash -30) = L+E -30 (Retained earnings -30)",
-     "why": "Dividends are a payout of profit, not a cost of earning it. Net income is unchanged, there is no tax saving, and retained earnings fall by the full $30."
-    },
-    {
-     "t": "stmt",
-     "id": "accounting-8-e8",
-     "q": "Sable buys back $100 of its own stock. Tax rate 25%.",
-     "lines": [
-      {
-       "s": "IS",
-       "label": "Net income",
-       "answer": 0
-      },
-      {
-       "s": "CFS",
-       "label": "Shares repurchased",
-       "answer": -100
-      },
-      {
-       "s": "CFS",
-       "label": "Net change in cash",
-       "answer": -100
-      },
-      {
-       "s": "BS",
-       "label": "Cash",
-       "answer": -100,
-       "side": "A"
-      },
-      {
-       "s": "BS",
-       "label": "Treasury stock (negative equity line)",
-       "answer": -100,
-       "side": "LE"
-      }
-     ],
-     "check": "Assets -100 (Cash -100) = L+E -100 (Treasury stock (negative equity line) -100)",
-     "why": "Total equity falls just as with a dividend, but through treasury stock. The other difference is fewer shares outstanding."
-    },
-    {
-     "t": "multi",
-     "id": "accounting-8-e9",
-     "q": "Dividend versus buyback of the same size. Which statements are true?",
-     "choices": [
-      "Both reduce cash by the same amount",
-      "Only the dividend lowers net income",
-      "Both reduce total equity by the same amount",
-      "Only the buyback reduces the share count",
-      "Only the buyback gives a tax deduction"
-     ],
-     "answers": [
-      0,
-      2,
-      3
-     ],
-     "why": "Neither is an expense and neither is deductible. The buyback shrinks the share count, so EPS can rise even though profit has not. The US also charges a small excise tax on buybacks, usually ignored in interviews."
-    },
-    {
-     "t": "bucket",
-     "id": "accounting-8-e10",
-     "q": "How does each raise or use cash in year one, and does the income statement feel it later?",
-     "buckets": [
-      "Later cost on the income statement",
-      "No later cost on the income statement"
-     ],
-     "items": [
-      [
-       "Issuing a bond",
-       0
-      ],
-      [
-       "Issuing common shares",
-       1
-      ],
-      [
-       "Buying a machine",
-       0
-      ],
-      [
-       "Paying a dividend",
-       1
-      ],
-      [
-       "Taking out a PIK loan",
-       0
-      ]
-     ],
-     "why": "Bonds and PIK loans bring interest, and machines bring depreciation. Shares and dividends never create an expense, though new shares do dilute owners."
+     },
+     "stage": "Your turn"
     },
     {
      "t": "stmt",
@@ -4567,7 +4960,133 @@
       }
      ],
      "check": "Assets +3 (Cash -77, Investments +80) = L+E +3 (Retained earnings +3)",
-     "why": "Interest of $4 becomes $3 after tax and arrives in cash, so nothing is added back. The $80 purchase is a swap of one asset for another."
+     "why": "Interest of $4 becomes $3 after tax and arrives in cash, so nothing is added back. The $80 purchase is a swap of one asset for another.",
+     "stage": "Your turn"
+    },
+    {
+     "t": "dial",
+     "id": "accounting-s8-e1",
+     "stage": "Your turn",
+     "q": "Sable needs $600M. Debt costs 8%, and tax is 25%. With the new planes it will earn $130M after tax, before paying for the new debt. It has 100M shares, now at $12. The owners want at least $0.90 per share, and the bank allows at most $400M of new debt. Find a mix.",
+     "inputs": [
+      {
+       "cell": "B1",
+       "label": "Borrowed",
+       "min": 0,
+       "max": 600,
+       "step": 50,
+       "start": 0,
+       "unit": "$M"
+      }
+     ],
+     "cells": {
+      "B2": "=600-B1",
+      "B3": "=100+B2/12",
+      "B4": "=130-B1*0.08*0.75",
+      "B5": "=B4/B3"
+     },
+     "out": [
+      {
+       "cell": "B2",
+       "label": "New shares sold",
+       "unit": "$M"
+      },
+      {
+       "cell": "B3",
+       "label": "Shares",
+       "unit": "M shares"
+      },
+      {
+       "cell": "B4",
+       "label": "Net income",
+       "unit": "$M"
+      },
+      {
+       "cell": "B5",
+       "label": "Earnings per share",
+       "unit": "$"
+      }
+     ],
+     "checks": [
+      {
+       "label": "At least $0.90 per share",
+       "f": "=IF(B5>=0.9,1,0)"
+      },
+      {
+       "label": "Debt is at most $400M",
+       "f": "=IF(B1<=400,1,0)"
+      }
+     ],
+     "answer": [
+      400
+     ],
+     "why": "Debt costs 6% after tax. A new share brings in $12 and must then earn $0.90, which is 7.5%. So debt helps earnings here, and the bank decides where it stops."
+    },
+    {
+     "t": "multi",
+     "id": "accounting-8-e9",
+     "q": "Dividend versus buyback of the same size. Which statements are true?",
+     "choices": [
+      "Both reduce cash by the same amount",
+      "Only the dividend lowers net income",
+      "Both reduce total equity by the same amount",
+      "Only the buyback reduces the share count",
+      "Only the buyback gives a tax deduction"
+     ],
+     "answers": [
+      0,
+      2,
+      3
+     ],
+     "why": "Neither is an expense and neither is deductible. The buyback shrinks the share count, so EPS can rise even though profit has not. The US also charges a small excise tax on buybacks, usually ignored in interviews.",
+     "stage": "A new situation"
+    },
+    {
+     "t": "bucket",
+     "id": "accounting-8-e10",
+     "q": "How does each raise or use cash in year one, and does the income statement feel it later?",
+     "buckets": [
+      "Later cost on the income statement",
+      "No later cost on the income statement"
+     ],
+     "items": [
+      [
+       "Issuing a bond",
+       0
+      ],
+      [
+       "Issuing common shares",
+       1
+      ],
+      [
+       "Buying a machine",
+       0
+      ],
+      [
+       "Paying a dividend",
+       1
+      ],
+      [
+       "Taking out a PIK loan",
+       0
+      ]
+     ],
+     "why": "Bonds and PIK loans bring interest, and machines bring depreciation. Shares and dividends never create an expense, though new shares do dilute owners.",
+     "stage": "A new situation"
+    },
+    {
+     "t": "mcq",
+     "id": "accounting-8-e13",
+     "q": "Why does interest reduce net income while dividends do not?",
+     "choices": [
+      "Interest is paid in cash each year. Dividends can also be paid in extra shares.",
+      "Interest is a cost owed to lenders. Dividends split profit among owners.",
+      "Interest is an operating cost. Dividends are an investing cost on another line.",
+      "Interest is optional for the company. Dividends are fixed once they are declared."
+     ],
+     "answer": 1,
+     "why": "The income statement measures profit for the owners. Paying the owners is what you do with that profit afterward. That is also why interest has a tax shield and dividends do not.",
+     "stage": "A new situation"
     },
     {
      "t": "intern",
@@ -4581,45 +5100,78 @@
       "Yes, unless Sable chose to finance the two aircraft with debt instead of using its own cash."
      ],
      "answer": 2,
-     "why": "Capex is cash out today and expense later. The third reply is a real trap: financing changes who provides the cash, not when the cost is recognized."
+     "why": "Capex is cash out today and expense later. The third reply is a real trap: financing changes who provides the cash, not when the cost is recognized.",
+     "stage": "A new situation"
     },
     {
      "t": "mcq",
-     "id": "accounting-8-e13",
-     "q": "Why does interest reduce net income while dividends do not?",
+     "id": "accounting-s8-e2",
+     "stage": "A new situation",
+     "q": "A company sells $100M of shares and uses the money to repay $100M of debt at 9%. What happens over the next year?",
      "choices": [
-      "Interest is paid in cash each year. Dividends can also be paid in extra shares.",
-      "Interest is a cost owed to lenders. Dividends split profit among owners.",
-      "Interest is an operating cost. Dividends are an investing cost on another line.",
-      "Interest is optional for the company. Dividends are fixed once they are declared."
+      "Net income rises, because the interest is gone, but there are more shares to divide it by.",
+      "Net income falls, because shares are expensive.",
+      "Nothing changes.",
+      "Cash falls by $100M."
      ],
-     "answer": 1,
-     "why": "The income statement measures profit for the owners. Paying the owners is what you do with that profit afterward. That is also why interest has a tax shield and dividends do not."
+     "answer": 0,
+     "why": "Interest of $9M disappears, or $6.75M after tax. Whether each owner is better off depends on how many new shares it took."
+    },
+    {
+     "t": "explain",
+     "id": "accounting-s8-e3",
+     "stage": "In your own words",
+     "q": "Why does a $90M plane not reduce this year's profit by $90M? And what does it do to cash?",
+     "answer": "The plane will fly for many years, so each year only takes the part that wears out. If it lasts 20 years, that is about $4.5M a year. The cash is a different story. All $90M leaves when they pay for it. That is why an airline can report a profit and still need to borrow.",
+     "look": [
+      "Spread over its life",
+      "Said cash leaves at once"
+     ]
+    },
+    {
+     "t": "teach",
+     "stage": "Back to the decision",
+     "title": "Your answer to the journalist",
+     "body": "\"On Monday, nothing. It moved money, and it earned none. But from Tuesday it pays $40M a year of interest, the plane begins to wear out, and the profit is split among more shares. Ask me again in a year.\"\n\nHe prints the last sentence."
+    },
+    {
+     "t": "teach",
+     "stage": "Where interviewers use this",
+     "title": "Day one or year one?",
+     "body": "For every funding question, fix the time first. Then say which statement does **not** move: \"On day one there is no change on the income statement.\" Starting with that shows control."
     }
    ]
   },
   {
-   "id": "accounting-9",
+   "id": "accounting-s9",
    "title": "Gains, losses and write-downs",
    "goal": "Handle asset sales and impairments, including what the tax office really does.",
+   "use": "One line in the news, \"a $2 billion charge\", can mean almost anything. You will know what to ask.",
+   "story": true,
    "steps": [
     {
-     "t": "predict",
-     "id": "accounting-9-e1",
-     "q": "Sable Airlines sells a hangar for $60. It is on the books at $100. Tax rate 25%, and the loss is deductible. By how much does cash change?",
-     "min": -60,
-     "max": 120,
-     "step": 5,
-     "unit": "$",
-     "answer": 70,
-     "close": 5,
-     "reveal": "Up **$70**. The buyer pays $60, and the $40 loss cuts tax by $10. A loss on paper still brings cash in the door."
+     "t": "teach",
+     "stage": "The decision",
+     "title": "The hangar",
+     "body": "**Sable Airlines** sells an old hangar for **$60**. In its books the hangar stands at **$100**.\n\nThe newspaper: \"Sable loses $40 on hangar.\" The treasurer: \"We are $70 richer today.\"\n\nThey are talking about the same sale. How can a loss put **$70** in the bank?"
     },
     {
      "t": "teach",
-     "title": "Gain or loss against book value",
-     "body": "When a company sells an asset, compare the price with its **book value**, not with what it first cost.\n\n- Above book: a **gain** on the income statement\n- Below book: a **loss**\n\nOn the cash flow statement, reverse the gain or loss in operating, then show the **full proceeds** in investing. The asset leaves the balance sheet at its full book value.",
-     "say": "Reverse the gain or loss, then show the whole sale price in investing."
+     "stage": "Work it out",
+     "title": "What was lost, and when?",
+     "body": "Sable paid for that hangar long ago. The books say that $100 of its cost has not been used up yet. Now it is gone, and Sable got $60 for it.\n\nSo the books were $40 too hopeful. That is the **loss**. It is a correction to old hopes, not a payment.\n\nAnd cash? $60 came in from the buyer. The loss also lowers taxable profit by $40, so tax is $10 lower. **$60 + $10 = $70.**"
+    },
+    {
+     "t": "teach",
+     "stage": "Work it out",
+     "title": "Where each piece goes",
+     "body": "**Income statement**: loss of $40, so net income is $30 lower.\n\n**Cash flow, operating**: start with -$30 and undo the loss: +$40. That leaves +$10, the tax saving.\n\n**Cash flow, investing**: +$60. **All** of the price goes here.\n\n**Balance sheet**: cash +$70, hangar -$100, retained earnings -$30.\n\nWhy undo the loss? Because the money from the hangar belongs in one place. If you left it in operating as well, part of it would count twice."
+    },
+    {
+     "t": "teach",
+     "stage": "Work it out",
+     "title": "Compare with book value",
+     "body": "A **gain** or **loss** is the price minus the **book value**, and not the price paid long ago.\n\nHarbor bought an oven for $90,000. After five years of wear, the books say $40,000. It sells for $45,000. Did it lose money? Over its life, of course it cost something. That was the depreciation. On the day of the sale there is a **gain of $5,000**."
     },
     {
      "t": "stmt",
@@ -4676,7 +5228,8 @@
       }
      ],
      "check": "Assets -30 (Cash +70, PP&E -100) = L+E -30 (Retained earnings -30)",
-     "why": "Net income falls $30, add back the $40 loss, then add $60 of proceeds. Cash rises $70. Many candidates forget the add-back and get $30."
+     "why": "Net income falls $30, add back the $40 loss, then add $60 of proceeds. Cash rises $70. Many candidates forget the add-back and get $30.",
+     "stage": "Your turn"
     },
     {
      "t": "stmt",
@@ -4733,27 +5286,65 @@
       }
      ],
      "check": "Assets +30 (Cash +80, PP&E -50) = L+E +30 (Retained earnings +30)",
-     "why": "Proceeds of $90 less $10 tax on the gain leaves $80. If you do not subtract the gain, you count it twice, because it is already inside the $90."
+     "why": "Proceeds of $90 less $10 tax on the gain leaves $80. If you do not subtract the gain, you count it twice, because it is already inside the $90.",
+     "stage": "Your turn"
     },
     {
-     "t": "intern",
-     "id": "accounting-9-e4",
-     "q": "Sam, summer analyst, says this. How do you reply?",
-     "claim": "Selling the hangar at a $40 loss means we lost $40 of cash on the deal.",
-     "choices": [
-      "That cash was spent years ago. This period you received the sale price plus a tax saving.",
-      "Yes, so the $40 has to be shown as an outflow in the investing section of the cash flow statement.",
-      "Not quite. We lost $30 of cash, because the tax office covers a quarter of any cash loss we make.",
-      "Yes, though the loss is only recorded if the asset was sold within five years of being purchased."
+     "t": "num",
+     "id": "accounting-9-e9",
+     "q": "Harbor bought an oven for $90,000, with straight-line depreciation over 9 years and no salvage. After 5 years it sells the oven for $34,000. What is the loss?",
+     "answer": 6000,
+     "tol": 1,
+     "unit": "$",
+     "steps": [
+      "Annual depreciation: 90,000 / 9 = 10,000",
+      "Book value after 5 years: 90,000 - 50,000 = 40,000",
+      "Loss: 40,000 - 34,000 = 6,000"
      ],
-     "answer": 0,
-     "why": "Loss means the price was below book value. It measures the past, while the cash flow statement measures this period."
+     "why": "Compare with book value of $40,000. Comparing with the original $90,000 ignores the depreciation already expensed.",
+     "stage": "Your turn"
+    },
+    {
+     "t": "spot",
+     "id": "accounting-9-e10",
+     "q": "Sable sold equipment with book value 80 for 95. Tax rate 25%, no other activity. Tap the wrong cell.",
+     "table": {
+      "head": [
+       "Cash flow line",
+       "$M"
+      ],
+      "rows": [
+       [
+        "Net income",
+        "11.25"
+       ],
+       [
+        "Gain on sale",
+        "-15"
+       ],
+       [
+        "Proceeds, in investing",
+        "80"
+       ],
+       [
+        "Net change in cash",
+        "91.25"
+       ]
+      ]
+     },
+     "answer": [
+      2,
+      1
+     ],
+     "fix": "Proceeds should be 95. Then 11.25 - 15 + 95 = 91.25.",
+     "why": "80 is the book value, which belongs in the PP&E line of the balance sheet. The cash flow statement shows what the buyer paid.",
+     "stage": "Your turn"
     },
     {
      "t": "teach",
-     "title": "Write-downs",
-     "body": "Sometimes an asset loses value without a sale. A storm hits, or technology moves on. The company **writes it down**: expense on the income statement, add back on cash flow, asset falls.\n\nIt works like one big burst of depreciation, with two differences. It is not expected to repeat, and it signals that something went wrong.",
-     "say": "A write-down is depreciation all at once, caused by bad news."
+     "stage": "Work it out",
+     "title": "Bad news without a sale",
+     "body": "A flood ruins a workshop. Nobody buys anything and nobody is paid. But the thing is no longer worth what the books say.\n\nSo Sable **writes it down**. It is a cost, added back, and the asset falls. You could call it ten years of depreciation in one night.\n\nThe difference is the message. Depreciation says \"time has passed\". A write-down says \"**we were wrong**, or something broke\"."
     },
     {
      "t": "stmt",
@@ -4805,12 +5396,14 @@
       }
      ],
      "check": "Assets -90 (Cash +30, PP&E -120) = L+E -90 (Retained earnings -90)",
-     "why": "This is the version interviewers expect. Net income falls $90, and cash rises by the $30 of tax saved."
+     "why": "This is the version interviewers expect. Net income falls $90, and cash rises by the $30 of tax saved.",
+     "stage": "Your turn"
     },
     {
      "t": "teach",
-     "title": "What tax law really does",
-     "body": "In practice, an impairment is usually **not deductible when it is recorded**. The tax deduction comes later, as tax depreciation or when the asset is sold or scrapped.\n\nSo there is no cash saving today. Instead the company records a **deferred tax asset** (or a smaller deferred tax liability) for the saving to come.\n\nIn interviews, state that you assume book tax equals cash tax. If they push, give the version in the next exercise."
+     "stage": "Work it out",
+     "title": "What the tax office thinks",
+     "body": "In interviews we say the charge lowers tax at once. Real life is stricter. The tax office usually says: \"You think it is worth less? Sell it or scrap it, and then we will talk.\"\n\nSo there is no saving today. There is one **later**. Sable records that promise as a **deferred tax asset**.\n\nIn an interview, use the simple version and say so. If they ask \"really?\", this is what they want to hear."
     },
     {
      "t": "stmt",
@@ -4873,7 +5466,8 @@
       }
      ],
      "check": "Assets -90 (Cash 0, PP&E -120, Deferred tax asset +30) = L+E -90 (Retained earnings -90)",
-     "why": "Net income is the same as before. But the $30 tax benefit has not arrived, so cash does not move. It waits as a deferred tax asset."
+     "why": "Net income is the same as before. But the $30 tax benefit has not arrived, so cash does not move. It waits as a deferred tax asset.",
+     "stage": "Your turn"
     },
     {
      "t": "bucket",
@@ -4906,7 +5500,8 @@
        2
       ]
      ],
-     "why": "Listed shares surprise people. Since 2018 their price swings run through net income. Land stays at cost, so its rise is invisible until a sale."
+     "why": "Listed shares surprise people. Since 2018 their price swings run through net income. Land stays at cost, so its rise is invisible until a sale.",
+     "stage": "Your turn"
     },
     {
      "t": "event",
@@ -4919,7 +5514,8 @@
        "title": "Berkshire 2018 shareholder letter, reprinted",
        "url": "https://www.gurufocus.com/news/821774"
       }
-     ]
+     ],
+     "stage": "It really happened"
     },
     {
      "t": "stmt",
@@ -4982,56 +5578,61 @@
       }
      ],
      "check": "Assets +20 (Cash 0, Investments +20) = L+E +20 (Deferred tax liability +5, Retained earnings +15)",
-     "why": "Profit rises $15 but no money moves, so the gain is reversed and the unpaid tax is added back. Assets rise 20, matched by 5 owed later and 15 of retained earnings."
+     "why": "Profit rises $15 but no money moves, so the gain is reversed and the unpaid tax is added back. Assets rise 20, matched by 5 owed later and 15 of retained earnings.",
+     "stage": "Your turn"
     },
     {
-     "t": "num",
-     "id": "accounting-9-e9",
-     "q": "Harbor bought an oven for $90,000, with straight-line depreciation over 9 years and no salvage. After 5 years it sells the oven for $34,000. What is the loss?",
-     "answer": 6000,
-     "tol": 1,
-     "unit": "$",
-     "steps": [
-      "Annual depreciation: 90,000 / 9 = 10,000",
-      "Book value after 5 years: 90,000 - 50,000 = 40,000",
-      "Loss: 40,000 - 34,000 = 6,000"
+     "t": "dial",
+     "id": "accounting-s9-e1",
+     "stage": "A new situation",
+     "q": "Sable needs $100 in the bank from selling a gate with a book value of $80. Tax on a gain is 25%. What price must it ask for?",
+     "inputs": [
+      {
+       "cell": "B1",
+       "label": "Sale price",
+       "min": 60,
+       "max": 160,
+       "step": 1,
+       "start": 80,
+       "unit": "$"
+      }
      ],
-     "why": "Compare with book value of $40,000. Comparing with the original $90,000 ignores the depreciation already expensed."
-    },
-    {
-     "t": "spot",
-     "id": "accounting-9-e10",
-     "q": "Sable sold equipment with book value 80 for 95. Tax rate 25%, no other activity. Tap the wrong cell.",
-     "table": {
-      "head": [
-       "Cash flow line",
-       "$M"
-      ],
-      "rows": [
-       [
-        "Net income",
-        "11.25"
-       ],
-       [
-        "Gain on sale",
-        "-15"
-       ],
-       [
-        "Proceeds, in investing",
-        "80"
-       ],
-       [
-        "Net change in cash",
-        "91.25"
-       ]
-      ]
+     "cells": {
+      "B2": "=B1-80",
+      "B3": "=B2*0.25",
+      "B4": "=B1-B3"
      },
-     "answer": [
-      2,
-      1
+     "out": [
+      {
+       "cell": "B2",
+       "label": "Gain",
+       "unit": "$"
+      },
+      {
+       "cell": "B3",
+       "label": "Tax",
+       "unit": "$"
+      },
+      {
+       "cell": "B4",
+       "label": "Cash kept",
+       "unit": "$"
+      }
      ],
-     "fix": "Proceeds should be 95. Then 11.25 - 15 + 95 = 91.25.",
-     "why": "80 is the book value, which belongs in the PP&E line of the balance sheet. The cash flow statement shows what the buyer paid."
+     "checks": [
+      {
+       "label": "It keeps at least $100",
+       "f": "=IF(B4>=100,1,0)"
+      },
+      {
+       "label": "The price is no higher than needed",
+       "f": "=IF(B1<=107,1,0)"
+      }
+     ],
+     "answer": [
+      107
+     ],
+     "why": "$107, since $27 of gain costs $6.75 of tax. When you hear a sale price, ask what is left after tax. In big deals that question is worth hundreds of millions."
     },
     {
      "t": "mcq",
@@ -5044,7 +5645,46 @@
       "Spread the gain over the building's remaining life for smoother profit"
      ],
      "answer": 0,
-     "why": "Buyers pay for profit that will repeat. The cash is real, but it will not come again, so you exclude it from earnings used for valuation."
+     "why": "Buyers pay for profit that will repeat. The cash is real, but it will not come again, so you exclude it from earnings used for valuation.",
+     "stage": "A new situation"
+    },
+    {
+     "t": "intern",
+     "id": "accounting-9-e4",
+     "q": "Sam, summer analyst, says this. How do you reply?",
+     "claim": "Selling the hangar at a $40 loss means we lost $40 of cash on the deal.",
+     "choices": [
+      "That cash was spent years ago. This period you received the sale price plus a tax saving.",
+      "Yes, so the $40 has to be shown as an outflow in the investing section of the cash flow statement.",
+      "Not quite. We lost $30 of cash, because the tax office covers a quarter of any cash loss we make.",
+      "Yes, though the loss is only recorded if the asset was sold within five years of being purchased."
+     ],
+     "answer": 0,
+     "why": "Loss means the price was below book value. It measures the past, while the cash flow statement measures this period.",
+     "stage": "A new situation"
+    },
+    {
+     "t": "explain",
+     "id": "accounting-s9-e2",
+     "stage": "In your own words",
+     "q": "Explain how Sable can lose $40 on a hangar and end the day with $70 more.",
+     "answer": "The $40 is not money that left. The books thought the hangar was worth $100, and it sold for $60, so the books have to admit they were wrong. The buyer still paid $60 in cash. And because the loss counts as a cost, Sable pays $10 less tax. So it has $70 more in the bank and no hangar.",
+     "look": [
+      "Loss is a correction to the books",
+      "Counted the price and the tax saving"
+     ]
+    },
+    {
+     "t": "teach",
+     "stage": "Back to the decision",
+     "title": "Both of them were right",
+     "body": "The newspaper described the past: Sable had hoped for too much. The treasurer described today.\n\nThe question for you is the third one: **why did they sell?** If they needed the $70 to pay wages, that is the real story, and it stands in neither headline."
+    },
+    {
+     "t": "teach",
+     "stage": "Where interviewers use this",
+     "title": "Three numbers to ask for",
+     "body": "For any sale: the **price**, the **book value** and the **tax rate**. With these you can do the rest. For any write-down: \"Shall I assume it is deductible?\" Then you control the question."
     }
    ]
   },
@@ -6058,31 +6698,70 @@
    ]
   },
   {
-   "id": "accounting-10",
+   "id": "accounting-s10",
    "title": "Deferred taxes",
    "goal": "Explain why the tax on the income statement is rarely the check sent to the government.",
+   "use": "Deferred tax scares people. It is one idea, about timing, and it returns in every merger model.",
+   "story": true,
    "steps": [
     {
-     "t": "predict",
-     "id": "accounting-10-e1",
-     "q": "A machine costs $100M. Method A deducts it evenly over 5 years. Method B deducts it all in year one. Tax rate 25%. Over the 5 years, how much more total tax does Method B save?",
-     "min": 0,
-     "max": 25,
-     "step": 1,
-     "unit": "$M",
-     "answer": 0,
-     "close": 1,
-     "reveal": "Zero. Both deduct $100M in total and save $25M. Method B only saves it **sooner**. That difference in timing is what deferred tax tracks."
+     "t": "teach",
+     "stage": "The decision",
+     "title": "Two honest tax numbers",
+     "body": "**Larkspur** tells its shareholders: \"This year our tax was **$25M**.\" The same week it sends the government a check for **$20M**.\n\nA reader calls the newspaper: \"They are cheating somebody!\"\n\nThey are not. Both numbers are correct, both are legal, and nearly every large company does this. Where are the other $5M?"
     },
     {
      "t": "teach",
-     "title": "Two sets of books",
-     "body": "Companies calculate profit twice: once for shareholders under accounting rules, and once for the tax office under tax law. The two disagree on timing.\n\n**Income tax expense** on the income statement follows book profit. It has two parts:\n\n- **Current tax:** owed to the government for this year\n- **Deferred tax:** the part shifted to another year\n\nOnly the current part is a cash item for the period.",
+     "stage": "Work it out",
+     "title": "Two sets of books, both legal",
+     "body": "A company calculates its profit twice.\n\n- **For shareholders**: a fair picture. A machine lasts five years, so each year takes a fifth\n- **For the tax office**: whatever the law says. Governments want companies to invest, so the law often lets them deduct a machine much **faster**\n\nThe machine costs the same in both. The total deduction is the same. Only the **timing** differs."
+    },
+    {
+     "t": "teach",
+     "stage": "Work it out",
+     "title": "Watch one machine",
+     "body": "The machine costs $100. Profit before it is $120. Tax is 25%.\n\n**Books**: deduct $20. Profit $100, tax $25.\n**Tax return**: deduct $40. Profit $80, tax **$20**.\n\nThe check is $5 smaller. Is it a gift? No. The tax return has used its deductions early, so later it will have fewer left, and the checks will be bigger. Larkspur has **borrowed $5 from the government**, without interest.",
      "visual": {
-      "type": "formula",
-      "text": "Tax expense = Current tax + Deferred tax"
-     },
-     "say": "Book tax = current tax + deferred tax."
+      "type": "table",
+      "head": [
+       "This year",
+       "Books",
+       "Tax return"
+      ],
+      "rows": [
+       [
+        "Before the machine",
+        "120",
+        "120"
+       ],
+       [
+        "Deduction",
+        "(20)",
+        "(40)"
+       ],
+       [
+        "Profit",
+        "100",
+        "80"
+       ],
+       [
+        "Tax at 25%",
+        "**25**",
+        "**20**"
+       ],
+       [
+        "Postponed",
+        "",
+        "**5**"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "teach",
+     "stage": "Work it out",
+     "title": "Give the $5 a name",
+     "body": "Tax you will pay later is something you owe. It is a **deferred tax liability**, or DTL.\n\nSo tax on the income statement, $25, has two parts: **current** tax of $20, which is paid, and **deferred** tax of $5, which is not. On the cash flow statement, the $5 is added back.\n\nWhen the deductions run out, the DTL shrinks. Cash tax is then **higher** than book tax, and the loan is paid back."
     },
     {
      "t": "num",
@@ -6096,7 +6775,8 @@
       "Cash tax: (120 - 40) x 25% = 20",
       "Deferred: 25 - 20 = 5"
      ],
-     "why": "Shortcut: the extra deduction times the tax rate, 20 x 25%. The company saved $5 now and will pay it back when tax depreciation runs out."
+     "why": "Shortcut: the extra deduction times the tax rate, 20 x 25%. The company saved $5 now and will pay it back when tax depreciation runs out.",
+     "stage": "Your turn"
     },
     {
      "t": "stmt",
@@ -6159,7 +6839,8 @@
       }
      ],
      "check": "Assets -10 (Cash +10, PP&E -20) = L+E -10 (Deferred tax liability +5, Retained earnings -15)",
-     "why": "Cash saved is the tax deduction of $40 x 25% = $10. Book tax fell by only $5, so the other $5 becomes a deferred tax liability."
+     "why": "Cash saved is the tax deduction of $40 x 25% = $10. Book tax fell by only $5, so the other $5 becomes a deferred tax liability.",
+     "stage": "Your turn"
     },
     {
      "t": "stmt",
@@ -6222,13 +6903,34 @@
       }
      ],
      "check": "Assets -20 (Cash 0, PP&E -20) = L+E -20 (Deferred tax liability -5, Retained earnings -15)",
-     "why": "Book tax falls $5, but the tax return gets no deduction, so cash does not move. The liability built up earlier now unwinds."
+     "why": "Book tax falls $5, but the tax return gets no deduction, so cash does not move. The liability built up earlier now unwinds.",
+     "stage": "Your turn"
+    },
+    {
+     "t": "order",
+     "id": "accounting-10-e12",
+     "q": "Machine with fast tax depreciation. Put its deferred tax story in order.",
+     "items": [
+      "Company buys the machine",
+      "Tax deductions run ahead of book depreciation",
+      "Deferred tax liability builds up",
+      "Tax deductions run out while book depreciation goes on",
+      "Cash tax exceeds book tax and the liability falls to zero"
+     ],
+     "why": "The liability rises, then falls. Total tax over the asset's life is identical, so deferral is worth only the time value of money.",
+     "stage": "Your turn"
     },
     {
      "t": "teach",
-     "title": "Liability or asset?",
-     "body": "**Deferred tax liability (DTL):** you have paid less cash tax than the books show, so you will pay more later. Fast tax depreciation is the usual cause.\n\n**Deferred tax asset (DTA):** you have paid more so far, or hold losses you can use, so you will pay less later. Causes include tax losses carried forward, bad debt allowances and stock pay not yet deducted.\n\nA DTA is only worth something if future profits exist.",
-     "say": "DTL: pay more later. DTA: pay less later."
+     "stage": "Work it out",
+     "title": "The mirror image",
+     "body": "Sometimes you pay the tax office **early**, or have something it will let you use later. Then the future is cheaper. That is an **asset**: a **DTA**.\n\nThe most common one: a start-up loses $80. It pays no tax, and gets no money back. But it may use that loss against later profits. The right to do so is worth 25% x $80 = $20.\n\nThis is a **net operating loss**, an NOL. Under current US federal law newer losses never expire, but can cover only **80%** of a later year's taxable income."
+    },
+    {
+     "t": "teach",
+     "stage": "Work it out",
+     "title": "Only if you make money",
+     "body": "A right to pay less tax is worth nothing to somebody who never owes any.\n\nIf Larkspur doubts that it will earn enough, it must reduce the DTA with a **valuation allowance**. When a company suddenly does this, it is telling you what it thinks of its own future. Read that line before you read the letter from the chief executive."
     },
     {
      "t": "bucket",
@@ -6264,48 +6966,8 @@
        1
       ]
      ],
-     "why": "Ask whether the future tax bill will be lower or higher than the books suggest. Book expense first, tax deduction later gives an asset."
-    },
-    {
-     "t": "stmt",
-     "id": "accounting-10-e6",
-     "q": "Larkspur has pre-tax income of $160 and book tax of $40. Half of the tax bill now shifts **from current to deferred**. Show only the effect of the shift.",
-     "lines": [
-      {
-       "s": "IS",
-       "label": "Net income",
-       "answer": 0
-      },
-      {
-       "s": "CFS",
-       "label": "Deferred tax adjustment",
-       "answer": 20
-      },
-      {
-       "s": "CFS",
-       "label": "Net change in cash",
-       "answer": 20
-      },
-      {
-       "s": "BS",
-       "label": "Cash",
-       "answer": 20,
-       "side": "A"
-      },
-      {
-       "s": "BS",
-       "label": "Deferred tax liability",
-       "answer": 20,
-       "side": "LE"
-      }
-     ],
-     "check": "Assets +20 (Cash +20) = L+E +20 (Deferred tax liability +20)",
-     "why": "Total tax expense is still $40, so net income does not change. But $20 is not paid this year, so cash and the liability both rise by $20."
-    },
-    {
-     "t": "teach",
-     "title": "Losses have a use",
-     "body": "When a company loses money, it usually gets no refund. It gets a **net operating loss (NOL)** to use against future taxable income, recorded as a deferred tax asset.\n\nUnder current US federal law, losses from 2018 onward never expire but can offset only 80% of taxable income in a later year.\n\nIf management doubts it will have enough profit, it records a **valuation allowance** that cuts the DTA."
+     "why": "Ask whether the future tax bill will be lower or higher than the books suggest. Book expense first, tax deduction later gives an asset.",
+     "stage": "Your turn"
     },
     {
      "t": "stmt",
@@ -6357,7 +7019,8 @@
       }
      ],
      "check": "Assets -60 (Cash -80, Deferred tax asset +20) = L+E -60 (Retained earnings -60)",
-     "why": "The income statement shows a $20 tax benefit, so the net loss is $60. But the bank is down the full $80. The missing 20 is a claim on lower taxes later."
+     "why": "The income statement shows a $20 tax benefit, so the net loss is $60. But the bank is down the full $80. The missing 20 is a claim on lower taxes later.",
+     "stage": "Your turn"
     },
     {
      "t": "stmt",
@@ -6409,12 +7072,105 @@
       }
      ],
      "check": "Assets +75 (Cash +95, Deferred tax asset -20) = L+E +75 (Retained earnings +75)",
-     "why": "Book tax is $25. Taxable income is only $20, so cash tax is $5. The $20 gap is the DTA being used up."
+     "why": "Book tax is $25. Taxable income is only $20, so cash tax is $5. The $20 gap is the DTA being used up.",
+     "stage": "Your turn"
+    },
+    {
+     "t": "stmt",
+     "id": "accounting-10-e6",
+     "q": "Larkspur has pre-tax income of $160 and book tax of $40. Half of the tax bill now shifts **from current to deferred**. Show only the effect of the shift.",
+     "lines": [
+      {
+       "s": "IS",
+       "label": "Net income",
+       "answer": 0
+      },
+      {
+       "s": "CFS",
+       "label": "Deferred tax adjustment",
+       "answer": 20
+      },
+      {
+       "s": "CFS",
+       "label": "Net change in cash",
+       "answer": 20
+      },
+      {
+       "s": "BS",
+       "label": "Cash",
+       "answer": 20,
+       "side": "A"
+      },
+      {
+       "s": "BS",
+       "label": "Deferred tax liability",
+       "answer": 20,
+       "side": "LE"
+      }
+     ],
+     "check": "Assets +20 (Cash +20) = L+E +20 (Deferred tax liability +20)",
+     "why": "Total tax expense is still $40, so net income does not change. But $20 is not paid this year, so cash and the liability both rise by $20.",
+     "stage": "Your turn"
+    },
+    {
+     "t": "dial",
+     "id": "accounting-s10-e1",
+     "stage": "A new situation",
+     "q": "A company had $200M of losses in the past. This year it earns $150M before tax. Losses may cover at most 80% of that, and the rate is 21%. How much of the loss should it use, and what tax is left?",
+     "inputs": [
+      {
+       "cell": "B1",
+       "label": "Losses used this year",
+       "min": 0,
+       "max": 200,
+       "step": 10,
+       "start": 0,
+       "unit": "$M"
+      }
+     ],
+     "cells": {
+      "B2": "=150-B1",
+      "B3": "=IF(B2>0,B2*0.21,0)",
+      "B4": "=200-B1",
+      "B5": "=0.8*150"
+     },
+     "out": [
+      {
+       "cell": "B2",
+       "label": "Taxable income",
+       "unit": "$M"
+      },
+      {
+       "cell": "B3",
+       "label": "Tax to pay",
+       "unit": "$M"
+      },
+      {
+       "cell": "B4",
+       "label": "Losses left for later",
+       "unit": "$M"
+      }
+     ],
+     "checks": [
+      {
+       "label": "Not more than the law allows",
+       "f": "=IF(B1<=B5,1,0)"
+      },
+      {
+       "label": "Tax is as low as it can be",
+       "f": "=IF(B3<=6.31,1,0)"
+      }
+     ],
+     "answer": [
+      120
+     ],
+     "why": "It uses $120M, pays $6.3M and keeps $80M for next year. That is why a company with old losses is sometimes worth more to a profitable buyer, and why the law limits that as well."
     },
     {
      "t": "teach",
-     "title": "Differences that never reverse",
-     "body": "Some items differ forever. A government fine is a book expense that is never deductible. Municipal bond interest is income that is never federally taxed.\n\nThese **permanent differences** create no deferred tax. They change the **effective tax rate**, which is tax expense divided by pre-tax income."
+     "stage": "Work it out",
+     "title": "Differences that never go away",
+     "body": "A fine for polluting a river is a real cost in the books. The tax office will never accept it. That is not timing. It is forever, so nothing is deferred.\n\nIt shows in the **effective tax rate**: tax expense divided by pre-tax income. When that rate is far from the legal one, ask why. The reason is often more interesting than the rate."
     },
     {
      "t": "num",
@@ -6428,7 +7184,36 @@
       "Tax: 220 x 25% = 55",
       "Effective rate: 55 / 200 = 27.5%"
      ],
-     "why": "The fine is added back for tax because it can never be deducted. No deferred tax arises, since nothing will reverse."
+     "why": "The fine is added back for tax because it can never be deducted. No deferred tax arises, since nothing will reverse.",
+     "stage": "A new situation"
+    },
+    {
+     "t": "num",
+     "id": "accounting-10-e11",
+     "q": "The US federal corporate rate dropped from 35% to 21% starting in 2018. A company had a $140M deferred tax liability at 35%. What is it worth at 21%?",
+     "answer": 84,
+     "tol": 0.5,
+     "unit": "$M",
+     "steps": [
+      "Underlying timing difference: 140 / 35% = 400",
+      "At the new rate: 400 x 21% = 84"
+     ],
+     "why": "The timing difference is unchanged, but it will be taxed at a lower rate. The $56M drop is a one-time, non-cash boost to net income. A company with a big DTA took a hit instead.",
+     "stage": "A new situation"
+    },
+    {
+     "t": "mcq",
+     "id": "accounting-10-e13",
+     "q": "On the cash flow statement, deferred taxes show +$15M. What happened?",
+     "choices": [
+      "The company received a $15M tax refund for a prior year",
+      "Cash taxes were $15M more than the income statement showed",
+      "Book tax expense was $15M more than the tax owed for the year",
+      "The company accrued $15M of tax and will pay it next quarter"
+     ],
+     "answer": 2,
+     "why": "Net income was charged more tax than was due, so you add back the difference. Tax owed for this year but not yet paid is income taxes payable, a different line.",
+     "stage": "A new situation"
     },
     {
      "t": "intern",
@@ -6442,96 +7227,90 @@
       "It paid what the law required. The $50M is tax in the books that falls due in later years."
      ],
      "answer": 3,
-     "why": "A DTL comes from legal timing differences. A growing company that keeps buying equipment may roll it forward for many years."
+     "why": "A DTL comes from legal timing differences. A growing company that keeps buying equipment may roll it forward for many years.",
+     "stage": "A new situation"
     },
     {
-     "t": "num",
-     "id": "accounting-10-e11",
-     "q": "The US federal corporate rate dropped from 35% to 21% starting in 2018. A company had a $140M deferred tax liability at 35%. What is it worth at 21%?",
-     "answer": 84,
-     "tol": 0.5,
-     "unit": "$M",
-     "steps": [
-      "Underlying timing difference: 140 / 35% = 400",
-      "At the new rate: 400 x 21% = 84"
-     ],
-     "why": "The timing difference is unchanged, but it will be taxed at a lower rate. The $56M drop is a one-time, non-cash boost to net income. A company with a big DTA took a hit instead."
+     "t": "explain",
+     "id": "accounting-s10-e2",
+     "stage": "In your own words",
+     "q": "Explain a deferred tax liability to someone who has never seen one.",
+     "answer": "The company bought a machine, and the law let it deduct the cost quickly. So it pays less tax now, but it has fewer deductions left, and it will pay more later. The total is the same. The part that it has postponed is what it still owes in a way, so it is written down as a liability. It is like a loan from the government without interest.",
+     "look": [
+      "Said that only timing changes",
+      "Said why it is a debt",
+      "Used an example"
+     ]
     },
     {
-     "t": "order",
-     "id": "accounting-10-e12",
-     "q": "Machine with fast tax depreciation. Put its deferred tax story in order.",
-     "items": [
-      "Company buys the machine",
-      "Tax deductions run ahead of book depreciation",
-      "Deferred tax liability builds up",
-      "Tax deductions run out while book depreciation goes on",
-      "Cash tax exceeds book tax and the liability falls to zero"
-     ],
-     "why": "The liability rises, then falls. Total tax over the asset's life is identical, so deferral is worth only the time value of money."
+     "t": "teach",
+     "stage": "Back to the decision",
+     "title": "Where are the $5M?",
+     "body": "In Larkspur's own bank account, working for it. The government gets them later.\n\nA growing company buys new machines every year, so new postponements keep replacing old ones. The debt can grow for decades. Some analysts therefore ask if it is really a debt at all. That is a good argument to have, and now you can have it."
     },
     {
-     "t": "mcq",
-     "id": "accounting-10-e13",
-     "q": "On the cash flow statement, deferred taxes show +$15M. What happened?",
-     "choices": [
-      "The company received a $15M tax refund for a prior year",
-      "Cash taxes were $15M more than the income statement showed",
-      "Book tax expense was $15M more than the tax owed for the year",
-      "The company accrued $15M of tax and will pay it next quarter"
-     ],
-     "answer": 2,
-     "why": "Net income was charged more tax than was due, so you add back the difference. Tax owed for this year but not yet paid is income taxes payable, a different line."
+     "t": "teach",
+     "stage": "Where interviewers use this",
+     "title": "Start with why",
+     "body": "\"What is a DTL?\" Begin with: \"The books and the tax return count the same cost at different speeds.\" Then the machine. Do not start with the definition. You will need the same idea in the merger unit, when a buyer writes assets up."
     }
    ]
   },
   {
-   "id": "accounting-11",
+   "id": "accounting-s11",
    "title": "Buying companies and owning stakes",
    "goal": "Build goodwill, impair it, and account for owning part of another company.",
+   "use": "Every merger question rests on this. If you see why goodwill exists, the merger unit is half done.",
+   "story": true,
    "steps": [
     {
-     "t": "predict",
-     "id": "accounting-11-e1",
-     "q": "You pay $800M for a company with $300M of book equity. Its brand and customer list are worth $160M on their own. How much goodwill appears? Ignore deferred taxes.",
-     "min": 0,
-     "max": 800,
-     "step": 20,
-     "unit": "$M",
-     "answer": 340,
-     "close": 20,
-     "reveal": "$340M: price of 800, less book equity of 300, less identified intangibles of 160. Goodwill is whatever is left that you cannot point to."
+     "t": "teach",
+     "stage": "The decision",
+     "title": "You paid too much. Or did you?",
+     "body": "You buy a company for **$800M**. Its balance sheet says that its equity is **$300M**.\n\nYour accountant looks at you. \"You gave away $800M of cash and received $300M of things. My two sides differ by **$500M**. What did you buy?\"\n\nYou cannot answer \"nothing\". And you cannot leave a hole."
     },
     {
      "t": "teach",
-     "title": "Why goodwill exists",
-     "body": "When you buy a company, you add its assets and liabilities to yours and **remove its equity**, because you now own it.\n\nYou almost always pay more than book equity. The gap has to go somewhere. First, give a value to **identifiable intangibles** such as patents, brands and customer lists. What is left is **goodwill**: expected synergies, the workforce, growth not yet built.",
+     "stage": "Work it out",
+     "title": "What the books forgot",
+     "body": "Remember Copperline: books show what was **paid for**, not what was **built**. The company you bought has a brand that people love and customers who come back. It made them itself, so its books show zero.\n\nBut **you** did pay for them. So now they get a value. Specialists look and say: the brand and the customer list would sell for $160M on their own. These are **identifiable intangible assets**."
+    },
+    {
+     "t": "teach",
+     "stage": "Work it out",
+     "title": "And the rest",
+     "body": "$500M less $160M leaves **$340M**. What is it? Skilled people who work well together. Savings you hope for. Growth that has not happened. You cannot sell any of it separately, but you paid for it.\n\nIt gets one name: **goodwill**.\n\nSo goodwill is not a thing. It is what is left of the price when everything you can name has been counted. Perhaps it is wisdom. Perhaps it is a mistake. Time will tell.",
      "visual": {
-      "type": "bridge",
-      "items": [
-       {
-        "label": "Purchase price",
-        "value": 800,
-        "kind": "total"
-       },
-       {
-        "label": "Target book equity",
-        "value": 300,
-        "kind": "sub"
-       },
-       {
-        "label": "Identified intangibles",
-        "value": 160,
-        "kind": "sub"
-       },
-       {
-        "label": "Goodwill",
-        "value": 340,
-        "kind": "total"
-       }
+      "type": "table",
+      "head": [
+       "$M",
+       ""
+      ],
+      "rows": [
+       [
+        "Price",
+        "800"
+       ],
+       [
+        "Less: book equity",
+        "(300)"
+       ],
+       [
+        "Less: brand and customers",
+        "(160)"
+       ],
+       [
+        "**Goodwill**",
+        "**340**"
+       ]
       ]
-     },
-     "say": "Goodwill = price paid minus the fair value of everything you can name."
+     }
+    },
+    {
+     "t": "teach",
+     "stage": "Work it out",
+     "title": "Two balance sheets become one",
+     "body": "You add its cash, its buildings and its debts to yours. But **not its equity**. Its owners were its shareholders, and now that is you. If you kept it, you would count the same thing twice: once as the company you own and once as the equity in it.\n\nSo: your cash falls, its assets and debts come in, the intangibles and goodwill appear, and its equity disappears."
     },
     {
      "t": "stmt",
@@ -6585,12 +7364,14 @@
       }
      ],
      "check": "Assets +150 (Cash -700, PP&E +350, Other intangible assets +160, Goodwill +340) = L+E +150 (Accounts payable +150)",
-     "why": "You spend 800 and gain 100 of cash, so cash is down 700. The seller's equity vanishes. Without goodwill the assets would be 340 short."
+     "why": "You spend 800 and gain 100 of cash, so cash is down 700. The seller's equity vanishes. Without goodwill the assets would be 340 short.",
+     "stage": "Your turn"
     },
     {
      "t": "teach",
-     "title": "The deferred tax wrinkle",
-     "body": "In a share purchase, the buyer usually keeps the target's old **tax basis**. Intangibles written up in the books are not deductible for tax. That creates a **deferred tax liability**, which raises goodwill.\n\n`Goodwill = Price - Book equity - Write-ups + New DTL`\n\nIn simple interview questions this is ignored unless the interviewer mentions it. Know it for the follow-up."
+     "stage": "Work it out",
+     "title": "One more line, from the tax lesson",
+     "body": "You wrote the brand up by $160M. The tax office says: \"Not for us. You bought shares, and the company inside is the same.\"\n\nSo your books will deduct $160M over the years, and the tax return nothing. You will pay more tax than your books show. You know that name: a **deferred tax liability**, 25% x $160M = $40M.\n\nA debt makes what you bought worth less, so goodwill goes **up** by $40M.\n\n`Goodwill = price - book equity - write-ups + new DTL`"
     },
     {
      "t": "num",
@@ -6603,7 +7384,8 @@
       "New DTL: 160 x 25% = 40",
       "Goodwill: 800 - 300 - 160 + 40 = 380"
      ],
-     "why": "The extra liability lowers the net assets you acquired, so the leftover gets bigger. Subtracting the DTL instead of adding it is the usual slip."
+     "why": "The extra liability lowers the net assets you acquired, so the leftover gets bigger. Subtracting the DTL instead of adding it is the usual slip.",
+     "stage": "Your turn"
     },
     {
      "t": "stmt",
@@ -6655,7 +7437,14 @@
       }
      ],
      "check": "Assets -30 (Cash -14, Other intangible assets -16) = L+E -30 (Retained earnings -30)",
-     "why": "Lost interest of $24 is a cash cost, while the $16 of amortization is not. Goodwill does not move, because it is not amortized for public companies."
+     "why": "Lost interest of $24 is a cash cost, while the $16 of amortization is not. Goodwill does not move, because it is not amortized for public companies.",
+     "stage": "Your turn"
+    },
+    {
+     "t": "teach",
+     "stage": "Work it out",
+     "title": "When hope is gone",
+     "body": "The brand wears out, so it is amortized over its life. Goodwill does not. Under US GAAP public companies test it at least once a year: is this business still worth what we paid?\n\nIf not, goodwill is **impaired**. A cost, no cash.\n\nIs there a tax saving? In interviews you often assume yes. In a real purchase of shares there is **none**, because that goodwill never existed for the tax office. Say which version you use."
     },
     {
      "t": "chain",
@@ -6703,7 +7492,8 @@
        "note": "Lower net income lowers retained earnings."
       }
      ],
-     "why": "The money was lost on the day the buyer overpaid. The impairment is the late admission."
+     "why": "The money was lost on the day the buyer overpaid. The impairment is the late admission.",
+     "stage": "Your turn"
     },
     {
      "t": "stmt",
@@ -6755,7 +7545,8 @@
       }
      ],
      "check": "Assets -120 (Cash +40, Goodwill -160) = L+E -120 (Retained earnings -120)",
-     "why": "Same pattern as any write-down: net income down 120, cash up 40 from tax. Say your tax assumption out loud, because it matters here."
+     "why": "Same pattern as any write-down: net income down 120, cash up 40 from tax. Say your tax assumption out loud, because it matters here.",
+     "stage": "Your turn"
     },
     {
      "t": "stmt",
@@ -6807,7 +7598,8 @@
       }
      ],
      "check": "Assets -160 (Cash 0, Goodwill -160) = L+E -160 (Retained earnings -160)",
-     "why": "With no tax effect at all, net income falls by the full amount and cash is flat. This is closer to most real deals, where goodwill has no tax basis."
+     "why": "With no tax effect at all, net income falls by the full amount and cash is flat. This is closer to most real deals, where goodwill has no tax basis.",
+     "stage": "Your turn"
     },
     {
      "t": "event",
@@ -6824,7 +7616,205 @@
        "title": "SEC exhibit 99.1, Q4 2018",
        "url": "https://www.sec.gov/Archives/edgar/data/1637459/000163745919000010/ex991-erq42018.htm"
       }
-     ]
+     ],
+     "stage": "It really happened"
+    },
+    {
+     "t": "dial",
+     "id": "accounting-s11-e1",
+     "stage": "Your turn",
+     "q": "A seller has book equity of $300M and a brand worth $160M. Your board says: goodwill may not be more than half of the price. Ignore deferred tax. What is the most you can pay?",
+     "inputs": [
+      {
+       "cell": "B1",
+       "label": "Price",
+       "min": 500,
+       "max": 1400,
+       "step": 20,
+       "start": 1200,
+       "unit": "$M"
+      }
+     ],
+     "cells": {
+      "B2": "=B1-300-160",
+      "B3": "=B2/B1*100"
+     },
+     "out": [
+      {
+       "cell": "B2",
+       "label": "Goodwill",
+       "unit": "$M"
+      },
+      {
+       "cell": "B3",
+       "label": "Goodwill, share of the price",
+       "unit": "%"
+      }
+     ],
+     "checks": [
+      {
+       "label": "At most 50%",
+       "f": "=IF(B3<=50,1,0)"
+      },
+      {
+       "label": "The price is as high as the rule allows",
+       "f": "=IF(B1>=920,1,0)"
+      }
+     ],
+     "answer": [
+      920
+     ],
+     "why": "$920M. It is not a law, only a rule of thumb for how much of a price is hope. Software companies break it every week."
+    },
+    {
+     "t": "teach",
+     "stage": "Work it out",
+     "title": "Owning only a part",
+     "body": "What if you do not buy all of it? It depends on how much you can **decide**.\n\n- **Small stake, no say**: show it at market value. Dividends are income\n- **Influence**, usually 20% to 50%: the **equity method**. You show your share of its profit in one line\n- **Control**, over 50%: **consolidate**. You show **100%** of its revenue, assets and debts, and then one line for what belongs to others: **noncontrolling interest**\n\nControl means that you decide about all of it, so you show all of it."
+    },
+    {
+     "t": "bucket",
+     "id": "accounting-11-e9",
+     "q": "You buy shares in another company. How do you normally account for each stake?",
+     "buckets": [
+      "Fair value",
+      "Equity method",
+      "Consolidate"
+     ],
+     "items": [
+      [
+       "3% of a listed bank",
+       0
+      ],
+      [
+       "30% with a board seat",
+       1
+      ],
+      [
+       "51% with control",
+       2
+      ],
+      [
+       "80% subsidiary",
+       2
+      ],
+      [
+       "12%, no influence",
+       0
+      ],
+      [
+       "40% joint venture",
+       1
+      ]
+     ],
+     "why": "The test is influence, not just the percentage. Little influence means fair value, significant influence (often 20% to 50%) means the equity method, and control means you add in 100% of the company.",
+     "stage": "Your turn"
+    },
+    {
+     "t": "stmt",
+     "id": "accounting-11-e10",
+     "q": "You own 20% of an associate. This year it earns $100 of net income and pays $40 of dividends in total. Show your statements. Ignore your own tax on it.",
+     "lines": [
+      {
+       "s": "IS",
+       "label": "Net income",
+       "answer": 20
+      },
+      {
+       "s": "CFS",
+       "label": "Net income (top line)",
+       "answer": 20
+      },
+      {
+       "s": "CFS",
+       "label": "Equity income reversal",
+       "answer": -20
+      },
+      {
+       "s": "CFS",
+       "label": "Dividends from associate",
+       "answer": 8
+      },
+      {
+       "s": "CFS",
+       "label": "Net change in cash",
+       "answer": 8
+      },
+      {
+       "s": "BS",
+       "label": "Cash",
+       "answer": 8,
+       "side": "A"
+      },
+      {
+       "s": "BS",
+       "label": "Equity investment",
+       "answer": 12,
+       "side": "A"
+      },
+      {
+       "s": "BS",
+       "label": "Retained earnings",
+       "answer": 20,
+       "side": "LE"
+      }
+     ],
+     "check": "Assets +20 (Cash +8, Equity investment +12) = L+E +20 (Retained earnings +20)",
+     "why": "You record 20% of its profit, $20, but receive only $8 in cash. The $12 it kept is added to your investment's value. The associate already paid its own tax.",
+     "stage": "Your turn"
+    },
+    {
+     "t": "stmt",
+     "id": "accounting-11-e11",
+     "q": "You own 80% of a subsidiary and consolidate it. It earns $80 before tax, all in cash. Tax rate 25%.",
+     "lines": [
+      {
+       "s": "IS",
+       "label": "Pre-tax income",
+       "answer": 80
+      },
+      {
+       "s": "IS",
+       "label": "Consolidated net income",
+       "answer": 60
+      },
+      {
+       "s": "IS",
+       "label": "Net income to noncontrolling interest",
+       "answer": 12
+      },
+      {
+       "s": "CFS",
+       "label": "Consolidated net income (top line)",
+       "answer": 60
+      },
+      {
+       "s": "CFS",
+       "label": "Net change in cash",
+       "answer": 60
+      },
+      {
+       "s": "BS",
+       "label": "Cash",
+       "answer": 60,
+       "side": "A"
+      },
+      {
+       "s": "BS",
+       "label": "Noncontrolling interest",
+       "answer": 12,
+       "side": "LE"
+      },
+      {
+       "s": "BS",
+       "label": "Retained earnings",
+       "answer": 48,
+       "side": "LE"
+      }
+     ],
+     "check": "Assets +60 (Cash +60) = L+E +60 (Noncontrolling interest +12, Retained earnings +48)",
+     "why": "You report 100% of its results: net income of 60 and cash of 60. Then you split ownership: 48 to your retained earnings and 12 to the outside 20%.",
+     "stage": "Your turn"
     },
     {
      "t": "stmt",
@@ -6882,148 +7872,8 @@
       }
      ],
      "check": "Assets -240 (Cash +80, Goodwill -170, PP&E -150) = L+E -240 (Retained earnings -240)",
-     "why": "Add the charges together, tax them once, and reverse them once. Net income falls 240 and cash rises 80 under the interview assumption."
-    },
-    {
-     "t": "bucket",
-     "id": "accounting-11-e9",
-     "q": "You buy shares in another company. How do you normally account for each stake?",
-     "buckets": [
-      "Fair value",
-      "Equity method",
-      "Consolidate"
-     ],
-     "items": [
-      [
-       "3% of a listed bank",
-       0
-      ],
-      [
-       "30% with a board seat",
-       1
-      ],
-      [
-       "51% with control",
-       2
-      ],
-      [
-       "80% subsidiary",
-       2
-      ],
-      [
-       "12%, no influence",
-       0
-      ],
-      [
-       "40% joint venture",
-       1
-      ]
-     ],
-     "why": "The test is influence, not just the percentage. Little influence means fair value, significant influence (often 20% to 50%) means the equity method, and control means you add in 100% of the company."
-    },
-    {
-     "t": "stmt",
-     "id": "accounting-11-e10",
-     "q": "You own 20% of an associate. This year it earns $100 of net income and pays $40 of dividends in total. Show your statements. Ignore your own tax on it.",
-     "lines": [
-      {
-       "s": "IS",
-       "label": "Net income",
-       "answer": 20
-      },
-      {
-       "s": "CFS",
-       "label": "Net income (top line)",
-       "answer": 20
-      },
-      {
-       "s": "CFS",
-       "label": "Equity income reversal",
-       "answer": -20
-      },
-      {
-       "s": "CFS",
-       "label": "Dividends from associate",
-       "answer": 8
-      },
-      {
-       "s": "CFS",
-       "label": "Net change in cash",
-       "answer": 8
-      },
-      {
-       "s": "BS",
-       "label": "Cash",
-       "answer": 8,
-       "side": "A"
-      },
-      {
-       "s": "BS",
-       "label": "Equity investment",
-       "answer": 12,
-       "side": "A"
-      },
-      {
-       "s": "BS",
-       "label": "Retained earnings",
-       "answer": 20,
-       "side": "LE"
-      }
-     ],
-     "check": "Assets +20 (Cash +8, Equity investment +12) = L+E +20 (Retained earnings +20)",
-     "why": "You record 20% of its profit, $20, but receive only $8 in cash. The $12 it kept is added to your investment's value. The associate already paid its own tax."
-    },
-    {
-     "t": "stmt",
-     "id": "accounting-11-e11",
-     "q": "You own 80% of a subsidiary and consolidate it. It earns $80 before tax, all in cash. Tax rate 25%.",
-     "lines": [
-      {
-       "s": "IS",
-       "label": "Pre-tax income",
-       "answer": 80
-      },
-      {
-       "s": "IS",
-       "label": "Consolidated net income",
-       "answer": 60
-      },
-      {
-       "s": "IS",
-       "label": "Net income to noncontrolling interest",
-       "answer": 12
-      },
-      {
-       "s": "CFS",
-       "label": "Consolidated net income (top line)",
-       "answer": 60
-      },
-      {
-       "s": "CFS",
-       "label": "Net change in cash",
-       "answer": 60
-      },
-      {
-       "s": "BS",
-       "label": "Cash",
-       "answer": 60,
-       "side": "A"
-      },
-      {
-       "s": "BS",
-       "label": "Noncontrolling interest",
-       "answer": 12,
-       "side": "LE"
-      },
-      {
-       "s": "BS",
-       "label": "Retained earnings",
-       "answer": 48,
-       "side": "LE"
-      }
-     ],
-     "check": "Assets +60 (Cash +60) = L+E +60 (Noncontrolling interest +12, Retained earnings +48)",
-     "why": "You report 100% of its results: net income of 60 and cash of 60. Then you split ownership: 48 to your retained earnings and 12 to the outside 20%."
+     "why": "Add the charges together, tax them once, and reverse them once. Net income falls 240 and cash rises 80 under the interview assumption.",
+     "stage": "A new situation"
     },
     {
      "t": "intern",
@@ -7037,44 +7887,88 @@
       "Agreed for revenue, but its assets have to be added in full to our own balance."
      ],
      "answer": 2,
-     "why": "Control means you direct all of it, so you report all of it. The one-line treatment is for stakes with influence but no control."
+     "why": "Control means you direct all of it, so you report all of it. The one-line treatment is for stakes with influence but no control.",
+     "stage": "A new situation"
+    },
+    {
+     "t": "explain",
+     "id": "accounting-s11-e2",
+     "stage": "In your own words",
+     "q": "Your friend reads: \"The company has $15 billion of goodwill.\" They think it is a pot of money. Explain.",
+     "answer": "It is not money and nobody can spend it. When the company bought other companies, it paid more than their things were worth one by one. The extra went for hopes: good people, savings, growth. That extra is written down as goodwill. If the hopes come true, it stays. If not, they have to write it off and admit they paid too much.",
+     "look": [
+      "Not cash",
+      "Price above what you can name",
+      "What happens if it fails"
+     ]
+    },
+    {
+     "t": "teach",
+     "stage": "Back to the decision",
+     "title": "What did you buy?",
+     "body": "You tell the accountant: \"$300M of things in its books, $160M of things that were missing from its books, and $340M of belief.\"\n\nHe writes 340 next to the word goodwill. \"Belief,\" he says. \"I test that every year.\""
+    },
+    {
+     "t": "teach",
+     "stage": "Where interviewers use this",
+     "title": "If they say 80%",
+     "body": "\"You own 80%. How much of its revenue do you show?\" **All of it.** Then the 20% comes out in one line near the bottom. Most candidates say 80%. Explain it with control, and you never need to remember it."
     }
    ]
   },
   {
-   "id": "accounting-12",
+   "id": "accounting-s12",
    "title": "IFRS, US GAAP and leases",
    "goal": "Read a foreign company's accounts, and explain why leases now sit on the balance sheet.",
+   "use": "You will compare companies from different countries. If the rules differ, a cheap company may only look cheap.",
+   "story": true,
    "steps": [
     {
-     "t": "predict",
-     "id": "accounting-12-e1",
-     "q": "Brightwell signs a two-year clinic lease: two payments of $484, one at the end of each year. Its borrowing rate is 10%. Total rent is $968. How large is the lease liability on day one?",
-     "min": 400,
-     "max": 1200,
-     "step": 20,
-     "unit": "$",
-     "answer": 840,
-     "close": 40,
-     "reveal": "$840, the present value: 484 / 1.10 + 484 / 1.21 = 440 + 400. The liability is what the promise is worth today, so it is less than the total rent.",
-     "tvm": {
-      "n": "2",
-      "i": "10",
-      "pv": "",
-      "pmt": "484",
-      "fv": "0"
+     "t": "teach",
+     "stage": "The decision",
+     "title": "Which clinic is better?",
+     "body": "**Brightwell Dental** in Ohio and **Weißzahn** in Germany are twins. Same patients, same prices, same rent of **$484** a year.\n\nBrightwell reports EBITDA of **$516**. Weißzahn reports **$1,000**.\n\nSam: \"The Germans are twice as good.\" You know they are the same. So what are you looking at?"
+    },
+    {
+     "t": "teach",
+     "stage": "Work it out",
+     "title": "Two dialects of one language",
+     "body": "US companies follow **US GAAP**. Most of the rest of the world uses **IFRS**. The logic is the same: accrual profit, a balance sheet that balances, a cash statement that explains the change.\n\nThe names differ a little. You may read \"statement of financial position\" for balance sheet, or \"share premium\" for APIC.\n\nThe cash flow statement may also begin at **operating profit** instead of net income. Then you convert it, so that you can compare.",
+     "visual": {
+      "type": "table",
+      "head": [
+       "",
+       "US GAAP",
+       "IFRS"
+      ],
+      "rows": [
+       [
+        "LIFO inventory",
+        "Allowed",
+        "Not allowed"
+       ],
+       [
+        "Value a factory **up**",
+        "No",
+        "Allowed"
+       ],
+       [
+        "Undo an old write-down of PP&E",
+        "No",
+        "Allowed"
+       ],
+       [
+        "Development costs",
+        "Mostly an expense",
+        "An asset once it qualifies"
+       ],
+       [
+        "Rent lowers EBITDA",
+        "Usually yes",
+        "Usually no"
+       ]
+      ]
      }
-    },
-    {
-     "t": "teach",
-     "title": "Same ideas, different layout",
-     "body": "Most countries outside the US use **IFRS**. The logic is the same: accrual profit, a balance sheet that balances, and a cash reconciliation.\n\nNames differ. You may see a **statement of financial position** (balance sheet) or a **profit and loss statement**. Shares and APIC may be called **share capital** and **share premium**.\n\nThe biggest visible difference is often the start of the cash flow statement.",
-     "say": "Different names, same three statements."
-    },
-    {
-     "t": "teach",
-     "title": "Direct and indirect cash flow",
-     "body": "**Indirect method:** start from profit and adjust. Nearly all US companies do this, from net income.\n\n**Direct method:** list cash received from customers and cash paid to suppliers and staff.\n\nBoth systems allow both methods. IFRS companies often start the indirect method from operating or pre-tax profit instead of net income. Bankers convert to a net income start, because it links cleanly to the balance sheet."
     },
     {
      "t": "order",
@@ -7088,7 +7982,8 @@
       "Move dividends paid to financing if they sit in operating",
       "Check that the total change in cash still matches"
      ],
-     "why": "You are only rearranging, so total cash cannot change. If no reconciliation is given, you may have to work with the original layout."
+     "why": "You are only rearranging, so total cash cannot change. If no reconciliation is given, you may have to work with the original layout.",
+     "stage": "Your turn"
     },
     {
      "t": "num",
@@ -7102,64 +7997,8 @@
       "Add depreciation: 105 + 40 = 145",
       "Less working capital: 145 - 25 = 120"
      ],
-     "why": "Starting from net income or from operating profit gives the same total. Only the route differs."
-    },
-    {
-     "t": "event",
-     "title": "IFRS 18 changes the starting line",
-     "year": 2027,
-     "body": "A new standard, **IFRS 18**, applies to years beginning on or after January 1, 2027. Under the indirect method, IFRS companies must start from a defined **operating profit** line. For most non-financial companies, interest and dividends paid move to financing, and interest and dividends received move to investing. Today IFRS lets companies choose.",
-     "point": "US GAAP still puts interest paid in operating. So the same company would show higher operating cash flow under IFRS 18. Always check classification before you compare across borders.",
-     "sources": [
-      {
-       "title": "KPMG on IFRS 18 and cash flows",
-       "url": "https://kpmg.com/us/en/articles/2026/ifrs-18-changes-statement-cash-flows.html"
-      },
-      {
-       "title": "Deloitte IFRS and US GAAP comparison",
-       "url": "https://dart.deloitte.com/USDART/home/publications/deloitte/additional-deloitte-guidance/roadmap-ifrs-us-gaap-comparison/chapter-4-presentation/4-3-statement-cash-flows"
-      }
-     ]
-    },
-    {
-     "t": "teach",
-     "title": "Differences worth knowing",
-     "body": "US GAAP and IFRS disagree in a few places.\n\nIFRS allows factories to be revalued up and most impairments, except goodwill, to be reversed. It requires qualifying development costs to become an asset. US GAAP expenses most R&D and allows LIFO inventory, which IFRS bans.",
-     "visual": {
-      "type": "table",
-      "head": [
-       "Topic",
-       "US GAAP",
-       "IFRS"
-      ],
-      "rows": [
-       [
-        "LIFO inventory",
-        "Allowed",
-        "Banned"
-       ],
-       [
-        "Revalue PP&E upward",
-        "No",
-        "Allowed"
-       ],
-       [
-        "Reverse a PP&E impairment",
-        "No",
-        "Yes, if value recovers"
-       ],
-       [
-        "Development costs",
-        "Mostly expensed",
-        "Capitalized if criteria met"
-       ],
-       [
-        "Lessee leases",
-        "Two types",
-        "One type"
-       ]
-      ]
-     }
+     "why": "Starting from net income or from operating profit gives the same total. Only the route differs.",
+     "stage": "Your turn"
     },
     {
      "t": "bucket",
@@ -7196,71 +8035,38 @@
        2
       ]
      ],
-     "why": "People assume the direct method is an IFRS rule. US companies may use it too, but few do. Neither system allows a goodwill impairment to be reversed."
+     "why": "People assume the direct method is an IFRS rule. US companies may use it too, but few do. Neither system allows a goodwill impairment to be reversed.",
+     "stage": "Your turn"
     },
     {
-     "t": "chain",
-     "id": "accounting-12-e5",
-     "q": "Prices are rising. A US company switches from FIFO to LIFO, so the newest, dearest units go to COGS first. Compare with FIFO.",
-     "links": [
+     "t": "event",
+     "title": "IFRS 18 changes the starting line",
+     "year": 2027,
+     "body": "A new standard, **IFRS 18**, applies to years beginning on or after January 1, 2027. Under the indirect method, IFRS companies must start from a defined **operating profit** line. For most non-financial companies, interest and dividends paid move to financing, and interest and dividends received move to investing. Today IFRS lets companies choose.",
+     "point": "US GAAP still puts interest paid in operating. So the same company would show higher operating cash flow under IFRS 18. Always check classification before you compare across borders.",
+     "sources": [
       {
-       "label": "COGS",
-       "choices": [
-        "up",
-        "down",
-        "no change"
-       ],
-       "answer": 0,
-       "note": "The expensive recent units are treated as sold."
+       "title": "KPMG on IFRS 18 and cash flows",
+       "url": "https://kpmg.com/us/en/articles/2026/ifrs-18-changes-statement-cash-flows.html"
       },
       {
-       "label": "Net income",
-       "choices": [
-        "up",
-        "down",
-        "no change"
-       ],
-       "answer": 1,
-       "note": "Higher cost, lower profit."
-      },
-      {
-       "label": "Cash taxes",
-       "choices": [
-        "up",
-        "down",
-        "no change"
-       ],
-       "answer": 1,
-       "note": "Lower taxable profit, so a smaller bill."
-      },
-      {
-       "label": "Cash",
-       "choices": [
-        "up",
-        "down",
-        "no change"
-       ],
-       "answer": 0,
-       "note": "Suppliers are paid the same, and only tax changes."
-      },
-      {
-       "label": "Inventory on the balance sheet",
-       "choices": [
-        "up",
-        "down",
-        "no change"
-       ],
-       "answer": 1,
-       "note": "The old, cheap units are what remain."
+       "title": "Deloitte IFRS and US GAAP comparison",
+       "url": "https://dart.deloitte.com/USDART/home/publications/deloitte/additional-deloitte-guidance/roadmap-ifrs-us-gaap-comparison/chapter-4-presentation/4-3-statement-cash-flows"
       }
      ],
-     "why": "Lower profit and more cash at once. It is another case where net income and cash go opposite ways."
+     "stage": "It really happened"
     },
     {
      "t": "teach",
-     "title": "Leases on the balance sheet",
-     "body": "A long lease is a lot like borrowing to buy an asset. Since 2019 (public companies), both systems put leases over a year on the balance sheet: a **right-of-use asset** and a **lease liability**, both at the present value of payments.\n\nThe later expense differs. **IFRS**, and US **finance leases**, split it into amortization plus interest, so it is higher early on. US **operating leases** show one level rent expense in operating costs.",
-     "say": "IFRS: amortization plus interest. US operating lease: one flat rent line."
+     "stage": "Work it out",
+     "title": "Why hide a lease?",
+     "body": "For years a company could rent 200 planes for ten years and show **no debt**. The promise stood in a note at the back. A rival that borrowed to buy the same planes looked heavily indebted.\n\nBut try to stop paying the rent. A ten-year promise you cannot leave **is** a debt.\n\nSince 2019, public companies must show it under both systems. A **lease liability**: the present value of the payments. And a **right-of-use asset**: the right to sit in the building."
+    },
+    {
+     "t": "teach",
+     "stage": "Work it out",
+     "title": "Rent, seen as a loan",
+     "body": "Brightwell signs for two years at $484, and could borrow at 10%.\n\n$484 / 1.10 + $484 / 1.10^2 = **$840**. That is the debt on day one, although $968 will be paid. The other $128 is interest hiding in the rent.\n\nYear one: the debt grows by 10%, or $84. The payment is $484. So **$400** is repayment. You did the same with Tilda's loan. Rent is a loan with a different name."
     },
     {
      "t": "stmt",
@@ -7286,7 +8092,14 @@
       }
      ],
      "check": "Assets +840 (Right-of-use asset +840) = L+E +840 (Lease liability +840)",
-     "why": "No cash moves and no expense is recorded. It gained the right to use the clinic and owes the payments. Both sides grow by the same 840."
+     "why": "No cash moves and no expense is recorded. It gained the right to use the clinic and owes the payments. Both sides grow by the same 840.",
+     "stage": "Your turn"
+    },
+    {
+     "t": "teach",
+     "stage": "Work it out",
+     "title": "Here the dialects part",
+     "body": "On day one both systems agree. After that:\n\n- **IFRS**: treat it like a loan. **Amortization** of the asset plus **interest** on the debt. Neither is in EBITDA\n- **US operating lease**: one equal **rent** cost each year. It is in EBITDA\n\nCash is the same: $484 leaves. But one twin shows $1,000 of EBITDA, and the other shows $1,000 - $484 = $516. There is your mystery.\n\nUS **finance leases** follow the IFRS pattern."
     },
     {
      "t": "stmt",
@@ -7349,7 +8162,8 @@
       }
      ],
      "check": "Assets -778 (Cash -358, Right-of-use asset -420) = L+E -778 (Lease liability -400, Retained earnings -378)",
-     "why": "Expense is 420 + 84 = 504, more than the 484 paid. Only the amortization is non-cash. The principal part of the payment goes in financing."
+     "why": "Expense is 420 + 84 = 504, more than the 484 paid. Only the amortization is non-cash. The principal part of the payment goes in financing.",
+     "stage": "Your turn"
     },
     {
      "t": "stmt",
@@ -7412,7 +8226,8 @@
       }
      ],
      "check": "Assets -763 (Cash -363, Right-of-use asset -400) = L+E -763 (Lease liability -400, Retained earnings -363)",
-     "why": "The expense equals the payment, so net income and cash both fall $363. The asset and liability shrink together and cancel."
+     "why": "The expense equals the payment, so net income and cash both fall $363. The asset and liability shrink together and cancel.",
+     "stage": "Your turn"
     },
     {
      "t": "num",
@@ -7426,7 +8241,110 @@
       "US operating lease: EBITDA = 1,000 - 484 = 516",
       "Difference: 1,000 - 516 = 484"
      ],
-     "why": "The business is identical. When you compare a US airline or retailer with a European one, adjust for leases before comparing EBITDA multiples."
+     "why": "The business is identical. When you compare a US airline or retailer with a European one, adjust for leases before comparing EBITDA multiples.",
+     "stage": "Your turn"
+    },
+    {
+     "t": "dial",
+     "id": "accounting-s12-e1",
+     "stage": "A new situation",
+     "q": "Sam wants to compare them by EV / EBITDA. Both are worth $4,000 without the lease, and the lease debt is $840. IFRS puts the lease on top. The US version leaves it out. How much rent makes the two multiples equal?",
+     "inputs": [
+      {
+       "cell": "B1",
+       "label": "Yearly rent",
+       "min": 100,
+       "max": 484,
+       "step": 1,
+       "start": 484,
+       "unit": "$"
+      }
+     ],
+     "cells": {
+      "B2": "=4840/1000",
+      "B3": "=4000/(1000-B1)"
+     },
+     "out": [
+      {
+       "cell": "B2",
+       "label": "IFRS: 4,840 / 1,000",
+       "unit": "x"
+      },
+      {
+       "cell": "B3",
+       "label": "US: 4,000 / (1,000 - rent)",
+       "unit": "x"
+      }
+     ],
+     "checks": [
+      {
+       "label": "The two are within 0.02x",
+       "f": "=IF(ABS(B2-B3)<=0.02,1,0)"
+      }
+     ],
+     "answer": [
+      174
+     ],
+     "why": "Only near $174. At the real rent the US twin shows 7.8x, and the German 4.8x. The same clinic. So put both on one basis before you compare anything."
+    },
+    {
+     "t": "chain",
+     "id": "accounting-12-e5",
+     "q": "Prices are rising. A US company switches from FIFO to LIFO, so the newest, dearest units go to COGS first. Compare with FIFO.",
+     "links": [
+      {
+       "label": "COGS",
+       "choices": [
+        "up",
+        "down",
+        "no change"
+       ],
+       "answer": 0,
+       "note": "The expensive recent units are treated as sold."
+      },
+      {
+       "label": "Net income",
+       "choices": [
+        "up",
+        "down",
+        "no change"
+       ],
+       "answer": 1,
+       "note": "Higher cost, lower profit."
+      },
+      {
+       "label": "Cash taxes",
+       "choices": [
+        "up",
+        "down",
+        "no change"
+       ],
+       "answer": 1,
+       "note": "Lower taxable profit, so a smaller bill."
+      },
+      {
+       "label": "Cash",
+       "choices": [
+        "up",
+        "down",
+        "no change"
+       ],
+       "answer": 0,
+       "note": "Suppliers are paid the same, and only tax changes."
+      },
+      {
+       "label": "Inventory on the balance sheet",
+       "choices": [
+        "up",
+        "down",
+        "no change"
+       ],
+       "answer": 1,
+       "note": "The old, cheap units are what remain."
+      }
+     ],
+     "why": "Lower profit and more cash at once. It is another case where net income and cash go opposite ways.",
+     "stage": "A new situation"
     },
     {
      "t": "mcq",
@@ -7439,32 +8357,104 @@
       "Governments wanted to collect more tax from leased buildings"
      ],
      "answer": 1,
-     "why": "Before the change, an airline could rent most of its fleet and show almost none of the commitment as debt-like. The new rules did not change the cash or the tax law."
+     "why": "Before the change, an airline could rent most of its fleet and show almost none of the commitment as debt-like. The new rules did not change the cash or the tax law.",
+     "stage": "A new situation"
+    },
+    {
+     "t": "mcq",
+     "id": "accounting-s12-e2",
+     "stage": "A new situation",
+     "q": "Sam finds an airline with little debt and low EBITDA margins. What should he check first?",
+     "choices": [
+      "If it leases its planes, and where that rent is shown.",
+      "If its planes are painted well.",
+      "If it uses the direct cash flow method.",
+      "If its tax rate is above 21%."
+     ],
+     "answer": 0,
+     "why": "Rent in EBITDA makes margins look low. If lease debt is not counted, debt looks low too. Both signs point to the same cause."
+    },
+    {
+     "t": "explain",
+     "id": "accounting-s12-e3",
+     "stage": "In your own words",
+     "q": "Explain to Sam why the German clinic is not twice as good.",
+     "answer": "They are the same business with the same rent. In the US accounts, the rent is a cost inside EBITDA. Under IFRS, the rent is split into amortization and interest, and EBITDA leaves both out. So the German one looks better by exactly the rent. The cash that leaves is the same. We have to put both on the same basis first.",
+     "look": [
+      "Same cash",
+      "Where the rent went",
+      "What to do before comparing"
+     ]
+    },
+    {
+     "t": "teach",
+     "stage": "Back to the decision",
+     "title": "One table, one basis",
+     "body": "You move Brightwell's rent out of EBITDA and its lease debt into enterprise value. Now both show **$1,000** and **4.8x**.\n\nSam is a little sad. \"So nobody is better?\" Right. And you have just saved a client from buying the twin at a higher price."
+    },
+    {
+     "t": "teach",
+     "stage": "Where interviewers use this",
+     "title": "A safe sentence",
+     "body": "You do not need every difference. Say: \"The ideas are the same. The ones that change my numbers are **leases**, **LIFO** and where **interest** sits in cash flow. I would put both companies on one basis first.\" That is the banker's answer."
     }
    ]
   },
   {
-   "id": "accounting-13",
+   "id": "accounting-s13",
    "title": "Multi-step scenarios",
    "goal": "Stay calm when three or four things happen at once.",
+   "use": "Interviewers use these to see how you think when you cannot rely on a script.",
+   "story": true,
    "steps": [
     {
-     "t": "predict",
-     "id": "accounting-13-e1",
-     "q": "A company with 50M shares earns $120M. It borrows $200M at 6% and buys back 10M shares at $20. Tax rate 25%. What is EPS a year later? It started at $2.40.",
-     "min": 1.5,
-     "max": 3.5,
-     "step": 0.05,
-     "unit": "$",
-     "answer": 2.78,
-     "close": 0.1,
-     "reveal": "About **$2.78**. Interest after tax is $9M, so profit drops to $111M, but only 40M shares split it. EPS rises 16% while the business did nothing new."
+     "t": "teach",
+     "stage": "The decision",
+     "title": "The factory that burns",
+     "body": "\"**Juniper Kayaks** borrows $200 and buys a factory. A year passes. It pays 10% interest and repays $40. Then the factory **burns down**, and Juniper repays the rest. Walk me through it.\"\n\nNobody can hold that in their head at once. The candidate before you tried.\n\nHow would you eat an elephant?"
     },
     {
      "t": "teach",
-     "title": "Break it into pieces",
-     "body": "A multi-step question is several easy questions in a row.\n\n- **Ask what period.** This year alone, or everything from the start?\n- **List the events:** interest, depreciation, repayment, sale.\n- **Tag each one:** income statement or not, cash or not.\n- Add them up in the usual order.\n\nYou may ask to jot numbers down. A good candidate confirms the period before starting.",
-     "say": "Confirm the period, list the events, tag each one, then walk."
+     "stage": "Work it out",
+     "title": "One bite at a time",
+     "body": "A hard question is several easy questions in a row. You have done each of them already.\n\n1. **Borrow and buy**: lesson 8\n2. **A year**: interest, depreciation, repayment\n3. **A fire**: a write-down, lesson 9\n4. **Repay**: lesson 8 again\n\nWhat makes it hard is not accounting. It is keeping the pieces apart. So write them down, and do not do two at once."
+    },
+    {
+     "t": "teach",
+     "stage": "Work it out",
+     "title": "Fix the clock",
+     "body": "Ask: \"**Only the last year, or everything since the start?**\"\n\nThis is where most people go wrong. In year two, the $200 purchase is history. It is not part of the change. But the interest depends on what is **still** owed, $160 and not $200.\n\nSo before each period, write two numbers in the corner of your page: **debt now** and **factory now**.",
+     "visual": {
+      "type": "table",
+      "head": [
+       "",
+       "Debt",
+       "Factory"
+      ],
+      "rows": [
+       [
+        "Day one",
+        "200",
+        "200"
+       ],
+       [
+        "After year one",
+        "160",
+        "180"
+       ],
+       [
+        "After the fire",
+        "0",
+        "0"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "teach",
+     "stage": "Work it out",
+     "title": "Put a label on each piece",
+     "body": "For every event ask the two questions that you know.\n\n- Interest: cost **yes**, cash **yes**\n- Depreciation: cost **yes**, cash **no**\n- Repayment: cost **no**, cash **yes**\n- Fire: cost **yes**, cash **no**\n\nAdd up all the \"cost yes\" for pre-tax income. Undo all the \"cash no\". Then subtract the repayment. It is always the same three moves, however long the story is."
     },
     {
      "t": "stmt",
@@ -7511,7 +8501,8 @@
       }
      ],
      "check": "Assets +200 (Cash 0, PP&E +200) = L+E +200 (Debt +200)",
-     "why": "Two cash flows cancel, but both still appear on the statement. Neither event is income or expense."
+     "why": "Two cash flows cancel, but both still appear on the statement. Neither event is income or expense.",
+     "stage": "Your turn"
     },
     {
      "t": "stmt",
@@ -7574,7 +8565,8 @@
       }
      ],
      "check": "Assets -70 (Cash -50, PP&E -20) = L+E -70 (Debt -40, Retained earnings -30)",
-     "why": "Interest of 20 and depreciation of 20 are expenses, but only depreciation is added back. The repayment comes from after-tax cash."
+     "why": "Interest of 20 and depreciation of 20 are expenses, but only depreciation is added back. The repayment comes from after-tax cash.",
+     "stage": "Your turn"
     },
     {
      "t": "num",
@@ -7587,7 +8579,8 @@
       "Opening debt: 200 - 40 = 160",
       "Interest: 160 x 10% = 16"
      ],
-     "why": "Interest follows the remaining balance, not the original loan. Using 20 again is the most common mistake in part three of this question."
+     "why": "Interest follows the remaining balance, not the original loan. Using 20 again is the most common mistake in part three of this question.",
+     "stage": "Your turn"
     },
     {
      "t": "stmt",
@@ -7655,7 +8648,8 @@
       }
      ],
      "check": "Assets -307 (Cash -127, PP&E -180) = L+E -307 (Debt -160, Retained earnings -147)",
-     "why": "Book value is 200 - 20 - 20 = 160 at the fire, so write off 160, not 200 or 180. Expenses total 16 + 20 + 160 = 196."
+     "why": "Book value is 200 - 20 - 20 = 160 at the fire, so write off 160, not 200 or 180. Expenses total 16 + 20 + 160 = 196.",
+     "stage": "Your turn"
     },
     {
      "t": "spot",
@@ -7669,7 +8663,29 @@
      ],
      "answer": 2,
      "fix": "The write-down is $160, because $20 was depreciated during the year before the fire.",
-     "why": "The full fall in PP&E is 180, made of 20 depreciation and 160 write-down. Writing off 180 as well would count the 20 twice."
+     "why": "The full fall in PP&E is 180, made of 20 depreciation and 160 write-down. Writing off 180 as well would count the 20 twice.",
+     "stage": "Your turn"
+    },
+    {
+     "t": "order",
+     "id": "accounting-13-e15",
+     "q": "Walk order for a year of owning a debt-funded factory.",
+     "items": [
+      "Confirm the tax rate and that it covers one year",
+      "Add interest and depreciation to get the change in pre-tax income",
+      "Tax it to get net income",
+      "Add back depreciation and subtract principal repaid",
+      "Total the assets: cash and PP&E",
+      "Total debt and retained earnings, and confirm they match"
+     ],
+     "why": "Saying totals for each side is the finish line. Many good walks fail because the candidate stops at cash.",
+     "stage": "Your turn"
+    },
+    {
+     "t": "teach",
+     "stage": "Work it out",
+     "title": "Check the end with common sense",
+     "body": "Before you say your last number, ask: does the story make sense?\n\nJuniper borrowed $200, had a factory for a while, and lost it. It paid back $200 and some interest. It must be **much poorer**. If your answer says cash went up, go back.\n\nThis takes three seconds and catches most mistakes. In a bank, people call it a **sanity check**, and they do it before every meeting."
     },
     {
      "t": "stmt",
@@ -7716,7 +8732,8 @@
       }
      ],
      "check": "Assets +300 (Cash 0, Inventory +300) = L+E +300 (Debt +300)",
-     "why": "Nothing is sold, so there is no expense. Operating cash flow is down 300 and financing is up 300, a net zero."
+     "why": "Nothing is sold, so there is no expense. Operating cash flow is down 300 and financing is up 300, a net zero.",
+     "stage": "Your turn"
     },
     {
      "t": "stmt",
@@ -7784,7 +8801,61 @@
       }
      ],
      "check": "Assets +15 (Cash +315, Inventory -300) = L+E +15 (Debt -60, Retained earnings +75)",
-     "why": "Profit before tax is 500 - 300 - 70 - 30 = 100. The beans were paid for earlier, so their cost is added back through inventory. Assets +15 matches debt -60 plus earnings +75."
+     "why": "Profit before tax is 500 - 300 - 70 - 30 = 100. The beans were paid for earlier, so their cost is added back through inventory. Assets +15 matches debt -60 plus earnings +75.",
+     "stage": "Your turn"
+    },
+    {
+     "t": "dial",
+     "id": "accounting-s13-e1",
+     "stage": "Your turn",
+     "q": "Harbor buys $300 of beans with a $300 loan at 10%, sells them all within a year and pays $70 of wages. Tax is 25%. At what total sales price does it end the year with exactly enough cash to repay the whole loan?",
+     "inputs": [
+      {
+       "cell": "B1",
+       "label": "Sales",
+       "min": 300,
+       "max": 600,
+       "step": 5,
+       "start": 350,
+       "unit": "$"
+      }
+     ],
+     "cells": {
+      "B2": "=B1-300-70-30",
+      "B3": "=IF(B2>0,B2*0.25,0)",
+      "B4": "=B1-70-30-B3"
+     },
+     "out": [
+      {
+       "cell": "B2",
+       "label": "Pre-tax income",
+       "unit": "$"
+      },
+      {
+       "cell": "B3",
+       "label": "Tax",
+       "unit": "$"
+      },
+      {
+       "cell": "B4",
+       "label": "Cash before repaying",
+       "unit": "$"
+      }
+     ],
+     "checks": [
+      {
+       "label": "It can repay $300",
+       "f": "=IF(B4>=300,1,0)"
+      },
+      {
+       "label": "The price is no higher than needed",
+       "f": "=IF(B1<=400,1,0)"
+      }
+     ],
+     "answer": [
+      400
+     ],
+     "why": "$400: beans, wages and interest are covered, and there is no profit to tax. Every dollar above that brings 75 cents."
     },
     {
      "t": "stmt",
@@ -7830,7 +8901,8 @@
       }
      ],
      "check": "Assets -4 (Cash -4) = L+E -4 (Retained earnings -4)",
-     "why": "Rent of 32 is taxed down to 24. The preferred dividend of 28 gets no tax relief. An 8% yield is only 6% after tax, less than the 7% cost, so Sable loses 4."
+     "why": "Rent of 32 is taxed down to 24. The preferred dividend of 28 gets no tax relief. An 8% yield is only 6% after tax, less than the 7% cost, so Sable loses 4.",
+     "stage": "A new situation"
     },
     {
      "t": "stmt",
@@ -7903,7 +8975,8 @@
       }
      ],
      "check": "Assets -179 (Cash +221, Real estate investment -400) = L+E -179 (Preferred stock -400, Retained earnings +221)",
-     "why": "Pre-tax income is 32 rent plus 300 gain. Reverse the gain, then show the full 700. Retained earnings rise by net income of 249 less the 28 dividend."
+     "why": "Pre-tax income is 32 rent plus 300 gain. Reverse the gain, then show the full 700. Retained earnings rise by net income of 249 less the 28 dividend.",
+     "stage": "A new situation"
     },
     {
      "t": "intern",
@@ -7917,7 +8990,8 @@
       "Yes, as long as the property does not fall in value, which is the only risk in a deal like this."
      ],
      "answer": 0,
-     "why": "Compare returns and costs on the same after-tax basis. With 7% debt, interest would be deductible and cost only 5.25% after tax."
+     "why": "Compare returns and costs on the same after-tax basis. With 7% debt, interest would be deductible and cost only 5.25% after tax.",
+     "stage": "A new situation"
     },
     {
      "t": "stmt",
@@ -7964,7 +9038,8 @@
       }
      ],
      "check": "Assets 0 (Cash 0) = L+E 0 (Debt +200, Treasury stock (negative equity line) -200)",
-     "why": "Total assets do not move at all. The company has swapped owners for lenders, so it is riskier with the same business."
+     "why": "Total assets do not move at all. The company has swapped owners for lenders, so it is riskier with the same business.",
+     "stage": "A new situation"
     },
     {
      "t": "stmt",
@@ -8016,7 +9091,8 @@
       }
      ],
      "check": "Assets -29 (Cash -29) = L+E -29 (Debt -20, Retained earnings -9)",
-     "why": "Net income falls 9 and cash falls 29. EPS still rises, because the share count fell 20% while profit fell only 7.5%."
+     "why": "Net income falls 9 and cash falls 29. EPS still rises, because the share count fell 20% while profit fell only 7.5%.",
+     "stage": "A new situation"
     },
     {
      "t": "mcq",
@@ -8029,51 +9105,53 @@
       "Every time, because the share count always falls and net income is never affected by it"
      ],
      "answer": 0,
-     "why": "Here debt costs 4.5% after tax and the earnings yield is 2.40 / 20 = 12%. Higher EPS is not proof of value, because risk went up too."
+     "why": "Here debt costs 4.5% after tax and the earnings yield is 2.40 / 20 = 12%. Higher EPS is not proof of value, because risk went up too.",
+     "stage": "A new situation"
     },
     {
-     "t": "order",
-     "id": "accounting-13-e15",
-     "q": "Walk order for a year of owning a debt-funded factory.",
-     "items": [
-      "Confirm the tax rate and that it covers one year",
-      "Add interest and depreciation to get the change in pre-tax income",
-      "Tax it to get net income",
-      "Add back depreciation and subtract principal repaid",
-      "Total the assets: cash and PP&E",
-      "Total debt and retained earnings, and confirm they match"
-     ],
-     "why": "Saying totals for each side is the finish line. Many good walks fail because the candidate stops at cash."
+     "t": "explain",
+     "id": "accounting-s13-e2",
+     "stage": "In your own words",
+     "q": "A friend panics when a question has four parts. What do you tell them to do?",
+     "answer": "First ask which period they want. Then write the events down, one below the other. For each one ask if it is a cost and if cash moves. Do them one at a time, and keep the new debt and the new asset in the corner of the page. At the end ask if the result makes sense. It is four easy questions, not one hard one.",
+     "look": [
+      "Fixed the period",
+      "Split it into events",
+      "Checked the result at the end"
+     ]
     },
     {
-     "t": "gen",
-     "id": "accounting-13-e16",
-     "gen": "dep-flow"
+     "t": "teach",
+     "stage": "Back to the decision",
+     "title": "After the fire",
+     "body": "You say: \"This year only? Then: $16 of interest, $20 of depreciation, and a write-down of the $160 that is left...\"\n\nThe banker stops you halfway. \"Fine. You clearly know where you are going.\" That was the test."
+    },
+    {
+     "t": "teach",
+     "stage": "Where interviewers use this",
+     "title": "Use the paper",
+     "body": "You may always ask: \"Do you mind if I write this down?\" No one has ever said no. A small table with three rows looks more professional than a brave face."
     }
    ]
   },
   {
-   "id": "accounting-14",
+   "id": "accounting-s14",
    "title": "Working capital and free cash flow",
    "goal": "Turn statements into the cash number that valuation runs on.",
+   "use": "DCFs, buyouts and lenders all begin with this number. Most errors in them begin here too.",
+   "story": true,
    "steps": [
     {
-     "t": "predict",
-     "id": "accounting-14-e1",
-     "q": "In 2004 Amazon had nearly $7 billion of sales. How much inventory did it hold at year-end?",
-     "min": 0,
-     "max": 3000,
-     "step": 20,
-     "unit": "$M",
-     "answer": 480,
-     "close": 150,
-     "reveal": "$480 million, about 7% of a year's sales. Stock moved so fast that customers had paid Amazon before Amazon had to pay suppliers. Growth put cash into the business instead of draining it."
+     "t": "teach",
+     "stage": "The decision",
+     "title": "Two shops, same profit",
+     "body": "**Harbor Coffee** and **Copperline Cycles** each make **$100M** of operating profit. Both are for sale, at the same price.\n\nYou may buy one. Harbor's customers pay before they drink. Copperline buys frames in winter, sells bikes in spring and is paid in summer.\n\nSame profit. Which one puts more money into your pocket, and how do you prove it?"
     },
     {
      "t": "teach",
-     "title": "Working capital, the useful version",
-     "body": "Textbook: current assets minus current liabilities.\n\nBankers use **operating working capital**:\n\n`(Current assets - cash and investments) - (Current liabilities - debt)`\n\nCash is the answer you are solving for, so leave it out. Investments belong in investing, and debt in financing. Long-term items tied to operations, such as long-term deferred revenue, can be included.",
-     "say": "Working capital: operating items only. No cash, no investments, no debt."
+     "stage": "Work it out",
+     "title": "Money that is stuck",
+     "body": "To run Copperline you need frames on the shelf and patience with customers. That money is not lost. But you cannot take it home. It is **stuck** in the business.\n\nSuppliers help a little: what you owe them is money that you still have.\n\n**Operating working capital** = what is stuck in receivables and inventory, less what suppliers and customers have lent you.\n\nLeave **cash** out, since it is what you are looking for. Leave **debt** out, since that is financing."
     },
     {
      "t": "bucket",
@@ -8117,7 +9195,8 @@
        1
       ]
      ],
-     "why": "The test is whether running the business creates it. A dividend payable is a current liability, but it is a financing item."
+     "why": "The test is whether running the business creates it. A dividend payable is a current liability, but it is a financing item.",
+     "stage": "Your turn"
     },
     {
      "t": "num",
@@ -8131,17 +9210,14 @@
       "Operating liabilities: 65 + 15 = 80",
       "Working capital: 160 - 80 = 80"
      ],
-     "why": "The cash and the short-term debt are left out. The textbook version would give 90, which mixes funding with operations."
+     "why": "The cash and the short-term debt are left out. The textbook version would give 90, which mixes funding with operations.",
+     "stage": "Your turn"
     },
     {
      "t": "teach",
-     "title": "Which way does cash move?",
-     "body": "Working capital is money tied up in the business. **When it rises, cash falls. When it falls, cash is released.**\n\nSo on the cash flow statement the change is **old minus new**. Working capital going from 50 to 200 shows up as -150.\n\nThe number tells you about growth: some companies must spend before they grow, and others are paid by their growth.",
-     "visual": {
-      "type": "formula",
-      "text": "Cash effect = Old NWC - New NWC"
-     },
-     "say": "Working capital up, cash down."
+     "stage": "Work it out",
+     "title": "Growth eats cash, or feeds it",
+     "body": "If working capital rises by $8M, $8M more is stuck. So **cash falls by $8M**. If it falls, cash is set free. On the cash flow statement the change is therefore **old minus new**.\n\nNow let Copperline grow. More bikes need more frames, bought months ahead. Growth **costs** money.\n\nSome companies are the other way around: customers pay at once, suppliers wait. Growth **brings** money. The same growth rate, two very different lives."
     },
     {
      "t": "spot",
@@ -8186,12 +9262,14 @@
       3
      ],
      "fix": "Accrued expenses fell from 12 to 9, so the effect is -3.",
-     "why": "A falling liability means bills were paid. The total should be -12 + 5 + 8 - 3 = -2, not +4."
+     "why": "A falling liability means bills were paid. The total should be -12 + 5 + 8 - 3 = -2, not +4.",
+     "stage": "Your turn"
     },
     {
      "t": "gen",
      "id": "accounting-14-e5",
-     "gen": "nwc-cash"
+     "gen": "nwc-cash",
+     "stage": "Your turn"
     },
     {
      "t": "event",
@@ -8204,7 +9282,8 @@
        "title": "Amazon 2004 shareholder letter, SEC filing",
        "url": "https://sec.gov/Archives/edgar/data/1018724/000119312505070440/dex991.htm"
       }
-     ]
+     ],
+     "stage": "It really happened"
     },
     {
      "t": "mcq",
@@ -8217,13 +9296,20 @@
       "A sells annual software subscriptions, and B is a furniture retailer"
      ],
      "answer": 3,
-     "why": "A positive figure means growth brings in cash, as with subscriptions paid upfront. A negative one means growth needs stock or credit first. It is a pattern, not a law, as Amazon shows."
+     "why": "A positive figure means growth brings in cash, as with subscriptions paid upfront. A negative one means growth needs stock or credit first. It is a pattern, not a law, as Amazon shows.",
+     "stage": "Your turn"
     },
     {
      "t": "teach",
-     "title": "Free cash flow",
-     "body": "The simplest version:\n\n`FCF = Cash flow from operations - Capex`\n\nIt is cash left after keeping the business running. Buying securities, paying dividends and buying back stock are choices, so they stay out.\n\n**Unlevered FCF** is before interest, for all investors: `EBIT x (1 - t) + D&A - Capex - Increase in NWC`.\n\n**Levered FCF** is after interest and, in many definitions, required debt repayments.",
-     "say": "Free cash flow is what the business can spend by choice."
+     "stage": "Work it out",
+     "title": "What can the owner take home?",
+     "body": "Start from what the business earns, and take away what it needs to stay alive.\n\n- Operating profit, less tax on it\n- **Plus** depreciation, as it was not paid\n- **Minus** capital spending, because machines wear out\n- **Minus** the increase in working capital\n\n`EBIT x (1 - t) + D&A - capex - increase in NWC`\n\nThis is **unlevered free cash flow**: before any interest, so it belongs to lenders and owners together. You can compare any two companies with it, whatever they borrowed."
+    },
+    {
+     "t": "teach",
+     "stage": "Work it out",
+     "title": "And after the bank?",
+     "body": "**Levered free cash flow** is what is left after interest (with its tax saving) and, by many definitions, the debt that must be repaid.\n\nWhy have both? A buyer of the whole company will replace its loans, so the buyer looks at **unlevered**. An owner who keeps the loans looks at **levered**.\n\nThe simple version, `cash flow from operations - capex`, already has the interest inside. Say which one you mean."
     },
     {
      "t": "num",
@@ -8237,12 +9323,14 @@
       "Add D&A: 75 + 30 = 105",
       "Less capex and working capital: 105 - 45 - 8 = 52"
      ],
-     "why": "Tax is charged on EBIT as if there were no debt. D&A is added after tax because its tax saving is already inside the 75."
+     "why": "Tax is charged on EBIT as if there were no debt. D&A is added after tax because its tax saving is already inside the 75.",
+     "stage": "Your turn"
     },
     {
      "t": "gen",
      "id": "accounting-14-e8",
-     "gen": "ufcf"
+     "gen": "ufcf",
+     "stage": "Your turn"
     },
     {
      "t": "num",
@@ -8256,12 +9344,61 @@
       "Before repayment: 60 + 30 - 45 - 8 = 37",
       "Less required repayment: 37 - 15 = 22"
      ],
-     "why": "Interest costs $15M after tax, which takes 52 to 37. Definitions differ on whether repayments come out, so say which one you use."
+     "why": "Interest costs $15M after tax, which takes 52 to 37. Definitions differ on whether repayments come out, so say which one you use.",
+     "stage": "Your turn"
     },
     {
      "t": "gen",
      "id": "accounting-14-e10",
-     "gen": "lfcf"
+     "gen": "lfcf",
+     "stage": "Your turn"
+    },
+    {
+     "t": "dial",
+     "id": "accounting-s14-e1",
+     "stage": "Your turn",
+     "q": "Copperline: EBIT $100M, tax 25%, depreciation $30M, capex $45M. Its working capital is 20% of sales, and sales are $400M. How fast can it grow before free cash flow falls below $50M?",
+     "inputs": [
+      {
+       "cell": "B1",
+       "label": "Growth in sales",
+       "min": 0,
+       "max": 40,
+       "step": 1,
+       "start": 30,
+       "unit": "%"
+      }
+     ],
+     "cells": {
+      "B2": "=400*B1/100*0.2",
+      "B3": "=100*0.75+30-45-B2"
+     },
+     "out": [
+      {
+       "cell": "B2",
+       "label": "More cash stuck",
+       "unit": "$M"
+      },
+      {
+       "cell": "B3",
+       "label": "Unlevered free cash flow",
+       "unit": "$M"
+      }
+     ],
+     "checks": [
+      {
+       "label": "Free cash flow is at least $50M",
+       "f": "=IF(B3>=50,1,0)"
+      },
+      {
+       "label": "Growth is as fast as possible",
+       "f": "=IF(B1>=12,1,0)"
+      }
+     ],
+     "answer": [
+      12
+     ],
+     "why": "12%. (Profit is held still here to show one effect.) Growth is not free, and now you know its price: $0.20 for each new dollar of sales."
     },
     {
      "t": "multi",
@@ -8279,21 +9416,8 @@
       2,
       3
      ],
-     "why": "Starving equipment, stretching suppliers and paying in shares all lift this year's figure and cost owners later. Better margins and willing prepayment are signs of strength."
-    },
-    {
-     "t": "intern",
-     "id": "accounting-14-e12",
-     "q": "Sam, summer analyst, says this. How do you reply?",
-     "claim": "Free cash flow was negative this year, so the business is failing.",
-     "choices": [
-      "Agreed, because a healthy company should never spend more cash than it makes in a year.",
-      "Not failing, since free cash flow is a non-GAAP measure that investors tend to ignore.",
-      "Find the cause first. A year of heavy growth capex differs from falling profit.",
-      "Agreed, unless it can raise new debt or equity before the end of the fiscal year."
-     ],
-     "answer": 2,
-     "why": "If capex should drop back and operations are growing, a bad year may be a good investment. Falling sales and margins with thin cash is the real alarm."
+     "why": "Starving equipment, stretching suppliers and paying in shares all lift this year's figure and cost owners later. Better margins and willing prepayment are signs of strength.",
+     "stage": "A new situation"
     },
     {
      "t": "chain",
@@ -8341,32 +9465,103 @@
        "note": "Growth has to be paid for in advance."
       }
      ],
-     "why": "Profitable companies do run out of cash this way. Growing too fast is a real cause of failure."
+     "why": "Profitable companies do run out of cash this way. Growing too fast is a real cause of failure.",
+     "stage": "A new situation"
+    },
+    {
+     "t": "intern",
+     "id": "accounting-14-e12",
+     "q": "Sam, summer analyst, says this. How do you reply?",
+     "claim": "Free cash flow was negative this year, so the business is failing.",
+     "choices": [
+      "Agreed, because a healthy company should never spend more cash than it makes in a year.",
+      "Not failing, since free cash flow is a non-GAAP measure that investors tend to ignore.",
+      "Find the cause first. A year of heavy growth capex differs from falling profit.",
+      "Agreed, unless it can raise new debt or equity before the end of the fiscal year."
+     ],
+     "answer": 2,
+     "why": "If capex should drop back and operations are growing, a bad year may be a good investment. Falling sales and margins with thin cash is the real alarm.",
+     "stage": "A new situation"
+    },
+    {
+     "t": "explain",
+     "id": "accounting-s14-e2",
+     "stage": "In your own words",
+     "q": "Two companies have the same profit. Explain how one can be worth much more.",
+     "answer": "Profit is not what the owner can take out. One company may have to buy stock months before it is paid, and replace machines every year, so most of the profit goes back in. The other is paid up front and needs little equipment. It can hand almost all of its profit to the owner. I would pay for the cash, not for the profit.",
+     "look": [
+      "Money stuck in the business",
+      "Spending on machines",
+      "Pays for cash"
+     ]
+    },
+    {
+     "t": "teach",
+     "stage": "Back to the decision",
+     "title": "Which shop do you buy?",
+     "body": "Harbor pays $25M of tax, spends on machines about what they wear out, and frees $3M as it grows. That leaves $78M of free cash. Copperline manages $52M, and less when it grows.\n\nAt the same price, you buy Harbor. Then you ask for Copperline at a **lower** price. There is nothing wrong with it. It just needs more of your money."
+    },
+    {
+     "t": "teach",
+     "stage": "Where interviewers use this",
+     "title": "Say the sign aloud",
+     "body": "Everyone mixes up the sign once. So say it in words: \"Working capital went **up**, so more cash is stuck, so free cash flow goes **down**.\" If you say the sentence, you cannot get it wrong."
     }
    ]
   },
   {
-   "id": "accounting-15",
+   "id": "accounting-s15",
    "title": "Ratios and red flags",
    "goal": "Use a handful of ratios to ask better questions, and spot trouble early.",
+   "use": "A ratio is never an answer. The people who are good at this use them to find the next question.",
+   "story": true,
    "steps": [
     {
-     "t": "predict",
-     "id": "accounting-15-e1",
-     "q": "A retailer collects from customers in 4 days, holds stock for 36 days and pays suppliers after 60 days. How many days pass between paying for goods and collecting cash?",
-     "min": -60,
-     "max": 100,
-     "step": 5,
-     "unit": "",
-     "answer": -20,
-     "close": 5,
-     "reveal": "**Minus 20 days**: 36 + 4 - 60. It has the customer's cash about three weeks before it pays the supplier. This is the cash conversion cycle."
+     "t": "teach",
+     "stage": "The decision",
+     "title": "Three days before the collapse",
+     "body": "On paper the company looks fine. Profits have grown for sixteen quarters. The current ratio is 2x. The shares are near their high.\n\nOne analyst has written on page 3 of her notes: \"**Receivables +61%. Sales +12%. Why?**\"\n\nThree days later the shares lose 80%. She was not a genius. She compared two lines and could not explain them. What else did she look at?"
     },
     {
      "t": "teach",
-     "title": "EBIT, EBITDA and NOPAT",
-     "body": "**EBIT** is operating income. It counts depreciation, so it reflects past capital spending.\n\n**EBITDA** adds back D&A. It is a rough stand-in for operating cash flow before interest, tax and working capital, and it ignores capex.\n\n**NOPAT** is `EBIT x (1 - t)`: after-tax operating profit as if there were no debt.\n\nEBITDA is for comparing companies. It is not cash.",
-     "say": "EBITDA ignores capex, interest, tax and working capital, and all four use cash."
+     "stage": "Work it out",
+     "title": "How many days?",
+     "body": "Turn balances into **days**, and you can picture them.\n\n- Days that customers take to pay: receivables / revenue x 365\n- Days that goods sit: inventory / COGS x 365\n- Days that you take to pay: payables / COGS x 365\n\nThe first two, less the third, is the **cash conversion cycle**: how long your own money is away. A supermarket sells milk in 4 days and pays for it in 60. Its suppliers finance it.\n\nThe number says little alone. **The change** in it says a lot."
+    },
+    {
+     "t": "num",
+     "id": "accounting-15-e5",
+     "q": "COGS is $730M and average inventory is $80M. How many days does stock sit before it is sold?",
+     "answer": 40,
+     "tol": 0.5,
+     "unit": "",
+     "steps": [
+      "Inventory turnover: 730 / 80 = 9.125",
+      "Days: 365 / 9.125 = 40"
+     ],
+     "why": "Turnover uses COGS because inventory is held at cost. Using revenue would make stock look faster than it is.",
+     "stage": "Your turn"
+    },
+    {
+     "t": "num",
+     "id": "accounting-s15-e1",
+     "stage": "Your turn",
+     "q": "A company has $87M of receivables on $560M of sales. Last year it had $41M on $500M. How many days longer do customers now take to pay?",
+     "answer": 26.8,
+     "tol": 0.6,
+     "unit": "",
+     "steps": [
+      "Now: 87 / 560 x 365 = 56.7 days",
+      "Before: 41 / 500 x 365 = 29.9 days",
+      "Difference: 26.8 days"
+     ],
+     "why": "Either customers are in trouble, or it sold to people who are not ready to pay, or some of these sales are not sales yet."
+    },
+    {
+     "t": "teach",
+     "stage": "Work it out",
+     "title": "Three ways to say \"profit\"",
+     "body": "- **EBIT**: after wear and tear. It respects that machines cost money\n- **EBITDA**: before it. Good for comparing companies with different machines. **Not cash**: it forgets capex, tax and working capital\n- **NOPAT** = EBIT x (1 - t): profit as if there were no debt\n\nWarren Buffett has asked for years whether people think that the tooth fairy pays for capital spending. When somebody only shows you EBITDA, ask for the rest."
     },
     {
      "t": "num",
@@ -8380,37 +9575,14 @@
       "Operating cash flow: 86.25 + 60 - 20 = 126.25",
       "After capex and debt: 126.25 - 90 - 40 = -3.75"
      ],
-     "why": "EBITDA of $200M turned into a small cash shortfall. This is how a company with healthy EBITDA can still run out of money."
+     "why": "EBITDA of $200M turned into a small cash shortfall. This is how a company with healthy EBITDA can still run out of money.",
+     "stage": "Your turn"
     },
     {
      "t": "teach",
-     "title": "Returns",
-     "body": "**ROE** = net income / average equity. Profit per dollar of owners' money.\n\n**ROA** = net income / average assets. Profit per dollar of everything used.\n\n**ROIC** = NOPAT / average (debt + equity). Operating profit per dollar from all investors, and the fairest for comparing companies with different debt.\n\nUse **averages**, because income covers a year and the balance sheet is one day.",
-     "visual": {
-      "type": "table",
-      "head": [
-       "Ratio",
-       "Top",
-       "Bottom"
-      ],
-      "rows": [
-       [
-        "ROE",
-        "Net income",
-        "Average equity"
-       ],
-       [
-        "ROA",
-        "Net income",
-        "Average assets"
-       ],
-       [
-        "ROIC",
-        "NOPAT",
-        "Average debt + equity"
-       ]
-      ]
-     }
+     "stage": "Work it out",
+     "title": "Is it a good business?",
+     "body": "$80M of profit. Good? It depends on how much money it took to earn it.\n\n- **ROIC** = NOPAT / average (debt + equity): for everybody's money\n- **ROE** = net income / average equity: for the owners' money\n- **ROA** = net income / average assets: for everything it uses\n\nDebt can push ROE up without making anything better. So look at **ROIC** first. If it is above the cost of the money, growth makes owners richer. If below, growth makes them poorer."
     },
     {
      "t": "num",
@@ -8424,7 +9596,8 @@
       "Average invested capital: (450 + 550) / 2 = 500",
       "ROIC: 60 / 500 = 12%"
      ],
-     "why": "Compare 12% with the cost of capital. Above it, growth creates value. Below it, growth destroys value."
+     "why": "Compare 12% with the cost of capital. Above it, growth creates value. Below it, growth destroys value.",
+     "stage": "Your turn"
     },
     {
      "t": "match",
@@ -8452,37 +9625,8 @@
        "How much profit is paid out?"
       ]
      ],
-     "why": "These are leverage, interest coverage, the current ratio, asset turnover and the payout ratio. Each one starts an investigation and does not finish it."
-    },
-    {
-     "t": "num",
-     "id": "accounting-15-e5",
-     "q": "COGS is $730M and average inventory is $80M. How many days does stock sit before it is sold?",
-     "answer": 40,
-     "tol": 0.5,
-     "unit": "",
-     "steps": [
-      "Inventory turnover: 730 / 80 = 9.125",
-      "Days: 365 / 9.125 = 40"
-     ],
-     "why": "Turnover uses COGS because inventory is held at cost. Using revenue would make stock look faster than it is."
-    },
-    {
-     "t": "event",
-     "title": "Lehman's quarter-end trick",
-     "year": 2008,
-     "body": "In a normal repo, a bank borrows cash against securities that stay on its books. Lehman Brothers used a version called **Repo 105**, putting up securities worth at least 105% of the cash. That let it call the loan a **sale**. It used the cash to pay down other debt just before reporting, then bought the securities back. About $50 billion left its balance sheet at the end of the second quarter of 2008, taking net leverage from 13.9x to 12.1x.",
-     "point": "The balance sheet is a photo of one day. If leverage always looks best on the last day of a quarter, ask what the average day looked like.",
-     "sources": [
-      {
-       "title": "Wharton on Repo 105",
-       "url": "https://knowledge.wharton.upenn.edu/article/lehmans-demise-and-repo-105-no-accounting-for-deception/"
-      },
-      {
-       "title": "Report of Anton R. Valukas",
-       "url": "https://en.wikipedia.org/wiki/Report_of_Anton_R._Valukas"
-      }
-     ]
+     "why": "These are leverage, interest coverage, the current ratio, asset turnover and the payout ratio. Each one starts an investigation and does not finish it.",
+     "stage": "Your turn"
     },
     {
      "t": "mcq",
@@ -8495,7 +9639,8 @@
       "It wrote off a lot of goodwill, so assets and equity both fell sharply"
      ],
      "answer": 2,
-     "why": "Same net income on top of both, so look at the bottoms. Assets per dollar of equity fell from 2.5x (15 / 6) to 1.5x (12 / 8), so leverage dropped. Borrowing for buybacks pushes ROE up, not down."
+     "why": "Same net income on top of both, so look at the bottoms. Assets per dollar of equity fell from 2.5x (15 / 6) to 1.5x (12 / 8), so leverage dropped. Borrowing for buybacks pushes ROE up, not down.",
+     "stage": "Your turn"
     },
     {
      "t": "chain",
@@ -8563,7 +9708,86 @@
        "note": "NOPAT and total capital are about the same."
       }
      ],
-     "why": "ROE went up and nothing got better. Checking leverage, coverage and ROIC alongside ROE is how you catch it."
+     "why": "ROE went up and nothing got better. Checking leverage, coverage and ROIC alongside ROE is how you catch it.",
+     "stage": "Your turn"
+    },
+    {
+     "t": "dial",
+     "id": "accounting-s15-e2",
+     "stage": "Your turn",
+     "q": "A company earns 10% on the $100M it uses, before interest and tax. Debt costs 6% and tax is 25%. How much debt makes ROE at least 11% while interest is still covered 3 times?",
+     "inputs": [
+      {
+       "cell": "B1",
+       "label": "Debt, of the $100M",
+       "min": 0,
+       "max": 90,
+       "step": 5,
+       "start": 0,
+       "unit": "$M"
+      }
+     ],
+     "cells": {
+      "B2": "=B1*0.06",
+      "B3": "=(10-B2)*0.75",
+      "B4": "=B3/(100-B1)*100",
+      "B5": "=IF(B1>0,10/B2,99)"
+     },
+     "out": [
+      {
+       "cell": "B3",
+       "label": "Net income",
+       "unit": "$M"
+      },
+      {
+       "cell": "B4",
+       "label": "ROE",
+       "unit": "%"
+      },
+      {
+       "cell": "B5",
+       "label": "EBIT / interest",
+       "unit": "x"
+      }
+     ],
+     "checks": [
+      {
+       "label": "ROE is at least 11%",
+       "f": "=IF(B4>=11,1,0)"
+      },
+      {
+       "label": "Interest is covered at least 3 times",
+       "f": "=IF(B5>=3,1,0)"
+      }
+     ],
+     "answer": [
+      55
+     ],
+     "why": "$55M, and the business itself did not improve at all. ROE went from 7.5% to 11% because owners put in less and risk more. Now you know what to ask when somebody is proud of a high ROE."
+    },
+    {
+     "t": "teach",
+     "stage": "Work it out",
+     "title": "The lines that liars cannot hide",
+     "body": "You can move profit around with opinions. It is much harder to invent cash. So most trouble shows as a **gap**.\n\n- Profit grows, operating cash does not\n- Receivables or inventory grow faster than sales\n- Debt is always lowest on the last day of the quarter\n- Payables last much longer than those of rivals\n- \"One-time\" costs every single year\n\nNone of these proves anything. Each earns a question."
+    },
+    {
+     "t": "event",
+     "title": "Lehman's quarter-end trick",
+     "year": 2008,
+     "body": "In a normal repo, a bank borrows cash against securities that stay on its books. Lehman Brothers used a version called **Repo 105**, putting up securities worth at least 105% of the cash. That let it call the loan a **sale**. It used the cash to pay down other debt just before reporting, then bought the securities back. About $50 billion left its balance sheet at the end of the second quarter of 2008, taking net leverage from 13.9x to 12.1x.",
+     "point": "The balance sheet is a photo of one day. If leverage always looks best on the last day of a quarter, ask what the average day looked like.",
+     "sources": [
+      {
+       "title": "Wharton on Repo 105",
+       "url": "https://knowledge.wharton.upenn.edu/article/lehmans-demise-and-repo-105-no-accounting-for-deception/"
+      },
+      {
+       "title": "Report of Anton R. Valukas",
+       "url": "https://en.wikipedia.org/wiki/Report_of_Anton_R._Valukas"
+      }
+     ],
+     "stage": "It really happened"
     },
     {
      "t": "event",
@@ -8576,34 +9800,8 @@
        "title": "Enron 8-K, November 8, 2001",
        "url": "https://www.sec.gov/Archives/edgar/data/0001024401/000095012901503835/h91831e8-k.txt"
       }
-     ]
-    },
-    {
-     "t": "intern",
-     "id": "accounting-15-e8",
-     "q": "Sam, summer analyst, says this. How do you reply?",
-     "claim": "The current ratio is 2x, so this company is safe. It has twice what it needs.",
-     "choices": [
-      "Agreed. Anything above 1.5x means that a company cannot have a cash problem this year.",
-      "It depends on what is inside. Slow receivables against wages due Friday is not safe.",
-      "The ratio is too high to be safe, because current liabilities ought to exceed assets.",
-      "Agreed, as long as inventory makes up most of the current assets on the balance sheet."
      ],
-     "answer": 1,
-     "why": "If assets are cash and liabilities are deferred revenue, 2x is excellent. If assets are old receivables and stock, and liabilities are payroll and tax, it could be in trouble."
-    },
-    {
-     "t": "mcq",
-     "id": "accounting-15-e9",
-     "q": "Which business should have the higher asset turnover, and why?",
-     "choices": [
-      "A supermarket chain, as it sells huge volume from fairly few owned assets",
-      "An airline, as each aircraft flies several times a day at a high ticket price",
-      "A supermarket chain, as its profit margins are far higher than an airline's",
-      "An airline, as its planes are recorded on the balance sheet at resale value"
-     ],
-     "answer": 0,
-     "why": "Turnover is revenue over assets. Aircraft are costly and essential. Supermarkets earn thin margins but turn their stock many times a year. Leased assets now count too, which narrows the gap."
+     "stage": "It really happened"
     },
     {
      "t": "event",
@@ -8616,7 +9814,8 @@
        "title": "The Construction Index on Carillion",
        "url": "https://www.theconstructionindex.co.uk/news/view/carillion-hid-debt-burden-of-its-reverse-factoring"
       }
-     ]
+     ],
+     "stage": "It really happened"
     },
     {
      "t": "bucket",
@@ -8652,7 +9851,61 @@
        0
       ]
      ],
-     "why": "Receivables racing ahead of sales can mean customers are not paying, or that sales were booked too early. Collecting fast and paying slowly shows bargaining power when it is stable."
+     "why": "Receivables racing ahead of sales can mean customers are not paying, or that sales were booked too early. Collecting fast and paying slowly shows bargaining power when it is stable.",
+     "stage": "A new situation"
+    },
+    {
+     "t": "mcq",
+     "id": "accounting-15-e9",
+     "q": "Which business should have the higher asset turnover, and why?",
+     "choices": [
+      "A supermarket chain, as it sells huge volume from fairly few owned assets",
+      "An airline, as each aircraft flies several times a day at a high ticket price",
+      "A supermarket chain, as its profit margins are far higher than an airline's",
+      "An airline, as its planes are recorded on the balance sheet at resale value"
+     ],
+     "answer": 0,
+     "why": "Turnover is revenue over assets. Aircraft are costly and essential. Supermarkets earn thin margins but turn their stock many times a year. Leased assets now count too, which narrows the gap.",
+     "stage": "A new situation"
+    },
+    {
+     "t": "intern",
+     "id": "accounting-15-e8",
+     "q": "Sam, summer analyst, says this. How do you reply?",
+     "claim": "The current ratio is 2x, so this company is safe. It has twice what it needs.",
+     "choices": [
+      "Agreed. Anything above 1.5x means that a company cannot have a cash problem this year.",
+      "It depends on what is inside. Slow receivables against wages due Friday is not safe.",
+      "The ratio is too high to be safe, because current liabilities ought to exceed assets.",
+      "Agreed, as long as inventory makes up most of the current assets on the balance sheet."
+     ],
+     "answer": 1,
+     "why": "If assets are cash and liabilities are deferred revenue, 2x is excellent. If assets are old receivables and stock, and liabilities are payroll and tax, it could be in trouble.",
+     "stage": "A new situation"
+    },
+    {
+     "t": "explain",
+     "id": "accounting-s15-e3",
+     "stage": "In your own words",
+     "q": "What did the analyst see, and why did it matter?",
+     "answer": "Sales grew 12%, but the money that customers owed grew 61%. If you really sell 12% more, they should owe you about 12% more. So either customers had stopped paying, or the company was counting sales too early. Profit can be stretched with opinions, but if the cash does not come, something is wrong. She did not know what. She knew what to ask.",
+     "look": [
+      "Compared two lines that should move together",
+      "Gave possible reasons",
+      "Said it was a question and not a proof"
+     ]
+    },
+    {
+     "t": "teach",
+     "stage": "Back to the decision",
+     "title": "Page 3",
+     "body": "She did not know that it was fraud. She sold because nobody could answer her question.\n\nYou now have the whole set: what profit is, where cash goes, what waits on the balance sheet, and which lines should move together. When they do not, **ask why**. That is accounting. The rest is names."
+    },
+    {
+     "t": "teach",
+     "stage": "Where interviewers use this",
+     "title": "End with a question",
+     "body": "\"What would you look at first in a company's accounts?\" Say: \"Whether profit turns into cash. Then I would compare receivables with sales.\" Then give the reason. Two lines and a reason beat a list of twelve ratios."
     }
    ]
   }

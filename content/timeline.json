@@ -145,7 +145,7 @@
   "title": "Waste Management stretches its trucks",
   "text": "In February 1998 Waste Management restated its results from 1992 through the third quarter of 1997. It had overstated pre-tax profit by about **$1.7 billion**, the largest restatement up to then. The SEC said executives had avoided depreciation by giving garbage trucks longer lives and inflated resale values without support.",
   "point": "Depreciation is an estimate: cost less salvage value, spread over useful life. Changing either guess changes profit without changing pre-tax cash, so compare a company's assumptions with its peers.",
-  "lesson": "accounting-5",
+  "lesson": "accounting-s5",
   "lessonTitle": "The walk-through script",
   "units": [
    "accounting"
@@ -263,7 +263,7 @@
   "title": "Enron's missing debt",
   "text": "Enron kept borrowings inside partnerships it said were independent. In November 2001 it admitted that several should have been **consolidated**. Restating cut net income for 1997 to 2000, for example from $893 million to $643 million in 1999, and lifted reported debt at the end of 2000 from $10.2 billion to $10.9 billion. It also cut equity by $1.2 billion, mostly for an accounting error.",
   "point": "Ratios are only as honest as the line between what is on and off the balance sheet. Read the notes on related parties and unconsolidated entities.",
-  "lesson": "accounting-15",
+  "lesson": "accounting-s15",
   "lessonTitle": "Ratios and red flags",
   "units": [
    "accounting"
@@ -318,7 +318,7 @@
   "title": "Amazon gets paid before it pays",
   "text": "In his letter to shareholders for 2004, Jeff Bezos named **free cash flow per share** as the measure Amazon most wanted to grow. He called its operating cycle cash generative: it turned inventory quickly and collected from customers before suppliers had to be paid. Inventory was $480 million on nearly $7 billion of sales, and free cash flow grew 38% to $477 million.",
   "point": "A company with fast stock, instant payment and slow payables has negative working capital. Suppliers fund its growth. If sales ever shrink, that cash flows back out.",
-  "lesson": "accounting-14",
+  "lesson": "accounting-s14",
   "lessonTitle": "Working capital and free cash flow",
   "units": [
    "accounting"
@@ -396,7 +396,7 @@
   "title": "Lehman's quarter-end trick",
   "text": "In a normal repo, a bank borrows cash against securities that stay on its books. Lehman Brothers used a version called **Repo 105**, putting up securities worth at least 105% of the cash. That let it call the loan a **sale**. It used the cash to pay down other debt just before reporting, then bought the securities back. About $50 billion left its balance sheet at the end of the second quarter of 2008, taking net leverage from 13.9x to 12.1x.",
   "point": "The balance sheet is a photo of one day. If leverage always looks best on the last day of a quarter, ask what the average day looked like.",
-  "lesson": "accounting-15",
+  "lesson": "accounting-s15",
   "lessonTitle": "Ratios and red flags",
   "units": [
    "accounting"
@@ -916,7 +916,7 @@
   "title": "Berkshire's $20.6 billion swing",
   "text": "Berkshire Hathaway earned $4.0 billion in 2018 under US GAAP. Inside that were $24.8 billion of operating earnings and a **$20.6 billion loss from falling unrealized gains** on its shares. Berkshire had not sold those shares. A new rule simply required price changes to go through net income. Warren Buffett told readers to look at operating earnings instead.",
   "point": "Unrealized gains and losses move net income without moving cash. When net income jumps, find out how much came from the business and how much from market prices.",
-  "lesson": "accounting-9",
+  "lesson": "accounting-s9",
   "lessonTitle": "Gains, losses and write-downs",
   "units": [
    "accounting"
@@ -933,7 +933,7 @@
   "title": "Carillion's payment float",
   "text": "UK builder Carillion collapsed in January 2018. A bank had been paying its suppliers early, with Carillion repaying the bank later, a setup called **reverse factoring**. Carillion showed what it owed as amounts due to **other creditors**. Moody's estimated as much as £498 million was really borrowing. The bank involved said its own exposure from the program was £91 million.",
   "point": "Very long payment terms can be hidden debt. If days payable climbs far above peers, ask who is really being owed. Labels move leverage ratios, not the obligation.",
-  "lesson": "accounting-15",
+  "lesson": "accounting-s15",
   "lessonTitle": "Ratios and red flags",
   "units": [
    "accounting"
@@ -1066,7 +1066,7 @@
   "title": "Kraft Heinz writes off $15.4 billion",
   "text": "In February 2019 Kraft Heinz reported results for the final quarter of 2018. It took **$15.4 billion** of non-cash impairments on goodwill and on brands, mainly the Kraft and Oscar Mayer trademarks. The quarter showed a net loss of $12.6 billion. Adjusted EBITDA for the year, which leaves out the impairments, was $7.1 billion.",
   "point": "An impairment uses no cash now, but it tells you the price paid was too high. Read it as news about past decisions and about how much those brands are expected to earn.",
-  "lesson": "accounting-11",
+  "lesson": "accounting-s11",
   "lessonTitle": "Buying companies and owning stakes",
   "units": [
    "accounting"
@@ -1750,7 +1750,7 @@
   "title": "IFRS 18 changes the starting line",
   "text": "A new standard, **IFRS 18**, applies to years beginning on or after January 1, 2027. Under the indirect method, IFRS companies must start from a defined **operating profit** line. For most non-financial companies, interest and dividends paid move to financing, and interest and dividends received move to investing. Today IFRS lets companies choose.",
   "point": "US GAAP still puts interest paid in operating. So the same company would show higher operating cash flow under IFRS 18. Always check classification before you compare across borders.",
-  "lesson": "accounting-12",
+  "lesson": "accounting-s12",
   "lessonTitle": "IFRS, US GAAP and leases",
   "units": [
    "accounting"
