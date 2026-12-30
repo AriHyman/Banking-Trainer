@@ -10,11 +10,37 @@ import { Visual } from './visual.js';
 import { Icon, Rings } from './icons.js';
 import { Await, NotFound, Sources, useLoad } from './bits.js';
 import { findLesson, unitStyle, seedOf, lessonMinutes } from './units.js';
+import { fmt } from './numinput.js';
 import { mastery } from '../core/progress.js';
 
 export const TopBar = ({ exit, value, label, right }) => html`<div class="topbar">${typeof exit === 'function' ? html`<button type="button" class="quit" onClick=${exit} aria-label="Leave"><${Icon} name="x" size=${22} /></button>` : html`<a class="quit" href=${exit} aria-label="Leave"><${Icon} name="x" size=${22} /></a>`}
   <div class="pbar" role="progressbar" aria-label=${label || 'Progress'} aria-valuemin="0" aria-valuemax="100" aria-valuenow=${Math.round(value * 100)}><i style=${`width:${value * 100}%`}></i></div>
   ${right && html`<span class="mono small tright">${right}</span>`}</div>`;
+
+/** A solved problem, uncovered one line at a time. */
+function Worked({ step, onDone }) {
+  const [n, setN] = useState(0);
+  const all = n >= step.steps.length, last = useRef(null);
+  const go = () => (all ? onDone() : setN(n + 1));
+  useEffect(() => { if (n) last.current?.scrollIntoView({ block: 'nearest' }); }, [n]);
+  useLayoutEffect(() => {
+    const on = (e) => { if (e.key === 'Enter' && !e.target.closest?.('a,button,summary')) { e.preventDefault(); go(); } };
+    addEventListener('keydown', on); return () => removeEventListener('keydown', on);
+  });
+  return html`<div class="ex teach"><p class="over">Watch one solved</p><h2 class="q" tabindex="-1">${inline(step.q)}</h2>
+    <ol class="plain worked solve" aria-live="polite">${step.steps.slice(0, n).map((s, i) => html`<li ref=${i === n - 1 ? last : null}>${inline(s)}</li>`)}</ol>
+    ${all && html`<p class="sayit"><span>Answer: ${fmt(step.answer, step.unit)}</span>${inline(step.why)}</p>`}
+    <div class="bar"><button type="button" class="btn primary big grow" onClick=${go}>${all ? 'My turn' : n ? 'Next step' : 'Show the first step'}</button></div></div>`;
+}
+
+/** The lesson so far, to look back at while practicing. */
+function LookBack({ cards, onClose }) {
+  const ref = useRef(null);
+  useEffect(() => { ref.current?.showModal(); }, []);
+  return html`<dialog class="sheet" ref=${ref} onClose=${onClose} onClick=${(e) => { if (e.target === e.currentTarget) e.currentTarget.close(); }} aria-label="The lesson">
+    <div class="sheetin"><div class="row between"><h2 class="h3">The lesson</h2><button type="button" class="btn" onClick=${() => ref.current.close()}>Close</button></div>
+    ${cards.map((c) => html`<section><h3 class="h4">${inline(c.title)}</h3><${Text} class="body" text=${c.body} />${c.visual && html`<${Visual} visual=${c.visual} />`}</section>`)}</div></dialog>`;
+}
 
 export function Teach({ step, onDone }) {
   useLayoutEffect(() => {
@@ -41,6 +67,7 @@ export function Player({ initial, exit, onFinish, result, unitId }) {
   const [ses, setSes] = useState(initial);
   const [combo, setCombo] = useState(0);
   const [, tick] = useState(0);
+  const [back, setBack] = useState(false);
   const main = useRef(null), finished = useRef(false);
   const step = ses.steps[ses.index];
   const xp0 = useRef(getState().xp);
@@ -56,11 +83,15 @@ export function Player({ initial, exit, onFinish, result, unitId }) {
   };
   if (ses.done) return html`<div class="player end" ref=${main} style=${unitStyle(unitId)}>${result({ ses, xp: getState().xp - xp0.current })}</div>`;
   const passive = step.t === 'teach' || step.t === 'event';
+  const cards = ses.steps.slice(0, ses.index).filter((s) => s.t === 'teach');
   return html`<div class="player" ref=${main} style=${unitStyle(unitId || step.unitId)}>
     <${TopBar} exit=${exit} value=${sessionProgress(ses)} label=${ses.title} right=${combo >= 3 ? html`<span class="combo" key=${combo}>${combo} in a row</span>` : null} />
     <div class="stagewrap" key=${ses.index}>
       ${step.retry ? html`<p class="chip fill again">Another go at one you missed</p>` : null}
-      ${passive ? html`<${Teach} step=${step} onDone=${next} />`
+      ${step.phase === 'learn' ? html`<p class="phase">Lesson${ses.parts > 1 ? ` part ${step.part + 1}` : ''}, ${step.card} of ${step.cards}</p>`
+        : step.phase === 'practice' ? html`<p class="phase">Practice${cards.length > 0 && html`<button type="button" class="linkbtn" onClick=${() => setBack(true)}>Look back at the lesson</button>`}</p>` : null}
+      ${back && html`<${LookBack} cards=${cards} onClose=${() => setBack(false)} />`}
+      ${step.t === 'worked' ? html`<${Worked} step=${step} onDone=${next} />` : passive ? html`<${Teach} step=${step} onDone=${next} />`
         : html`<${Exercise} step=${step} onChecked=${step.t === 'lab' ? null : checked} onDone=${(r) => { if (step.t === 'lab') recordAnswer(step, { correct: true, confidence: 'think' }); next(r); }} />`}
     </div></div>`;
 }
@@ -101,7 +132,7 @@ function Lesson({ unit, lesson, next }) {
   if (!on) return html`<div class="player" style=${unitStyle(unit.id)}><${TopBar} exit=${`#/unit/${unit.id}`} value=${0} />
     <div class="stagewrap"><div class="ex intro"><p class="over"><span class="dot"></span> ${unit.title} <span class="muted">Lesson ${idx + 1} of ${unit.lessons.length}</span></p>
       <h1 tabindex="-1">${lesson.title}</h1><p class="lede">${inline(lesson.goal)}</p>
-      <p class="muted">${lesson.steps.length} short steps, about ${lessonMinutes(lesson)} minutes. Before each check you say how sure you are. Being sure and wrong is the most useful thing that can happen here.</p>
+      <p class="muted">About ${lessonMinutes(lesson)} minutes. First a short lesson, then practice. You can look back at the lesson at any time while you practice.</p>
       <p class="small muted keys">On a keyboard: number keys pick, Enter moves on.</p>
       <div class="bar"><button type="button" class="btn primary big grow" onClick=${() => setOn(true)}>Start the lesson</button></div></div></div></div>`;
   return html`<${Player} initial=${initial} unitId=${unit.id} exit=${`#/unit/${unit.id}`} onFinish=${(s) => completeLesson(lesson.id, s.score)}

@@ -8,7 +8,7 @@ import { makeGen } from './generators.js';
 import { dueIds } from './srs.js';
 import { makeRng, shuffle } from './rng.js';
 
-const PASSIVE = new Set(['teach', 'event', 'lab', 'predict']); // never scored, never requeued
+const PASSIVE = new Set(['teach', 'worked', 'event', 'lab', 'predict']); // never scored, never requeued
 export const isGraded = (step) => !PASSIVE.has(step?.t);
 const MAX_RETRIES = 2;
 const freshSeed = () => Math.floor(Math.random() * 2 ** 32);
@@ -60,7 +60,35 @@ function interleave(groups) {
 }
 const groupBy = (list, key) => [...list.reduce((m, x) => m.set(key(x), [...(m.get(key(x)) || []), x]), new Map()).values()];
 
-export const lessonSession = (lesson) => build('lesson', lesson.title, lesson.steps.map((s) => resolveStep(s)), { lessonId: lesson.id });
+const MAX_CARDS = 5; // a lesson with more teaching than this is split into two parts
+
+/** One solved problem to watch before practicing: a drill with other numbers, or else the lesson's first number question. */
+function workedExample(steps) {
+  const g = steps.find((s) => s.t === 'gen');
+  if (g) { const m = makeGen(g.gen, freshSeed()); return { step: { t: 'worked', q: m.q, steps: m.steps, answer: m.answer, unit: m.unit, why: m.why } }; }
+  const nums = steps.filter((s) => s.t === 'num' && s.steps?.length > 1);
+  if (nums.length < 2 || nums.length > 5) return null; // long runs of number questions build one model, so leave them whole
+  const { q, steps: lines, answer, unit, why } = nums[0];
+  return { step: { t: 'worked', q, steps: lines, answer, unit, why }, used: nums[0] };
+}
+
+/** Teaching first, then practice. Order inside each group is kept, so nothing is asked before the card it depends on. */
+export function lessonParts(lesson) {
+  const cards = lesson.steps.flatMap((s, i) => (s.t === 'teach' ? [i] : []));
+  const cut = cards.length > MAX_CARDS ? cards[Math.ceil(cards.length / 2)] : lesson.steps.length;
+  return [lesson.steps.slice(0, cut), lesson.steps.slice(cut)].filter((p) => p.length).map((p) => {
+    const learn = p.filter((s) => s.t === 'teach'), practice = p.filter((s) => s.t !== 'teach');
+    const ex = workedExample(practice);
+    return { learn: ex ? [...learn, ex.step] : learn, practice: practice.filter((s) => s !== ex?.used) };
+  });
+}
+export function lessonSession(lesson) {
+  const parts = lessonParts(lesson);
+  const steps = parts.flatMap(({ learn, practice }, i) => [
+    ...learn.map((s, n) => ({ ...s, phase: 'learn', part: i, card: n + 1, cards: learn.length })),
+    ...practice.map((s) => ({ ...resolveStep(s), phase: 'practice', part: i }))]);
+  return build('lesson', lesson.title, steps, { lessonId: lesson.id, parts: parts.length });
+}
 
 /**
  * Due items from every unit, mixed. If fewer than n are due, tops up with seen items that are due soonest.

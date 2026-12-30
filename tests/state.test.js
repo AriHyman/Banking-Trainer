@@ -102,13 +102,13 @@ const hit = { correct: true, confidence: 'think' }, miss = { correct: false, con
 
 test('missed exercises go to the back, with a limit', () => {
   let s = lessonSession(units[0].lessons[0]); const start = s;
-  assert.equal(s.steps[4].t, 'num'); assert.equal(s.steps[4].id, 'core-1-g');
-  s = advance(s); s = advance(s, miss); assert.equal(s.steps.length, 6); assert.deepEqual([s.steps[5].id, s.steps[5].retry], ['core-1-e1', 1]);
-  s = advance(s, { correct: false }); assert.equal(s.steps.length, 6); // predict never comes back
-  s = advance(s, hit); s = advance(s, miss); assert.equal(s.steps[6].id, 'core-1-g'); assert.equal(s.steps[6].t, 'num'); assert.notEqual(s.steps[6].seed, s.steps[4].seed);
-  s = advance(s, miss); assert.equal(s.steps[7].retry, 2); s = advance(s, hit); assert.equal(s.done, false); s = advance(s, miss);
-  assert.ok(s.done); assert.equal(s.steps.length, 8); assert.ok(Math.abs(s.score - 1 / 3) < 1e-9); assert.equal(advance(s, hit), s);
-  assert.equal(start.steps.length, 5); assert.equal(start.index, 0);
+  assert.equal(s.steps[5].t, 'num'); assert.equal(s.steps[5].id, 'core-1-g');
+  assert.equal(s.steps[1].t, 'worked'); s = advance(s); s = advance(s); s = advance(s, miss); assert.equal(s.steps.length, 7); assert.deepEqual([s.steps[6].id, s.steps[6].retry], ['core-1-e1', 1]);
+  s = advance(s, { correct: false }); assert.equal(s.steps.length, 7); // predict never comes back
+  s = advance(s, hit); s = advance(s, miss); assert.equal(s.steps[7].id, 'core-1-g'); assert.equal(s.steps[7].t, 'num'); assert.notEqual(s.steps[7].seed, s.steps[5].seed);
+  s = advance(s, miss); assert.equal(s.steps[8].retry, 2); s = advance(s, hit); assert.equal(s.done, false); s = advance(s, miss);
+  assert.ok(s.done); assert.equal(s.steps.length, 9); assert.ok(Math.abs(s.score - 1 / 3) < 1e-9); assert.equal(advance(s, hit), s);
+  assert.equal(start.steps.length, 6); assert.equal(start.index, 0);
 });
 test('review mixes units, due items first', () => {
   const srs = Object.fromEntries(units.flatMap((u) => u.lessons.flatMap((l) => [[`${l.id}-e1`, { due: NOON - DAY, lapses: 0 }], [`${l.id}-e2`, { due: NOON + DAY, lapses: 0 }]])));
@@ -124,4 +124,15 @@ test('checkpoints and interviews are repeatable and in scope', () => {
   const i = interviewSession(units, { count: 5, unitIds: ['ev', 'dcf'], level: 'basic' }, 3); assert.equal(i.steps.length, 4); assert.ok(i.steps.every((x) => x.t === 'recite' && x.level === 'basic' && x.unitId !== 'core'));
   assert.equal(advance(i, miss).steps.length, 4); assert.equal(interviewSession(units, { count: 7 }, 'z').steps.length, 7);
   assert.equal(indexSteps(units).get('ev-2-e1').lessonId, 'ev-2');
+});
+
+test('every lesson teaches before it asks', async () => {
+  const { loadUnits } = await import('../js/core/content.js');
+  const { lessonSession } = await import('../js/core/session.js');
+  for (const u of await loadUnits()) for (const l of u.lessons) {
+    const s = lessonSession(l).steps;
+    const q = s.findIndex((x) => x.phase === 'practice');
+    assert.ok(q >= 2, `${l.id} asks after only ${q} cards`);
+    assert.equal(s.filter((x) => x.t === 'teach').length, l.steps.filter((x) => x.t === 'teach').length, l.id);
+  }
 });
