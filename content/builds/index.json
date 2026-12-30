@@ -99,6 +99,15 @@
   "steps": 22
  },
  {
+  "id": "full-dcf",
+  "kind": "model",
+  "title": "The full DCF, from past accounts",
+  "unit": "dcf",
+  "minutes": 70,
+  "blurb": "Three past years, working capital by days, a discount rate from peers, mid-year timing, two terminal values that check each other, and sensitivity tables.",
+  "steps": 62
+ },
+ {
   "id": "project-dcf",
   "kind": "project",
   "title": "Fix the broken DCF",
@@ -117,6 +126,15 @@
   "steps": 24
  },
  {
+  "id": "full-merger",
+  "kind": "model",
+  "title": "The full merger model",
+  "unit": "merger",
+  "minutes": 80,
+  "blurb": "Price, goodwill, a combined balance sheet, three years of EPS, debt paydown, contribution, cash or stock, and the table for the board.",
+  "steps": 93
+ },
+ {
   "id": "project-merger",
   "kind": "project",
   "title": "Cash, debt or stock?",
@@ -133,6 +151,15 @@
   "minutes": 25,
   "blurb": "Buy a company with 6 turns of debt, sweep the cash for five years, sell it, and find the IRR.",
   "steps": 27
+ },
+ {
+  "id": "full-lbo",
+  "kind": "model",
+  "title": "The full LBO, every schedule",
+  "unit": "lbo",
+  "minutes": 90,
+  "blurb": "Sources and uses, closing balance sheet, three statements, revolver, cash sweep, returns by year and a sensitivity table. The version a bank builds.",
+  "steps": 94
  },
  {
   "id": "project-lbo",

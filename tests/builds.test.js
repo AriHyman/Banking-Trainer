@@ -50,3 +50,22 @@ test('models agree with the finance library and balance', () => {
   const l = g('model-lbo'); near(l('B32') - l('B17'), l('B35') + l('B36') + l('B37') - 20);
   const m = g('model-bond'); near(m('B13'), m('B14')); near(m('B27'), 0.06);
 });
+const rowOf = (b, g, label, from = 1) => { for (let r = from; r <= b.rows; r++) if (g('A' + r) === label) return r; throw Error(label); };
+test('the full LBO balances in the plan and in a recession, and its table agrees with its IRR', () => {
+  const b = load('full-lbo'), base = solved(b), g0 = calc(base), at = (l) => rowOf(b, g0, l), sg = at('Sales growth'), m = at('EBITDA margin'), chk = at('6. BALANCE SHEET') + 12;
+  assert.equal(g0('A' + chk), 'Check: must be zero');
+  for (const [growth, margin] of [['5%', '15%'], ['-15%', '8%'], ['30%', '20%']]) {
+    const g = calc({ ...base, [`C${sg}`]: growth, [`C${m}`]: margin, [`D${m}`]: margin });
+    for (const c of 'BCDEFG') assert.ok(Math.abs(g(c + chk)) < 1e-6, `${growth} ${c}`);
+    assert.ok(Math.abs(g('D' + at('Pay 8.0x')) - g('G' + at('IRR'))) < 1e-9);
+  }
+});
+test('the full DCF: both terminal values imply each other, and the table agrees with the answer', () => {
+  const b = load('full-dcf'), base = solved(b), g = calc(base), at = (l) => rowOf(b, g, l);
+  const x = at('Exit multiple, or growth'), imp = x + 3, tv = x + 1, w = at('WACC'), z = at('WACC 10%');
+  const swap = calc({ ...base, [`C${x}`]: String(g('B' + imp)) });
+  assert.ok(Math.abs(swap('C' + imp) - g('B' + x)) < 1e-9);
+  const t = calc({ ...base, [`B${z}`]: String(g('B' + w)) });
+  assert.ok(Math.abs(t('D' + z) - g('B' + at('Enterprise value'))) < 1e-6);
+  assert.ok(g('B' + tv) > 0);
+});

@@ -1,0 +1,951 @@
+{
+ "id": "full-dcf",
+ "kind": "model",
+ "unit": "dcf",
+ "title": "The full DCF, from past accounts",
+ "minutes": 70,
+ "blurb": "Three past years, working capital by days, a discount rate from peers, mid-year timing, two terminal values that check each other, and sensitivity tables.",
+ "intro": "**Tarrant Valves** has three years of accounts and four listed peers. What is one share worth?\n\nBuild the shorter DCF first if you have not. In this version nothing is handed to you: margins, day counts and the discount rate all come from data. It saves after each step.",
+ "end": {
+  "start": "C21",
+  "text": "You built a full DCF from past accounts, with a discount rate from peers and two terminal values that check each other.",
+  "say": "My range is about $23 to $25 a share. The 9 times exit assumes roughly 3% growth forever, which is the part I would argue about first.",
+  "play": [
+   "Let customers pay later: set the five DSO cells in row 26 to 65. How much value disappears?",
+   "Set the size premium in B58 to 0%. How much of your price came from one debatable input?",
+   "Set the exit multiple in B70 to 13. What growth does it imply now? Would you say that out loud?"
+  ]
+ },
+ "rows": 95,
+ "cols": 7,
+ "cells": {
+  "A1": "1. THREE PAST YEARS, $M",
+  "B1": "Year -2",
+  "C1": "Year -1",
+  "D1": "Year 0",
+  "A2": "Sales",
+  "B2": "620",
+  "C2": "668",
+  "D2": "720",
+  "A3": "Cost of goods sold",
+  "B3": "403",
+  "C3": "431",
+  "D3": "461",
+  "A4": "Selling and office costs",
+  "B4": "118",
+  "C4": "126",
+  "D4": "142",
+  "A5": "One-time cost inside those",
+  "B5": "0",
+  "C5": "0",
+  "D5": "6",
+  "A6": "D&A",
+  "B6": "22",
+  "C6": "24",
+  "D6": "25",
+  "A7": "CapEx",
+  "B7": "25",
+  "C7": "27",
+  "D7": "29",
+  "A8": "Receivables",
+  "B8": "85",
+  "C8": "92",
+  "D8": "99",
+  "A9": "Inventory",
+  "B9": "77",
+  "C9": "83",
+  "D9": "88",
+  "A10": "Payables",
+  "B10": "50",
+  "C10": "53",
+  "D10": "57",
+  "A11": "Adjusted EBITDA",
+  "A12": "EBITDA margin",
+  "A13": "Sales growth",
+  "A14": "Cost of goods, % of sales",
+  "A15": "Office costs, % of sales",
+  "A16": "Days to collect (DSO)",
+  "A17": "Days in stock (DIH)",
+  "A18": "Days to pay (DPO)",
+  "A20": "2. YOUR ASSUMPTIONS",
+  "B20": "0",
+  "C20": "1",
+  "D20": "2",
+  "E20": "3",
+  "F20": "4",
+  "G20": "5",
+  "A21": "Sales growth",
+  "C21": "7%",
+  "D21": "6%",
+  "E21": "5%",
+  "F21": "4%",
+  "G21": "3%",
+  "A22": "Cost of goods, % of sales",
+  "C22": "64%",
+  "D22": "64%",
+  "E22": "64%",
+  "F22": "64%",
+  "G22": "64%",
+  "A23": "Office costs, % of sales",
+  "C23": "19%",
+  "D23": "19%",
+  "E23": "19%",
+  "F23": "19%",
+  "G23": "19%",
+  "A24": "D&A, % of sales",
+  "C24": "3.5%",
+  "D24": "3.5%",
+  "E24": "3.5%",
+  "F24": "3.5%",
+  "G24": "3.5%",
+  "A25": "CapEx, % of sales",
+  "C25": "4.0%",
+  "D25": "3.9%",
+  "E25": "3.8%",
+  "F25": "3.7%",
+  "G25": "3.6%",
+  "A26": "DSO",
+  "C26": "50",
+  "D26": "50",
+  "E26": "50",
+  "F26": "50",
+  "G26": "50",
+  "A27": "DIH",
+  "C27": "70",
+  "D27": "70",
+  "E27": "70",
+  "F27": "70",
+  "G27": "70",
+  "A28": "DPO",
+  "C28": "45",
+  "D28": "45",
+  "E28": "45",
+  "F28": "45",
+  "G28": "45",
+  "A29": "Tax rate",
+  "B29": "25%",
+  "A31": "3. FREE CASH FLOW",
+  "A32": "Sales",
+  "A33": "Cost of goods sold",
+  "A34": "Office costs",
+  "A35": "EBITDA",
+  "A36": "D&A",
+  "A37": "EBIT",
+  "A38": "Tax on EBIT",
+  "A39": "NOPAT",
+  "A40": "Receivables",
+  "A41": "Inventory",
+  "A42": "Payables",
+  "A43": "Working capital",
+  "A44": "Increase in working capital",
+  "A45": "CapEx",
+  "A46": "Unlevered free cash flow",
+  "A48": "4. THE DISCOUNT RATE",
+  "B48": "Beta",
+  "C48": "Debt / equity",
+  "D48": "Tax rate",
+  "E48": "Beta, no debt",
+  "A49": "Peer 1: Aldine Pumps",
+  "B49": "1.25",
+  "C49": "30%",
+  "D49": "25%",
+  "A50": "Peer 2: Corrigan Flow",
+  "B50": "1.10",
+  "C50": "15%",
+  "D50": "24%",
+  "A51": "Peer 3: Weiss Valves",
+  "B51": "1.35",
+  "C51": "45%",
+  "D51": "26%",
+  "A52": "Peer 4: Norden Seals",
+  "B52": "1.05",
+  "C52": "20%",
+  "D52": "22%",
+  "A53": "Average beta, no debt",
+  "A54": "Target debt, % of capital",
+  "B54": "20%",
+  "A55": "Beta for our company",
+  "A56": "Risk-free rate",
+  "B56": "4.25%",
+  "A57": "Equity risk premium",
+  "B57": "5.0%",
+  "A58": "Size premium",
+  "B58": "1.0%",
+  "A59": "Cost of equity",
+  "A60": "Cost of debt, before tax",
+  "B60": "6.5%",
+  "A61": "WACC",
+  "A63": "5. PRESENT VALUE",
+  "A64": "Years until the cash arrives",
+  "A65": "Discount factor",
+  "A66": "Present value",
+  "A67": "Sum of the five years",
+  "A69": "6. TERMINAL VALUE",
+  "B69": "By multiple",
+  "C69": "By growth",
+  "A70": "Exit multiple, or growth",
+  "B70": "9.0",
+  "C70": "2.5%",
+  "A71": "Terminal value",
+  "A72": "Its value today",
+  "A73": "What it implies: growth, or multiple",
+  "A75": "7. TO A SHARE PRICE",
+  "B75": "By multiple",
+  "C75": "By growth",
+  "A76": "Enterprise value",
+  "A77": "Terminal value, % of the total",
+  "A78": "Debt",
+  "B78": "180",
+  "A79": "Owned by others in a subsidiary",
+  "B79": "12",
+  "A80": "Cash",
+  "B80": "45",
+  "A81": "Equity value",
+  "A82": "Shares, M",
+  "B82": "40",
+  "A83": "Options, M",
+  "B83": "2",
+  "A84": "Option price",
+  "B84": "$15.00",
+  "A85": "Price per share",
+  "A87": "8. ENTERPRISE VALUE, IF WRONG",
+  "B87": "Exit at:",
+  "C87": "8.0",
+  "D87": "9.0",
+  "E87": "10.0",
+  "A88": "WACC 9%",
+  "B88": "9.0%",
+  "A89": "WACC 10%",
+  "B89": "10.0%",
+  "A90": "WACC 11%",
+  "B90": "11.0%",
+  "A92": "9. GROWTH EACH ONE IMPLIES",
+  "B92": "Exit at:",
+  "C92": "8.0",
+  "D92": "9.0",
+  "E92": "10.0",
+  "A93": "WACC 9%",
+  "B93": "9.0%",
+  "A94": "WACC 10%",
+  "B94": "10.0%",
+  "A95": "WACC 11%",
+  "B95": "11.0%"
+ },
+ "fmt": {},
+ "steps": [
+  {
+   "guide": true,
+   "title": "The whole model in one picture",
+   "teach": "The short DCF gave you the idea. This one builds every number the way a bank would: from past accounts, day counts, and a discount rate based on peers.\n\nIt saves after each step.",
+   "visual": {
+    "type": "flow",
+    "steps": [
+     "1. Learn from three past years",
+     "2. Choose assumptions you can defend",
+     "3. Free cash flow for five years",
+     "4. A discount rate from peers",
+     "5. Bring the cash to today",
+     "6. Value everything after year 5, twice",
+     "7. From the company to one share",
+     "8 and 9. Tables: what if you are wrong?"
+    ]
+   }
+  },
+  {
+   "guide": true,
+   "title": "Every input, and where it comes from",
+   "teach": "**Tarrant Valves** makes valves for water plants. Tap each input.",
+   "visual": {
+    "type": "statement",
+    "title": "The numbers you are given",
+    "rows": [
+     [
+      "Three past years",
+      "620, 668, 720",
+      "From the 10-K. Read the notes, because one-time costs hide inside normal lines."
+     ],
+     [
+      "One-time cost",
+      "6",
+      "A plant closing, described in the notes. Ask whether it happens every few years."
+     ],
+     [
+      "Sales growth",
+      "7% falling to 3%",
+      "Start near the past, then fade. No company outgrows the economy forever."
+     ],
+     [
+      "Cost and office %",
+      "64% and 19%",
+      "The past average, unless you can name what changes."
+     ],
+     [
+      "CapEx and D&A",
+      "4.0% to 3.6%, and 3.5%",
+      "They should meet near the end. A company that grows forever must spend at least what wears out."
+     ],
+     [
+      "DSO, DIH, DPO",
+      "50, 70, 45",
+      "From the past. Compare with peers."
+     ],
+     [
+      "Tax rate",
+      "25%",
+      "US federal 21% plus state. Older books often use 35% to 40%."
+     ],
+     [
+      "Peer betas",
+      "1.05 to 1.35",
+      "From a data service. Check the period and index used."
+     ],
+     [
+      "Peer debt / equity",
+      "15% to 45%",
+      "Use market value for equity."
+     ],
+     [
+      "Target debt",
+      "20%",
+      "What the company aims for, or the peer average."
+     ],
+     [
+      "Risk-free rate",
+      "4.25%",
+      "The yield on a long US Treasury bond on the day you value."
+     ],
+     [
+      "Equity risk premium",
+      "5.0%",
+      "Many banks use 5% to 6%, and set one number for everybody."
+     ],
+     [
+      "Size premium",
+      "1.0%",
+      "Extra return for small companies. Some banks skip it. If you use it, say so."
+     ],
+     [
+      "Cost of debt",
+      "6.5%",
+      "The yield on its bonds, or on bonds with the same rating."
+     ],
+     [
+      "Exit multiple",
+      "9.0x",
+      "From peers today. Do not use a peak."
+     ],
+     [
+      "Growth forever",
+      "2.5%",
+      "Close to long-run inflation. Above about 3% needs a very good story."
+     ],
+     [
+      "Debt, cash, others' share",
+      "180, 45, 12",
+      "The newest balance sheet."
+     ],
+     [
+      "Shares and options",
+      "40M, 2M at $15",
+      "From the newest filing."
+     ]
+    ]
+   }
+  },
+  {
+   "title": "Part 1: what do the past years teach you?",
+   "teach": "A forecast with no past is a guess. Turn each past number into a **rate**: a margin, a growth rate, a number of days. Rates can be carried forward. Dollars cannot."
+  },
+  {
+   "at": "B11",
+   "f": "=B2-B3-B4+B5",
+   "title": "Adjusted EBITDA",
+   "teach": "Take normal costs off sales, then add back the cost that will not return. Here D&A is not inside the cost lines, so there is nothing to add back for it. Always check that in the notes.",
+   "do": "find adjusted EBITDA two years ago, then copy it across.",
+   "hint": "Sales - cost of goods - office costs + the one-time cost.",
+   "why": "$99M, $111M, $123M.",
+   "fmt": "n1",
+   "fill": "C11:D11"
+  },
+  {
+   "at": "B12",
+   "f": "=B11/B2",
+   "title": "The margin",
+   "teach": "Profit in dollars grows with the company. The margin tells you if the business is getting better.",
+   "do": "find the EBITDA margin, then copy it across.",
+   "hint": "Adjusted EBITDA over sales.",
+   "why": "16.0% to 17.1%. It is rising. Ask why before you assume more of it.",
+   "fmt": "pct",
+   "fill": "C12:D12"
+  },
+  {
+   "at": "C13",
+   "f": "=C2/B2-1",
+   "title": "Sales growth",
+   "teach": "Growth needs a year before it, so start in the second column.",
+   "do": "find growth last year, then copy it across.",
+   "hint": "This year over last year, minus 1.",
+   "why": "Between 7% and 8% a year.",
+   "fmt": "pct",
+   "fill": "D13"
+  },
+  {
+   "at": "B14",
+   "f": "=B3/B2",
+   "title": "Cost of goods",
+   "teach": "What it costs to make the valves, for each dollar sold.",
+   "do": "find cost of goods as a percent of sales, then copy it across.",
+   "hint": "Cost of goods over sales.",
+   "why": "Falling slowly, from 65% to 64%.",
+   "fmt": "pct",
+   "fill": "C14:D14"
+  },
+  {
+   "at": "B15",
+   "f": "=(B4-B5)/B2",
+   "title": "Office costs, cleaned",
+   "teach": "Leave the one-time cost out, or you will carry it forward for five years and forever after.",
+   "do": "find office costs without the one-time item, as a percent of sales, then copy it across.",
+   "hint": "(Office costs - one-time cost) over sales.",
+   "why": "Steady at about 19%.",
+   "fmt": "pct",
+   "fill": "C15:D15"
+  },
+  {
+   "at": "B16",
+   "f": "=B8/B2*365",
+   "title": "Days to collect",
+   "teach": "**Days sales outstanding**, or DSO: how long customers take to pay.",
+   "do": "find DSO, then copy it across.",
+   "hint": "Receivables / sales x 365.",
+   "why": "About 50 days.",
+   "fmt": "n1",
+   "fill": "C16:D16"
+  },
+  {
+   "at": "B17",
+   "f": "=B9/B3*365",
+   "title": "Days in stock",
+   "teach": "**Days inventory held**, or DIH: how long a valve waits in the warehouse. Inventory is recorded at cost, so compare it with **cost of goods**, not with sales.",
+   "do": "find DIH, then copy it across.",
+   "hint": "Inventory / cost of goods x 365.",
+   "why": "About 70 days.",
+   "fmt": "n1",
+   "fill": "C17:D17"
+  },
+  {
+   "at": "B18",
+   "f": "=B10/B3*365",
+   "title": "Days to pay",
+   "teach": "**Days payable outstanding**, or DPO: how long the company takes to pay suppliers.",
+   "do": "find DPO, then copy it across.",
+   "hint": "Payables / cost of goods x 365.",
+   "why": "About 45 days. So cash is tied up for 50 + 70 - 45 = 75 days. That is the **cash conversion cycle**.",
+   "fmt": "n1",
+   "fill": "C18:D18"
+  },
+  {
+   "ex": {
+    "t": "mcq",
+    "id": "full-dcf-q1",
+    "q": "DSO rose from 50 to 70 days, but sales grew 20%. What should you ask first?",
+    "choices": [
+     "Whether sales were pushed on customers who are slow to pay.",
+     "Whether inventory is too high.",
+     "Whether suppliers are paid late.",
+     "Whether the tax rate changed."
+    ],
+    "answer": 0,
+    "why": "Sales that nobody pays for are the oldest trick there is. Growth in profit with no growth in cash is a reason to dig."
+   }
+  },
+  {
+   "title": "Part 2: choose assumptions",
+   "teach": "The assumptions are typed in for you this time. Compare each one with the past you just worked out, and look for the reason behind it.\n\nGrowth starts at 7%, close to the past, and fades to 3%. Costs stay at today's level. CapEx comes down toward D&A.\n\n**A test for each line:** could you defend it to somebody who thinks you are too hopeful?"
+  },
+  {
+   "title": "Part 3: free cash flow",
+   "teach": "Now build the cash that belongs to **everyone** who funded the company, both lenders and owners. That is why interest is left out: it is **unlevered**."
+  },
+  {
+   "at": "B32",
+   "f": "=D2",
+   "title": "Start from the last year",
+   "teach": "Year 0 is the last real year. Everything grows from it.",
+   "do": "link last year's sales.",
+   "hint": "Point to year 0 in part 1.",
+   "why": "$720M.",
+   "fmt": "n1"
+  },
+  {
+   "at": "C32",
+   "f": "=B32*(1+C21)",
+   "title": "Sales",
+   "teach": "The first line, and the one every other line depends on.",
+   "do": "grow sales, then copy it across.",
+   "hint": "Last year times (1 + growth).",
+   "why": "$919M by year 5.",
+   "fmt": "n1",
+   "fill": "D32:G32"
+  },
+  {
+   "at": "C33",
+   "f": "=C32*C22",
+   "title": "Cost of goods",
+   "teach": "What it costs to make the valves, for each dollar sold.",
+   "do": "find cost of goods, then copy it across.",
+   "hint": "Sales times its percentage.",
+   "why": "You need this line for inventory and payables as well.",
+   "fmt": "n1",
+   "fill": "D33:G33"
+  },
+  {
+   "at": "C34",
+   "f": "=C32*C23",
+   "title": "Office costs",
+   "teach": "Salaries, rent and selling costs.",
+   "do": "find office costs, then copy it across.",
+   "hint": "Sales times its percentage.",
+   "why": "The one-time $6M is not in here.",
+   "fmt": "n1",
+   "fill": "D34:G34"
+  },
+  {
+   "at": "C35",
+   "f": "=C32-C33-C34",
+   "title": "EBITDA",
+   "teach": "Profit before D&A, interest and tax.",
+   "do": "find EBITDA, then copy it across.",
+   "hint": "Sales minus both costs.",
+   "why": "17% of sales in every year.",
+   "fmt": "n1",
+   "fill": "D35:G35"
+  },
+  {
+   "at": "C36",
+   "f": "=C32*C24",
+   "title": "D&A",
+   "teach": "Machines wear out. It is an expense without a payment.",
+   "do": "find D&A, then copy it across.",
+   "hint": "Sales times its percentage.",
+   "why": "It matters only because it lowers tax.",
+   "fmt": "n1",
+   "fill": "D36:G36"
+  },
+  {
+   "at": "C37",
+   "f": "=C35-C36",
+   "title": "EBIT",
+   "teach": "Take off D&A to reach operating profit.",
+   "do": "find EBIT, then copy it across.",
+   "hint": "EBITDA minus D&A.",
+   "why": "Operating profit.",
+   "fmt": "n1",
+   "fill": "D37:G37"
+  },
+  {
+   "at": "C38",
+   "f": "=C37*$B$29",
+   "title": "Tax as if there were no debt",
+   "teach": "Tax is charged on EBIT and not on pre-tax income. The tax benefit of debt is counted later, in WACC. If you put it in both places, you count it twice.",
+   "do": "find tax on EBIT, then copy it across.",
+   "hint": "EBIT times the locked tax rate.",
+   "why": "Higher than the tax the company really pays, on purpose.",
+   "fmt": "n1",
+   "fill": "D38:G38"
+  },
+  {
+   "at": "C39",
+   "f": "=C37-C38",
+   "title": "NOPAT",
+   "teach": "**Net operating profit after tax**.",
+   "do": "find NOPAT, then copy it across.",
+   "hint": "EBIT minus tax.",
+   "why": "Profit for lenders and owners together.",
+   "fmt": "n1",
+   "fill": "D39:G39"
+  },
+  {
+   "at": "B40",
+   "f": "=D8",
+   "title": "Receivables, year 0",
+   "teach": "You need last year's balance, because cash moves with the **change**.",
+   "do": "link last year's receivables.",
+   "hint": "Point to part 1.",
+   "why": "$99M.",
+   "fmt": "n1"
+  },
+  {
+   "at": "B41",
+   "f": "=D9",
+   "title": "Inventory, year 0",
+   "teach": "The same for stock.",
+   "do": "link last year's inventory.",
+   "hint": "Point to part 1.",
+   "why": "$88M.",
+   "fmt": "n1"
+  },
+  {
+   "at": "B42",
+   "f": "=D10",
+   "title": "Payables, year 0",
+   "teach": "And for what is owed to suppliers.",
+   "do": "link last year's payables.",
+   "hint": "Point to part 1.",
+   "why": "$57M.",
+   "fmt": "n1"
+  },
+  {
+   "at": "C40",
+   "f": "=C26/365*C32",
+   "title": "Receivables from days",
+   "teach": "Turn the day count around: days / 365 is the part of the year that is still unpaid.",
+   "do": "find receivables, then copy it across.",
+   "hint": "DSO / 365 x sales.",
+   "why": "$106M in year 1.",
+   "fmt": "n1",
+   "fill": "D40:G40"
+  },
+  {
+   "at": "C41",
+   "f": "=C27/365*C33",
+   "title": "Inventory from days",
+   "teach": "The same idea, with the days in stock.",
+   "do": "find inventory, then copy it across.",
+   "hint": "DIH / 365 x cost of goods.",
+   "why": "Cost of goods again, not sales.",
+   "fmt": "n1",
+   "fill": "D41:G41"
+  },
+  {
+   "at": "C42",
+   "f": "=C28/365*C33",
+   "title": "Payables from days",
+   "teach": "And with the days to pay.",
+   "do": "find payables, then copy it across.",
+   "hint": "DPO / 365 x cost of goods.",
+   "why": "Suppliers fund part of the growth.",
+   "fmt": "n1",
+   "fill": "D42:G42"
+  },
+  {
+   "at": "B43",
+   "f": "=B40+B41-B42",
+   "title": "Working capital",
+   "teach": "Money tied up in running the business.",
+   "do": "find working capital in year 0, then copy it across.",
+   "hint": "Receivables + inventory - payables.",
+   "why": "$130M in year 0.",
+   "fmt": "n1",
+   "fill": "C43:G43"
+  },
+  {
+   "at": "C44",
+   "f": "=C43-B43",
+   "title": "Cash used by growth",
+   "teach": "Only the change uses cash.",
+   "do": "find the increase, then copy it across.",
+   "hint": "This year minus last year.",
+   "why": "More growth, more cash tied up.",
+   "fmt": "n1",
+   "fill": "D44:G44"
+  },
+  {
+   "at": "C45",
+   "f": "=C32*C25",
+   "title": "CapEx",
+   "teach": "Money for machines and buildings.",
+   "do": "find CapEx, then copy it across.",
+   "hint": "Sales times its percentage.",
+   "why": "A little above D&A, because the company grows.",
+   "fmt": "n1",
+   "fill": "D45:G45"
+  },
+  {
+   "at": "C46",
+   "f": "=C39+C36-C44-C45",
+   "title": "Unlevered free cash flow",
+   "teach": "Put it together: profit, plus what was not paid in cash, minus what was invested.",
+   "do": "find free cash flow, then copy it across.",
+   "hint": "NOPAT + D&A - increase in working capital - CapEx.",
+   "why": "It grows faster than sales, because growth slows and each year ties up less new cash.",
+   "fmt": "n1",
+   "fill": "D46:G46"
+  },
+  {
+   "ex": {
+    "t": "mcq",
+    "id": "full-dcf-q2",
+    "q": "Two companies have the same EBITDA forever. One has a DSO of 30 days, and the other 90, both steady. Sales grow 5% a year. Which is worth more?",
+    "choices": [
+     "The one with 90 days, because customers owe it more.",
+     "The one with 30 days, because each year of growth ties up less cash.",
+     "The same, because EBITDA is equal.",
+     "The same, because DSO is steady."
+    ],
+    "answer": 1,
+    "why": "Steady days still mean a growing balance when sales grow. That is cash you never see until growth stops."
+   }
+  },
+  {
+   "title": "Part 4: a discount rate from peers",
+   "teach": "Tarrant's own beta may be noisy, and a private company has none at all. So borrow it from peers.\n\nThe problem: a peer's beta includes the risk of **its own debt**. So take each peer's debt out, average what is left, and put your own company's debt back in.\n\nThis is called **unlevering** and **relevering**."
+  },
+  {
+   "at": "E49",
+   "f": "=B49/(1+(1-D49)*C49)",
+   "title": "Take the debt out",
+   "teach": "Debt makes a stock swing more. Divide that effect away. The (1 - tax) is there because part of the interest is paid by lower taxes.",
+   "do": "find Aldine's beta without debt, then copy it down.",
+   "hint": "Beta / (1 + (1 - tax) x debt / equity).",
+   "why": "All four land close to 1. Their different betas were mostly different debt.",
+   "fmt": "n2",
+   "fill": "E50:E52"
+  },
+  {
+   "at": "B53",
+   "f": "=AVERAGE(E49:E52)",
+   "title": "The risk of the business itself",
+   "teach": "One peer can mislead you. Four are better.",
+   "do": "average the four betas without debt.",
+   "hint": "AVERAGE over the column.",
+   "why": "About 0.98. This is the risk of making pumps and valves, whoever funds it. With a strange outlier, use the median.",
+   "fmt": "n2"
+  },
+  {
+   "at": "B55",
+   "f": "=B53*(1+(1-B29)*B54/(1-B54))",
+   "title": "Put our own debt in",
+   "teach": "You have debt as a share of **capital**, 20%. The formula needs debt over **equity**. With 20 of debt there is 80 of equity, so divide 20% by 80%.",
+   "do": "find the beta for Tarrant.",
+   "hint": "Average beta x (1 + (1 - tax) x debt% / (1 - debt%)).",
+   "why": "About 1.17.",
+   "fmt": "n2"
+  },
+  {
+   "at": "B59",
+   "f": "=B56+B55*B57+B58",
+   "title": "Cost of equity",
+   "teach": "CAPM, plus one extra. Data suggest that small companies have returned more than their beta explains, so many banks add a **size premium**. Others do not trust the data. Ask what your team does.",
+   "do": "find the cost of equity.",
+   "hint": "Risk-free rate + beta x equity risk premium + size premium.",
+   "why": "About 11.1%.",
+   "fmt": "pct"
+  },
+  {
+   "at": "B61",
+   "f": "=(1-B54)*B59+B54*B60*(1-B29)",
+   "title": "WACC",
+   "teach": "Weight each cost by its share of the money. Interest saves tax, so debt gets the (1 - tax).",
+   "do": "find WACC.",
+   "hint": "Equity % x cost of equity + debt % x cost of debt x (1 - tax).",
+   "why": "About 9.8%.",
+   "fmt": "pct"
+  },
+  {
+   "title": "Part 5: when does the cash arrive?",
+   "teach": "A company earns cash all year, not on December 31. If you discount year 1 by a full year, you punish it for being late when it was not.\n\nThe **mid-year convention** assumes that cash arrives in the middle of the year on average: after 0.5 years, then 1.5, and so on.\n\nA company that earns almost everything in December should not use it."
+  },
+  {
+   "at": "C64",
+   "f": "=C20-0.5",
+   "title": "Half a year sooner",
+   "teach": "Shift every payment to the middle of its year.",
+   "do": "find the years until the cash arrives, then copy it across.",
+   "hint": "The year number minus 0.5.",
+   "why": "0.5, 1.5, 2.5, 3.5, 4.5.",
+   "fmt": "n1",
+   "fill": "D64:G64"
+  },
+  {
+   "at": "C65",
+   "f": "=1/(1+$B$61)^C64",
+   "title": "Discount factor",
+   "teach": "What is $1 at that time worth today?",
+   "do": "find what $1 is worth today, then copy it across.",
+   "hint": "1 / (1 + WACC) ^ years. Lock WACC.",
+   "why": "Year 1 cash is worth 95 cents on the dollar, not 91.",
+   "fmt": "n2",
+   "fill": "D65:G65"
+  },
+  {
+   "at": "C66",
+   "f": "=C46*C65",
+   "title": "Present value",
+   "teach": "Bring each year to today.",
+   "do": "find the present value of each year, then copy it across.",
+   "hint": "Free cash flow times the factor.",
+   "why": "Five separate amounts, all in today's money.",
+   "fmt": "n1",
+   "fill": "D66:G66"
+  },
+  {
+   "at": "B67",
+   "f": "=SUM(C66:G66)",
+   "title": "Five years, added up",
+   "teach": "The part of the value you forecast year by year.",
+   "do": "add up the present values.",
+   "hint": "SUM across the row.",
+   "why": "About $301M. Most of the value is still to come.",
+   "fmt": "n1"
+  },
+  {
+   "title": "Part 6: everything after year 5",
+   "teach": "Tarrant will not close after year 5. Value the rest in two ways, and let each one check the other.\n\n**Exit multiple method:** pretend you sell the company at the end of year 5.\n**Perpetuity growth method:** pretend cash grows slowly forever.\n\nThey need **different** discounting. A sale happens at the end of year 5, so use 5 years. The growing cash still arrives in the middle of each year, so use 4.5."
+  },
+  {
+   "at": "B71",
+   "f": "=B70*G35",
+   "title": "Sell it",
+   "teach": "What would a buyer pay at the end of year 5?",
+   "do": "find the terminal value by the multiple.",
+   "hint": "Exit multiple times year 5 EBITDA.",
+   "why": "About $1,405M.",
+   "fmt": "n1"
+  },
+  {
+   "at": "C71",
+   "f": "=G46*(1+C70)/($B$61-C70)",
+   "title": "Or keep it forever",
+   "teach": "The growing perpetuity you know from unit one.",
+   "do": "find the terminal value by growth.",
+   "hint": "Year 5 cash x (1 + growth) / (WACC - growth).",
+   "why": "About $1,218M.",
+   "fmt": "n1"
+  },
+  {
+   "at": "B72",
+   "f": "=B71/(1+B61)^G20",
+   "title": "Today's value of the sale",
+   "teach": "The sale is a single payment at the end of year 5.",
+   "do": "discount the sale from the end of year 5.",
+   "hint": "Terminal value / (1 + WACC) ^ 5. Use the year number.",
+   "why": "About $879M.",
+   "fmt": "n1"
+  },
+  {
+   "at": "C72",
+   "f": "=C71/(1+$B$61)^G64",
+   "title": "Today's value of the growing cash",
+   "teach": "This cash follows the mid-year timing of the others.",
+   "do": "discount it from 4.5 years.",
+   "hint": "Terminal value / (1 + WACC) ^ 4.5.",
+   "why": "About $798M. With 5 years here, you would lose about 5% of it for no reason.",
+   "fmt": "n1"
+  },
+  {
+   "at": "B73",
+   "f": "=(B71*B61-G46*(1+B61)^0.5)/(B71+G46*(1+B61)^0.5)",
+   "title": "What growth does the multiple assume?",
+   "teach": "You picked 9x from peers. Hidden inside it is a belief about growth. Solve for it.\n\nThe (1 + WACC) ^ 0.5 moves the cash from mid-year to year-end, so that both sides are measured on the same day.",
+   "do": "find the growth implied by the multiple.",
+   "hint": "(Terminal value x WACC - year 5 cash x (1 + WACC)^0.5) / (terminal value + year 5 cash x (1 + WACC)^0.5).",
+   "why": "About 3.1%. That is on the high side, but not silly. If it said 6%, the multiple would be wrong.",
+   "fmt": "pct"
+  },
+  {
+   "at": "C73",
+   "f": "=C71*(1+$B$61)^0.5/G35",
+   "title": "What multiple does the growth assume?",
+   "teach": "Now test the other method the same way.",
+   "do": "find the multiple implied by 2.5% growth.",
+   "hint": "Terminal value x (1 + WACC)^0.5 / year 5 EBITDA.",
+   "why": "About 8.2x, against 9x from peers. The two methods are close enough to discuss.",
+   "fmt": "x"
+  },
+  {
+   "title": "Part 7: from the company to one share",
+   "teach": "Enterprise value belongs to everyone. Pay the others first, and what is left belongs to shareholders."
+  },
+  {
+   "at": "B76",
+   "f": "=$B$67+B72",
+   "title": "Enterprise value",
+   "teach": "Add the two parts.",
+   "do": "find enterprise value by the multiple, then copy it across.",
+   "hint": "Sum of the five years (locked) plus today's terminal value.",
+   "why": "About $1,180M and $1,099M.",
+   "fmt": "n1",
+   "fill": "C76"
+  },
+  {
+   "at": "B77",
+   "f": "=B72/B76",
+   "title": "How much rests on the future?",
+   "teach": "This tells you how much of your answer you did not forecast in detail.",
+   "do": "find terminal value as a percent of the total, then copy it across.",
+   "hint": "Today's terminal value over enterprise value.",
+   "why": "About three quarters. That is normal for a five-year DCF, and it is the reason to check the terminal value so hard.",
+   "fmt": "pct",
+   "fill": "C77"
+  },
+  {
+   "at": "B81",
+   "f": "=B76-$B$78-$B$79+$B$80",
+   "title": "Equity value",
+   "teach": "Subtract debt. Subtract the part of a subsidiary that others own, called **noncontrolling interest**, because all of its cash is in your forecast. Add cash.",
+   "do": "find equity value, then copy it across.",
+   "hint": "Enterprise value - debt - others' share + cash.",
+   "why": "About $1,033M and $952M.",
+   "fmt": "n1",
+   "fill": "C81"
+  },
+  {
+   "at": "B85",
+   "f": "=(B81+$B$83*$B$84)/($B$82+$B$83)",
+   "title": "Price per share, with options",
+   "teach": "There is a loop here. The number of diluted shares depends on the price, and the price depends on the shares.\n\nA bit of algebra removes it. If every option is used, the company receives the option price in cash and has 2M more shares. This gives the same answer as the treasury stock method, as long as the price is above $15.",
+   "do": "find the price per share, then copy it across.",
+   "hint": "(Equity value + options x option price) / (shares + options). Lock the last three.",
+   "why": "About $25.30 and $23.39.",
+   "fmt": "usd",
+   "fill": "C85"
+  },
+  {
+   "title": "Part 8: what if you are wrong?",
+   "teach": "No one will believe a single number, and you should not either. Show what happens when WACC and the exit multiple change.\n\nYou can write each cell without rebuilding the model. **NPV** discounts to the start of year 1 as if cash came at year-end. Multiply by (1 + WACC)^0.5 to move it to mid-year."
+  },
+  {
+   "at": "C88",
+   "f": "=NPV($B88,$C$46:$G$46)*(1+$B88)^0.5+C$87*$G$35/(1+$B88)^$G$20",
+   "title": "Nine enterprise values",
+   "teach": "Lock carefully. WACC sits in column B, so lock the column. The multiple sits in the header row, so lock the row. The cash flows and EBITDA never move.",
+   "do": "find enterprise value at 9% and 8x, then copy it over the grid.",
+   "hint": "NPV(WACC, five cash flows) x (1 + WACC)^0.5 + multiple x year 5 EBITDA / (1 + WACC)^5.",
+   "why": "The middle cell is close to your answer, because WACC is close to 10%. One point of WACC moves value by about 4%, and one turn of multiple by about 8%.",
+   "fmt": "n0",
+   "fill": "C88:E90"
+  },
+  {
+   "at": "C93",
+   "f": "=(C$92*$G$35*$B93-$G$46*(1+$B93)^0.5)/(C$92*$G$35+$G$46*(1+$B93)^0.5)",
+   "title": "Nine hidden beliefs",
+   "teach": "For each cell above, find the growth it assumes. This shows which corners of the table make no sense.",
+   "do": "find the implied growth at 9% and 8x, then copy it over the grid.",
+   "hint": "The implied growth formula from part 6, with this row's WACC and this column's multiple.",
+   "why": "A high WACC with a high multiple implies almost 5% growth forever, faster than most economies. Do not present that corner as a real possibility.",
+   "fmt": "pct",
+   "fill": "C93:E95"
+  },
+  {
+   "ex": {
+    "t": "mcq",
+    "id": "full-dcf-q3",
+    "q": "Your DCF says $23 to $25 a share. The stock trades at $16. What is the best next step?",
+    "choices": [
+     "Tell the client to buy, since the model proves it is cheap.",
+     "Raise WACC until the model says $16.",
+     "Work out what the market must believe, and decide whether you have evidence that it is wrong.",
+     "Average the two and use $20."
+    ],
+    "answer": 2,
+    "why": "A gap means that you and the market disagree about growth, margins or risk. Find which one. If you have no evidence, the market may simply know more."
+   }
+  },
+  {
+   "guide": true,
+   "title": "What usually goes wrong",
+   "teach": "You built the full version. These are the mistakes that catch people alone.\n\n- Carrying a one-time cost forward\n- Measuring inventory against sales, not cost of goods\n- Counting the tax benefit of debt twice\n- Averaging peer betas without taking out their debt\n- Discounting an exit multiple at mid-year\n- CapEx far below D&A in the last year\n- Growth forever above the economy's growth\n- Skipping the check of growth against the multiple\n\n**What a bank might add:** sales by product, a bull and a bear case, a part-year if you value the company in June, and leases handled the same way everywhere.\n\nNow try the **blank sheet**."
+  }
+ ]
+}

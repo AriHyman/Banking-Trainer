@@ -1,0 +1,1276 @@
+{
+ "id": "full-lbo",
+ "kind": "model",
+ "unit": "lbo",
+ "title": "The full LBO, every schedule",
+ "minutes": 90,
+ "blurb": "Sources and uses, closing balance sheet, three statements, revolver, cash sweep, returns by year and a sensitivity table. The version a bank builds.",
+ "intro": "You are buying **Alder Packaging**. This is the complete model: nine linked parts that prove themselves with a balance sheet that balances.\n\nBuild the shorter LBO first if you have not. Every formula here is explained, and it saves after each step, so take it one part at a time.",
+ "end": {
+  "start": "C53",
+  "text": "You built a full LBO model with linked statements, a revolver, a cash sweep and a check that proves it works.",
+  "say": "It earns about 14% at the price they want. At half a turn less, it is about 18%.",
+  "play": [
+   "Give it a recession: set growth in C53 to -15%, and the margins in C54 and D54 to 8%. Watch the revolver, then the credit ratios.",
+   "Set the exit multiple in B17 to 9.0. Which part of the return is now luck?",
+   "Set the interest limit in B16 to 100%. That is how older books do it. How much IRR does it add?"
+  ]
+ },
+ "rows": 116,
+ "cols": 7,
+ "cells": {
+  "A1": "Sales, last year, $M",
+  "B1": "800",
+  "A2": "Price, x EBITDA",
+  "B2": "8.0",
+  "A3": "Term loan, x EBITDA",
+  "B3": "3.0",
+  "A4": "Notes, x EBITDA",
+  "B4": "2.0",
+  "A5": "Revolver limit, $M",
+  "B5": "60",
+  "A6": "Fee on the unused revolver",
+  "B6": "0.5%",
+  "A7": "Lender fees, % of debt",
+  "B7": "2.5%",
+  "A8": "Life of the loans, years",
+  "B8": "7",
+  "A9": "Deal fees, $M",
+  "B9": "12",
+  "A10": "Cash the business needs, $M",
+  "B10": "10",
+  "A11": "Loan spread over SOFR",
+  "B11": "4.0%",
+  "A12": "SOFR floor",
+  "B12": "1.0%",
+  "A13": "Notes rate",
+  "B13": "9.5%",
+  "A14": "Loan repaid each year, required",
+  "B14": "1%",
+  "A15": "Tax rate",
+  "B15": "25%",
+  "A16": "Interest limit, % of EBITDA",
+  "B16": "30%",
+  "A17": "Exit, x EBITDA",
+  "B17": "8.0",
+  "A18": "D&A, % of sales",
+  "B18": "3.0%",
+  "A19": "CapEx, % of sales",
+  "B19": "3.5%",
+  "A20": "Receivables, % of sales",
+  "B20": "12%",
+  "A21": "Inventory, % of sales",
+  "B21": "14%",
+  "A22": "Payables, % of sales",
+  "B22": "9%",
+  "A24": "1. USES AND SOURCES",
+  "A25": "EBITDA bought",
+  "A26": "Purchase price",
+  "A27": "Lender fees",
+  "A28": "Deal fees",
+  "A29": "Cash left in the business",
+  "A30": "Total uses",
+  "A31": "Term loan",
+  "A32": "Notes",
+  "A33": "Investor equity",
+  "A34": "Equity, % of total",
+  "A36": "2. CLOSING DAY",
+  "B36": "Before",
+  "C36": "Change",
+  "D36": "After",
+  "A37": "Cash",
+  "B37": "30",
+  "A38": "Receivables",
+  "B38": "96",
+  "C38": "0",
+  "A39": "Inventory",
+  "B39": "112",
+  "C39": "0",
+  "A40": "Buildings and machines",
+  "B40": "300",
+  "C40": "0",
+  "A41": "Goodwill",
+  "B41": "50",
+  "A42": "Lender fees not yet expensed",
+  "B42": "0",
+  "A43": "Total assets",
+  "A44": "Payables",
+  "B44": "72",
+  "C44": "0",
+  "A45": "Old debt",
+  "B45": "200",
+  "A46": "Term loan",
+  "B46": "0",
+  "A47": "Notes",
+  "B47": "0",
+  "A48": "Equity",
+  "B48": "316",
+  "A49": "Total liabilities and equity",
+  "A50": "Check: must be zero",
+  "A52": "3. INCOME STATEMENT",
+  "B52": "0",
+  "C52": "1",
+  "D52": "2",
+  "E52": "3",
+  "F52": "4",
+  "G52": "5",
+  "A53": "Sales growth",
+  "C53": "5%",
+  "D53": "5%",
+  "E53": "4%",
+  "F53": "4%",
+  "G53": "4%",
+  "A54": "EBITDA margin",
+  "B54": "15%",
+  "C54": "15%",
+  "D54": "15%",
+  "E54": "15%",
+  "F54": "15%",
+  "G54": "15%",
+  "A55": "SOFR",
+  "C55": "4.0%",
+  "D55": "3.75%",
+  "E55": "3.5%",
+  "F55": "3.5%",
+  "G55": "3.5%",
+  "A56": "Sales",
+  "A57": "EBITDA",
+  "A58": "D&A",
+  "A59": "Lender fees expensed",
+  "A60": "Interest",
+  "A61": "Pre-tax income",
+  "A62": "Interest allowed for tax",
+  "A63": "Tax",
+  "A64": "Net income",
+  "A66": "4. CASH FLOW",
+  "A67": "Working capital",
+  "A68": "Increase in working capital",
+  "A69": "CapEx",
+  "A70": "Cash flow before debt",
+  "A72": "5. DEBT SCHEDULE",
+  "A73": "Cash available for debt",
+  "A74": "Required repayment",
+  "A75": "Revolver drawn (repaid)",
+  "A76": "Extra repayment (sweep)",
+  "A77": "Revolver",
+  "A78": "Term loan",
+  "A79": "Notes",
+  "A80": "Loan rate",
+  "A81": "Interest and fee: revolver",
+  "A82": "Interest: term loan",
+  "A83": "Interest: notes",
+  "A85": "6. BALANCE SHEET",
+  "A86": "Cash",
+  "A87": "Receivables",
+  "A88": "Inventory",
+  "A89": "Buildings and machines",
+  "A90": "Goodwill",
+  "A91": "Lender fees not yet expensed",
+  "A92": "Total assets",
+  "A93": "Payables",
+  "A94": "Total debt",
+  "A95": "Equity",
+  "A96": "Total liabilities and equity",
+  "A97": "Check: must be zero",
+  "A99": "7. IS THE DEBT SAFE?",
+  "A100": "Total debt / EBITDA",
+  "A101": "EBITDA / interest",
+  "A102": "(EBITDA - CapEx) / interest",
+  "A103": "Share of debt repaid",
+  "A104": "Room left on the revolver",
+  "A106": "8. RETURNS, BY YEAR OF SALE",
+  "A107": "Sale price",
+  "A108": "Less net debt",
+  "A109": "To the PE firm",
+  "A110": "Multiple of money",
+  "A111": "IRR",
+  "A113": "9. IRR IF PRICES CHANGE",
+  "B113": "Sell at:",
+  "C113": "7.0",
+  "D113": "8.0",
+  "E113": "9.0",
+  "A114": "Pay 7.5x",
+  "B114": "7.5",
+  "A115": "Pay 8.0x",
+  "B115": "8.0",
+  "A116": "Pay 8.5x",
+  "B116": "8.5"
+ },
+ "fmt": {},
+ "steps": [
+  {
+   "guide": true,
+   "title": "The whole model in one picture",
+   "teach": "This is the model a bank builds, with nothing left out. It has nine parts, and each feeds the next. The arrows show the order.\n\nYou can stop at any time. It saves after every step. A good plan is one or two parts a day.",
+   "visual": {
+    "type": "flow",
+    "steps": [
+     "1. Uses and sources: who pays for what",
+     "2. Closing day: the balance sheet changes",
+     "3. Income statement: profit after interest",
+     "4. Cash flow: profit turned into cash",
+     "5. Debt schedule: cash repays lenders",
+     "6. Balance sheet: proof that it all fits",
+     "7. Credit ratios: is the debt safe?",
+     "8. Returns: what the PE firm earns",
+     "9. Tables: what if we are wrong?"
+    ]
+   }
+  },
+  {
+   "guide": true,
+   "title": "Every input, and where it comes from",
+   "teach": "**Alder Packaging** makes boxes for food companies. Tap each input to see where it comes from and what to question.",
+   "visual": {
+    "type": "statement",
+    "title": "The numbers you are given",
+    "rows": [
+     [
+      "Sales, last year",
+      "800",
+      "The last twelve months, from the audited accounts plus the latest quarters."
+     ],
+     [
+      "EBITDA margin",
+      "15%",
+      "EBITDA over sales, after removing one-time items. Ask whether each adjustment is fair."
+     ],
+     [
+      "Price, x EBITDA",
+      "8.0",
+      "From listed peers and past deals. For a private seller, start from a multiple."
+     ],
+     [
+      "Term loan, x EBITDA",
+      "3.0",
+      "What lenders accept for the safest layer. It depends on how steady the cash is."
+     ],
+     [
+      "Notes, x EBITDA",
+      "2.0",
+      "The next layer. Total debt here is 5.0x."
+     ],
+     [
+      "Revolver limit",
+      "60",
+      "A spare line of credit for bad months. Not used on day one."
+     ],
+     [
+      "Fee on the unused revolver",
+      "0.5%",
+      "Lenders charge a little for keeping money ready."
+     ],
+     [
+      "Lender fees",
+      "2.5%",
+      "Paid on day one to arrange the debt."
+     ],
+     [
+      "Life of the loans",
+      "7",
+      "Lender fees are expensed over the life of the loans, not at once."
+     ],
+     [
+      "Deal fees",
+      "12",
+      "Lawyers, bankers and accountants. Under US rules they are an expense at closing."
+     ],
+     [
+      "Cash the business needs",
+      "10",
+      "Look at the lowest monthly balance. It must stay in the company."
+     ],
+     [
+      "Loan spread over SOFR",
+      "4.0%",
+      "The lender's margin. SOFR is the US benchmark. Older books use LIBOR, which ended in 2023."
+     ],
+     [
+      "SOFR floor",
+      "1.0%",
+      "The loan never uses a benchmark below this."
+     ],
+     [
+      "Notes rate",
+      "9.5%",
+      "Fixed for the life of the notes."
+     ],
+     [
+      "Loan repaid each year",
+      "1%",
+      "Typical for a Term Loan B, on the original amount."
+     ],
+     [
+      "Tax rate",
+      "25%",
+      "US federal 21% plus state tax. Older books often use 35% to 40%."
+     ],
+     [
+      "Interest limit",
+      "30%",
+      "US rules cap the interest you can deduct, at about 30% of EBITDA. Older models leave this out."
+     ],
+     [
+      "Exit, x EBITDA",
+      "8.0",
+      "Keep it at or below the entry multiple. Hope is not an input."
+     ],
+     [
+      "D&A and CapEx, % of sales",
+      "3.0% and 3.5%",
+      "From past years. If CapEx stays below D&A for long, something is wearing out."
+     ],
+     [
+      "Receivables, inventory, payables",
+      "12%, 14%, 9%",
+      "From the balance sheet, as a share of sales. They grow as the company grows."
+     ]
+    ]
+   }
+  },
+  {
+   "title": "Part 1: who pays for what",
+   "teach": "**Uses** are everything that must be paid on closing day. **Sources** are where that money comes from. The two totals are always equal, because the PE firm pays whatever is missing.\n\nAlder is bought **cash-free and debt-free**. The seller keeps the old cash and uses the price to repay the old debt. So old debt is not a separate use."
+  },
+  {
+   "at": "B25",
+   "f": "=B1*B54",
+   "title": "What are you buying?",
+   "teach": "The price and the debt are both quoted as multiples of EBITDA, so start there.",
+   "do": "find last year's EBITDA.",
+   "hint": "Last year's sales times the year 0 EBITDA margin, which is in part 3.",
+   "why": "$120M. Almost every number in part 1 is a multiple of this one.",
+   "fmt": "n1"
+  },
+  {
+   "at": "B26",
+   "f": "=B25*B2",
+   "title": "The purchase price",
+   "teach": "This is **enterprise value**: the price for the business itself, before asking how it was financed.",
+   "do": "find the purchase price.",
+   "hint": "EBITDA times the entry multiple.",
+   "why": "$960M.",
+   "fmt": "n1"
+  },
+  {
+   "at": "B27",
+   "f": "=(B3+B4)*B25*B7",
+   "title": "What lenders charge up front",
+   "teach": "Fees are a percentage of the debt raised. The revolver has a fee too, but it is small and left out here.",
+   "do": "find the lender fees.",
+   "hint": "Total debt is (3.0 + 2.0) x EBITDA. Multiply by the fee rate.",
+   "why": "$15M on $600M of debt.",
+   "fmt": "n1"
+  },
+  {
+   "at": "B28",
+   "f": "=B9",
+   "title": "Deal fees",
+   "teach": "Link to the input instead of typing 12 again. Then one change updates the whole model.",
+   "do": "link the deal fees.",
+   "hint": "Point to the deal fees input.",
+   "why": "A typed number here would be invisible to anyone who changes the input later.",
+   "fmt": "n1"
+  },
+  {
+   "at": "B29",
+   "f": "=B10",
+   "title": "Money for the till",
+   "teach": "The seller took the old cash. The company still has to pay wages on the first morning.",
+   "do": "link the cash the business needs.",
+   "hint": "Point to the cash input.",
+   "why": "People often forget this line, and then the first month has a negative bank balance.",
+   "fmt": "n1"
+  },
+  {
+   "at": "B30",
+   "f": "=SUM(B26:B29)",
+   "title": "Total uses",
+   "teach": "This is the full bill. Every dollar of it needs a source.",
+   "do": "add up everything that must be paid.",
+   "hint": "SUM from the purchase price to the cash line.",
+   "why": "$997M must be found by closing day.",
+   "fmt": "n1"
+  },
+  {
+   "at": "B31",
+   "f": "=B3*B25",
+   "title": "Source one: the term loan",
+   "teach": "The safest lenders come first. They have a claim on the assets, so they charge less.",
+   "do": "find the term loan.",
+   "hint": "Its multiple times EBITDA.",
+   "why": "$360M.",
+   "fmt": "n1"
+  },
+  {
+   "at": "B32",
+   "f": "=B4*B25",
+   "title": "Source two: the notes",
+   "teach": "Note holders are paid after the term loan, so they want a higher, fixed rate.",
+   "do": "find the notes.",
+   "hint": "Its multiple times EBITDA.",
+   "why": "$240M. Total debt is $600M.",
+   "fmt": "n1"
+  },
+  {
+   "at": "B33",
+   "f": "=B30-B31-B32",
+   "title": "The plug",
+   "teach": "The PE firm pays whatever is left. That is why its check is called the **plug**.",
+   "do": "find the investor equity.",
+   "hint": "Total uses minus the two loans.",
+   "why": "$397M. If the price rises by $1 and lenders do not move, this rises by $1.",
+   "fmt": "n1"
+  },
+  {
+   "at": "B34",
+   "f": "=B33/B30",
+   "title": "How much is their own money?",
+   "teach": "Lenders ask for a minimum share, because equity takes the first loss.",
+   "do": "find equity as a percent of the total.",
+   "hint": "Investor equity over total uses.",
+   "why": "About 40%, near what recent deals have used.",
+   "fmt": "pct"
+  },
+  {
+   "ex": {
+    "t": "mcq",
+    "id": "full-lbo-q1",
+    "q": "The seller had $200M of old debt. Why is it not in the uses table?",
+    "choices": [
+     "The old lenders forgive it when the owner changes.",
+     "The seller repays it out of the $960M price, because the company is sold debt-free.",
+     "It stays in the company and is added to the new debt.",
+     "It is hidden in the deal fees."
+    ],
+    "answer": 1,
+    "why": "If a public company were bought, you would pay for the shares and list the repaid debt as its own use. Both ways reach the same enterprise value. Do not count the debt twice."
+   }
+  },
+  {
+   "title": "Part 2: the balance sheet on closing day",
+   "teach": "Now change the company's balance sheet for the deal. Three columns: **before**, **change**, **after**.\n\nWhat goes out: old cash, old goodwill, old debt and the old owners' equity. What comes in: new debt, new equity, lender fees and new goodwill.\n\nFactories, stock and customers' bills stay as they are. In a real deal, an expert would also write some assets up to fair value."
+  },
+  {
+   "at": "C37",
+   "f": "=$B$10-B37",
+   "title": "Cash changes hands",
+   "teach": "The change is what you want to end with, minus what is there.",
+   "do": "find the change in cash.",
+   "hint": "The cash the business needs, minus old cash.",
+   "why": "-$20M. The seller took $30M, and you left $10M.",
+   "fmt": "n1"
+  },
+  {
+   "at": "C41",
+   "f": "=($B$26-(B38+B39+B40-B44))-B41",
+   "title": "Goodwill",
+   "teach": "**Goodwill** is the price above the value of what you can list: receivables, inventory and machines, less payables.\n\nThe old goodwill came from some earlier deal, so it is wiped out and replaced.",
+   "do": "find the change in goodwill: the new goodwill, minus the old.",
+   "hint": "New goodwill = price - (receivables + inventory + machines - payables). Then subtract the old goodwill.",
+   "why": "New goodwill is $960M - $436M = $524M, so it rises by $474M.",
+   "fmt": "n1"
+  },
+  {
+   "at": "C42",
+   "f": "=$B$27",
+   "title": "Lender fees wait here",
+   "teach": "Lender fees help for the whole life of the loan. So they are not an expense today. They are spread over seven years.\n\n(Published accounts show them as a deduction from debt. Models often keep them on their own line, because it is easier to follow.)",
+   "do": "link the lender fees.",
+   "hint": "Point to the lender fees in the uses table.",
+   "why": "$15M. It will shrink a little each year.",
+   "fmt": "n1"
+  },
+  {
+   "at": "C45",
+   "f": "=-B45",
+   "title": "Old debt leaves",
+   "teach": "The seller repaid it.",
+   "do": "remove the old debt.",
+   "hint": "Minus the old balance.",
+   "why": "Lenders usually must be repaid when the owner changes.",
+   "fmt": "n1"
+  },
+  {
+   "at": "C46",
+   "f": "=$B$31",
+   "title": "The new term loan",
+   "teach": "The cash from this loan went to the seller. The promise to repay it now sits on Alder's own balance sheet, not on the PE firm's.",
+   "do": "link the new term loan.",
+   "hint": "Point to the term loan in the sources table.",
+   "why": "$360M.",
+   "fmt": "n1"
+  },
+  {
+   "at": "C47",
+   "f": "=$B$32",
+   "title": "The new notes",
+   "teach": "Same as the loan: Alder owes it, and Alder's cash flow must repay it.",
+   "do": "link the new notes.",
+   "hint": "Point to the notes in the sources table.",
+   "why": "$240M.",
+   "fmt": "n1"
+  },
+  {
+   "at": "C48",
+   "f": "=$B$33-$B$28-B48",
+   "title": "Equity: out with the old",
+   "teach": "The old owners' equity disappears, and the PE firm's money replaces it.\n\nDeal fees are spent the same day and buy no asset, so they come straight off equity.",
+   "do": "find the change in equity.",
+   "hint": "New equity, minus deal fees, minus the old equity.",
+   "why": "It ends at $385M, not $397M. The $12M went to advisers.",
+   "fmt": "n1"
+  },
+  {
+   "at": "D37",
+   "f": "=B37+C37",
+   "title": "After the deal: assets",
+   "teach": "Every line follows one rule: before plus change.",
+   "do": "find cash after the deal, then copy the formula down to lender fees.",
+   "hint": "Before plus change.",
+   "why": "You are building the opening balance sheet for the forecast.",
+   "fmt": "n1",
+   "fill": "D38:D42"
+  },
+  {
+   "at": "D44",
+   "f": "=B44+C44",
+   "title": "After the deal: the other side",
+   "teach": "Now the money owed and the owners' share, with the same before plus change.",
+   "do": "find payables after the deal, then copy it down to equity.",
+   "hint": "Before plus change, again.",
+   "why": "Payables did not move. Customers and suppliers may not even know that the owner changed.",
+   "fmt": "n1",
+   "fill": "D45:D48"
+  },
+  {
+   "at": "B43",
+   "f": "=SUM(B37:B42)",
+   "title": "Total assets",
+   "teach": "Add everything the company owns. You need this total for the check.",
+   "do": "add up assets before the deal, then copy it across.",
+   "hint": "SUM from cash to lender fees.",
+   "why": "$588M becomes $1,057M. Most of the increase is goodwill.",
+   "fmt": "n1",
+   "fill": "C43:D43"
+  },
+  {
+   "at": "B49",
+   "f": "=SUM(B44:B48)",
+   "title": "Total liabilities and equity",
+   "teach": "Every asset was paid for by someone: a supplier, a lender or an owner. This adds up those claims.",
+   "do": "add up the other side before the deal, then copy it across.",
+   "hint": "SUM from payables to equity.",
+   "why": "The same totals as above, if everything was entered twice, as it should be.",
+   "fmt": "n1",
+   "fill": "C49:D49"
+  },
+  {
+   "at": "B50",
+   "f": "=B43-B49",
+   "title": "The check",
+   "teach": "Assets must equal liabilities plus equity. If the change column does not balance, something has only one side.",
+   "do": "subtract one total from the other, then copy it across.",
+   "hint": "Total assets minus total liabilities and equity.",
+   "why": "Zero in all three columns. If you ever get a number here, look for that number, or half of it, in your entries.",
+   "fmt": "n1",
+   "fill": "C50:D50"
+  },
+  {
+   "title": "Part 3: five years of profit",
+   "teach": "Set up year 0 from the past, then forecast each year from the one before.\n\nYou will write the interest line now, and it will show **zero** until you build the debt schedule in part 5. That is normal. A linked model is always built with some empty rooms.\n\nWe charge interest on the balance at the **start** of the year. Many banks use the average balance. That is a bit more exact, but it creates a loop, because interest depends on debt, and debt depends on interest."
+  },
+  {
+   "at": "B56",
+   "f": "=$B$1",
+   "title": "Year 0 sales",
+   "teach": "Year 0 is last year.",
+   "do": "link last year's sales.",
+   "hint": "Point to the sales input.",
+   "why": "$800M.",
+   "fmt": "n1"
+  },
+  {
+   "at": "C56",
+   "f": "=B56*(1+C53)",
+   "title": "Grow sales",
+   "teach": "In a real model you would build this from volume and price, by product.",
+   "do": "grow sales by one year, then copy it across.",
+   "hint": "Last year times (1 + growth).",
+   "why": "$992M by year 5. Growth here is modest, which a lender likes.",
+   "fmt": "n1",
+   "fill": "D56:G56"
+  },
+  {
+   "at": "B57",
+   "f": "=B56*B54",
+   "title": "EBITDA",
+   "teach": "The margin stays flat. If your plan needs it to rise, write down exactly why.",
+   "do": "find EBITDA in year 0, then copy it across.",
+   "hint": "Sales times that year's margin.",
+   "why": "From $120M to about $149M.",
+   "fmt": "n1",
+   "fill": "C57:G57"
+  },
+  {
+   "at": "C58",
+   "f": "=C56*$B$18",
+   "title": "D&A",
+   "teach": "Machines and buildings lose value with use. Tie it to sales, because more boxes wear out more machines.",
+   "do": "find D&A in year 1, then copy it across.",
+   "hint": "Sales times the locked D&A rate.",
+   "why": "It lowers profit and tax, and uses no cash.",
+   "fmt": "n1",
+   "fill": "D58:G58"
+  },
+  {
+   "at": "C59",
+   "f": "=$B$27/$B$8",
+   "title": "Spread the lender fees",
+   "teach": "You paid $15M on day one. Accounting takes it as an expense a bit at a time.",
+   "do": "find the yearly expense for lender fees, then copy it across.",
+   "hint": "Lender fees over the life of the loans. Lock both.",
+   "why": "About $2.1M a year. No cash leaves, so you will add it back later.",
+   "fmt": "n1",
+   "fill": "D59:G59"
+  },
+  {
+   "at": "C60",
+   "f": "=C81+C82+C83",
+   "title": "Interest, from three places",
+   "teach": "This row collects interest from the debt schedule: revolver, term loan and notes. It will be zero until you fill those rows in.",
+   "do": "add the three interest rows in part 5, then copy it across.",
+   "hint": "Scroll down to part 5 and add the three interest rows.",
+   "why": "Zero for now. Watch it change in part 5.",
+   "fmt": "n1",
+   "fill": "D60:G60"
+  },
+  {
+   "at": "C61",
+   "f": "=C57-C58-C59-C60",
+   "title": "Pre-tax income",
+   "teach": "Take away every cost above the tax line.",
+   "do": "find pre-tax income, then copy it across.",
+   "hint": "EBITDA - D&A - lender fees expensed - interest.",
+   "why": "It looks high now. Interest will take a large part of it.",
+   "fmt": "n1",
+   "fill": "D61:G61"
+  },
+  {
+   "at": "C62",
+   "f": "=MIN(C60+C59,$B$16*C57)",
+   "title": "How much interest does the tax office accept?",
+   "teach": "The US limits deductible interest to about 30% of EBITDA. The part above it can be carried to later years. This model ignores the carryforward, to stay careful.",
+   "do": "find the interest allowed for tax, then copy it across.",
+   "hint": "The smaller of (interest + lender fees expensed) and the limit times EBITDA.",
+   "why": "Later you will see that Alder hits the limit in four of the five years.",
+   "fmt": "n1",
+   "fill": "D62:G62"
+  },
+  {
+   "at": "C63",
+   "f": "=MAX(0,C57-C58-C62)*$B$15",
+   "title": "Tax",
+   "teach": "Tax is charged on taxable income, which uses the allowed interest, and not on the pre-tax income you just found. MAX stops a loss from creating negative tax.",
+   "do": "find tax, then copy it across.",
+   "hint": "MAX of 0 and (EBITDA - D&A - allowed interest), times the tax rate.",
+   "why": "A company can owe more tax than its accounts suggest when much of its interest is not allowed.",
+   "fmt": "n1",
+   "fill": "D63:G63"
+  },
+  {
+   "at": "C64",
+   "f": "=C61-C63",
+   "title": "Net income",
+   "teach": "What is left for the owners after lenders and the tax office.",
+   "do": "find net income, then copy it across.",
+   "hint": "Pre-tax income minus tax.",
+   "why": "This feeds the cash flow and the balance sheet.",
+   "fmt": "n1",
+   "fill": "D64:G64"
+  },
+  {
+   "title": "Part 4: from profit to cash",
+   "teach": "Lenders are repaid with cash. So start from net income, add back costs that used no cash, and take away cash that went into stock, unpaid bills and machines."
+  },
+  {
+   "at": "B67",
+   "f": "=B56*($B$20+$B$21-$B$22)",
+   "title": "Working capital",
+   "teach": "Money tied up in receivables and inventory, less what suppliers are waiting for.",
+   "do": "find working capital in year 0, then copy it across.",
+   "hint": "Sales times (receivables % + inventory % - payables %). Lock the three.",
+   "why": "$136M, or 17 cents for every dollar of sales.",
+   "fmt": "n1",
+   "fill": "C67:G67"
+  },
+  {
+   "at": "C68",
+   "f": "=C67-B67",
+   "title": "Growth eats cash",
+   "teach": "Only the **increase** uses cash. The rest was paid for in earlier years.",
+   "do": "find the increase in working capital, then copy it across.",
+   "hint": "This year minus last year.",
+   "why": "$6.8M in year 1. Growing companies need money for this, and it surprises many owners.",
+   "fmt": "n1",
+   "fill": "D68:G68"
+  },
+  {
+   "at": "C69",
+   "f": "=C56*$B$19",
+   "title": "CapEx",
+   "teach": "Money spent on machines and buildings. It does not appear in the income statement on the day you spend it, so it needs its own line here.",
+   "do": "find CapEx, then copy it across.",
+   "hint": "Sales times the locked CapEx rate.",
+   "why": "$29M in year 1.",
+   "fmt": "n1",
+   "fill": "D69:G69"
+  },
+  {
+   "at": "C70",
+   "f": "=C64+C58+C59-C68-C69",
+   "title": "Cash flow before debt",
+   "teach": "Add back both non-cash costs. Then take away the two uses of cash.",
+   "do": "find cash flow before debt, then copy it across.",
+   "hint": "Net income + D&A + lender fees expensed - increase in working capital - CapEx.",
+   "why": "This is what can repay lenders. It will fall when interest arrives.",
+   "fmt": "n1",
+   "fill": "D70:G70"
+  },
+  {
+   "ex": {
+    "t": "mcq",
+    "id": "full-lbo-q2",
+    "q": "Why add back the lender fees expensed, but not the interest?",
+    "choices": [
+     "Interest is not a real cost.",
+     "Fees are smaller than interest.",
+     "The fees were paid on day one, so no cash leaves this year. Interest is paid in cash each year.",
+     "Lenders refund the fees each year."
+    ],
+    "answer": 2,
+    "why": "Ask one question of every cost: did cash leave **this year**? D&A and spread-out fees say no."
+   }
+  },
+  {
+   "title": "Part 5: the debt schedule",
+   "teach": "This is the heart of the model. Each year, cash is used in a strict order.",
+   "visual": {
+    "type": "flow",
+    "steps": [
+     "Opening cash + cash flow, less the cash the business needs",
+     "Pay the required 1% of the term loan",
+     "If short, draw the revolver",
+     "If there is spare cash, repay the revolver first",
+     "Then repay more of the term loan: the sweep",
+     "Notes wait until the end"
+    ]
+   }
+  },
+  {
+   "at": "B86",
+   "f": "=$D$37",
+   "title": "Opening cash",
+   "teach": "Year 0 comes from the closing balance sheet, after the deal.",
+   "do": "link year 0 cash to the closing balance sheet.",
+   "hint": "Point to cash in the After column.",
+   "why": "$10M. Always link to After, never to Before.",
+   "fmt": "n1"
+  },
+  {
+   "at": "B78",
+   "f": "=$D$46",
+   "title": "Opening term loan",
+   "teach": "The debt schedule starts from what is owed on closing day.",
+   "do": "link the opening term loan.",
+   "hint": "Point to the term loan in the After column.",
+   "why": "$360M.",
+   "fmt": "n1"
+  },
+  {
+   "at": "B79",
+   "f": "=$D$47",
+   "title": "Opening notes",
+   "teach": "Same link, one row further down.",
+   "do": "link the opening notes.",
+   "hint": "Point to the notes in the After column.",
+   "why": "$240M.",
+   "fmt": "n1"
+  },
+  {
+   "at": "B77",
+   "f": "=$D$45",
+   "title": "Opening revolver",
+   "teach": "Nothing is drawn on day one, and the old debt is gone. Link to the old debt line, which is now zero, so that a leftover balance would show up here.",
+   "do": "link the opening revolver.",
+   "hint": "Point to old debt in the After column.",
+   "why": "Zero.",
+   "fmt": "n1"
+  },
+  {
+   "at": "C73",
+   "f": "=B86+C70-$B$10",
+   "title": "Cash available for debt",
+   "teach": "Last year's cash, plus this year's cash flow, less what must stay in the till.",
+   "do": "find the cash available for debt, then copy it across.",
+   "hint": "Opening cash + cash flow - the cash the business needs.",
+   "why": "The later years still look odd, because the cash row is empty. Keep going.",
+   "fmt": "n1",
+   "fill": "D73:G73"
+  },
+  {
+   "at": "C74",
+   "f": "=MIN($B$14*$B$78,B78)",
+   "title": "The required payment",
+   "teach": "1% of the **original** loan each year. MIN stops you from repaying more than is owed.",
+   "do": "find the required repayment, then copy it across.",
+   "hint": "The smaller of (1% x the original loan) and the opening balance.",
+   "why": "$3.6M. Missing this one would be a default.",
+   "fmt": "n1",
+   "fill": "D74:G74"
+  },
+  {
+   "at": "C75",
+   "f": "=-MIN(C73-C74,B77)",
+   "title": "The revolver, in one formula",
+   "teach": "Two cases. If cash is short after the required payment, draw the gap. If there is cash to spare, repay the revolver, but never more than is owed.\n\nOne MIN handles both. Say $20M is spare and $15M is owed: repay $15M. Say you are $8M short: MIN gives -8, and the minus sign turns it into a draw of 8.",
+   "do": "find the revolver movement, then copy it across.",
+   "hint": "Minus the smaller of (available cash - required payment) and the opening revolver.",
+   "why": "Zero in every year of this plan. You will test it with a recession at the end.",
+   "fmt": "n1",
+   "fill": "D75:G75"
+  },
+  {
+   "at": "C77",
+   "f": "=B77+C75",
+   "title": "Closing revolver",
+   "teach": "Each balance is last year's balance plus what changed. Bankers call this a **roll-forward**.",
+   "do": "find the closing revolver, then copy it across.",
+   "hint": "Opening balance plus the movement.",
+   "why": "Zero, and ready.",
+   "fmt": "n1",
+   "fill": "D77:G77"
+  },
+  {
+   "at": "C76",
+   "f": "=MIN(C73-C74+C75,B78-C74)",
+   "title": "The cash sweep",
+   "teach": "All the cash that is left repays the term loan early. This model sweeps 100%. Many real loans require 50%, and less as leverage falls.",
+   "do": "find the extra repayment, then copy it across.",
+   "hint": "The smaller of (available cash - required payment + revolver movement) and what is left of the loan.",
+   "why": "If a draw was needed, the first part is exactly zero, so nothing is swept.",
+   "fmt": "n1",
+   "fill": "D76:G76"
+  },
+  {
+   "at": "C78",
+   "f": "=B78-C74-C76",
+   "title": "Closing term loan",
+   "teach": "Another roll-forward, with two kinds of repayment.",
+   "do": "find the closing term loan, then copy it across.",
+   "hint": "Opening balance - required payment - sweep.",
+   "why": "It falls each year. Now it is time to charge interest on it.",
+   "fmt": "n1",
+   "fill": "D78:G78"
+  },
+  {
+   "at": "C79",
+   "f": "=B79",
+   "title": "Notes stay put",
+   "teach": "Nothing is repaid until the end, and early repayment would cost a premium.",
+   "do": "carry the notes forward, then copy it across.",
+   "hint": "Equal to last year.",
+   "why": "$240M until the exit.",
+   "fmt": "n1",
+   "fill": "D79:G79"
+  },
+  {
+   "at": "C80",
+   "f": "=MAX(C55,$B$12)+$B$11",
+   "title": "The loan rate",
+   "teach": "The benchmark can move. The floor protects the lender if it falls too far.",
+   "do": "find the loan rate, then copy it across.",
+   "hint": "The larger of SOFR and the floor, plus the spread.",
+   "why": "8.0% in year 1, then a little lower as SOFR falls.",
+   "fmt": "pct",
+   "fill": "D80:G80"
+  },
+  {
+   "at": "C82",
+   "f": "=B78*C80",
+   "title": "Interest on the term loan",
+   "teach": "Use the balance at the start of the year.",
+   "do": "find term loan interest, then copy it across.",
+   "hint": "Opening term loan times the loan rate.",
+   "why": "$28.8M in year 1. Look at net income: it has just dropped, and the sweep with it.",
+   "fmt": "n1",
+   "fill": "D82:G82"
+  },
+  {
+   "at": "C83",
+   "f": "=B79*$B$13",
+   "title": "Interest on the notes",
+   "teach": "The rate is fixed and the balance does not move, so this is the easiest line in the model.",
+   "do": "find interest on the notes, then copy it across.",
+   "hint": "Opening notes times the locked notes rate.",
+   "why": "$22.8M a year. The smaller loan costs nearly as much as the larger one.",
+   "fmt": "n1",
+   "fill": "D83:G83"
+  },
+  {
+   "at": "C81",
+   "f": "=B77*C80+($B$5-B77)*$B$6",
+   "title": "Interest and fee on the revolver",
+   "teach": "You pay the loan rate on what you use, and the small fee on what you do not.",
+   "do": "find the revolver cost, then copy it across.",
+   "hint": "Opening revolver x loan rate + (limit - opening revolver) x fee.",
+   "why": "$0.3M a year for a $60M safety net.",
+   "fmt": "n1",
+   "fill": "D81:G81"
+  },
+  {
+   "at": "C86",
+   "f": "=B86+C70-C74+C75-C76",
+   "title": "Closing cash",
+   "teach": "Everything that came in and went out.",
+   "do": "find closing cash, then copy it across.",
+   "hint": "Opening cash + cash flow - required payment + revolver movement - sweep.",
+   "why": "It stays at $10M while there is a loan to repay. That is the sweep doing its job.",
+   "fmt": "n1",
+   "fill": "D86:G86"
+  },
+  {
+   "ex": {
+    "t": "mcq",
+    "id": "full-lbo-q3",
+    "q": "In year 1, interest is about $52M, but only about $38M of interest and fees is allowed for tax. What does that do to the cash sweep?",
+    "choices": [
+     "It raises it, because the disallowed part is not paid.",
+     "Nothing. Tax and cash are separate.",
+     "It raises it, because lower deductions mean higher profit.",
+     "It lowers it. The company pays the full interest and also pays more tax."
+    ],
+    "answer": 3,
+    "why": "About $16M is not deductible in year 1, which costs roughly $4M of extra tax. Older books assume that all interest saves tax. Today that would overstate the cash."
+   }
+  },
+  {
+   "title": "Part 6: prove it with a balance sheet",
+   "teach": "You could go straight to returns. Do not. The balance sheet checks the whole model at once. If any cash is counted twice or forgotten, it will not balance.\n\nEach line is either last year's balance plus a change, or a percentage of sales."
+  },
+  {
+   "at": "B87",
+   "f": "=B56*$B$20",
+   "title": "Receivables",
+   "teach": "Bills that customers have not paid yet. They grow with sales.",
+   "do": "find receivables in year 0, then copy it across.",
+   "hint": "Sales times the locked receivables rate.",
+   "why": "$96M in year 0, the same as on closing day.",
+   "fmt": "n1",
+   "fill": "C87:G87"
+  },
+  {
+   "at": "B88",
+   "f": "=B56*$B$21",
+   "title": "Inventory",
+   "teach": "Paper, ink and finished boxes. It grows with sales too.",
+   "do": "find inventory in year 0, then copy it across.",
+   "hint": "Sales times the locked inventory rate.",
+   "why": "$112M in year 0.",
+   "fmt": "n1",
+   "fill": "C88:G88"
+  },
+  {
+   "at": "B89",
+   "f": "=$D$40",
+   "title": "Buildings and machines, year 0",
+   "teach": "The forecast starts from the balance after the deal.",
+   "do": "link year 0 to the closing balance sheet.",
+   "hint": "Point to the After column.",
+   "why": "$300M.",
+   "fmt": "n1"
+  },
+  {
+   "at": "C89",
+   "f": "=B89+C69-C58",
+   "title": "Buildings and machines, forecast",
+   "teach": "New spending adds to it, and depreciation wears it down.",
+   "do": "roll it forward one year, then copy it across.",
+   "hint": "Last year + CapEx - D&A.",
+   "why": "It grows slowly, because CapEx is a bit above D&A.",
+   "fmt": "n1",
+   "fill": "D89:G89"
+  },
+  {
+   "at": "B90",
+   "f": "=$D$41",
+   "title": "Goodwill, year 0",
+   "teach": "Take the new goodwill, not the old one.",
+   "do": "link goodwill to the closing balance sheet.",
+   "hint": "Point to the After column.",
+   "why": "$524M.",
+   "fmt": "n1"
+  },
+  {
+   "at": "C90",
+   "f": "=B90",
+   "title": "Goodwill does not wear out",
+   "teach": "It is tested each year. If the business is worth much less, it is written down. A plan assumes no write-down.",
+   "do": "carry goodwill forward, then copy it across.",
+   "hint": "Equal to last year.",
+   "why": "$524M in every year.",
+   "fmt": "n1",
+   "fill": "D90:G90"
+  },
+  {
+   "at": "B91",
+   "f": "=$D$42",
+   "title": "Unexpensed lender fees, year 0",
+   "teach": "The $15M you paid on closing day.",
+   "do": "link the lender fees to the closing balance sheet.",
+   "hint": "Point to the After column.",
+   "why": "$15M.",
+   "fmt": "n1"
+  },
+  {
+   "at": "C91",
+   "f": "=B91-C59",
+   "title": "Unexpensed lender fees, forecast",
+   "teach": "Each year's expense takes a slice off.",
+   "do": "reduce it by this year's expense, then copy it across.",
+   "hint": "Last year minus lender fees expensed.",
+   "why": "About $4M is left after five years. It is written off when the loans are repaid.",
+   "fmt": "n1",
+   "fill": "D91:G91"
+  },
+  {
+   "at": "B92",
+   "f": "=SUM(B86:B91)",
+   "title": "Total assets",
+   "teach": "Add everything the company owns. You need this total for the check.",
+   "do": "add up total assets, then copy it across.",
+   "hint": "SUM from cash to lender fees.",
+   "why": "$1,057M in year 0, as in part 2.",
+   "fmt": "n1",
+   "fill": "C92:G92"
+  },
+  {
+   "at": "B93",
+   "f": "=B56*$B$22",
+   "title": "Payables",
+   "teach": "What Alder owes its suppliers. This is free funding from them, so it sits on the other side.",
+   "do": "find payables in year 0, then copy it across.",
+   "hint": "Sales times the locked payables rate.",
+   "why": "$72M in year 0.",
+   "fmt": "n1",
+   "fill": "C93:G93"
+  },
+  {
+   "at": "B94",
+   "f": "=B77+B78+B79",
+   "title": "Total debt",
+   "teach": "Bring the three balances over from the debt schedule.",
+   "do": "add the three debts from part 5, then copy it across.",
+   "hint": "Revolver + term loan + notes.",
+   "why": "$600M on day one.",
+   "fmt": "n1",
+   "fill": "C94:G94"
+  },
+  {
+   "at": "B95",
+   "f": "=$D$48",
+   "title": "Equity, year 0",
+   "teach": "The PE firm's money, after deal fees.",
+   "do": "link equity to the closing balance sheet.",
+   "hint": "Point to the After column.",
+   "why": "$385M.",
+   "fmt": "n1"
+  },
+  {
+   "at": "C95",
+   "f": "=B95+C64",
+   "title": "Equity, forecast",
+   "teach": "Profit belongs to the owners. No dividends are paid here, so all of it stays.",
+   "do": "add this year's net income, then copy it across.",
+   "hint": "Last year + net income.",
+   "why": "If the PE firm took a dividend, you would subtract it here and in cash.",
+   "fmt": "n1",
+   "fill": "D95:G95"
+  },
+  {
+   "at": "B96",
+   "f": "=B93+B94+B95",
+   "title": "Total liabilities and equity",
+   "teach": "Every asset was paid for by someone: a supplier, a lender or an owner. This adds up those claims.",
+   "do": "add up the other side, then copy it across.",
+   "hint": "Payables + total debt + equity.",
+   "why": "You never linked this to total assets. So if they match, it means something.",
+   "fmt": "n1",
+   "fill": "C96:G96"
+  },
+  {
+   "at": "B97",
+   "f": "=ROUND(B92-B96,3)",
+   "title": "The moment of truth",
+   "teach": "Rounding hides tiny computer errors, far below a cent.",
+   "do": "subtract the two totals and round to 3 places, then copy it across.",
+   "hint": "ROUND(total assets - total liabilities and equity, 3).",
+   "why": "Six zeros. Everything you built agrees with everything else.",
+   "fmt": "n1",
+   "fill": "C97:G97"
+  },
+  {
+   "title": "Part 7: would you lend to it?",
+   "teach": "Now read your model as a lender would. The question is whether the debt gets safer each year, and how much room is left if the plan goes wrong."
+  },
+  {
+   "at": "B100",
+   "f": "=B94/B57",
+   "title": "Leverage",
+   "teach": "Debt compared with yearly profit. Lenders quote it first.",
+   "do": "find total debt / EBITDA in year 0, then copy it across.",
+   "hint": "Total debt over EBITDA.",
+   "why": "From 5.0x to 2.8x. Both parts helped: less debt, and more EBITDA.",
+   "fmt": "x",
+   "fill": "C100:G100"
+  },
+  {
+   "at": "C101",
+   "f": "=C57/C60",
+   "title": "Interest coverage",
+   "teach": "How many times could Alder pay its interest?",
+   "do": "find EBITDA / interest in year 1, then copy it across.",
+   "hint": "EBITDA over interest.",
+   "why": "2.4x, and rising. Below 2x, many lenders get nervous.",
+   "fmt": "x",
+   "fill": "D101:G101"
+  },
+  {
+   "at": "C102",
+   "f": "=(C57-C69)/C60",
+   "title": "Coverage after CapEx",
+   "teach": "Machines must be replaced, so this version is stricter and more honest.",
+   "do": "find (EBITDA - CapEx) / interest, then copy it across.",
+   "hint": "Take CapEx off first.",
+   "why": "1.9x in year 1.",
+   "fmt": "x",
+   "fill": "D102:G102"
+  },
+  {
+   "at": "C103",
+   "f": "=1-C94/$B$94",
+   "title": "How much has been repaid?",
+   "teach": "Lenders like to see this rise quickly in the early years, when risk is highest.",
+   "do": "find the share of the original debt repaid, then copy it across.",
+   "hint": "1 minus this year's debt over the original debt. Lock year 0.",
+   "why": "About 29% after five years. The rest has to be refinanced or repaid from the sale.",
+   "fmt": "pct",
+   "fill": "D103:G103"
+  },
+  {
+   "at": "C104",
+   "f": "=$B$5-C77",
+   "title": "The spare tire",
+   "teach": "A model that needs more than the limit is telling you that the plan does not work.",
+   "do": "find the unused revolver, then copy it across.",
+   "hint": "The limit minus the revolver.",
+   "why": "All $60M is free. If this ever goes below zero, the plan has run out of money.",
+   "fmt": "n1",
+   "fill": "D104:G104"
+  },
+  {
+   "title": "Part 8: what does the PE firm earn?",
+   "teach": "The PE firm can sell in any year, so work out the result for a sale after year 3, 4 or 5. Lenders are paid first. The PE firm keeps the rest."
+  },
+  {
+   "at": "E107",
+   "f": "=E57*$B$17",
+   "title": "Sale price",
+   "teach": "Sell the same business the way you bought it: a multiple of EBITDA.",
+   "do": "find the sale price in year 3, then copy it across.",
+   "hint": "EBITDA times the locked exit multiple.",
+   "why": "The same 8.0x that you paid. No luck is assumed.",
+   "fmt": "n1",
+   "fill": "F107:G107"
+  },
+  {
+   "at": "E108",
+   "f": "=E94-E86",
+   "title": "Net debt at the sale",
+   "teach": "Whoever buys Alder will want the loans repaid. The cash in the till counts for the seller.",
+   "do": "find net debt in year 3, then copy it across.",
+   "hint": "Total debt minus cash.",
+   "why": "It is smaller each year, thanks to the sweep.",
+   "fmt": "n1",
+   "fill": "F108:G108"
+  },
+  {
+   "at": "E109",
+   "f": "=E107-E108",
+   "title": "To the PE firm",
+   "teach": "Lenders first, owner last.",
+   "do": "find what the PE firm receives, then copy it across.",
+   "hint": "Sale price minus net debt.",
+   "why": "Managers with shares or options would take a part of this in a real deal.",
+   "fmt": "n1",
+   "fill": "F109:G109"
+  },
+  {
+   "at": "E110",
+   "f": "=E109/$B$33",
+   "title": "Multiple of money",
+   "teach": "How many dollars come back for each dollar put in.",
+   "do": "find the multiple of money, then copy it across.",
+   "hint": "What it receives over what it invested. Lock the equity.",
+   "why": "1.5x, 1.7x, 2.0x. More time, more money.",
+   "fmt": "x",
+   "fill": "F110:G110"
+  },
+  {
+   "at": "E111",
+   "f": "=E110^(1/E52)-1",
+   "title": "IRR",
+   "teach": "With one payment in and one out, no special function is needed. Use the year number in the header of part 3.",
+   "do": "find the IRR, then copy it across.",
+   "hint": "Multiple of money ^ (1 / years) - 1.",
+   "why": "Around 14% a year. That is below the 20% many funds aim for. The model has done its job: it told you something you may not want to hear.",
+   "fmt": "pct",
+   "fill": "F111:G111"
+  },
+  {
+   "ex": {
+    "t": "mcq",
+    "id": "full-lbo-q4",
+    "q": "The plan earns about 14% a year, and the fund wants 20%. Which response is most honest?",
+    "choices": [
+     "Raise the exit multiple to 10x until the model shows 20%.",
+     "Offer a lower price, or find real improvements in profit, and see what the model says.",
+     "Remove the fees, since they are small.",
+     "Assume growth of 9%, because the team is good."
+    ],
+    "answer": 1,
+    "why": "All four change the number. Only one changes the deal. The table in part 9 shows how much a lower price is worth."
+   }
+  },
+  {
+   "title": "Part 9: what if you are wrong?",
+   "teach": "A **sensitivity table** shows the answer for several values of two inputs. In Excel you would use a data table. Here you write one formula and copy it over the grid.\n\nIt works because of something you built: if the debt stays the same, a higher price is paid **entirely by the PE firm**. So price only changes the equity check, and the exit multiple only changes the sale price."
+  },
+  {
+   "at": "C114",
+   "f": "=((C$113*$G$57-$G$108)/($B$33+($B114-$B$2)*$B$25))^(1/$G$52)-1",
+   "title": "One formula, nine answers",
+   "teach": "Think about which part of each reference must stay still.\n\n- The exit multiple is always in the header **row**, so lock the row\n- The price is always in **column** B, so lock the column\n- Everything else is one fixed cell, so lock both",
+   "do": "find the IRR for a price of 7.5x and a sale at 7.0x in year 5, then copy it over the grid.",
+   "hint": "((exit multiple x year 5 EBITDA - year 5 net debt) / (equity + (new price - base price) x EBITDA bought)) ^ (1/5) - 1.",
+   "why": "The middle cell should match your year 5 IRR. Always check that first. Paying half a turn less is worth almost 4 points a year.",
+   "fmt": "pct",
+   "fill": "C114:E116"
+  },
+  {
+   "guide": true,
+   "title": "What usually goes wrong",
+   "teach": "You built the whole thing. These are the mistakes that catch people who build it alone.\n\n- Linking the forecast to the balance sheet **before** the deal\n- Leaving old goodwill in\n- Expensing lender fees on day one, or never\n- Sweeping cash the business needs\n- Repaying more than is owed, because MIN is missing\n- Deducting all interest for tax\n- Fixing a balance sheet with a typed number\n\n**What a bank might add:** average interest with a switch for the loop, asset write-ups, a second loan, management shares, monthly cash, and three cases (base, upside, downside) on one switch.\n\nNow try the **blank sheet**."
+  }
+ ]
+}

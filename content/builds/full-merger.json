@@ -1,0 +1,1241 @@
+{
+ "id": "full-merger",
+ "kind": "model",
+ "unit": "merger",
+ "title": "The full merger model",
+ "minutes": 80,
+ "blurb": "Price, goodwill, a combined balance sheet, three years of EPS, debt paydown, contribution, cash or stock, and the table for the board.",
+ "intro": "**Corvane Foods** wants to buy **Willow Dairy** at a 30% premium, half in stock. The board has three questions: does it help our earnings, can we carry the debt, and how should we pay?\n\nBuild the shorter merger model first if you have not. This one saves after each step, so take it one part at a time.",
+ "end": {
+  "start": "B12",
+  "text": "You built a full merger model: two balance sheets joined into one, EPS over three years, and three ways to pay.",
+  "say": "I would show the board accretion and leverage side by side, because the version with the best EPS has the most debt.",
+  "play": [
+   "Raise the premium in B12 to 50%. In which year does the deal become accretive now?",
+   "Set the savings in B26 to zero. What is left of the accretion?",
+   "Drop the buyer's share price in B2 to $45. Why does the same deal look worse?"
+  ]
+ },
+ "rows": 122,
+ "cols": 5,
+ "cells": {
+  "A1": "The two companies",
+  "B1": "Buyer",
+  "C1": "Target",
+  "A2": "Share price",
+  "B2": "$60.00",
+  "C2": "$30.00",
+  "A3": "Shares, M",
+  "B3": "150",
+  "C3": "50",
+  "A4": "Options, M",
+  "C4": "4",
+  "A5": "Option price",
+  "C5": "$20.00",
+  "A6": "EBITDA, $M",
+  "B6": "1000",
+  "C6": "210",
+  "A7": "D&A, % of EBITDA",
+  "B7": "20%",
+  "C7": "20%",
+  "A8": "CapEx, % of EBITDA",
+  "B8": "24%",
+  "C8": "22%",
+  "A9": "Interest on old debt, $M",
+  "B9": "100",
+  "C9": "24",
+  "A11": "The deal",
+  "A12": "Premium",
+  "B12": "30%",
+  "A13": "Paid in stock",
+  "B13": "50%",
+  "A14": "Buyer's cash used, $M",
+  "B14": "150",
+  "A15": "Lender fees, $M",
+  "B15": "20",
+  "A16": "Life of the new loan, years",
+  "B16": "5",
+  "A17": "Deal fees, $M",
+  "B17": "30",
+  "A18": "Written up: machines, % of premium",
+  "B18": "10%",
+  "A19": "Found: brands, % of premium",
+  "B19": "20%",
+  "A20": "Life of machines, years",
+  "B20": "15",
+  "A21": "Life of brands, years",
+  "B21": "12",
+  "A22": "Rate on new debt",
+  "B22": "6.5%",
+  "A23": "Rate earned on cash",
+  "B23": "3.5%",
+  "A24": "Tax rate",
+  "B24": "25%",
+  "A25": "Dividends, % of net income",
+  "B25": "30%",
+  "A26": "Cost savings when complete, $M",
+  "B26": "60",
+  "A28": "1. THE PRICE",
+  "A29": "Offer per share",
+  "A30": "Diluted shares, M",
+  "A31": "Equity price",
+  "A32": "Enterprise value",
+  "A33": "EV / EBITDA",
+  "A34": "EV / EBITDA with savings",
+  "A35": "P/E paid",
+  "A37": "2. USES AND SOURCES",
+  "A38": "Buy the shares",
+  "A39": "Repay the target's debt",
+  "A40": "Fees",
+  "A41": "Total uses",
+  "A42": "New shares, $M",
+  "A43": "Buyer's cash",
+  "A44": "New debt",
+  "A45": "New shares, M",
+  "A46": "Target's owners will hold",
+  "A48": "3. GOODWILL",
+  "A49": "Target's net identifiable assets",
+  "A50": "Premium to explain",
+  "A51": "Machines written up",
+  "A52": "Brands found",
+  "A53": "Deferred tax liability",
+  "A54": "Goodwill",
+  "A56": "4. CLOSING DAY",
+  "B56": "Buyer",
+  "C56": "Target",
+  "D56": "Change",
+  "E56": "After",
+  "A57": "Cash",
+  "B57": "300",
+  "C57": "50",
+  "A58": "Other current assets",
+  "B58": "1500",
+  "C58": "300",
+  "D58": "0",
+  "A59": "Buildings and machines",
+  "B59": "2400",
+  "C59": "500",
+  "A60": "Goodwill",
+  "B60": "800",
+  "C60": "150",
+  "A61": "Brands and other intangibles",
+  "B61": "500",
+  "C61": "50",
+  "A62": "Lender fees not yet expensed",
+  "B62": "0",
+  "C62": "0",
+  "A63": "Total assets",
+  "A64": "Current liabilities",
+  "B64": "900",
+  "C64": "200",
+  "D64": "0",
+  "A65": "Old debt",
+  "B65": "2000",
+  "C65": "400",
+  "A66": "New debt",
+  "B66": "0",
+  "C66": "0",
+  "A67": "Deferred tax liability",
+  "B67": "100",
+  "C67": "20",
+  "A68": "Equity",
+  "B68": "2500",
+  "C68": "430",
+  "A69": "Total liabilities and equity",
+  "A70": "Check: must be zero",
+  "A72": "5. EARNINGS PER SHARE",
+  "B72": "0",
+  "C72": "1",
+  "D72": "2",
+  "E72": "3",
+  "A73": "Buyer's EBITDA growth",
+  "C73": "5%",
+  "D73": "5%",
+  "E73": "5%",
+  "A74": "Target's EBITDA growth",
+  "C74": "8%",
+  "D74": "7%",
+  "E74": "6%",
+  "A75": "Savings in place",
+  "C75": "50%",
+  "D75": "100%",
+  "E75": "100%",
+  "A76": "Buyer's EBITDA",
+  "A77": "Target's EBITDA",
+  "A78": "Cost savings",
+  "A79": "D&A, both companies",
+  "A80": "D&A from the write-ups",
+  "A81": "Combined EBIT",
+  "A82": "Interest on buyer's old debt",
+  "A83": "Interest on new debt",
+  "A84": "Lost interest on cash",
+  "A85": "Lender fees expensed",
+  "A86": "Pre-tax income",
+  "A87": "Tax",
+  "A88": "Combined net income",
+  "A89": "Combined shares, M",
+  "A90": "EPS with the deal",
+  "A91": "Buyer's net income alone",
+  "A92": "Buyer's EPS alone",
+  "A93": "Accretion (dilution)",
+  "A94": "Savings needed to break even",
+  "A96": "6. CAN IT CARRY THE DEBT?",
+  "A97": "Cash to repay debt",
+  "A98": "New debt",
+  "A99": "Total debt",
+  "A100": "Total debt / EBITDA",
+  "A101": "EBITDA / interest",
+  "A103": "7. WHO BRINGS WHAT?",
+  "B103": "Buyer",
+  "C103": "Target",
+  "D103": "Target's share",
+  "A104": "EBITDA",
+  "A105": "Net income",
+  "A106": "Ownership, M shares",
+  "A108": "8. CASH, STOCK OR BOTH?",
+  "B108": "All debt",
+  "C108": "Half",
+  "D108": "All stock",
+  "A109": "Paid in stock",
+  "B109": "0%",
+  "C109": "50%",
+  "D109": "100%",
+  "A110": "New shares, M",
+  "A111": "New debt",
+  "A112": "Year 1 EPS",
+  "A113": "Accretion (dilution)",
+  "A114": "Total debt / EBITDA at closing",
+  "A116": "9. ANALYSIS AT VARIOUS PRICES",
+  "A117": "Premium",
+  "B117": "20%",
+  "C117": "30%",
+  "D117": "40%",
+  "E117": "50%",
+  "A118": "Offer per share",
+  "A119": "Diluted shares, M",
+  "A120": "Enterprise value",
+  "A121": "EV / EBITDA",
+  "A122": "EV / EBITDA with savings"
+ },
+ "fmt": {},
+ "steps": [
+  {
+   "guide": true,
+   "title": "The whole model in one picture",
+   "teach": "The short merger model gives you one number: accretion. This one also builds the combined balance sheet, repays debt over three years, and compares ways to pay.\n\nIt saves after each step. Take one part at a time.",
+   "visual": {
+    "type": "flow",
+    "steps": [
+     "1. The price, per share and in total",
+     "2. Uses and sources",
+     "3. Goodwill",
+     "4. One balance sheet from two",
+     "5. Combined earnings per share",
+     "6. Debt after the deal",
+     "7. Who brings what?",
+     "8. Cash, stock or both",
+     "9. The table bankers bring to the board"
+    ]
+   }
+  },
+  {
+   "guide": true,
+   "title": "Every input, and where it comes from",
+   "teach": "**Corvane Foods** wants to buy **Willow Dairy**. Both are public. Tap each input.",
+   "visual": {
+    "type": "statement",
+    "title": "The numbers you are given",
+    "rows": [
+     [
+      "Share prices",
+      "$60 and $30",
+      "Use the price before any rumor of the deal. A leak lifts the target's price, and then the premium looks too small."
+     ],
+     [
+      "Shares and options",
+      "150M, 50M, 4M",
+      "From the newest filing. Options matter for the target, because a higher offer makes more of them worth using."
+     ],
+     [
+      "EBITDA",
+      "1,000 and 210",
+      "The last twelve months, without one-time items."
+     ],
+     [
+      "D&A and CapEx",
+      "20% to 24% of EBITDA",
+      "From past years. Bankers often use percent of sales. The idea is the same."
+     ],
+     [
+      "Interest on old debt",
+      "100 and 24",
+      "From the notes. The target's debt is repaid here, so its interest disappears."
+     ],
+     [
+      "Premium",
+      "30%",
+      "Past deals often sit between 20% and 50%. Look at similar deals."
+     ],
+     [
+      "Paid in stock",
+      "50%",
+      "A choice, and part 8 shows what it does."
+     ],
+     [
+      "Buyer's cash used",
+      "150",
+      "Leave enough to run both companies."
+     ],
+     [
+      "Fees",
+      "20 and 30",
+      "Lender fees are spread over the loan. Deal fees are expensed at closing."
+     ],
+     [
+      "Write-ups",
+      "10% and 20% of the premium",
+      "Placeholders until experts value the machines and brands after the deal is signed."
+     ],
+     [
+      "Lives",
+      "15 and 12 years",
+      "Shorter lives mean more expense each year and lower EPS."
+     ],
+     [
+      "Rate on new debt",
+      "6.5%",
+      "What lenders would charge the **combined** company."
+     ],
+     [
+      "Rate earned on cash",
+      "3.5%",
+      "Cash you spend stops earning this."
+     ],
+     [
+      "Tax rate",
+      "25%",
+      "The buyer's rate. Older books often use 35% to 40%."
+     ],
+     [
+      "Dividends",
+      "30% of net income",
+      "Cash paid to shareholders cannot repay debt."
+     ],
+     [
+      "Cost savings",
+      "60",
+      "From a list of real actions, with names and dates. Half arrives in year 1."
+     ]
+    ]
+   }
+  },
+  {
+   "title": "Part 1: what are you offering?",
+   "teach": "A public target is priced **per share**. So go from a premium to an offer, from the offer to diluted shares, and from there to the whole company."
+  },
+  {
+   "at": "B29",
+   "f": "=C2*(1+B12)",
+   "title": "The offer",
+   "teach": "The premium is what it takes for owners to give up their shares.",
+   "do": "find the offer per share.",
+   "hint": "Target's share price times (1 + premium).",
+   "why": "$39.00.",
+   "fmt": "usd"
+  },
+  {
+   "at": "B30",
+   "f": "=C3+MAX(0,C4*(1-C5/B29))",
+   "title": "Diluted shares",
+   "teach": "Holders of options can buy at $20 and sell to you at $39. With the **treasury stock method**, assume the company uses their $20 to buy back shares at your price. Only the difference is new shares.\n\nUse the **offer** price, not today's price.",
+   "do": "find the diluted shares.",
+   "hint": "Shares + options x (1 - option price / offer), never below zero for the options.",
+   "why": "51.9M. A higher offer raises this number too, so the price grows a bit faster than the premium.",
+   "fmt": "n1"
+  },
+  {
+   "at": "B31",
+   "f": "=B29*B30",
+   "title": "Equity price",
+   "teach": "What all of Willow's owners receive together.",
+   "do": "find the price of all the shares.",
+   "hint": "Offer times diluted shares.",
+   "why": "About $2,026M.",
+   "fmt": "n1"
+  },
+  {
+   "at": "B32",
+   "f": "=B31+C65-C57",
+   "title": "Enterprise value",
+   "teach": "Add the target's debt and subtract its cash. Both are in the balance sheet in part 4.",
+   "do": "find the enterprise value.",
+   "hint": "Equity price + target's old debt - target's cash.",
+   "why": "About $2,376M.",
+   "fmt": "n1"
+  },
+  {
+   "at": "B33",
+   "f": "=B32/C6",
+   "title": "The multiple",
+   "teach": "A price in dollars says little. A multiple can be compared.",
+   "do": "find EV / EBITDA.",
+   "hint": "Enterprise value over the target's EBITDA.",
+   "why": "11.3x. Now you can compare it with past deals.",
+   "fmt": "x"
+  },
+  {
+   "at": "B34",
+   "f": "=B32/(C6+B26)",
+   "title": "The multiple after savings",
+   "teach": "If the buyer really gets the savings, it is paying less for each dollar of profit. Boards like this number. Remember that the savings are not there yet.",
+   "do": "find EV / EBITDA with the full savings.",
+   "hint": "Add the savings to EBITDA.",
+   "why": "8.8x.",
+   "fmt": "x"
+  },
+  {
+   "at": "B35",
+   "f": "=B31/((C6*(1-C7)-C9)*(1-B24))",
+   "title": "The P/E you pay",
+   "teach": "You will compare this with the buyer's own P/E to guess the result before you do the math.",
+   "do": "find the P/E paid.",
+   "hint": "Equity price over the target's net income. Net income = (EBITDA x (1 - D&A %) - interest) x (1 - tax rate).",
+   "why": "About 18.8x. The buyer trades at 17.1x. So an all-stock deal without savings would lower EPS.",
+   "fmt": "x"
+  },
+  {
+   "ex": {
+    "t": "mcq",
+    "id": "full-merger-q1",
+    "q": "The buyer trades at 17x earnings and pays 19x for the target, all in stock. There are no savings. What happens to EPS?",
+    "choices": [
+     "It rises, because net income rises.",
+     "It stays the same, because stock is free.",
+     "It falls, because the buyer gives up more earnings per dollar than it gets.",
+     "You cannot say without the goodwill."
+    ],
+    "answer": 2,
+    "why": "This is the P/E rule for all-stock deals. Savings can overturn it, and so can using some debt."
+   }
+  },
+  {
+   "title": "Part 2: how is it paid?",
+   "teach": "Same table as in a buyout, with one new source: the buyer's own shares. **New debt is the plug** here, because the board has chosen how much stock and cash to use."
+  },
+  {
+   "at": "B38",
+   "f": "=B31",
+   "title": "Buy the shares",
+   "teach": "The first use of money is the equity price from part 1.",
+   "do": "link the equity price.",
+   "hint": "Point to the equity price.",
+   "why": "About $2,026M goes to Willow's owners.",
+   "fmt": "n1"
+  },
+  {
+   "at": "B39",
+   "f": "=C65",
+   "title": "Repay the target's debt",
+   "teach": "A change of owner usually forces repayment.",
+   "do": "link the target's old debt.",
+   "hint": "Point to it in the balance sheet in part 4.",
+   "why": "$400M.",
+   "fmt": "n1"
+  },
+  {
+   "at": "B40",
+   "f": "=B15+B17",
+   "title": "Fees",
+   "teach": "Lenders, lawyers and bankers all want cash on closing day.",
+   "do": "add the two kinds of fees.",
+   "hint": "Lender fees plus deal fees.",
+   "why": "$50M. They are accounted for in different ways, as you will see in part 4.",
+   "fmt": "n1"
+  },
+  {
+   "at": "B41",
+   "f": "=SUM(B38:B40)",
+   "title": "Total uses",
+   "teach": "This is the full bill.",
+   "do": "add up the uses.",
+   "hint": "SUM of the three lines.",
+   "why": "About $2,476M.",
+   "fmt": "n1"
+  },
+  {
+   "at": "B42",
+   "f": "=B13*B31",
+   "title": "Shares as payment",
+   "teach": "Stock pays for the shares only. Lenders and lawyers want cash.",
+   "do": "find the value of the shares the buyer issues.",
+   "hint": "Percent in stock times the equity price.",
+   "why": "About $1,013M.",
+   "fmt": "n1"
+  },
+  {
+   "at": "B43",
+   "f": "=B14",
+   "title": "The buyer's cash",
+   "teach": "Money already in the bank. Using it is quick and cheap, as long as enough is left.",
+   "do": "link the cash used.",
+   "hint": "Point to the input.",
+   "why": "$150M.",
+   "fmt": "n1"
+  },
+  {
+   "at": "B44",
+   "f": "=B41-B42-B43",
+   "title": "New debt is the plug",
+   "teach": "Stock and cash are chosen. Whatever is missing is borrowed.",
+   "do": "find the new debt.",
+   "hint": "Total uses minus the other two sources.",
+   "why": "About $1,313M.",
+   "fmt": "n1"
+  },
+  {
+   "at": "B45",
+   "f": "=B42/B2",
+   "title": "How many new shares?",
+   "teach": "New shares are issued at the **buyer's** price.",
+   "do": "find the number of new shares.",
+   "hint": "Value of the new shares over the buyer's share price.",
+   "why": "16.9M, or 11% of the old count. Below 20%, so the buyer's own shareholders do not have to vote under US exchange rules.",
+   "fmt": "n1"
+  },
+  {
+   "at": "B46",
+   "f": "=B45/(B3+B45)",
+   "title": "Who owns the result?",
+   "teach": "Paying in stock means sharing the future. Work out how much of it you gave away.",
+   "do": "find what share of the combined company Willow's owners will hold.",
+   "hint": "New shares over all shares after the deal.",
+   "why": "About 10%. Hold on to this number for part 7.",
+   "fmt": "pct"
+  },
+  {
+   "title": "Part 3: goodwill",
+   "teach": "You pay far more than Willow's balance sheet shows. Explain the gap in order.\n\nFirst, take away the net assets you can identify. Then give part of the rest to machines and brands. That creates a **deferred tax liability**, because the higher values lower book profit but not the tax bill. What nobody can name is **goodwill**."
+  },
+  {
+   "at": "B49",
+   "f": "=C68-C60",
+   "title": "What can you identify?",
+   "teach": "Willow's own old goodwill is left out. It is not something you can sell.",
+   "do": "find the net identifiable assets.",
+   "hint": "Target's equity minus target's goodwill.",
+   "why": "$280M.",
+   "fmt": "n1"
+  },
+  {
+   "at": "B50",
+   "f": "=B31-B49",
+   "title": "The premium to explain",
+   "teach": "Accountants will ask what you bought for the extra money.",
+   "do": "find what you paid above that.",
+   "hint": "Equity price minus net identifiable assets.",
+   "why": "About $1,746M. This is why the write-ups matter.",
+   "fmt": "n1"
+  },
+  {
+   "at": "B51",
+   "f": "=B18*B50",
+   "title": "Machines",
+   "teach": "Machines are often worth more than the books say, because the books count wear and tear that has not really happened.",
+   "do": "find the write-up of the machines.",
+   "hint": "Its percentage times the premium to explain.",
+   "why": "About $175M more value on the same machines.",
+   "fmt": "n1"
+  },
+  {
+   "at": "B52",
+   "f": "=B19*B50",
+   "title": "Brands",
+   "teach": "Willow's brand never appeared in its books, because it built it and did not buy it. Now somebody has bought it.",
+   "do": "find the value given to brands.",
+   "hint": "Its percentage times the premium to explain.",
+   "why": "About $349M.",
+   "fmt": "n1"
+  },
+  {
+   "at": "B53",
+   "f": "=(B51+B52)*B24",
+   "title": "The deferred tax liability",
+   "teach": "In a stock purchase, the tax office keeps the old values. So the new D&A saves no tax. Accounting records that future cost today.",
+   "do": "find the deferred tax liability.",
+   "hint": "Both write-ups times the tax rate.",
+   "why": "About $131M. It shrinks as the write-ups are expensed.",
+   "fmt": "n1"
+  },
+  {
+   "at": "B54",
+   "f": "=B50-B51-B52+B53",
+   "title": "Goodwill",
+   "teach": "The liability makes the net assets smaller, so it makes goodwill larger.",
+   "do": "find the goodwill.",
+   "hint": "Premium to explain - machines - brands + deferred tax liability.",
+   "why": "About $1,353M.",
+   "fmt": "n1"
+  },
+  {
+   "title": "Part 4: one balance sheet from two",
+   "teach": "Four columns: buyer, target, change, after. The change column does three jobs.\n\n- Removes the target's equity, goodwill and repaid debt\n- Adds the new financing\n- Adds the new assets from part 3"
+  },
+  {
+   "at": "D57",
+   "f": "=-$B$43",
+   "title": "Cash used",
+   "teach": "Only the buyer's own cash leaves the balance sheet for good.",
+   "do": "find the change in cash.",
+   "hint": "Minus the buyer's cash used.",
+   "why": "Everything else was paid with money that came in and went out the same day.",
+   "fmt": "n1"
+  },
+  {
+   "at": "D59",
+   "f": "=$B$51",
+   "title": "Machines",
+   "teach": "Machines are often worth more than the books say, because the books count wear and tear that has not really happened.",
+   "do": "link the write-up of the machines.",
+   "hint": "Point to part 3.",
+   "why": "Same machines, new value.",
+   "fmt": "n1"
+  },
+  {
+   "at": "D60",
+   "f": "=$B$54-C60",
+   "title": "Goodwill: new in, old out",
+   "teach": "Two entries in one cell.",
+   "do": "find the change in goodwill.",
+   "hint": "New goodwill minus the target's old goodwill. The buyer keeps its own.",
+   "why": "The buyer's $800M from earlier deals stays.",
+   "fmt": "n1"
+  },
+  {
+   "at": "D61",
+   "f": "=$B$52",
+   "title": "Brands",
+   "teach": "Now the brand has a place on the balance sheet.",
+   "do": "link the brands.",
+   "hint": "Point to part 3.",
+   "why": "About $349M.",
+   "fmt": "n1"
+  },
+  {
+   "at": "D62",
+   "f": "=$B$15",
+   "title": "Lender fees",
+   "teach": "These will be expensed over five years.",
+   "do": "link the lender fees.",
+   "hint": "Point to the input. Not the deal fees.",
+   "why": "$20M.",
+   "fmt": "n1"
+  },
+  {
+   "at": "D65",
+   "f": "=-$B$39",
+   "title": "The target's debt is repaid",
+   "teach": "Lenders to Willow are gone.",
+   "do": "remove the target's debt.",
+   "hint": "Minus the repayment in part 2.",
+   "why": "The buyer's own $2,000M stays in place.",
+   "fmt": "n1"
+  },
+  {
+   "at": "D66",
+   "f": "=$B$44",
+   "title": "New debt",
+   "teach": "The other side of what you borrowed.",
+   "do": "link the new debt.",
+   "hint": "Point to part 2.",
+   "why": "About $1,313M.",
+   "fmt": "n1"
+  },
+  {
+   "at": "D67",
+   "f": "=$B$53",
+   "title": "New deferred tax",
+   "teach": "It came from the write-ups in part 3.",
+   "do": "link the new deferred tax liability.",
+   "hint": "Point to part 3.",
+   "why": "About $131M on top of what both had.",
+   "fmt": "n1"
+  },
+  {
+   "at": "D68",
+   "f": "=$B$42-$B$17-C68",
+   "title": "Equity",
+   "teach": "Three things happen at once: new shares are issued, deal fees are expensed, and the target's equity disappears. You bought it.",
+   "do": "find the change in equity.",
+   "hint": "New shares - deal fees - the target's equity.",
+   "why": "Adding the target's equity to the buyer's is the most common mistake in this table.",
+   "fmt": "n1"
+  },
+  {
+   "at": "E57",
+   "f": "=SUM(B57:D57)",
+   "title": "After: assets",
+   "teach": "Every line in the last column is the sum of the three before it.",
+   "do": "add the three columns for cash, then copy it down to lender fees.",
+   "hint": "Buyer + target + change.",
+   "why": "The combined company starts with $200M of cash.",
+   "fmt": "n1",
+   "fill": "E58:E62"
+  },
+  {
+   "at": "E64",
+   "f": "=SUM(B64:D64)",
+   "title": "After: the other side",
+   "teach": "The same sum for what is owed and owned.",
+   "do": "add the three columns for current liabilities, then copy it down to equity.",
+   "hint": "Buyer + target + change.",
+   "why": "Equity becomes the buyer's $2,500M, plus the new shares, less the deal fees.",
+   "fmt": "n1",
+   "fill": "E65:E68"
+  },
+  {
+   "at": "B63",
+   "f": "=SUM(B57:B62)",
+   "title": "Total assets",
+   "teach": "One total for each of the four columns.",
+   "do": "add up assets for the buyer, then copy it across.",
+   "hint": "SUM from cash to lender fees.",
+   "why": "A $5.5B company buys a $1.1B one and becomes an $8.1B one. The extra is mostly goodwill and brands.",
+   "fmt": "n1",
+   "fill": "C63:E63"
+  },
+  {
+   "at": "B69",
+   "f": "=SUM(B64:B68)",
+   "title": "Total liabilities and equity",
+   "teach": "The other side of the same four columns.",
+   "do": "add up the other side, then copy it across.",
+   "hint": "SUM from current liabilities to equity.",
+   "why": "Compare it with the line above.",
+   "fmt": "n1",
+   "fill": "C69:E69"
+  },
+  {
+   "at": "B70",
+   "f": "=ROUND(B63-B69,3)",
+   "title": "The check",
+   "teach": "If your change column does not balance, the after column cannot.",
+   "do": "subtract the totals and round to 3 places, then copy it across.",
+   "hint": "ROUND(total assets - total liabilities and equity, 3).",
+   "why": "Four zeros. Goodwill, deferred tax and financing all agree.",
+   "fmt": "n1",
+   "fill": "C70:E70"
+  },
+  {
+   "title": "Part 5: earnings per share",
+   "teach": "Add the two companies, then change what the deal changes. The question is simple: is EPS higher **with** the deal or **without** it?\n\nWork down from EBITDA, because the savings, the new D&A and the new interest each enter at a different place."
+  },
+  {
+   "at": "B76",
+   "f": "=B6",
+   "title": "Year 0",
+   "teach": "Start from last year's results.",
+   "do": "link the buyer's EBITDA.",
+   "hint": "Point to the input.",
+   "why": "$1,000M.",
+   "fmt": "n1"
+  },
+  {
+   "at": "B77",
+   "f": "=$C$6",
+   "title": "Year 0 for the target",
+   "teach": "The same link, from the other column.",
+   "do": "link the target's EBITDA.",
+   "hint": "Point to the target's column.",
+   "why": "$210M.",
+   "fmt": "n1"
+  },
+  {
+   "at": "C76",
+   "f": "=B76*(1+C73)",
+   "title": "Grow the buyer",
+   "teach": "Use growth from its own plan or from analysts.",
+   "do": "grow the buyer's EBITDA, then copy it across.",
+   "hint": "Last year times (1 + growth).",
+   "why": "$1,158M by year 3.",
+   "fmt": "n1",
+   "fill": "D76:E76"
+  },
+  {
+   "at": "C77",
+   "f": "=B77*(1+C74)",
+   "title": "Grow the target",
+   "teach": "Be careful here. The seller's own forecast is rarely shy.",
+   "do": "grow the target's EBITDA, then copy it across.",
+   "hint": "Last year times (1 + growth).",
+   "why": "It grows faster than the buyer. That is part of what the premium pays for.",
+   "fmt": "n1",
+   "fill": "D77:E77"
+  },
+  {
+   "at": "C78",
+   "f": "=$B$26*C75",
+   "title": "Savings arrive slowly",
+   "teach": "Offices close and contracts end over many months. Assuming all savings on day one is a classic way to flatter a deal.",
+   "do": "find the savings in year 1, then copy it across.",
+   "hint": "Full savings times the share in place.",
+   "why": "$30M in year 1, then $60M.",
+   "fmt": "n1",
+   "fill": "D78:E78"
+  },
+  {
+   "at": "C79",
+   "f": "=C76*$B$7+C77*$C$7",
+   "title": "D&A, both companies",
+   "teach": "Both companies keep using their machines.",
+   "do": "find the D&A of both, then copy it across.",
+   "hint": "Each EBITDA times its own D&A rate. Lock the rates.",
+   "why": "The D&A they would have had anyway.",
+   "fmt": "n1",
+   "fill": "D79:E79"
+  },
+  {
+   "at": "C80",
+   "f": "=$B$51/$B$20+$B$52/$B$21",
+   "title": "D&A created by the deal",
+   "teach": "Each write-up is expensed over its life. Goodwill is not. Under US rules it is only tested for a fall in value.",
+   "do": "find the new D&A, then copy it across.",
+   "hint": "Machines over their life, plus brands over theirs.",
+   "why": "About $41M a year of expense that uses no cash. Many companies also report an EPS without it, called **cash EPS** or adjusted EPS.",
+   "fmt": "n1",
+   "fill": "D80:E80"
+  },
+  {
+   "at": "C81",
+   "f": "=C76+C77+C78-C79-C80",
+   "title": "Combined EBIT",
+   "teach": "Everything before the cost of financing.",
+   "do": "find combined EBIT, then copy it across.",
+   "hint": "Both EBITDAs + savings - both kinds of D&A.",
+   "why": "Operating profit of the new company.",
+   "fmt": "n1",
+   "fill": "D81:E81"
+  },
+  {
+   "at": "C82",
+   "f": "=$B$9",
+   "title": "The buyer's old interest",
+   "teach": "The target's interest is gone, because its debt was repaid.",
+   "do": "link the buyer's interest, then copy it across.",
+   "hint": "Point to the buyer's interest and lock it.",
+   "why": "$100M a year.",
+   "fmt": "n1",
+   "fill": "D82:E82"
+  },
+  {
+   "at": "C83",
+   "f": "=B98*$B$22",
+   "title": "Interest on the new debt",
+   "teach": "This points to part 6, which you have not built. It shows zero until then. Use the balance at the start of the year.",
+   "do": "find interest on the new debt, then copy it across.",
+   "hint": "Last year's closing new debt times the locked rate.",
+   "why": "Zero for now.",
+   "fmt": "n1",
+   "fill": "D83:E83"
+  },
+  {
+   "at": "C84",
+   "f": "=$B$14*$B$23",
+   "title": "Interest you no longer earn",
+   "teach": "The $150M was sitting in the bank and earning something.",
+   "do": "find the lost interest, then copy it across.",
+   "hint": "Cash used times the rate earned on cash.",
+   "why": "About $5M. Cash is cheap, and it is not free.",
+   "fmt": "n1",
+   "fill": "D84:E84"
+  },
+  {
+   "at": "C85",
+   "f": "=$B$15/$B$16",
+   "title": "Lender fees expensed",
+   "teach": "Paid on day one, expensed over five years.",
+   "do": "spread the lender fees, then copy it across.",
+   "hint": "Lender fees over the life of the loan.",
+   "why": "$4M a year.",
+   "fmt": "n1",
+   "fill": "D85:E85"
+  },
+  {
+   "at": "C86",
+   "f": "=C81-C82-C83-C84-C85",
+   "title": "Pre-tax income",
+   "teach": "Take off everything the financing costs.",
+   "do": "find pre-tax income, then copy it across.",
+   "hint": "EBIT minus the four financing lines.",
+   "why": "It will fall when the new interest appears.",
+   "fmt": "n1",
+   "fill": "D86:E86"
+  },
+  {
+   "at": "C87",
+   "f": "=C86*$B$24",
+   "title": "Tax",
+   "teach": "Total interest is well below 30% of EBITDA here, so the US limit does not bite. Check that each time you use a lot of debt.",
+   "do": "find tax, then copy it across.",
+   "hint": "Pre-tax income times the locked tax rate.",
+   "why": "Part of this is not paid in cash this year. Part 6 corrects for that.",
+   "fmt": "n1",
+   "fill": "D87:E87"
+  },
+  {
+   "at": "C88",
+   "f": "=C86-C87",
+   "title": "Combined net income",
+   "teach": "What is left for all shareholders, old and new.",
+   "do": "find combined net income, then copy it across.",
+   "hint": "Pre-tax income minus tax.",
+   "why": "One company, one bottom line.",
+   "fmt": "n1",
+   "fill": "D88:E88"
+  },
+  {
+   "at": "C89",
+   "f": "=$B$3+$B$45",
+   "title": "Combined shares",
+   "teach": "More owners now share the profit.",
+   "do": "find combined shares, then copy it across.",
+   "hint": "The buyer's old shares plus the new ones.",
+   "why": "166.9M. The target's own shares no longer exist.",
+   "fmt": "n1",
+   "fill": "D89:E89"
+  },
+  {
+   "at": "C90",
+   "f": "=C88/C89",
+   "title": "EPS with the deal",
+   "teach": "Profit for each share, the number public investors watch.",
+   "do": "find EPS with the deal, then copy it across.",
+   "hint": "Combined net income over combined shares.",
+   "why": "It is too high right now. Finish part 6 to see the real number.",
+   "fmt": "usd",
+   "fill": "D90:E90"
+  },
+  {
+   "at": "C91",
+   "f": "=(C76*(1-$B$7)-$B$9)*(1-$B$24)",
+   "title": "The buyer without the deal",
+   "teach": "You need a fair comparison: the same year, the same growth, no deal.",
+   "do": "find the buyer's own net income, then copy it across.",
+   "hint": "(EBITDA x (1 - D&A %) - interest) x (1 - tax rate).",
+   "why": "$555M in year 1.",
+   "fmt": "n1",
+   "fill": "D91:E91"
+  },
+  {
+   "at": "C92",
+   "f": "=C91/$B$3",
+   "title": "EPS without the deal",
+   "teach": "The bar that the deal has to clear.",
+   "do": "find the buyer's EPS alone, then copy it across.",
+   "hint": "Its net income over its own shares.",
+   "why": "$3.70 in year 1.",
+   "fmt": "usd",
+   "fill": "D92:E92"
+  },
+  {
+   "at": "C93",
+   "f": "=C90/C92-1",
+   "title": "Accretion or dilution",
+   "teach": "Compare the two EPS lines, year by year.",
+   "do": "find the change in EPS, then copy it across.",
+   "hint": "EPS with the deal over EPS without it, minus 1.",
+   "why": "Above zero means **accretive**, below zero **dilutive**. Come back to this after part 6.",
+   "fmt": "pct",
+   "fill": "D93:E93"
+  },
+  {
+   "title": "Part 6: can it carry the debt?",
+   "teach": "The combined company uses its spare cash to repay the new debt. Less debt means less interest, and that lifts EPS in years 2 and 3.\n\nWatch part 5 change as you fill this in."
+  },
+  {
+   "at": "B98",
+   "f": "=$E$66",
+   "title": "Opening new debt",
+   "teach": "Start from the closing balance sheet, After column.",
+   "do": "link the new debt from the closing balance sheet.",
+   "hint": "Point to the After column.",
+   "why": "About $1,313M. Interest just appeared in year 1.",
+   "fmt": "n1"
+  },
+  {
+   "at": "C97",
+   "f": "=C88+C79+C80+C85-C80*$B$24-C76*$B$8-C77*$C$8-$B$25*C88",
+   "title": "Cash to repay debt",
+   "teach": "Start with net income. Add back costs that used no cash: both kinds of D&A, and lender fees.\n\nThen take away extra tax: the new D&A lowered the tax in your income statement, but the tax office does not accept it. Last, take away CapEx and dividends. Working capital is left out to keep it short.",
+   "do": "find the cash that can repay debt, then copy it across.",
+   "hint": "Net income + old D&A + new D&A + lender fees expensed - new D&A x tax rate - both CapEx - dividends.",
+   "why": "About $417M in year 1.",
+   "fmt": "n1",
+   "fill": "D97:E97"
+  },
+  {
+   "at": "C98",
+   "f": "=MAX(0,B98-C97)",
+   "title": "New debt, repaid",
+   "teach": "All spare cash goes to the new loan. A cautious company might keep some.",
+   "do": "find the closing new debt, then copy it across.",
+   "hint": "Opening balance minus the cash, never below zero.",
+   "why": "Now look at part 5 again: about 1% dilution in year 1, then 7% and 10% accretion. It falls every year. By the end of year 3 it is gone.",
+   "fmt": "n1",
+   "fill": "D98:E98"
+  },
+  {
+   "at": "B99",
+   "f": "=$E$65+B98",
+   "title": "Total debt",
+   "teach": "Do not forget the $2,000M the buyer already had.",
+   "do": "find total debt in year 0, then copy it across.",
+   "hint": "Buyer's old debt (locked) plus new debt.",
+   "why": "$3,313M on closing day.",
+   "fmt": "n1",
+   "fill": "C99:E99"
+  },
+  {
+   "at": "B100",
+   "f": "=B99/(B76+B77+B78)",
+   "title": "Leverage",
+   "teach": "The buyer had 2.0x before. Rating agencies will look at this row first.",
+   "do": "find total debt / EBITDA in year 0, then copy it across.",
+   "hint": "Total debt over (both EBITDAs + savings).",
+   "why": "2.7x at closing, and below 2.0x within two years. Many companies promise exactly this path to keep their rating.",
+   "fmt": "x",
+   "fill": "C100:E100"
+  },
+  {
+   "at": "C101",
+   "f": "=(C76+C77+C78)/(C82+C83)",
+   "title": "Interest coverage",
+   "teach": "How many times can the company pay its interest?",
+   "do": "find EBITDA / interest, then copy it across.",
+   "hint": "EBITDA with savings over old and new interest.",
+   "why": "7.1x in year 1. The buyer had 10x alone.",
+   "fmt": "x",
+   "fill": "D101:E101"
+  },
+  {
+   "at": "C94",
+   "f": "=(C92*C89-C88)/(1-$B$24)+C78",
+   "title": "How much saving does the deal need?",
+   "teach": "Turn it around: what savings would leave EPS exactly unchanged? Compare that with what managers promise.",
+   "do": "find the savings needed to break even, then copy it across.",
+   "hint": "(EPS alone x combined shares - combined net income) / (1 - tax rate) + the savings already counted.",
+   "why": "$37M in year 1, but only $30M has arrived, so year 1 is dilutive. By year 3 the deal would still help EPS with no savings at all.",
+   "fmt": "n1",
+   "fill": "D94:E94"
+  },
+  {
+   "ex": {
+    "t": "mcq",
+    "id": "full-merger-q2",
+    "q": "Look at accretion in year 1 and in year 3. Why does it improve so much?",
+    "choices": [
+     "The new shares are bought back.",
+     "Savings are complete, the target grows faster, and debt has been repaid.",
+     "Goodwill is written off by year 3.",
+     "The tax rate falls."
+    ],
+    "answer": 1,
+    "why": "All three are in your sheet. This is why companies say a deal is \"accretive in the second full year.\" Always ask what must go right by then."
+   }
+  },
+  {
+   "title": "Part 7: who brings what?",
+   "teach": "In a stock deal, both sides ask: do we get a fair share? A **contribution analysis** compares what each company brings with what its owners will hold."
+  },
+  {
+   "at": "B104",
+   "f": "=B6",
+   "title": "EBITDA from the buyer",
+   "teach": "Start with a line that debt does not touch.",
+   "do": "link the buyer's EBITDA, then copy it across to the target.",
+   "hint": "Point to the input row without a lock.",
+   "why": "$1,000M and $210M.",
+   "fmt": "n1",
+   "fill": "C104"
+  },
+  {
+   "at": "B105",
+   "f": "=(B6*(1-B7)-B9)*(1-$B$24)",
+   "title": "Net income from each",
+   "teach": "Then one that is after interest and tax.",
+   "do": "find the buyer's net income, then copy it across to the target.",
+   "hint": "(EBITDA x (1 - D&A %) - interest) x (1 - tax rate). Lock only the tax rate.",
+   "why": "$525M and $108M.",
+   "fmt": "n1",
+   "fill": "C105"
+  },
+  {
+   "at": "B106",
+   "f": "=B3",
+   "title": "Shares held by the buyer's owners",
+   "teach": "Now compare with ownership.",
+   "do": "link the buyer's old shares.",
+   "hint": "Point to the input.",
+   "why": "150M.",
+   "fmt": "n1"
+  },
+  {
+   "at": "C106",
+   "f": "=$B$45",
+   "title": "Shares held by the target's owners",
+   "teach": "Only the new shares count.",
+   "do": "link the new shares.",
+   "hint": "Point to part 2.",
+   "why": "16.9M.",
+   "fmt": "n1"
+  },
+  {
+   "at": "D104",
+   "f": "=C104/(B104+C104)",
+   "title": "The target's share",
+   "teach": "One formula answers the question for all three rows.",
+   "do": "find the target's share of EBITDA, then copy it down.",
+   "hint": "Target over the total of both.",
+   "why": "Willow brings about 17% and its owners keep 10%. That is not unfair. They also received about $1,013M in cash.",
+   "fmt": "pct",
+   "fill": "D105:D106"
+  },
+  {
+   "title": "Part 8: cash, stock or both?",
+   "teach": "The board can change the mix. Compare three versions side by side, for year 1. Everything else stays the same.\n\nMore stock means more shares. More debt means more interest and more risk."
+  },
+  {
+   "at": "B110",
+   "f": "=B109*$B$31/$B$2",
+   "title": "New shares in each case",
+   "teach": "Row by row, let the mix drive the result.",
+   "do": "find the new shares, then copy it across.",
+   "hint": "Percent in stock x equity price / buyer's share price.",
+   "why": "0, 16.9M or 33.8M.",
+   "fmt": "n1",
+   "fill": "C110:D110"
+  },
+  {
+   "at": "B111",
+   "f": "=$B$41-B109*$B$31-$B$14",
+   "title": "New debt in each case",
+   "teach": "Less stock means more borrowing.",
+   "do": "find the new debt, then copy it across.",
+   "hint": "Total uses - stock - cash.",
+   "why": "From $2,326M down to $300M.",
+   "fmt": "n1",
+   "fill": "C111:D111"
+  },
+  {
+   "at": "B112",
+   "f": "=($C$88-(B111-$B$44)*$B$22*(1-$B$24))/($B$3+B110)",
+   "title": "Year 1 EPS in each case",
+   "teach": "You already have net income for the base case. Only interest changes, so adjust for the extra debt, after tax.",
+   "do": "find year 1 EPS, then copy it across.",
+   "hint": "(Base net income - (this debt - base debt) x rate x (1 - tax)) / (old shares + new shares).",
+   "why": "The middle column must match part 5. Check that first.",
+   "fmt": "usd",
+   "fill": "C112:D112"
+  },
+  {
+   "at": "B113",
+   "f": "=B112/$C$92-1",
+   "title": "Accretion in each case",
+   "teach": "Use the same bar as in part 5: the buyer alone in year 1.",
+   "do": "find accretion, then copy it across.",
+   "hint": "EPS over the buyer's EPS alone, minus 1.",
+   "why": "All debt helps EPS the most. That is not the same as being the best choice.",
+   "fmt": "pct",
+   "fill": "C113:D113"
+  },
+  {
+   "at": "B114",
+   "f": "=($E$65+B111)/($B$6+$C$6)",
+   "title": "Leverage in each case",
+   "teach": "Now look at the price of that extra EPS.",
+   "do": "find leverage at closing, then copy it across.",
+   "hint": "(Buyer's old debt + this new debt) / both EBITDAs.",
+   "why": "3.6x, 2.7x and 1.9x. The version with the best EPS has the most risk.",
+   "fmt": "x",
+   "fill": "C114:D114"
+  },
+  {
+   "ex": {
+    "t": "mcq",
+    "id": "full-merger-q3",
+    "q": "All debt gives the highest EPS and 3.6x leverage. The buyer promised its rating agency to stay under 3.0x. What do you recommend?",
+    "choices": [
+     "All debt, because shareholders care about EPS.",
+     "All stock, because it has the lowest leverage.",
+     "Cancel the deal, since no version is perfect.",
+     "A mix like the base case: EPS holds up, and leverage stays below the promise."
+    ],
+    "answer": 3,
+    "why": "The most accretive way to pay is often not the best one. A lower rating raises the cost of all future borrowing, including the $2B it already has to refinance one day."
+   }
+  },
+  {
+   "title": "Part 9: the table bankers bring to the board",
+   "teach": "In the **analysis at various prices**, or AVP, each column is one possible offer. The board sees at once what one more dollar per share means in total, and as a multiple."
+  },
+  {
+   "at": "B118",
+   "f": "=$C$2*(1+B117)",
+   "title": "Offer per share",
+   "teach": "Premiums run across the top. Each column is its own deal.",
+   "do": "find the offer for each premium, then copy it across.",
+   "hint": "Target's share price (locked) times (1 + premium).",
+   "why": "$36, $39, $42 and $45.",
+   "fmt": "usd",
+   "fill": "C118:E118"
+  },
+  {
+   "at": "B119",
+   "f": "=$C$3+MAX(0,$C$4*(1-$C$5/B118))",
+   "title": "Diluted shares at each price",
+   "teach": "Do not reuse the shares from part 1. They depend on the offer.",
+   "do": "find diluted shares, then copy it across.",
+   "hint": "The formula from part 1, with this column's offer.",
+   "why": "Slightly more shares at every step.",
+   "fmt": "n1",
+   "fill": "C119:E119"
+  },
+  {
+   "at": "B120",
+   "f": "=B118*B119+$C$65-$C$57",
+   "title": "Enterprise value at each price",
+   "teach": "Go straight to the value of the whole business.",
+   "do": "find enterprise value, then copy it across.",
+   "hint": "Offer x diluted shares + target's debt - target's cash.",
+   "why": "Each extra 10 points of premium cost $162M.",
+   "fmt": "n1",
+   "fill": "C120:E120"
+  },
+  {
+   "at": "B121",
+   "f": "=B120/$C$6",
+   "title": "The multiple at each price",
+   "teach": "Compare each one with past deals.",
+   "do": "find EV / EBITDA, then copy it across.",
+   "hint": "Enterprise value over the target's EBITDA.",
+   "why": "From 10.5x to 12.9x. Draw a line where past deals stop.",
+   "fmt": "x",
+   "fill": "C121:E121"
+  },
+  {
+   "at": "B122",
+   "f": "=B120/($C$6+$B$26)",
+   "title": "With savings",
+   "teach": "The same, if the savings come true.",
+   "do": "find the multiple with savings, then copy it across.",
+   "hint": "Add the savings to EBITDA.",
+   "why": "The board will ask who gets the savings: us, or the seller? Each extra point of premium hands more of them over.",
+   "fmt": "x",
+   "fill": "C122:E122"
+  },
+  {
+   "guide": true,
+   "title": "What usually goes wrong",
+   "teach": "You built the full model. These are the mistakes that catch people alone.\n\n- Using today's share count and not the diluted count at the offer price\n- Leaving in the target's equity or old goodwill\n- Forgetting the deferred tax liability\n- Keeping the target's interest after its debt was repaid\n- Counting all savings in year 1\n- Comparing next year's EPS with this year's\n- Calling a deal good only because it is accretive\n\n**What a bank might add:** full forecasts for both companies, one-time costs to get the savings, a balance sheet for each future year, and a table of accretion by price and mix.\n\nNow try the **blank sheet**."
+  }
+ ]
+}
