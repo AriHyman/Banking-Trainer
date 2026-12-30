@@ -1,0 +1,2593 @@
+{
+ "id": "levfin",
+ "title": "Financing a Buyout",
+ "short": "Leveraged finance",
+ "blurb": "Size the debt, stack it, write the rules, sell it and live with it. See the deal from the lender's chair.",
+ "mode": "understand",
+ "lessons": [
+  {
+   "id": "levfin-1",
+   "title": "How much debt can it carry?",
+   "goal": "Work out how much a company can safely borrow, starting from its cash and not from its price.",
+   "use": "\"How much debt would you put on this business?\" tests whether you understand cash flow. A multiple alone is not an answer.",
+   "story": true,
+   "steps": [
+    {
+     "t": "teach",
+     "stage": "The decision",
+     "title": "Crestline needs a loan",
+     "body": "Crestline Partners, a private equity fund, wants to buy **Harrow Foods**. It makes pasta sauce for supermarkets.\n\n- EBITDA: **$100M** a year\n- Price: 10x EBITDA, or **$1,000M**\n\nYou work in **leveraged finance** at a bank, the team that raises debt for buyouts. Crestline asks: \"How much can we borrow?\""
+    },
+    {
+     "t": "teach",
+     "stage": "Work it out",
+     "title": "Why the fund wants a lot",
+     "body": "Suppose Harrow is sold for $1,400M in five years. Along the way it earns $50M a year of cash before interest. Debt costs 6% after tax.\n\nWith more debt, the fund invests less of its own money, so the same gain is **spread over fewer dollars**.",
+     "visual": {
+      "type": "table",
+      "head": [
+       "$M",
+       "30% debt",
+       "60% debt"
+      ],
+      "rows": [
+       [
+        "Fund invests",
+        "700",
+        "400"
+       ],
+       [
+        "Sale price",
+        "1,400",
+        "1,400"
+       ],
+       [
+        "Less debt",
+        "(300)",
+        "(600)"
+       ],
+       [
+        "Plus cash kept",
+        "160",
+        "70"
+       ],
+       [
+        "Fund receives",
+        "1,260",
+        "870"
+       ],
+       [
+        "Multiple",
+        "1.8x",
+        "2.2x"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "teach",
+     "stage": "Work it out",
+     "title": "Why it can go wrong",
+     "body": "Now sell Harrow for **$800M** instead.\n\nWith 30% debt, the fund gets $660M back on $700M. A small loss.\nWith 60% debt, it gets $270M back on $400M. It loses **a third**.\n\nDebt does not make the business better. It stretches the result in **both directions**. The lender knows this, and only cares about one side: will I be repaid?"
+    },
+    {
+     "t": "teach",
+     "stage": "Work it out",
+     "title": "Two questions a lender asks",
+     "body": "**How big is the debt next to the profit?** That is **leverage**: total debt / EBITDA. At $600M, Harrow has 6.0x.\n\n**Can the profit pay the interest?** That is **coverage**: EBITDA / interest. If interest is $51M, coverage is 2.0x.\n\nCapital spending cannot be skipped for long, so lenders also use **(EBITDA - CapEx) / interest**. Harrow spends $20M a year, so that gives $80M / $51M = 1.6x."
+    },
+    {
+     "t": "teach",
+     "stage": "Work it out",
+     "title": "Follow the cash",
+     "body": "Ratios are shortcuts. The real answer is what is left after the bills.\n\nHarrow keeps about **$17M** a year. That is thin, but it is positive. Tax is higher than you may expect, because US rules limit how much interest can be deducted, to about 30% of EBITDA.",
+     "visual": {
+      "type": "table",
+      "head": [
+       "Harrow with $600M of debt",
+       "$M"
+      ],
+      "rows": [
+       [
+        "EBITDA",
+        "100"
+       ],
+       [
+        "CapEx",
+        "(20)"
+       ],
+       [
+        "Interest",
+        "(51)"
+       ],
+       [
+        "Cash tax",
+        "(12)"
+       ],
+       [
+        "Cash left",
+        "17"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "teach",
+     "stage": "Work it out",
+     "title": "Now have a bad year",
+     "body": "A big supermarket drops Harrow. EBITDA falls 25% to **$75M**. The company cuts CapEx to $15M and pays $8M of tax. Interest does not move.\n\n$75M - $15M - $8M - $51M = **$1M** left.\n\nThat is your answer. About 6x is the most Harrow can carry. At 7x, the same bad year runs out of cash. Lenders set debt by the **bad case**, not the plan."
+    },
+    {
+     "t": "num",
+     "id": "levfin-1-e1",
+     "stage": "Your turn",
+     "q": "A company has $80M of EBITDA, $360M of term loans and $120M of notes. What is its total leverage, as a multiple of EBITDA?",
+     "answer": 6,
+     "tol": 0.03,
+     "unit": "x",
+     "steps": [
+      "Total debt = $360M + $120M = $480M",
+      "$480M / $80M = 6.0x"
+     ],
+     "why": "Lenders also look at the senior part alone, here $360M / $80M = 4.5x. The safer lenders care most about that one."
+    },
+    {
+     "t": "num",
+     "id": "levfin-1-e2",
+     "stage": "Your turn",
+     "q": "A company earns $80M of EBITDA, spends $16M a year on CapEx and pays $40M of interest. What is (EBITDA - CapEx) / interest?",
+     "answer": 1.6,
+     "tol": 0.03,
+     "unit": "x",
+     "steps": [
+      "$80M - $16M = $64M",
+      "$64M / $40M = 1.6x"
+     ],
+     "why": "EBITDA / interest would show 2.0x and look better. The gap between the two is what the business must spend to stay alive."
+    },
+    {
+     "t": "num",
+     "id": "levfin-1-e3",
+     "stage": "Your turn",
+     "q": "EBITDA is $90M in a normal year and falls 30% in a bad one. In the bad year CapEx is $12M and tax is $6M. How much interest can the company pay and still break even on cash, in $M?",
+     "answer": 45,
+     "tol": 0.3,
+     "unit": "$M",
+     "steps": [
+      "Bad-year EBITDA = $90M x 0.70 = $63M",
+      "$63M - $12M - $6M = $45M"
+     ],
+     "why": "At a 9% rate, $45M of interest supports about $500M of debt. You just sized a loan from the bad year up."
+    },
+    {
+     "t": "chain",
+     "id": "levfin-1-e4",
+     "stage": "Your turn",
+     "q": "A buyout uses more debt and less of the fund's own money. The price of the company stays the same. What happens?",
+     "links": [
+      {
+       "label": "The fund's return if things go well",
+       "choices": [
+        "up",
+        "down",
+        "no change"
+       ],
+       "answer": 0,
+       "note": "The same gain is spread over a smaller investment."
+      },
+      {
+       "label": "The fund's loss, in percent, if things go badly",
+       "choices": [
+        "up",
+        "down",
+        "no change"
+       ],
+       "answer": 0,
+       "note": "A smaller cushion is wiped out sooner."
+      },
+      {
+       "label": "Interest paid each year",
+       "choices": [
+        "up",
+        "down",
+        "no change"
+       ],
+       "answer": 0,
+       "note": "More debt, and often a higher rate too."
+      },
+      {
+       "label": "EBITDA",
+       "choices": [
+        "up",
+        "down",
+        "no change"
+       ],
+       "answer": 2,
+       "note": "Financing sits below EBITDA."
+      }
+     ],
+     "why": "Leverage changes who gets what and how sure it is. It does not sell one more jar of sauce."
+    },
+    {
+     "t": "bucket",
+     "id": "levfin-1-e5",
+     "stage": "A new situation",
+     "q": "Would each fact let a company carry more debt, or less?",
+     "buckets": [
+      "More debt",
+      "Less debt"
+     ],
+     "items": [
+      [
+       "Customers sign five-year contracts",
+       0
+      ],
+      [
+       "Sales fell 40% in the last recession",
+       1
+      ],
+      [
+       "It must replace its ships every eight years",
+       1
+      ],
+      [
+       "Its machines are new and need little spending",
+       0
+      ],
+      [
+       "One customer buys half of its output",
+       1
+      ],
+      [
+       "It owns land worth $300M",
+       0
+      ]
+     ],
+     "why": "Steady cash, low spending needs and assets that can be sold all comfort a lender. Anything that makes a bad year worse does the opposite."
+    },
+    {
+     "t": "mcq",
+     "id": "levfin-1-e6",
+     "stage": "A new situation",
+     "q": "Two companies each have $100M of EBITDA. One sells software on yearly contracts and spends $4M on CapEx. The other runs ski resorts and spends $45M. Which can borrow more, and why?",
+     "choices": [
+      "The ski resorts, because they own mountains and hotels.",
+      "The software company, because far more of its EBITDA becomes cash, and it is steadier.",
+      "Both the same, because debt depends on EBITDA.",
+      "Neither, because lenders avoid small companies."
+     ],
+     "answer": 1,
+     "why": "The resort's land does help, but a warm winter could leave no cash for interest. EBITDA is where the question starts. Cash is where it ends."
+    },
+    {
+     "t": "intern",
+     "id": "levfin-1-e7",
+     "stage": "A new situation",
+     "q": "What do you tell Sam?",
+     "claim": "Similar companies borrowed 6x, so we can lend Harrow 6x.",
+     "choices": [
+      "Right. The market has already checked this.",
+      "Never. Other deals tell you nothing about this one.",
+      "It is a good starting point. Then test whether Harrow could pay in a bad year.",
+      "Right, as long as the fund is well known."
+     ],
+     "answer": 2,
+     "why": "Past deals show what lenders will accept. The bad-year test shows whether they would be right to. You need both."
+    },
+    {
+     "t": "explain",
+     "id": "levfin-1-e8",
+     "stage": "In your own words",
+     "q": "Tell Crestline how much Harrow can borrow, and how you know.",
+     "answer": "I would say about 6 times EBITDA, or $600M. In a normal year Harrow would keep about $17M after CapEx, interest and tax. If EBITDA fell 25%, it would still just break even. With 7 times, that same bad year would run out of cash. More debt would raise your return if all goes well, but lenders will size the loan for the bad year.",
+     "look": [
+      "Gave an amount or a multiple",
+      "Used cash after CapEx and tax",
+      "Tested a bad year"
+     ]
+    },
+    {
+     "t": "teach",
+     "stage": "Back to the decision",
+     "title": "$600M it is",
+     "body": "You tell Crestline: **$600M**, or 6.0x. The fund will put in the rest.\n\nThe next question comes at once: \"One big loan?\" No. Different lenders want different things, and some will only lend if they are paid first."
+    },
+    {
+     "t": "teach",
+     "stage": "Where interviewers use this",
+     "title": "Never answer with only a multiple",
+     "body": "\"How much debt can this company take?\" Start with cash: \"I would look at EBITDA less CapEx, tax and interest, then ask what happens if EBITDA falls 25%.\" Then add what similar deals did. For a sense of scale, many US buyouts in recent years used 5x to 7x, with the fund paying 40% to 50% of the price. Older books show more debt and smaller checks."
+    }
+   ]
+  },
+  {
+   "id": "levfin-2",
+   "title": "Who gets paid first?",
+   "goal": "Rank lenders by security, contract and legal entity, and work out who recovers what.",
+   "use": "Every question about rates, covenants or bankruptcy comes back to this order.",
+   "story": true,
+   "steps": [
+    {
+     "t": "teach",
+     "stage": "The decision",
+     "title": "Imagine the worst",
+     "body": "Before anyone lends Harrow $600M, picture the day it fails. The factories, brands and stock are sold for **$450M**. The company owes **$600M**.\n\nWho gets the $450M? If you cannot answer that, you cannot set an interest rate for anybody."
+    },
+    {
+     "t": "teach",
+     "stage": "Work it out",
+     "title": "Security: a claim on things",
+     "body": "A home loan is backed by the house. A **secured** lender to a company has the same kind of claim, called a **lien**, on its assets. The assets are the **collateral**.\n\nAn **unsecured** lender has only a promise. It is paid from what the secured lenders leave behind.\n\nThere can be more than one lien. The **first lien** is paid from the collateral first, then the **second lien**."
+    },
+    {
+     "t": "teach",
+     "stage": "Work it out",
+     "title": "Seniority: a place in line",
+     "body": "Two unsecured lenders can also agree on an order. In **contractual subordination**, the junior lender signs a promise to wait until the senior one is paid in full.\n\nLenders of equal rank share in proportion. The term is **pari passu**, Latin for \"with equal step.\"",
+     "visual": {
+      "type": "flow",
+      "steps": [
+       "First lien loans",
+       "Second lien loans",
+       "Senior unsecured notes",
+       "Subordinated notes",
+       "Preferred stock",
+       "Common equity"
+      ]
+     }
+    },
+    {
+     "t": "teach",
+     "stage": "Work it out",
+     "title": "The hidden kind: which company owes it?",
+     "body": "Most buyouts have a holding company on top (**HoldCo**) that owns the operating company below (**OpCo**). The factories, customers and cash are in OpCo.\n\nA lender to HoldCo is owed by a company whose only asset is its shares in OpCo. In a failure, OpCo must first pay **all of its own creditors, even its tomato suppliers**. Only the leftovers move up.\n\nThis is **structural subordination**. It can put a \"senior\" lender last. A **guarantee** from OpCo fixes it."
+    },
+    {
+     "t": "teach",
+     "stage": "Work it out",
+     "title": "Share out the money",
+     "body": "Go back to Harrow's bad day. $450M comes in, and $20M goes to lawyers and advisors. That leaves $430M.\n\nThe loan takes everything, and the notes get **nothing**. Same company, same day, very different results. That is why the notes must pay a higher rate.",
+     "visual": {
+      "type": "table",
+      "head": [
+       "$M",
+       "Owed",
+       "Gets",
+       "Recovery"
+      ],
+      "rows": [
+       [
+        "First lien loan",
+        "450",
+        "430",
+        "96%"
+       ],
+       [
+        "Senior notes",
+        "150",
+        "0",
+        "0%"
+       ],
+       [
+        "Fund's equity",
+        "450",
+        "0",
+        "0%"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "num",
+     "id": "levfin-2-e1",
+     "stage": "Your turn",
+     "q": "A failed company is sold for $700M after costs. It owes $500M on a first lien loan and $400M on unsecured notes. What percent of their money do the note holders recover?",
+     "answer": 50,
+     "tol": 0.5,
+     "unit": "%",
+     "steps": [
+      "The loan takes $500M, leaving $200M",
+      "$200M / $400M = 50%"
+     ],
+     "why": "Lenders call this the recovery rate. The loan gets 100%, and the notes get 50 cents on the dollar."
+    },
+    {
+     "t": "num",
+     "id": "levfin-2-e2",
+     "stage": "Your turn",
+     "q": "After first lien lenders are paid, $90M is left. Unsecured note holders are owed $250M and suppliers are owed $50M, with equal rank. How much do the note holders get, in $M?",
+     "answer": 75,
+     "tol": 0.3,
+     "unit": "$M",
+     "steps": [
+      "Equal claims total $300M",
+      "Share = $90M / $300M = 30%",
+      "30% x $250M = $75M"
+     ],
+     "why": "Suppliers rank equally with unsecured notes unless a contract says otherwise. Note holders often forget them when they count who is ahead."
+    },
+    {
+     "t": "num",
+     "id": "levfin-2-e3",
+     "stage": "Your turn",
+     "q": "OpCo is worth $600M. It owes its own lenders $480M and its suppliers $40M. HoldCo owes $200M on senior notes, with no guarantee from OpCo. How much do the HoldCo note holders recover, in $M?",
+     "answer": 80,
+     "tol": 0.3,
+     "unit": "$M",
+     "steps": [
+      "OpCo pays its lenders and suppliers first: $520M",
+      "$600M - $520M = $80M moves up to HoldCo",
+      "HoldCo notes get $80M of $200M, or 40%"
+     ],
+     "why": "The notes were called senior. That word only ranks them against other debts of HoldCo. Always ask which legal entity owes the money."
+    },
+    {
+     "t": "order",
+     "id": "levfin-2-e4",
+     "stage": "Your turn",
+     "q": "A company with one HoldCo and one OpCo fails. Put these claims in the order they are paid.",
+     "items": [
+      "OpCo first lien term loan",
+      "OpCo second lien term loan",
+      "OpCo unsecured notes and suppliers",
+      "HoldCo notes with no guarantee",
+      "Common equity"
+     ],
+     "why": "Security first, then unsecured claims at the company that holds the assets, then debts of the parent, then owners."
+    },
+    {
+     "t": "match",
+     "id": "levfin-2-e5",
+     "stage": "A new situation",
+     "q": "Match each fact to the kind of priority it creates.",
+     "pairs": [
+      [
+       "Lender A has a claim on the warehouses, and lender B does not",
+       "Security"
+      ],
+      [
+       "Lender B signed a promise to wait for lender A",
+       "Contractual subordination"
+      ],
+      [
+       "Lender B lent to the parent, and lender A to the company with the assets",
+       "Structural subordination"
+      ],
+      [
+       "A and B share every dollar in proportion",
+       "Pari passu"
+      ]
+     ],
+     "why": "Three separate questions: what backs it, what was signed, and who owes it."
+    },
+    {
+     "t": "mcq",
+     "id": "levfin-2-e6",
+     "stage": "A new situation",
+     "q": "A \"senior secured\" lender has a lien only on one old warehouse worth $20M. It is owed $100M. What is its real position?",
+     "choices": [
+      "Safe, because senior secured debt is always paid in full.",
+      "First on the $20M, then in line with unsecured lenders for the other $80M.",
+      "Last, because the warehouse is old.",
+      "First on every asset the company owns."
+     ],
+     "answer": 1,
+     "why": "A lien is worth only as much as the collateral. Ask \"secured by what?\" each time you hear the word."
+    },
+    {
+     "t": "mcq",
+     "id": "levfin-2-e7",
+     "stage": "A new situation",
+     "q": "A fund wants to borrow $80M more for Harrow, but the loan at OpCo forbids new debt. It borrows at HoldCo. What rate should HoldCo lenders ask for?",
+     "choices": [
+      "Lower than the OpCo loan, because HoldCo is the parent.",
+      "The same rate, because it is the same business.",
+      "None, because parents cannot borrow.",
+      "Higher than all of OpCo's debt, because OpCo's creditors are all paid first."
+     ],
+     "answer": 3,
+     "why": "The parent sits above in the chart and below in the line for cash. That surprises people."
+    },
+    {
+     "t": "explain",
+     "id": "levfin-2-e8",
+     "stage": "In your own words",
+     "q": "Explain structural subordination to someone who has never heard of it.",
+     "answer": "A buyout usually has a parent company that owns the company with the real business. If you lend to the parent, its only asset is its shares in the business. If the business fails, it must first pay everyone it owes, including suppliers. The parent gets only what is left, and so do you. So a loan to the parent is riskier, even if it is called senior.",
+     "look": [
+      "Said there are two companies",
+      "The business pays its own creditors first",
+      "The parent's lender gets the leftovers"
+     ]
+    },
+    {
+     "t": "teach",
+     "stage": "Back to the decision",
+     "title": "Why there are layers",
+     "body": "Some lenders want to be nearly certain, and accept a lower rate. Others accept more risk to earn more. So you split Harrow's $600M: a **$450M first lien loan**, and **$150M of notes** behind it.\n\nNow you need to know what each of those really is."
+    },
+    {
+     "t": "teach",
+     "stage": "Where interviewers use this",
+     "title": "Rank them with a reason",
+     "body": "Asked to rank debt, do not recite the ladder. Say: \"I look at three things: is it secured, did anyone agree to wait, and which legal entity owes it.\" Then give the order. The third point is the one most candidates miss."
+    }
+   ]
+  },
+  {
+   "id": "levfin-3",
+   "title": "The loans",
+   "goal": "Read a revolver, an asset-based loan and a term loan the way a borrower does.",
+   "use": "You will meet these words in every buyout. Each one answers a practical need.",
+   "story": true,
+   "steps": [
+    {
+     "t": "teach",
+     "stage": "The decision",
+     "title": "Three needs, three loans",
+     "body": "Harrow needs money in different ways.\n\n- **$450M** once, to buy the company\n- About **$40M** every August, when it buys a year of tomatoes, repaid by winter\n- A reserve, in case something breaks\n\nOne loan cannot do all of that well."
+    },
+    {
+     "t": "teach",
+     "stage": "Work it out",
+     "title": "The revolver",
+     "body": "A **revolving credit facility**, or **revolver**, works like a company credit card. Harrow can borrow up to a limit, repay and borrow again.\n\nThe bank must hold the money ready, so Harrow pays a small **commitment fee** on the part it does not use, often 0.25% to 0.50% a year, plus normal interest on the part it does.\n\nIn most buyouts the revolver is not used on day one. It is the spare tire."
+    },
+    {
+     "t": "teach",
+     "stage": "Work it out",
+     "title": "The term loan",
+     "body": "A **term loan** arrives all at once and cannot be borrowed again after it is repaid.\n\n- **Term Loan A**: held mostly by banks. Large repayments every year\n- **Term Loan B**: held mostly by funds. Repays about **1% a year**, then the rest at the end. This is the usual one in big buyouts\n\nBanks like to be repaid steadily. Funds like to stay invested and keep earning interest."
+    },
+    {
+     "t": "teach",
+     "stage": "Work it out",
+     "title": "A rate that moves",
+     "body": "Loans usually have a **floating rate**: a benchmark plus a fixed **spread**. In the US the benchmark is **SOFR**. Older books say LIBOR, which stopped in 2023.\n\nIf SOFR is 4% and the spread is 4%, Harrow pays 8%. If SOFR rises to 6%, it pays 10%. On $450M that is **$9M more a year**, for the same loan.\n\nMany borrowers **hedge**: they pay for a contract that swaps the moving rate for a fixed one. A **floor** protects the lender instead, by setting the lowest benchmark it will accept."
+    },
+    {
+     "t": "teach",
+     "stage": "Work it out",
+     "title": "Lending against things",
+     "body": "A retailer with thin profits but full shelves may get an **asset-based loan**, or **ABL**. The bank looks at what it could sell, not at EBITDA.\n\nThe limit is the **borrowing base**, for example **85% of good customer invoices + 60% of inventory**. When stock rises before the holidays, so does the limit. When it falls, the limit shrinks, whether that is convenient or not.\n\nBecause invoices and goods turn into cash quickly, the rate is low."
+    },
+    {
+     "t": "num",
+     "id": "levfin-3-e1",
+     "stage": "Your turn",
+     "q": "A company has a $100M revolver and has drawn $30M. It pays a 0.50% commitment fee on the unused part. What is the fee for the year, in $M?",
+     "answer": 0.35,
+     "tol": 0.005,
+     "unit": "$M",
+     "steps": [
+      "Unused = $100M - $30M = $70M",
+      "0.50% x $70M = $0.35M"
+     ],
+     "why": "$350,000 a year to know the money is there. It is an insurance premium."
+    },
+    {
+     "t": "num",
+     "id": "levfin-3-e2",
+     "stage": "Your turn",
+     "q": "A $400M term loan pays SOFR + 3.75%, with a 1.00% floor on SOFR. SOFR falls to 0.40%. How much interest is due for the year, in $M?",
+     "answer": 19,
+     "tol": 0.1,
+     "unit": "$M",
+     "steps": [
+      "SOFR is below the floor, so use 1.00%",
+      "1.00% + 3.75% = 4.75%",
+      "4.75% x $400M = $19.0M"
+     ],
+     "why": "Without the floor it would be 4.15%, or $16.6M. The floor cost the borrower $2.4M. It did nothing while SOFR was at 4%."
+    },
+    {
+     "t": "num",
+     "id": "levfin-3-e3",
+     "stage": "Your turn",
+     "q": "A distributor has $80M of invoices and $60M of inventory that count. Its asset-based loan allows 85% of invoices and 60% of inventory, with a limit of $90M. It has already borrowed $30M. How much more can it borrow, in $M?",
+     "answer": 60,
+     "tol": 0.3,
+     "unit": "$M",
+     "steps": [
+      "Borrowing base = 0.85 x $80M + 0.60 x $60M = $68M + $36M = $104M",
+      "The limit of $90M is lower, so use $90M",
+      "$90M - $30M = $60M"
+     ],
+     "why": "Always take the smaller of the base and the limit. If stock fell sharply, the base would take over."
+    },
+    {
+     "t": "chain",
+     "id": "levfin-3-e4",
+     "stage": "Your turn",
+     "q": "A distributor with an asset-based loan has a terrible season. Customers buy less, and it writes off old stock. Follow the loan.",
+     "links": [
+      {
+       "label": "Invoices and inventory that count",
+       "choices": [
+        "up",
+        "down",
+        "no change"
+       ],
+       "answer": 1,
+       "note": "Fewer sales and less good stock."
+      },
+      {
+       "label": "The borrowing base",
+       "choices": [
+        "up",
+        "down",
+        "no change"
+       ],
+       "answer": 1,
+       "note": "It is a percentage of those assets."
+      },
+      {
+       "label": "Need for cash",
+       "choices": [
+        "up",
+        "down",
+        "no change"
+       ],
+       "answer": 0,
+       "note": "Losses and bills still have to be covered."
+      },
+      {
+       "label": "Cash it can still borrow",
+       "choices": [
+        "up",
+        "down",
+        "no change"
+       ],
+       "answer": 1,
+       "note": "The limit falls exactly when the money is needed."
+      }
+     ],
+     "why": "This is the trap in asset-based lending. The line shrinks when life gets hard. A good treasurer keeps spare room."
+    },
+    {
+     "t": "match",
+     "id": "levfin-3-e5",
+     "stage": "A new situation",
+     "q": "Match the need to the loan.",
+     "pairs": [
+      [
+       "A toy maker needs cash each autumn and repays it in January",
+       "Revolver"
+      ],
+      [
+       "A clothing chain with small profits and full warehouses",
+       "Asset-based loan"
+      ],
+      [
+       "A fund needs $700M on one day, repaid mostly at the end",
+       "Term Loan B"
+      ],
+      [
+       "A bank wants to lend but be repaid steadily over five years",
+       "Term Loan A"
+      ]
+     ],
+     "why": "Ask what the money is for and how it comes back. The name follows."
+    },
+    {
+     "t": "mcq",
+     "id": "levfin-3-e6",
+     "stage": "A new situation",
+     "q": "A company borrows $500M at a floating rate. It fears that rates will rise. What can it do?",
+     "choices": [
+      "Enter a swap that turns the moving rate into a fixed one.",
+      "Add a floor to the loan.",
+      "Draw the revolver to lower the average rate.",
+      "Repay 1% a year."
+     ],
+     "answer": 0,
+     "why": "A swap or a cap moves the risk to someone else, for a price. A floor protects the lender from falling rates. It does nothing for the borrower."
+    },
+    {
+     "t": "intern",
+     "id": "levfin-3-e7",
+     "stage": "A new situation",
+     "q": "What do you tell Sam?",
+     "claim": "The term loan and the revolver both pay SOFR plus 4%, so they are the same thing.",
+     "choices": [
+      "Yes. The names differ only for tax reasons.",
+      "No. The revolver can be repaid and borrowed again, which gives the company breathing room.",
+      "No. A revolver never has to be repaid.",
+      "Yes, but the revolver is always larger."
+     ],
+     "answer": 1,
+     "why": "The rate is similar. The job is different: one buys the company, and the other keeps it running."
+    },
+    {
+     "t": "explain",
+     "id": "levfin-3-e8",
+     "stage": "In your own words",
+     "q": "Why does a buyout use a term loan and a revolver, and not only one of them?",
+     "answer": "The term loan is for the purchase. It arrives in full on day one and is repaid slowly, mostly at the end. The revolver is for running the business. Harrow can borrow when it buys tomatoes in August, repay in winter and borrow again. If everything were a term loan, it would pay interest all year on money it needs for three months. If everything were a revolver, banks would have to keep a huge line open.",
+     "look": [
+      "Term loan: a fixed amount for the purchase",
+      "Revolver: borrow, repay, borrow again",
+      "Explained why one cannot do both jobs well"
+     ]
+    },
+    {
+     "t": "teach",
+     "stage": "Back to the decision",
+     "title": "The first $450M",
+     "body": "Harrow gets a **$450M Term Loan B**, first lien, at SOFR + 4%, and a **$75M revolver** that is empty on day one. It hedges half of the loan.\n\nNow for the $150M that sits behind it."
+    },
+    {
+     "t": "teach",
+     "stage": "Where interviewers use this",
+     "title": "Explain by purpose",
+     "body": "If asked for the difference between Term Loan A and B, give the reason too: \"Banks want steady repayment, so A repays a lot each year. Funds want to stay invested, so B repays about 1% and the rest at the end.\" The reason makes it hard to mix them up."
+    }
+   ]
+  },
+  {
+   "id": "levfin-4",
+   "title": "The layers behind the loan",
+   "goal": "Compare high-yield bonds, second lien loans, mezzanine and private credit.",
+   "use": "Interviewers ask why a company would choose the more expensive debt. There are good reasons.",
+   "story": true,
+   "steps": [
+    {
+     "t": "teach",
+     "stage": "The decision",
+     "title": "$150M more",
+     "body": "The first lien lenders stop at $450M. Crestline needs **$150M** from people willing to wait in line behind them.\n\nThree offers arrive. The cheapest is not obviously the best. You need to compare what each one lets Harrow **do**, not only what it costs."
+    },
+    {
+     "t": "teach",
+     "stage": "Work it out",
+     "title": "High-yield bonds",
+     "body": "A **high-yield bond** is sold to many investors by a company rated below investment grade: BB+ or Ba1 and lower.\n\n- **Fixed** rate, paid twice a year\n- Seven to ten years, with nothing repaid until the end\n- Usually unsecured\n- Lighter rules than a loan\n\nThe contract is called an **indenture**, and a **trustee** looks after the holders' interests. Most are first sold only to large institutions under **Rule 144A**, which skips a slow review by the SEC. Many are never registered for the public at all."
+    },
+    {
+     "t": "teach",
+     "stage": "Work it out",
+     "title": "The price of leaving early",
+     "body": "Bond buyers want their high coupon to last. So the issuer cannot repay for the first few years. This is **call protection**. \"**NC3**\" means non-callable for three years.\n\nAfter that it may repay at a premium that shrinks each year. A common start is face value plus **half the coupon**.\n\nThis matters to a fund that plans to sell the company in year three. The bond can cost it money exactly when it wants to leave."
+    },
+    {
+     "t": "teach",
+     "stage": "Work it out",
+     "title": "Second lien and mezzanine",
+     "body": "A **second lien loan** has the same collateral as the first lien, but is paid after it. It suits deals too small for a bond.\n\n**Mezzanine** debt sits below that, close to equity. It is negotiated with a few funds. Part of the interest is often **PIK**, added to the debt and not paid in cash. Lenders may also get **warrants**, the right to buy shares cheaply.\n\nIt saves cash today and costs much more later."
+    },
+    {
+     "t": "teach",
+     "stage": "Work it out",
+     "title": "Private credit",
+     "body": "Much has changed since older books were written. Large funds now lend **directly** to buyouts and keep the loan. This is **private credit**, or direct lending.\n\nOne lender may provide the first and second layers together, in a single **unitranche** loan.\n\nA borrower gets speed, privacy and a price that will not change before closing. It pays for that. In early 2026 such loans cost about **1.5 points a year more** than loans sold widely by banks."
+    },
+    {
+     "t": "num",
+     "id": "levfin-4-e1",
+     "stage": "Your turn",
+     "q": "A company has $200M of bonds with a 9% coupon. They can now be repaid at face value plus half the coupon. How much must it pay to retire them, in $M?",
+     "answer": 209,
+     "tol": 0.2,
+     "unit": "$M",
+     "steps": [
+      "Half of 9% = 4.5%",
+      "$200M x 1.045 = $209M"
+     ],
+     "why": "The extra $9M is the call premium. If a fund sells the company this year, it comes out of the fund's share."
+    },
+    {
+     "t": "num",
+     "id": "levfin-4-e2",
+     "stage": "Your turn",
+     "q": "A $100M mezzanine loan charges 6% in cash and 6% PIK each year. How much is owed after four years, in $M?",
+     "answer": 126.2477,
+     "tol": 0.2,
+     "unit": "$M",
+     "steps": [
+      "Only the PIK part grows the debt",
+      "$100M x 1.06^4 = $126.2M"
+     ],
+     "why": "The company also paid cash interest on the growing balance. PIK feels free in year one and is anything but at the exit."
+    },
+    {
+     "t": "num",
+     "id": "levfin-4-e3",
+     "stage": "Your turn",
+     "q": "A company can replace $200M of 9% bonds with 7% bonds. The call premium is $9M and new fees are $4M. Ignore tax. After how many years does it break even?",
+     "answer": 3.25,
+     "tol": 0.05,
+     "unit": "years",
+     "steps": [
+      "Saving = 2% x $200M = $4M a year",
+      "Cost = $9M + $4M = $13M",
+      "$13M / $4M = 3.25 years"
+     ],
+     "why": "If the bonds mature in two years, the cheaper rate loses money. That is how call protection does its job."
+    },
+    {
+     "t": "bucket",
+     "id": "levfin-4-e4",
+     "stage": "A new situation",
+     "q": "Which lender would each borrower lean toward?",
+     "buckets": [
+      "High-yield bond",
+      "Private credit"
+     ],
+     "items": [
+      [
+       "A $2B deal that wants a fixed rate for eight years",
+       0
+      ],
+      [
+       "A $60M loan for a small dental group",
+       1
+      ],
+      [
+       "A company that wants to tell no one its results",
+       1
+      ],
+      [
+       "A large, well-known name that wants the lowest price",
+       0
+      ],
+      [
+       "A buyer that must be sure of its rate before Friday",
+       1
+      ]
+     ],
+     "why": "Bonds need size and publicity, and reward them with price. A direct lender sells speed and certainty."
+    },
+    {
+     "t": "mcq",
+     "id": "levfin-4-e5",
+     "stage": "A new situation",
+     "q": "Why might a fund choose a 10% bond over an 8% second lien loan for the same amount?",
+     "choices": [
+      "Bonds never have to be repaid.",
+      "The bond is paid before the first lien loan.",
+      "Interest on bonds is not a cost.",
+      "The bond has a fixed rate, no regular tests and no repayment until the end, so a bad year is easier to survive."
+     ],
+     "answer": 3,
+     "why": "You are paying two points a year for room to breathe. Whether that is worth it depends on how likely a bad year is."
+    },
+    {
+     "t": "mcq",
+     "id": "levfin-4-e6",
+     "stage": "A new situation",
+     "q": "A fund plans to sell a company in two years. Which debt fits that plan worst?",
+     "choices": [
+      "A term loan that can be repaid at any time.",
+      "A revolver with nothing drawn.",
+      "A bond that cannot be repaid for the first four years.",
+      "A loan with a 1% repayment fee in the first year only."
+     ],
+     "answer": 2,
+     "why": "Many bonds can also be handed back when the owner changes, at 101% of face value. That is the holder's choice, so check who has the right."
+    },
+    {
+     "t": "chain",
+     "id": "levfin-4-e7",
+     "stage": "A new situation",
+     "q": "A company switches $100M of cash-pay notes to PIK notes at a slightly higher rate. EBITDA is flat. What happens?",
+     "links": [
+      {
+       "label": "Cash left this year",
+       "choices": [
+        "up",
+        "down",
+        "no change"
+       ],
+       "answer": 0,
+       "note": "Interest is no longer paid in cash."
+      },
+      {
+       "label": "Debt in five years",
+       "choices": [
+        "up",
+        "down",
+        "no change"
+       ],
+       "answer": 0,
+       "note": "Each year's interest is added to it."
+      },
+      {
+       "label": "Net income this year",
+       "choices": [
+        "up",
+        "down",
+        "no change"
+       ],
+       "answer": 1,
+       "note": "The higher rate is still an expense."
+      },
+      {
+       "label": "What the owner receives at the exit",
+       "choices": [
+        "up",
+        "down",
+        "no change"
+       ],
+       "answer": 1,
+       "note": "More debt must be repaid first, unless the saved cash earned more than the PIK rate."
+      }
+     ],
+     "why": "PIK moves the bill. It does not cancel it."
+    },
+    {
+     "t": "explain",
+     "id": "levfin-4-e8",
+     "stage": "In your own words",
+     "q": "Crestline asks why it should pay 10% for bonds when the loan costs 8%. Answer.",
+     "answer": "The first lien lenders will not go above $450M, so the real choice is between the bonds, more of your own money, or an even costlier layer. The bonds are behind the loan and have no collateral, so they must pay more. In return you get a fixed rate, no repayment for eight years and no quarterly tests. The drawback is that you cannot repay for three years without a large cost, so it matters when you plan to sell.",
+     "look": [
+      "Bonds rank behind the loan",
+      "Named what the borrower gains",
+      "Named the drawback"
+     ]
+    },
+    {
+     "t": "teach",
+     "stage": "Back to the decision",
+     "title": "The notes win",
+     "body": "Crestline plans to hold Harrow for five years, so three years of call protection is fine. It picks **$150M of eight-year notes at 10%**.\n\nYour colleague adds a warning: \"The rate is the part everyone reads. The rules are the part that hurts.\""
+    },
+    {
+     "t": "teach",
+     "stage": "Where interviewers use this",
+     "title": "Why pay more?",
+     "body": "\"Why would a company issue high-yield bonds and not borrow more from banks?\" Give three reasons: the banks have reached their limit, bonds have lighter rules and no repayments, and the rate is fixed. Then name the cost: a higher rate and call protection. It is a trade, so give both sides."
+    }
+   ]
+  },
+  {
+   "id": "levfin-5",
+   "title": "The rules that come with the money",
+   "goal": "Understand what a borrower must do, must not do, and what happens when a rule has a hole in it.",
+   "use": "Covenants decide who has power when things go wrong.",
+   "story": true,
+   "steps": [
+    {
+     "t": "teach",
+     "stage": "The decision",
+     "title": "What are they afraid of?",
+     "body": "You lend Harrow $450M for seven years. You cannot vote and you do not run it. Its owner earns the gains, and you share the disaster.\n\nWrite down what the owner might do that would hurt you. That list is, more or less, a credit agreement."
+    },
+    {
+     "t": "teach",
+     "stage": "Work it out",
+     "title": "Three kinds of promises",
+     "body": "**Covenants** are promises in a loan contract.\n\n- **Affirmative:** things you must do. Send accounts, pay taxes, keep insurance\n- **Negative:** things you must not do without room or permission. Add debt, pay dividends, sell assets, give liens to others\n- **Financial:** numbers you must keep to, such as leverage below 7.5x"
+    },
+    {
+     "t": "teach",
+     "stage": "Work it out",
+     "title": "Two kinds of tests",
+     "body": "A **maintenance** test is checked every quarter. If EBITDA falls and leverage goes over the limit, Harrow is in default, even if it paid every bill.\n\nAn **incurrence** test is checked only when Harrow **does** something, such as borrow more. A bad year alone cannot break it.\n\nBonds use incurrence tests. So do most large Term Loan Bs today, which are called **covenant-lite**. Older books call that unusual. It is now normal. Smaller loans from private lenders often still have a maintenance test."
+    },
+    {
+     "t": "teach",
+     "stage": "Work it out",
+     "title": "Baskets",
+     "body": "No company can run on \"never.\" So each negative covenant has exceptions, called **baskets**. \"No new debt, **except** $50M for equipment.\"\n\nThe one owners watch most is for **restricted payments**: dividends, buybacks and early payment of junior debt. In a bond it often grows over time:\n\nA starting amount + **50% of net income** since the deal + new equity put in.\n\nThe owner may take money out, but only as the company earns it."
+    },
+    {
+     "t": "event",
+     "stage": "It really happened",
+     "title": "The hole in the contract",
+     "year": 2017,
+     "body": "The clothing chain J.Crew had a **$1.6 billion** term loan with a claim on its brand. Using several baskets in its loan agreement, the company moved about 72% of the brand, valued at **$250M**, into a subsidiary the lenders had no claim on. The brand then backed new notes for other creditors. J.Crew paid a fee to use its own name.",
+     "point": "Every step used an exception the lenders had signed. Investors now ask for a \"J.Crew blocker,\" and lawyers use the company's name as a verb.",
+     "sources": [
+      {
+       "title": "Torys: The J.Crew trap door",
+       "url": "https://www.torys.com/our-latest-thinking/publications/2019/05/the-j-crew-trap-door-and-its-implications-for-the-future-of-leveraged-finance"
+      }
+     ]
+    },
+    {
+     "t": "teach",
+     "stage": "Work it out",
+     "title": "When a rule is broken",
+     "body": "A breach is an **event of default**. Lenders could demand all their money, but they rarely want a pasta sauce factory. So they talk.\n\n- **Waive** it once, for a fee\n- **Amend** the limit, for a fee and a higher rate\n- Accept an **equity cure**: the fund adds cash\n- Take control, if nothing else works\n\nA maintenance test gives lenders this seat at the table **early**. That is its true value."
+    },
+    {
+     "t": "num",
+     "id": "levfin-5-e1",
+     "stage": "Your turn",
+     "q": "A bond lets the company pay dividends up to $20M, plus 50% of net income since the deal, plus any new equity. Net income has been $90M and the owner added $10M of equity. How much can be paid out, in $M?",
+     "answer": 75,
+     "tol": 0.2,
+     "unit": "$M",
+     "steps": [
+      "Start: $20M",
+      "50% x $90M = $45M",
+      "New equity: $10M",
+      "Total = $75M"
+     ],
+     "why": "A company that loses money sees this basket shrink. That is what the lenders intended."
+    },
+    {
+     "t": "num",
+     "id": "levfin-5-e2",
+     "stage": "Your turn",
+     "q": "A company may borrow more only if EBITDA / interest stays at 2.0x or higher after the new debt. EBITDA is $100M and interest is $40M. New debt costs 10%. How much can it add, in $M?",
+     "answer": 100,
+     "tol": 0.5,
+     "unit": "$M",
+     "steps": [
+      "The most interest allowed = $100M / 2.0 = $50M",
+      "Room for $50M - $40M = $10M more interest",
+      "$10M / 10% = $100M of new debt"
+     ],
+     "why": "If the new debt cost 8%, there would be room for $125M. The test counts interest, so a cheaper loan leaves more space."
+    },
+    {
+     "t": "bucket",
+     "id": "levfin-5-e3",
+     "stage": "Your turn",
+     "q": "Which kind of promise is each one?",
+     "buckets": [
+      "Affirmative",
+      "Negative",
+      "Financial"
+     ],
+     "items": [
+      [
+       "Send audited accounts within 90 days",
+       0
+      ],
+      [
+       "Do not sell a factory and keep the cash",
+       1
+      ],
+      [
+       "Keep leverage below 6.5x",
+       2
+      ],
+      [
+       "Do not give another lender a claim on the brand",
+       1
+      ],
+      [
+       "Keep the buildings insured",
+       0
+      ],
+      [
+       "Keep EBITDA at 2x interest or more",
+       2
+      ]
+     ],
+     "why": "Do this, do not do that, stay above this line."
+    },
+    {
+     "t": "mcq",
+     "id": "levfin-5-e4",
+     "stage": "A new situation",
+     "q": "EBITDA at a covenant-lite borrower falls 35%, but it still pays its interest. What can lenders do right now?",
+     "choices": [
+      "Take the company's assets.",
+      "Raise the rate at once.",
+      "Demand full repayment.",
+      "Very little. No quarterly test was broken, so they wait."
+     ],
+     "answer": 3,
+     "why": "With a maintenance test they would already be at the table. Without one, they may first meet the company when the cash is gone."
+    },
+    {
+     "t": "mcq",
+     "id": "levfin-5-e5",
+     "stage": "A new situation",
+     "q": "Lenders to a sneaker brand want to avoid what happened at J.Crew. What should they ask for?",
+     "choices": [
+      "A ban on moving key brands to subsidiaries outside the loan.",
+      "A higher interest rate.",
+      "More frequent interest payments.",
+      "A promise to act fairly."
+     ],
+     "answer": 0,
+     "why": "The money was fine and the rate was fine. The gap was in what could leave the building. Name the asset and block the exit."
+    },
+    {
+     "t": "intern",
+     "id": "levfin-5-e6",
+     "stage": "A new situation",
+     "q": "What do you tell Sam?",
+     "claim": "Covenant-lite loans have no covenants, so the owner can do anything.",
+     "choices": [
+      "Right. That is why funds like them.",
+      "Right, except that it must pay interest.",
+      "Not quite. They usually drop the quarterly tests. Limits on debt, dividends and asset sales are still there.",
+      "No. They have more covenants than other loans."
+     ],
+     "answer": 2,
+     "why": "The name misleads people. \"Lite\" refers mainly to the maintenance tests."
+    },
+    {
+     "t": "explain",
+     "id": "levfin-5-e7",
+     "stage": "In your own words",
+     "q": "Why would a lender want a maintenance covenant, if it does not actually want to take over the company?",
+     "answer": "It works as an early alarm. If leverage passes the limit, the borrower has to come and talk while there is still cash and value left. The lender can then ask for a higher rate, a fee, more equity from the owner or a plan to cut costs. Without the test, it might only learn of the trouble when the company misses a payment, and by then there is less to save.",
+     "look": [
+      "An early warning",
+      "It brings the borrower to the table",
+      "There is still value to protect"
+     ]
+    },
+    {
+     "t": "teach",
+     "stage": "Back to the decision",
+     "title": "Reading Harrow's contract",
+     "body": "Harrow's term loan is covenant-lite, but the revolver has one test: leverage must stay below 8x when more than 40% is drawn. You add a line that stops the sauce brand from moving to another company.\n\nCrestline's lawyer smiles. \"Somebody has read about J.Crew.\""
+    },
+    {
+     "t": "teach",
+     "stage": "Where interviewers use this",
+     "title": "Tell the story",
+     "body": "Covenants sound dry. The J.Crew story does not. Use it to show the idea: \"Lenders are protected by the contract, so the exceptions matter as much as the rules.\" Then define maintenance and incurrence in one line each."
+    }
+   ]
+  },
+  {
+   "id": "levfin-6",
+   "title": "The bank's promise",
+   "goal": "Follow a loan from commitment letter to investors, and see how a bank can lose money on it.",
+   "use": "This is what leveraged finance analysts do all day, and it explains many headlines about banks.",
+   "story": true,
+   "steps": [
+    {
+     "t": "teach",
+     "stage": "The decision",
+     "title": "The seller wants proof",
+     "body": "A seller will not sign with a buyer that says \"we will probably find a loan.\" The sale takes months. Markets can close in a week.\n\nSo Crestline needs a bank to promise the full **$600M** today, for a deal that closes in four months. Should your bank do it?"
+    },
+    {
+     "t": "teach",
+     "stage": "Work it out",
+     "title": "The commitment papers",
+     "body": "The bank signs three documents.\n\n- **Commitment letter:** we will lend this amount on these terms, with very few ways out\n- **Fee letter:** what we are paid, and what we may change if investors are not interested\n- **Engagement letter:** we will also try to sell bonds for you\n\nThe short list of ways out is the point. If the bank could leave easily, the seller would have no certainty."
+    },
+    {
+     "t": "teach",
+     "stage": "Work it out",
+     "title": "The bridge",
+     "body": "The $150M of notes will be sold to investors just before closing. What if nobody is buying that week?\n\nThe bank promises a **bridge loan** for the same amount. It is used only if the bonds cannot be sold. The rate rises every few months, so everyone wants to replace it.\n\nA good bridge is never crossed. The borrower pays a fee for it anyway, because it is what makes the offer believable."
+    },
+    {
+     "t": "teach",
+     "stage": "Work it out",
+     "title": "Who does what",
+     "body": "- **Lead arranger:** negotiates the loan and brings in other lenders\n- **Bookrunner:** collects orders from investors and proposes the price\n- **Administrative agent:** collects payments and keeps the records after closing\n- **Trustee:** does a similar job for bond holders\n\nSelling the loan on to others is **syndication**. The bank usually plans to keep very little of a Term Loan B."
+    },
+    {
+     "t": "teach",
+     "stage": "Work it out",
+     "title": "If investors say no",
+     "body": "The fee letter lets the bank improve the terms to attract buyers. This is **market flex**: a higher spread, a lower selling price or tighter rules, within agreed limits.\n\nPast those limits, the bank pays. If it promised 100 and investors pay 94, the bank loses 6, less its fee.\n\nIt can also keep the loan and wait. A loan that is stuck with the bank is called **hung**. It uses up money the bank wanted to lend to somebody else."
+    },
+    {
+     "t": "event",
+     "stage": "It really happened",
+     "title": "Stuck with the loan",
+     "year": 2022,
+     "body": "Banks led by Bank of America, Credit Suisse and Goldman Sachs promised debt for the buyout of the software maker Citrix. Then interest rates jumped. In September they sold **$4.55B** of loans at 91 cents on the dollar and **$4B** of bonds at 83.6 cents. The banks lost about **$700M**, and still held more of the debt.",
+     "point": "The banks had promised yesterday's price in a market that had moved. For months afterward, few banks would promise large buyout loans, and private lenders took their place.",
+     "sources": [
+      {
+       "title": "Euronews: Banks close Citrix debt chapter with $700M loss",
+       "url": "https://www.euronews.com/next/2022/09/22/citrix-m-a-loans"
+      }
+     ]
+    },
+    {
+     "t": "num",
+     "id": "levfin-6-e1",
+     "stage": "Your turn",
+     "q": "A bank commits to a $500M loan and earns a 2.5% fee. The market falls and it sells the whole loan at 94 cents on the dollar. How much does it lose in total, in $M?",
+     "answer": 17.5,
+     "tol": 0.2,
+     "unit": "$M",
+     "steps": [
+      "Loss on the loan = 6% x $500M = $30M",
+      "Fee = 2.5% x $500M = $12.5M",
+      "$30M - $12.5M = $17.5M"
+     ],
+     "why": "The fee covers a small move. A large one wipes out the profit of many good deals. That is why banks watch how much they have promised in total."
+    },
+    {
+     "t": "num",
+     "id": "levfin-6-e2",
+     "stage": "Your turn",
+     "q": "Investors are slow to buy a $450M loan. The bank uses its flex to raise the spread by 0.50%. How much more does the borrower pay each year, in $M?",
+     "answer": 2.25,
+     "tol": 0.02,
+     "unit": "$M",
+     "steps": [
+      "0.50% x $450M = $2.25M"
+     ],
+     "why": "Funds argue over flex limits for days. It is the price of the bank carrying the risk between signing and closing."
+    },
+    {
+     "t": "order",
+     "id": "levfin-6-e3",
+     "stage": "Your turn",
+     "q": "Put the life of a buyout loan in order.",
+     "items": [
+      "The bank signs the commitment letter",
+      "The buyer signs the purchase agreement",
+      "The bank shows the loan to investors",
+      "The deal closes and the money is paid",
+      "The agent collects interest each quarter"
+     ],
+     "why": "The promise has to come first, because the seller will not sign without it."
+    },
+    {
+     "t": "match",
+     "id": "levfin-6-e4",
+     "stage": "Your turn",
+     "q": "Match the role to the job.",
+     "pairs": [
+      [
+       "Lead arranger",
+       "Negotiates the loan and brings in lenders"
+      ],
+      [
+       "Bookrunner",
+       "Collects orders and proposes the price"
+      ],
+      [
+       "Administrative agent",
+       "Handles payments after closing"
+      ],
+      [
+       "Trustee",
+       "Acts for bond holders"
+      ]
+     ],
+     "why": "One bank often has several of these jobs, which is why the titles blur."
+    },
+    {
+     "t": "mcq",
+     "id": "levfin-6-e5",
+     "stage": "A new situation",
+     "q": "A bank has promised loans for six buyouts. Interest rates jump, and investors want higher yields. What is the bank's problem?",
+     "choices": [
+      "None. The borrowers will simply pay the higher rate.",
+      "It can cancel the promises, but must return the fees.",
+      "It must lend at the old terms, then sell at a loss or keep the loans.",
+      "The sellers will lower their prices."
+     ],
+     "answer": 2,
+     "why": "Flex passes on part of the move, up to a limit. After that the bank carries it. Six deals at once is how a bad week turns into a bad year."
+    },
+    {
+     "t": "mcq",
+     "id": "levfin-6-e6",
+     "stage": "A new situation",
+     "q": "A buyer can choose a bank promise at SOFR + 3.5% with 1.0% of flex, or a private lender at SOFR + 5.0% with no changes. When does the private lender make most sense?",
+     "choices": [
+      "When markets are shaky and the buyer wants to be sure of its cost.",
+      "When markets are calm and the loan is easy to sell.",
+      "When the buyer wants the cheapest likely rate.",
+      "Never, because 5.0% is above 4.5%."
+     ],
+     "answer": 0,
+     "why": "Even with full flex, the bank costs less here. But if the market shuts completely, or speed and privacy matter, half a point can be cheap insurance."
+    },
+    {
+     "t": "explain",
+     "id": "levfin-6-e7",
+     "stage": "In your own words",
+     "q": "Explain to a friend how a bank can lose hundreds of millions on a buyout loan, even if the company pays every bill.",
+     "answer": "The bank promises the loan months before the deal closes, at a set rate. It plans to sell the loan to investors. If interest rates jump in between, investors will only buy at a lower price, so the bank sells at a loss or gets stuck holding it. The company did nothing wrong. The bank took the risk that the market would move. That happened with Citrix in 2022, when banks lost about $700M.",
+     "look": [
+      "The promise comes months earlier",
+      "Investors pay less when rates rise",
+      "The bank carries the gap"
+     ]
+    },
+    {
+     "t": "teach",
+     "stage": "Back to the decision",
+     "title": "Your bank says yes",
+     "body": "The credit committee approves the $600M for Harrow with a 2.25% fee, up to 0.75% of flex, and a bridge for the notes. It also checks how many other promises are open.\n\nCrestline can now sign. One question remains: is $600M in this shape the best structure?"
+    },
+    {
+     "t": "teach",
+     "stage": "Where interviewers use this",
+     "title": "Explain a headline",
+     "body": "\"Banks stuck with buyout debt\" is a headline you will see again. If you can explain commitment, syndication, flex and hung loans in four sentences, you sound like someone who has done the job. Citrix is the example to use."
+    }
+   ]
+  },
+  {
+   "id": "levfin-7",
+   "title": "Choose the structure",
+   "goal": "Compare two ways to finance the same deal, for the owner and for the lender, in good years and bad.",
+   "use": "More debt is not always better, even for a fund. Being able to show why is rare.",
+   "story": true,
+   "steps": [
+    {
+     "t": "teach",
+     "stage": "The decision",
+     "title": "One more layer?",
+     "body": "Total cost is **$1,050M**: the $1,000M price and $50M of fees. A mezzanine fund offers another **$100M at 12% PIK**, so Crestline could put in less.",
+     "visual": {
+      "type": "table",
+      "head": [
+       "$M",
+       "Plan A",
+       "Plan B"
+      ],
+      "rows": [
+       [
+        "Term loan",
+        "450",
+        "450"
+       ],
+       [
+        "Notes",
+        "150",
+        "150"
+       ],
+       [
+        "Mezzanine, 12% PIK",
+        "0",
+        "100"
+       ],
+       [
+        "Crestline",
+        "450",
+        "350"
+       ],
+       [
+        "Total",
+        "1,050",
+        "1,050"
+       ],
+       [
+        "Debt / EBITDA",
+        "6.0x",
+        "7.0x"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "teach",
+     "stage": "Work it out",
+     "title": "If the plan works",
+     "body": "In five years EBITDA is $130M, and Harrow sells for 10x, or $1,300M. Cash has reduced the loan and notes to **$470M**.\n\nThe mezzanine took no cash, but it grew to $100M x 1.12^5 = **$176M**.",
+     "visual": {
+      "type": "table",
+      "head": [
+       "$M",
+       "Plan A",
+       "Plan B"
+      ],
+      "rows": [
+       [
+        "Sale",
+        "1,300",
+        "1,300"
+       ],
+       [
+        "Loan and notes",
+        "(470)",
+        "(470)"
+       ],
+       [
+        "Mezzanine",
+        "0",
+        "(176)"
+       ],
+       [
+        "To Crestline",
+        "830",
+        "654"
+       ],
+       [
+        "Multiple",
+        "1.84x",
+        "1.87x"
+       ],
+       [
+        "Return a year",
+        "13.0%",
+        "13.3%"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "teach",
+     "stage": "Work it out",
+     "title": "Why so little?",
+     "body": "The extra debt cost 12% a year. The whole investment earned about 13%. So each borrowed dollar added about **one point**.\n\nThis is the rule behind all leverage: borrowing helps only when the business earns **more than the debt costs**. Cheap first lien debt helps a lot. The last, costliest layer may help hardly at all.\n\n(PIK interest may also bring a tax benefit. It is left out here, and limits often cut it.)"
+    },
+    {
+     "t": "teach",
+     "stage": "Work it out",
+     "title": "If the plan fails",
+     "body": "Say EBITDA stays at $100M and Harrow sells for 9x, or $900M. Loan and notes are $540M.\n\nPlan A: $900M - $540M = $360M, or **0.80x**.\nPlan B: $360M - $176M = $184M, or **0.53x**.\n\nPlan B adds 0.3 points of return if things go well, and turns a 20% loss into a 47% loss if they do not."
+    },
+    {
+     "t": "teach",
+     "stage": "Work it out",
+     "title": "Everyone at the table",
+     "body": "Good structures balance people who want different things.\n\n- **The fund** wants a high return, and an easy exit\n- **Lenders** want a cushion below them and early warning\n- **Managers** want room to invest and survive a bad year\n\nThe fund's own money is the cushion. In Plan A, the price can fall by about 40% before lenders lose. That is why most lenders insist on a **minimum equity contribution**."
+    },
+    {
+     "t": "num",
+     "id": "levfin-7-e1",
+     "stage": "Your turn",
+     "q": "A fund's plan earns 15% a year overall. It can add a layer of debt costing 9% after tax, or one costing 14%. The two are the same size. Which adds more to its return: enter 9 or 14?",
+     "answer": 9,
+     "tol": 0.01,
+     "unit": "%",
+     "steps": [
+      "The gain on each borrowed dollar is 15% less its cost",
+      "At 9% the gain is 6 points. At 14% it is 1 point"
+     ],
+     "why": "The spread between what the business earns and what the debt costs is the whole reason to borrow."
+    },
+    {
+     "t": "num",
+     "id": "levfin-7-e2",
+     "stage": "Your turn",
+     "q": "A company is sold for $1,300M in five years. It then owes $470M on loans, and a $100M mezzanine loan that grew at 12% PIK. The fund put in $350M. What multiple of its money does it get?",
+     "answer": 1.8679,
+     "tol": 0.02,
+     "unit": "x",
+     "steps": [
+      "Mezzanine = $100M x 1.12^5 = $176M",
+      "$1,300M - $470M - $176M = $654M",
+      "$654M / $350M = 1.87x"
+     ],
+     "why": "Without the mezzanine the fund would have put in $450M and received 1.84x. It took much more risk for 0.03x."
+    },
+    {
+     "t": "num",
+     "id": "levfin-7-e3",
+     "stage": "Your turn",
+     "q": "A company is bought for $800M with $460M of debt. How far can its value fall, in percent, before lenders start to lose money?",
+     "answer": 42.5,
+     "tol": 0.4,
+     "unit": "%",
+     "steps": [
+      "Cushion = $800M - $460M = $340M",
+      "$340M / $800M = 42.5%"
+     ],
+     "why": "The fund's equity takes the first loss. The larger it is, the better lenders sleep and the lower the rate they ask for."
+    },
+    {
+     "t": "chain",
+     "id": "levfin-7-e4",
+     "stage": "Your turn",
+     "q": "A fund replaces $100M of its own money with 12% PIK mezzanine debt. The business does as planned. What changes?",
+     "links": [
+      {
+       "label": "Leverage on day one",
+       "choices": [
+        "up",
+        "down",
+        "no change"
+       ],
+       "answer": 0,
+       "note": "$100M more debt on the same EBITDA."
+      },
+      {
+       "label": "Cash interest in year one",
+       "choices": [
+        "up",
+        "down",
+        "no change"
+       ],
+       "answer": 2,
+       "note": "PIK interest is added to the debt."
+      },
+      {
+       "label": "The fund's loss in a bad case, in percent",
+       "choices": [
+        "up",
+        "down",
+        "no change"
+       ],
+       "answer": 0,
+       "note": "A smaller check with more debt ahead of it."
+      },
+      {
+       "label": "Price that others would pay for the company",
+       "choices": [
+        "up",
+        "down",
+        "no change"
+       ],
+       "answer": 2,
+       "note": "Buyers value the business, not its loans."
+      }
+     ],
+     "why": "You can move risk around the table. You cannot make it leave the room."
+    },
+    {
+     "t": "mcq",
+     "id": "levfin-7-e5",
+     "stage": "A new situation",
+     "q": "A maker of holiday lights earns nearly all its profit in one quarter, and sales can fall by a third. A fund wants 6x debt. What do you recommend?",
+     "choices": [
+      "6x, since similar companies have done it.",
+      "7x, using PIK debt so there is no cash interest.",
+      "No debt at all.",
+      "About 4x, with a good-sized revolver, because one bad season must be survivable."
+     ],
+     "answer": 3,
+     "why": "A volatile, seasonal business needs less fixed debt and more flexible cash. PIK would only delay the problem."
+    },
+    {
+     "t": "mcq",
+     "id": "levfin-7-e6",
+     "stage": "A new situation",
+     "q": "Plan X returns 21% in the base case and loses everything in the bad case. Plan Y returns 19% and loses 25% in the bad case. How should the fund think about it?",
+     "choices": [
+      "X, because 21% beats 19%.",
+      "Y in most cases. Two points of return is little pay for the risk of a total loss.",
+      "They are equal, since the average is the same.",
+      "Y, because lower returns always mean better deals."
+     ],
+     "answer": 1,
+     "why": "You would need to believe that the bad case is very unlikely to pick X. Ask how likely, and then do the math you learned in the sale unit."
+    },
+    {
+     "t": "explain",
+     "id": "levfin-7-e7",
+     "stage": "In your own words",
+     "q": "Crestline asks: \"Why not take the mezzanine and put in $100M less?\" Answer.",
+     "answer": "It would cost 12% a year, and the deal as a whole earns about 13%. So your return only goes from about 13.0% to 13.3%. But if Harrow does not grow, you would get back about half of your money in place of 80%. Leverage would also be 7 times, which could make lenders nervous. I would keep your $450M in, unless you need the money for something that clearly earns more.",
+     "look": [
+      "Compared the cost of debt with the return",
+      "Showed the good case",
+      "Showed the bad case"
+     ]
+    },
+    {
+     "t": "teach",
+     "stage": "Back to the decision",
+     "title": "Plan A",
+     "body": "Crestline stays with $450M of loans, $150M of notes and $450M of its own money, 43% of the total. \"I came in wanting more debt,\" its partner says. \"You showed me what it buys.\"\n\nThe deal closes. For the lenders, the work is just beginning."
+    },
+    {
+     "t": "teach",
+     "stage": "Where interviewers use this",
+     "title": "The senior answer",
+     "body": "Asked \"how do you maximize returns in a buyout?\", most people say \"use more debt.\" Add: \"**Up to the point where the last dollar of debt costs as much as the business earns.** After that you add risk and get little for it.\" That is the line people remember."
+    }
+   ]
+  },
+  {
+   "id": "levfin-8",
+   "title": "After the closing",
+   "goal": "See what a fund and its lenders do in the years that follow: repay, refinance, take cash out or repair.",
+   "use": "Buyout stories are mostly about years two to five. This is where returns are made or lost.",
+   "story": true,
+   "steps": [
+    {
+     "t": "teach",
+     "stage": "The decision",
+     "title": "Three years later",
+     "body": "Harrow has done well. EBITDA is **$120M**, and debt is down to **$520M**. That is 4.3x, from 6.0x.\n\nCrestline does not want to sell yet, but its investors would like some money back. What are its options?"
+    },
+    {
+     "t": "teach",
+     "stage": "Work it out",
+     "title": "The sweep",
+     "body": "Most loans make the borrower use part of its spare cash to repay early. This is the **excess cash flow sweep**, often 50%, and it falls as leverage falls.\n\nMoney from selling a factory usually has to go to the lenders as well, unless it is reinvested within a set time.\n\nRepaying first lien debt is a sure gain equal to its interest rate. It also builds room to borrow later."
+    },
+    {
+     "t": "teach",
+     "stage": "Work it out",
+     "title": "Take cash out",
+     "body": "In a **dividend recapitalization**, Harrow borrows again and pays the money to Crestline.\n\nBack at 6.0x, debt would be 6 x $120M = $720M. That is $200M more, so about $195M after fees. Crestline gets back **43%** of its $450M and still owns all of its shares.\n\nThe company gets nothing except the bill. If it fails soon after, a court may ask whether the dividend left it unable to pay its debts. That is why boards order a **solvency opinion**."
+    },
+    {
+     "t": "teach",
+     "stage": "Work it out",
+     "title": "Refinance",
+     "body": "If rates fall or the company gets stronger, it can swap old debt for new. Compare the yearly saving with the call premium and fees.\n\nThe other reason is time. When a $450M loan is due in two years, you do not wait for the last month. Lenders know who is desperate. Finance chiefs speak of a **maturity wall**: a lot of debt due at once."
+    },
+    {
+     "t": "teach",
+     "stage": "Work it out",
+     "title": "Buy debt back cheaply",
+     "body": "In a panic, Harrow's notes might trade at 60 cents, although it still pays every coupon. If the contract allows, Harrow or Crestline can buy them.\n\n$30M then retires $50M of debt. At 10%, it also saves $5M of interest a year.\n\nTwo cautions: the gain may be taxed, and the company must be sure it does not need that $30M to survive."
+    },
+    {
+     "t": "event",
+     "stage": "It really happened",
+     "title": "When the cushion is gone",
+     "year": 2023,
+     "body": "KKR bought Envision, which staffs emergency rooms, for about **$9.9B** in 2018. Then fewer patients came, a large insurer cut its payments, a new law limited surprise medical bills, and staff cost more. In May 2023 it filed for bankruptcy with about **$7.7B** of debt. Lenders agreed to cancel around **$5.6B** of it, and the company was split in two.",
+     "point": "Several bad things arrived together, and the debt left no room for even one of them. Lenders ended up as owners, which none of them had planned.",
+     "sources": [
+      {
+       "title": "Axios: Envision declares Chapter 11",
+       "url": "https://www.axios.com/2023/05/16/envision-declares-chapter-bankruptcy"
+      },
+      {
+       "title": "Becker's: Envision's last 5 years",
+       "url": "https://www.beckershospitalreview.com/finance/from-private-equity-to-bankruptcy-envisions-last-5-years.html"
+      }
+     ]
+    },
+    {
+     "t": "num",
+     "id": "levfin-8-e1",
+     "stage": "Your turn",
+     "q": "A company with $90M of EBITDA has $360M of debt. Lenders will allow 5.5x. It borrows up to that and pays a dividend after $5M of fees. How much is the dividend, in $M?",
+     "answer": 130,
+     "tol": 0.5,
+     "unit": "$M",
+     "steps": [
+      "5.5 x $90M = $495M of debt",
+      "$495M - $360M = $135M of new debt",
+      "Less $5M of fees = $130M"
+     ],
+     "why": "The fund still owns the same shares. They are now worth less, by roughly the dividend plus the fees."
+    },
+    {
+     "t": "num",
+     "id": "levfin-8-e2",
+     "stage": "Your turn",
+     "q": "A company buys back its own bonds at 70 cents on the dollar and spends $28M. The bonds pay 9%. How much interest does it save each year, in $M?",
+     "answer": 3.6,
+     "tol": 0.05,
+     "unit": "$M",
+     "steps": [
+      "Face value retired = $28M / 0.70 = $40M",
+      "9% x $40M = $3.6M"
+     ],
+     "why": "$3.6M a year on $28M is a 12.9% return, with $12M of debt gone as well. Few investments are that safe, if the company can spare the cash."
+    },
+    {
+     "t": "num",
+     "id": "levfin-8-e3",
+     "stage": "Your turn",
+     "q": "A company earned $60M of spare cash this year. Its loan sweeps 50% when leverage is above 4.0x, and 25% below that. Debt is $300M and EBITDA is $80M. How much must it repay, in $M?",
+     "answer": 15,
+     "tol": 0.1,
+     "unit": "$M",
+     "steps": [
+      "Leverage = $300M / $80M = 3.75x",
+      "Below 4.0x, so the sweep is 25%",
+      "25% x $60M = $15M"
+     ],
+     "why": "The step down is a reward for getting safer. The other $45M is the company's to use, within its baskets."
+    },
+    {
+     "t": "match",
+     "id": "levfin-8-e4",
+     "stage": "A new situation",
+     "q": "Match the situation to the move.",
+     "pairs": [
+      [
+       "Rates have fallen two points and the call premium is small",
+       "Refinance"
+      ],
+      [
+       "Debt is low, cash flow is strong, and the fund wants money without selling",
+       "Dividend recap"
+      ],
+      [
+       "The bonds trade at 55 cents and there is plenty of cash",
+       "Buy debt back"
+      ],
+      [
+       "A quarterly test will be missed by a little",
+       "Amend, or add equity"
+      ]
+     ],
+     "why": "Each move fits a combination of cash, leverage and market price. Check all three before you choose."
+    },
+    {
+     "t": "mcq",
+     "id": "levfin-8-e5",
+     "stage": "A new situation",
+     "q": "A furniture maker borrows $150M to pay a dividend. Fourteen months later it fails. Who may complain, and why?",
+     "choices": [
+      "Unsecured creditors, who may argue that the dividend left the company unable to pay.",
+      "The private equity fund, because it wanted more.",
+      "Customers, because prices rose.",
+      "Nobody, because dividends are always legal."
+     ],
+     "answer": 0,
+     "why": "The law calls it a fraudulent transfer, even if nobody lied. A court can order the money returned. The solvency opinion is the owner's first line of defense."
+    },
+    {
+     "t": "multi",
+     "id": "levfin-8-e6",
+     "stage": "A new situation",
+     "q": "A company bought in a buyout is getting into trouble. Which signs would you expect to see first?",
+     "choices": [
+      "Its bonds trade well below face value.",
+      "It draws most of its revolver.",
+      "Its logo changes color.",
+      "Suppliers ask to be paid sooner.",
+      "It pays down its term loan early."
+     ],
+     "answers": [
+      0,
+      1,
+      3
+     ],
+     "why": "Markets, the revolver and suppliers all react before a missed payment. Together they are a clear signal."
+    },
+    {
+     "t": "explain",
+     "id": "levfin-8-e7",
+     "stage": "In your own words",
+     "q": "What are the good and bad sides of a dividend recap, and for whom?",
+     "answer": "The fund gets cash back early, which lifts its return and lowers its risk, and it keeps all its shares. Lenders who join in earn interest and fees. The company gets nothing but more debt, so it has less room in a bad year. Managers and suppliers carry part of that risk. It can be reasonable if debt has fallen a lot and cash flow is steady, as at Harrow, and dangerous if it is done soon after the purchase.",
+     "look": [
+      "The fund gains cash and keeps its shares",
+      "The company has more debt",
+      "Said when it is reasonable"
+     ]
+    },
+    {
+     "t": "teach",
+     "stage": "Back to the decision",
+     "title": "A smaller recap",
+     "body": "You suggest 5.0x, not 6.0x: a dividend of about $75M, and room left for a bad year. Crestline's partner agrees. \"Nobody remembers the last $120M,\" they say. \"They remember the bankruptcy.\""
+    },
+    {
+     "t": "teach",
+     "stage": "Where interviewers use this",
+     "title": "Two stories, one lesson",
+     "body": "Know one buyout that worked and one that failed. HCA paid its owners through recaps and then went public. Envision ran out of room. The difference was how steady the cash was compared with the debt. If you can say that, you understand the whole unit."
+    }
+   ]
+  },
+  {
+   "id": "levfin-9",
+   "title": "Finance a company you have never seen",
+   "goal": "Size the debt, choose the layers and defend them, with no help.",
+   "use": "In a leveraged finance interview this is the case study.",
+   "story": true,
+   "steps": [
+    {
+     "t": "teach",
+     "stage": "The decision",
+     "title": "A maker of power tools",
+     "body": "A fund wants to buy **Blue Heron Tools** for **$480M**, or 8x its $60M of EBITDA.\n\n- EBITDA fell to **$35M** in the last recession, and came back in two years\n- CapEx is $12M, and can be cut to $8M\n- It has $50M of good invoices and $70M of inventory\n- Its last buyer borrowed 5.5x and nearly failed\n\nThe fund asks for 6x."
+    },
+    {
+     "t": "teach",
+     "stage": "Work it out",
+     "title": "Your plan",
+     "body": "1. What does the bad year look like in cash?\n2. How much interest can it pay in that year?\n3. What kind of debt fits this business?\n4. Who sits where in the line?\n5. What rules would I want, as a lender?\n6. What does the fund earn, and what does it lose?\n\nAssume debt costs **9%** and that tax is about **$1M** in a bad year."
+    },
+    {
+     "t": "teach",
+     "stage": "Work it out",
+     "title": "What makes this one different",
+     "body": "Harrow sold food, and people eat every year. Blue Heron sells to builders, and builders stop.\n\nBut Blue Heron has something Harrow did not: a warehouse full of tools that anyone would buy, and invoices from large store chains. That points to a certain kind of loan."
+    },
+    {
+     "t": "num",
+     "id": "levfin-9-e1",
+     "stage": "Your turn",
+     "q": "A tool maker's EBITDA falls to $35M in a recession. It can cut CapEx to $8M, and tax is $1M. Debt costs 9%. How much debt can it carry and still break even on cash that year, in $M?",
+     "answer": 288.8889,
+     "tol": 3,
+     "unit": "$M",
+     "steps": [
+      "$35M - $8M - $1M = $26M for interest",
+      "$26M / 9% = $289M"
+     ],
+     "why": "That is 4.8x normal EBITDA with no room at all. The fund's 6x, or $360M, would need $32M of interest, and the company would run out of cash."
+    },
+    {
+     "t": "num",
+     "id": "levfin-9-e2",
+     "stage": "Your turn",
+     "q": "It gets an asset-based loan: 85% of $50M of invoices and 60% of $70M of inventory. How large is the borrowing base, in $M?",
+     "answer": 84.5,
+     "tol": 0.3,
+     "unit": "$M",
+     "steps": [
+      "0.85 x $50M = $42.5M",
+      "0.60 x $70M = $42.0M",
+      "Total = $84.5M"
+     ],
+     "why": "It is cheap and flexible, and it suits this company. Remember that the base shrinks in a recession, when stock and invoices fall. So do not count on all of it."
+    },
+    {
+     "t": "mcq",
+     "id": "levfin-9-e3",
+     "stage": "Your turn",
+     "q": "Which structure would you propose for the tool maker?",
+     "choices": [
+      "A $360M term loan with a quarterly leverage test at 6.5x.",
+      "$240M of first lien term loan, an $80M asset-based revolver that is mostly undrawn, and equity for the rest.",
+      "$180M of PIK notes at the parent and nothing else.",
+      "$480M of loans, since it recovered from the last recession."
+     ],
+     "answer": 1,
+     "why": "$240M is 4.0x. At 9% it costs about $22M, which even a $35M year can pay. The revolver covers surprises. The first choice would break its own test in the first bad year."
+    },
+    {
+     "t": "num",
+     "id": "levfin-9-e4",
+     "stage": "A new situation",
+     "q": "With $240M of term debt at 9%, what is cash left in the recession year, in $M? EBITDA is $35M, CapEx $8M and tax $1M.",
+     "answer": 4.4,
+     "tol": 0.1,
+     "unit": "$M",
+     "steps": [
+      "Interest = 9% x $240M = $21.6M",
+      "$35M - $8M - $1M - $21.6M = $4.4M"
+     ],
+     "why": "Thin but alive, and working capital would also release cash as stock is sold down. That second source is why toolmakers often survive recessions that kill others."
+    },
+    {
+     "t": "num",
+     "id": "levfin-9-e5",
+     "stage": "A new situation",
+     "q": "The tool maker fails anyway and is sold for $250M after costs. It owes $40M on an asset-based loan and $240M on a term loan. Treat the asset-based loan as paid first. What percent does the term loan recover?",
+     "answer": 87.5,
+     "tol": 0.5,
+     "unit": "%",
+     "steps": [
+      "$250M - $40M = $210M",
+      "$210M / $240M = 87.5%"
+     ],
+     "why": "At 6x, the term loan would have been $360M and recovered 58%. Lower leverage protects the lender twice: failure is less likely, and it hurts less."
+    },
+    {
+     "t": "fill",
+     "id": "levfin-9-e6",
+     "stage": "A new situation",
+     "q": "Complete the memo to the credit committee.",
+     "text": "We sized the term loan on the {{0}} year. An asset-based {{1}} covers swings in inventory. The brand may not move to an {{2}} subsidiary, and the fund's {{3}} takes the first loss.",
+     "answers": [
+      "recession",
+      "revolver",
+      "unrestricted",
+      "equity"
+     ],
+     "distractors": [
+      "best",
+      "bond",
+      "guaranteed",
+      "mezzanine"
+     ],
+     "why": "Each part answers a different worry: the bad year, the seasonal need, and the asset that must not walk away."
+    },
+    {
+     "t": "mcq",
+     "id": "levfin-9-e7",
+     "stage": "A new situation",
+     "q": "The fund answers: \"Another bank will give us 6x.\" What do you say?",
+     "choices": [
+      "Match it, since we would lose the fee.",
+      "Say that the other bank is lying.",
+      "Offer 7x, so that we win.",
+      "Show the recession year at 6x next to the one at 4x, and say what would let us go higher."
+     ],
+     "answer": 3,
+     "why": "More equity, a guaranteed contract or proof that costs can fall faster could move you up a little. Losing a bad loan to a competitor is a good day."
+    },
+    {
+     "t": "explain",
+     "id": "levfin-9-e8",
+     "stage": "In your own words",
+     "q": "Present your structure for Blue Heron Tools to the credit committee in about a minute.",
+     "answer": "I recommend a $240M first lien term loan, or 4 times EBITDA, and an $80M asset-based revolver that is mostly undrawn. The fund puts in the other half. In the last recession EBITDA fell to $35M. With this debt the company would still keep about $4M that year, while at 6 times it would run out of cash. The inventory and invoices back the revolver. If it failed and sold for $250M, the term loan would get about 87% back. I would ask for a limit on dividends and a block on moving the brand.",
+     "look": [
+      "Gave the amount and the layers",
+      "Used the recession year",
+      "Covered recovery if it fails",
+      "Named a covenant"
+     ]
+    },
+    {
+     "t": "teach",
+     "stage": "Back to the decision",
+     "title": "Less debt, a better deal",
+     "body": "The fund grumbles and signs at 4x. It makes less from leverage, so it will have to make money by improving the company. That was always the harder and better way.\n\nYou can now size debt, stack it, write its rules, sell it and look after it."
+    },
+    {
+     "t": "teach",
+     "stage": "Where interviewers use this",
+     "title": "Take it to a real deal",
+     "body": "Search for \"commitment letter\" in the filings of a public buyout. You will find the amount, the banks and the spread. Work out leverage, and test a year when EBITDA falls 25%. Then form a view: too much, or fine? Bring that view to your interview.\n\nThe project in this unit gives you a sheet to do it with."
+    }
+   ]
+  }
+ ],
+ "recite": [
+  {
+   "id": "levfin-r1",
+   "q": "How would you decide how much debt a company can take on?",
+   "level": "basic",
+   "topic": "sizing",
+   "points": [
+    {
+     "p": "Start with cash flow",
+     "k": [
+      "cash"
+     ]
+    },
+    {
+     "p": "Leverage and coverage ratios",
+     "k": [
+      "leverage",
+      "coverage"
+     ]
+    },
+    {
+     "p": "Test a bad year",
+     "k": [
+      "bad year",
+      "downside",
+      "falls 25%"
+     ]
+    },
+    {
+     "p": "Compare with similar deals",
+     "k": [
+      "similar deals",
+      "recent deals",
+      "precedent"
+     ]
+    }
+   ],
+   "answer": "I start with cash flow: EBITDA less CapEx, tax and interest. I check leverage and coverage. Then I test a bad year, for example EBITDA falling 25%, and see whether it can still pay its interest. Finally I compare with similar deals to see what lenders will accept. If the bad year does not work, I lower the debt, even if the market would lend more.",
+   "follow": [
+    {
+     "q": "What would let you go higher?",
+     "a": "Steady contracts, low CapEx, assets that sell easily, or more equity below the debt."
+    }
+   ]
+  },
+  {
+   "id": "levfin-r2",
+   "q": "Why does leverage raise returns, and when does it not?",
+   "level": "advanced",
+   "topic": "sizing",
+   "points": [
+    {
+     "p": "Less equity invested",
+     "k": [
+      "less equity",
+      "less of its own",
+      "smaller investment"
+     ]
+    },
+    {
+     "p": "Only if the business earns more than the debt costs",
+     "k": [
+      "more than the debt costs",
+      "costs less than"
+     ]
+    },
+    {
+     "p": "Losses grow too",
+     "k": [
+      "losses",
+      "loses",
+      "lose"
+     ]
+    }
+   ],
+   "answer": "With debt, the owner puts in less equity, so the same gain is spread over fewer dollars. It works only when the business earns more than the debt costs. The last layer of debt, at 12% or more, may add almost nothing. And losses grow as well, because the lenders are paid first whatever happens.",
+   "follow": [
+    {
+     "q": "Which layer helps most?",
+     "a": "The cheapest one, usually first lien. The gap between the return and its cost is widest."
+    }
+   ]
+  },
+  {
+   "id": "levfin-r3",
+   "q": "Walk me through the capital structure, from safest to riskiest.",
+   "level": "basic",
+   "topic": "priority",
+   "points": [
+    {
+     "p": "Revolver and first lien loans",
+     "k": [
+      "first lien",
+      "revolver"
+     ]
+    },
+    {
+     "p": "Second lien",
+     "k": [
+      "second lien"
+     ]
+    },
+    {
+     "p": "Senior unsecured notes",
+     "k": [
+      "unsecured",
+      "senior notes"
+     ]
+    },
+    {
+     "p": "Subordinated or mezzanine",
+     "k": [
+      "subordinated",
+      "mezzanine"
+     ]
+    },
+    {
+     "p": "Equity last",
+     "k": [
+      "equity"
+     ]
+    }
+   ],
+   "answer": "At the top are the revolver and first lien term loans, backed by collateral. Then second lien loans, which share the collateral but wait. Then senior unsecured notes, then subordinated notes and mezzanine, then preferred stock and common equity. Lower layers are paid later, so they cost more. I would also ask which legal entity owes each one.",
+   "follow": [
+    {
+     "q": "Why does the legal entity matter?",
+     "a": "Debt at the parent is paid only after all the creditors of the operating company."
+    }
+   ]
+  },
+  {
+   "id": "levfin-r4",
+   "q": "What is the difference between contractual and structural subordination?",
+   "level": "advanced",
+   "topic": "priority",
+   "points": [
+    {
+     "p": "Contractual: signed agreement to wait",
+     "k": [
+      "agrees to wait",
+      "agree to wait",
+      "promise",
+      "signed"
+     ]
+    },
+    {
+     "p": "Structural: different legal entities",
+     "k": [
+      "parent",
+      "holdco"
+     ]
+    },
+    {
+     "p": "OpCo creditors are paid first",
+     "k": [
+      "opco",
+      "operating company"
+     ]
+    },
+    {
+     "p": "Guarantee fixes it",
+     "k": [
+      "guarantee"
+     ]
+    }
+   ],
+   "answer": "Contractual subordination means a junior lender agrees to wait until the senior lender at the same company is paid. Structural subordination comes from where the debt sits. If you lend to the parent, the operating company pays all of its own creditors first, even suppliers, and only the rest moves up. A guarantee from the operating company can fix it.",
+   "follow": [
+    {
+     "q": "Can senior notes be structurally junior?",
+     "a": "Yes. Senior notes at the parent rank behind a trade supplier of the subsidiary."
+    }
+   ]
+  },
+  {
+   "id": "levfin-r5",
+   "q": "How does an asset-based loan differ from a normal revolver?",
+   "level": "basic",
+   "topic": "loans",
+   "points": [
+    {
+     "p": "Based on assets, not cash flow",
+     "k": [
+      "assets",
+      "collateral"
+     ]
+    },
+    {
+     "p": "Borrowing base",
+     "k": [
+      "borrowing base"
+     ]
+    },
+    {
+     "p": "Receivables and inventory",
+     "k": [
+      "invoices",
+      "receivables",
+      "inventory"
+     ]
+    },
+    {
+     "p": "Shrinks in bad times",
+     "k": [
+      "shrinks",
+      "falls"
+     ]
+    }
+   ],
+   "answer": "A normal revolver is sized on cash flow. An asset-based loan is sized on assets that are easy to sell, mostly receivables and inventory. The limit is the borrowing base, for example 85% of good receivables plus 60% of inventory. It is cheap and suits retailers and distributors. The risk is that the limit shrinks in a bad season, just when cash is needed.",
+   "follow": [
+    {
+     "q": "Why is the rate lower?",
+     "a": "Lenders can turn those assets into cash quickly if the company fails."
+    }
+   ]
+  },
+  {
+   "id": "levfin-r6",
+   "q": "Compare bank loans with high-yield bonds.",
+   "level": "basic",
+   "topic": "bonds",
+   "points": [
+    {
+     "p": "Loans: secured, floating",
+     "k": [
+      "floating"
+     ]
+    },
+    {
+     "p": "Bonds: fixed, usually unsecured",
+     "k": [
+      "fixed"
+     ]
+    },
+    {
+     "p": "Repayment: loans anytime, bonds have call protection",
+     "k": [
+      "call protection"
+     ]
+    },
+    {
+     "p": "Covenants",
+     "k": [
+      "covenants",
+      "tests",
+      "rules"
+     ]
+    },
+    {
+     "p": "Cost",
+     "k": [
+      "cost",
+      "higher rate",
+      "cheaper"
+     ]
+    }
+   ],
+   "answer": "Loans are usually secured, have a floating rate and can be repaid at any time. Bonds are usually unsecured, have a fixed rate and call protection, and repay everything at the end. Bonds cost more, but their covenants are lighter, because the tests apply only when the company does something. Today many large loans are covenant-lite, so that gap has narrowed.",
+   "follow": [
+    {
+     "q": "Why accept the higher cost of bonds?",
+     "a": "You get a fixed rate, no repayments and more room to survive a bad year."
+    }
+   ]
+  },
+  {
+   "id": "levfin-r7",
+   "q": "What is the difference between maintenance and incurrence covenants?",
+   "level": "basic",
+   "topic": "covenants",
+   "points": [
+    {
+     "p": "Maintenance is tested regularly",
+     "k": [
+      "every quarter",
+      "quarterly"
+     ]
+    },
+    {
+     "p": "Incurrence only on an action",
+     "k": [
+      "only when"
+     ]
+    },
+    {
+     "p": "Examples",
+     "k": [
+      "borrow",
+      "dividend",
+      "leverage"
+     ]
+    },
+    {
+     "p": "Early warning for lenders",
+     "k": [
+      "early",
+      "warning"
+     ]
+    }
+   ],
+   "answer": "A maintenance covenant is tested every quarter, for example leverage must stay below 6.5x. A bad year alone can break it. An incurrence covenant is tested only when the company acts, such as when it borrows more or pays a dividend. Maintenance tests give lenders an early warning and a seat at the table. Most large term loans no longer have them and are called covenant-lite.",
+   "follow": [
+    {
+     "q": "What happens in a breach?",
+     "a": "Usually a waiver or an amendment for a fee, or new equity from the owner."
+    }
+   ]
+  },
+  {
+   "id": "levfin-r8",
+   "q": "What is a bridge loan, and why is it used in a buyout?",
+   "level": "advanced",
+   "topic": "commitments",
+   "points": [
+    {
+     "p": "Temporary loan",
+     "k": [
+      "temporary",
+      "short-term"
+     ]
+    },
+    {
+     "p": "Until bonds are sold",
+     "k": [
+      "bonds",
+      "notes"
+     ]
+    },
+    {
+     "p": "Gives the seller certainty",
+     "k": [
+      "certainty",
+      "certain"
+     ]
+    },
+    {
+     "p": "Meant to stay unused",
+     "k": [
+      "never used",
+      "not to be used",
+      "unused"
+     ]
+    }
+   ],
+   "answer": "It is a temporary loan that a bank promises in case the bonds cannot be sold before closing. It gives the seller certainty that the money will be there. Everyone hopes it stays unused, because the rate steps up over time and the bank does not want to hold it. The borrower pays a fee for the promise either way.",
+   "follow": [
+    {
+     "q": "What if the market closes before the deal does?",
+     "a": "The bank must fund it and is stuck with the loan until it can sell, often at a loss."
+    }
+   ]
+  },
+  {
+   "id": "levfin-r9",
+   "q": "How did banks lose money on Citrix?",
+   "level": "advanced",
+   "topic": "commitments",
+   "points": [
+    {
+     "p": "Promised debt in advance",
+     "k": [
+      "promised",
+      "committed"
+     ]
+    },
+    {
+     "p": "Rates rose",
+     "k": [
+      "rates"
+     ]
+    },
+    {
+     "p": "Sold below face value",
+     "k": [
+      "cents",
+      "discount",
+      "below face"
+     ]
+    },
+    {
+     "p": "Loss of about $700 million",
+     "k": [
+      "700"
+     ]
+    }
+   ],
+   "answer": "The banks promised the buyout debt early in 2022, on terms that suited the market then. By September interest rates had jumped, so investors wanted higher yields. The banks sold loans at about 91 cents and bonds at about 84 cents, and lost around $700 million. The borrower had not missed anything. The banks were carrying the risk of the market moving.",
+   "follow": [
+    {
+     "q": "What protects a bank from this?",
+     "a": "Market flex, a shorter time between promise and sale, and limits on total promises."
+    }
+   ]
+  },
+  {
+   "id": "levfin-r10",
+   "q": "What happened with J.Crew, and why do lenders still talk about it?",
+   "level": "advanced",
+   "topic": "covenants",
+   "points": [
+    {
+     "p": "Moved the brand",
+     "k": [
+      "brand",
+      "trademark"
+     ]
+    },
+    {
+     "p": "To a subsidiary outside the loan",
+     "k": [
+      "subsidiary"
+     ]
+    },
+    {
+     "p": "Used exceptions in the contract",
+     "k": [
+      "baskets",
+      "exceptions"
+     ]
+    },
+    {
+     "p": "Lenders now ask for blockers",
+     "k": [
+      "blocker"
+     ]
+    }
+   ],
+   "answer": "J.Crew moved about $250M of its brand into a subsidiary that its term loan lenders had no claim on. It did so by using baskets, the exceptions in its own loan agreement. The brand then backed new notes for other creditors. Lenders learned that the exceptions matter as much as the rules, and many now ask for a J.Crew blocker.",
+   "follow": [
+    {
+     "q": "What is an unrestricted subsidiary?",
+     "a": "One that does not follow the covenants and does not guarantee the debt."
+    }
+   ]
+  },
+  {
+   "id": "levfin-r11",
+   "q": "What is a dividend recapitalization? Who wins and who loses?",
+   "level": "basic",
+   "topic": "after closing",
+   "points": [
+    {
+     "p": "Company borrows to pay its owner",
+     "k": [
+      "borrows"
+     ]
+    },
+    {
+     "p": "Owner keeps its shares",
+     "k": [
+      "keeps",
+      "still owns"
+     ]
+    },
+    {
+     "p": "More debt on the company",
+     "k": [
+      "more debt"
+     ]
+    },
+    {
+     "p": "Risk for lenders and others",
+     "k": [
+      "risk",
+      "fails"
+     ]
+    }
+   ],
+   "answer": "The company borrows and pays the money to its owner as a dividend. The fund gets cash back early and still owns all its shares, so its return rises. The company has more debt and gets nothing for it, so it has more risk in a bad year. It can be sensible when debt has fallen and cash is steady. If the company fails soon after, creditors may sue to get the dividend back.",
+   "follow": [
+    {
+     "q": "What is a solvency opinion?",
+     "a": "An outside view that the company can still pay its debts after the dividend."
+    }
+   ]
+  },
+  {
+   "id": "levfin-r12",
+   "q": "Why would a buyer choose private credit over a bank-led loan?",
+   "level": "advanced",
+   "topic": "bonds",
+   "points": [
+    {
+     "p": "Certainty",
+     "k": [
+      "certain"
+     ]
+    },
+    {
+     "p": "Speed",
+     "k": [
+      "speed",
+      "fast"
+     ]
+    },
+    {
+     "p": "Privacy or one lender",
+     "k": [
+      "private",
+      "privacy",
+      "one lender"
+     ]
+    },
+    {
+     "p": "Costs more",
+     "k": [
+      "more expensive",
+      "costs more"
+     ]
+    }
+   ],
+   "answer": "A private lender gives speed and certainty. It holds the loan itself, so there is no syndication and the price does not change before closing. It is also private, and in trouble you deal with one lender and not a hundred. It costs more, about 1.5 points a year more in early 2026. So I would choose it for smaller deals or shaky markets.",
+   "follow": [
+    {
+     "q": "What is a unitranche?",
+     "a": "One loan from a private lender that replaces separate senior and junior loans, at a blended rate."
+    }
+   ]
+  }
+ ],
+ "glossary": [
+  {
+   "term": "Leveraged finance",
+   "def": "The bank team that raises debt for companies rated below investment grade, often for buyouts."
+  },
+  {
+   "term": "Debt capacity",
+   "def": "The most debt a company can carry and still pay in a bad year."
+  },
+  {
+   "term": "Collateral",
+   "def": "Assets a lender can claim if it is not repaid."
+  },
+  {
+   "term": "Lien",
+   "def": "A lender's legal claim on collateral. First liens are paid before second liens."
+  },
+  {
+   "term": "Pari passu",
+   "def": "Of equal rank. Claims share in proportion."
+  },
+  {
+   "term": "Contractual subordination",
+   "def": "A junior lender's signed promise to wait for a senior one."
+  },
+  {
+   "term": "Structural subordination",
+   "def": "Being paid later because the borrower is a parent company without the assets."
+  },
+  {
+   "term": "Guarantee",
+   "def": "A promise by one company to pay the debt of another."
+  },
+  {
+   "term": "Recovery rate",
+   "def": "The share of its money a lender gets back after a failure."
+  },
+  {
+   "term": "Asset-based loan (ABL)",
+   "def": "A revolver sized on receivables and inventory."
+  },
+  {
+   "term": "Borrowing base",
+   "def": "The formula that sets the limit of an asset-based loan."
+  },
+  {
+   "term": "Commitment fee",
+   "def": "A yearly fee on the unused part of a revolver."
+  },
+  {
+   "term": "SOFR floor",
+   "def": "The lowest benchmark rate a lender will accept."
+  },
+  {
+   "term": "Second lien loan",
+   "def": "A loan with the same collateral as the first lien, paid after it."
+  },
+  {
+   "term": "Indenture",
+   "def": "The contract behind a bond."
+  },
+  {
+   "term": "Rule 144A",
+   "def": "A rule that lets bonds be sold quickly to large institutions without SEC registration."
+  },
+  {
+   "term": "Private credit",
+   "def": "Loans made and held by funds instead of banks. Also called direct lending."
+  },
+  {
+   "term": "Unitranche",
+   "def": "One loan that combines senior and junior debt."
+  },
+  {
+   "term": "Warrant",
+   "def": "A right to buy shares at a set price."
+  },
+  {
+   "term": "Negative covenant",
+   "def": "A promise not to do something, such as add debt or pay large dividends."
+  },
+  {
+   "term": "Basket",
+   "def": "An allowed exception to a covenant."
+  },
+  {
+   "term": "Restricted payment",
+   "def": "Money leaving for owners or junior lenders, such as a dividend."
+  },
+  {
+   "term": "Unrestricted subsidiary",
+   "def": "A subsidiary outside the covenants and the collateral."
+  },
+  {
+   "term": "Commitment letter",
+   "def": "A bank's promise to lend, with few ways out."
+  },
+  {
+   "term": "Bridge loan",
+   "def": "A temporary loan, used only if permanent debt is not sold in time."
+  },
+  {
+   "term": "Syndication",
+   "def": "Selling a loan to many lenders."
+  },
+  {
+   "term": "Market flex",
+   "def": "The bank's right to change terms so that investors will buy."
+  },
+  {
+   "term": "Hung loan",
+   "def": "A loan the bank could not sell and must hold."
+  },
+  {
+   "term": "Equity cure",
+   "def": "New cash from the owner to repair a broken covenant."
+  },
+  {
+   "term": "Excess cash flow sweep",
+   "def": "A rule that sends part of spare cash to repay the loan."
+  },
+  {
+   "term": "Solvency opinion",
+   "def": "An outside view that a company can still pay its debts, often after a dividend."
+  }
+ ],
+ "formulas": [
+  {
+   "name": "Total leverage",
+   "formula": "total debt / EBITDA",
+   "note": "Senior leverage uses only the senior debt"
+  },
+  {
+   "name": "Coverage after CapEx",
+   "formula": "(EBITDA - CapEx) / interest",
+   "note": "Stricter than EBITDA / interest"
+  },
+  {
+   "name": "Debt a bad year can carry",
+   "formula": "(bad-year EBITDA - CapEx - tax) / interest rate",
+   "note": "Sizes debt from the bad case up"
+  },
+  {
+   "name": "Borrowing base",
+   "formula": "85% x receivables + 60% x inventory",
+   "note": "Percentages vary. Use the lower of this and the limit"
+  },
+  {
+   "name": "Recovery",
+   "formula": "value left for a class / amount owed to it",
+   "note": "Work down the line, and share equally within a class"
+  },
+  {
+   "name": "Restricted payments basket",
+   "formula": "starting amount + 50% of net income + new equity",
+   "note": "A common form in bonds"
+  },
+  {
+   "name": "Bank's loss on a sold loan",
+   "formula": "(100% - price) x amount - fee",
+   "note": "Flex reduces it"
+  }
+ ]
+}

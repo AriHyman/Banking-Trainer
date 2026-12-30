@@ -18,3 +18,4 @@ After editing history cards, deals or events, run `node scripts/build-timeline.m
 
 ## Publishing
 Players use https://aribhyman.com/banking-trainer/, a copy served by the website repo. After pushing here, run `pigeon-app/sync-trainer.sh <this checkout>` there and merge to its main branch. Keep that one address: saved progress belongs to it.
+11. ~~Sell-side process and leveraged finance units~~ done: units eleven and twelve, each with a project sheet.

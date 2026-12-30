@@ -180,6 +180,15 @@
   "steps": 13
  },
  {
+  "id": "project-levfin",
+  "kind": "project",
+  "title": "Size the loan",
+  "unit": "levfin",
+  "minutes": 20,
+  "blurb": "4x or 6x? Run Blue Heron Tools through a normal year, a recession, a sale and a failure, then face the credit committee.",
+  "steps": 15
+ },
+ {
   "id": "capstone",
   "kind": "capstone",
   "title": "Kestrel Coffee: the whole deal",

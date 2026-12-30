@@ -1,0 +1,289 @@
+{
+ "id": "project-levfin",
+ "kind": "project",
+ "unit": "levfin",
+ "title": "Size the loan",
+ "minutes": 20,
+ "blurb": "4x or 6x? Run Blue Heron Tools through a normal year, a recession, a sale and a failure, then face the credit committee.",
+ "intro": "**Blue Heron Tools** sells to builders. EBITDA is $60M in a normal year and fell to **$35M** in the last recession.\n\nThe fund wants to borrow 6 times EBITDA. You are thinking of 4. Build both plans side by side and let the numbers argue.\n\nChange any input when you finish.",
+ "rows": 35,
+ "cols": 3,
+ "cells": {
+  "A1": "Normal EBITDA, $M",
+  "B1": "60",
+  "A2": "Recession EBITDA",
+  "B2": "35",
+  "A3": "Normal CapEx",
+  "B3": "12",
+  "A4": "Recession CapEx",
+  "B4": "8",
+  "A5": "Interest rate",
+  "B5": "9%",
+  "A6": "Price plus fees",
+  "B6": "500",
+  "A7": "Tax rate",
+  "B7": "25%",
+  "A8": "Tax in the recession",
+  "B8": "1",
+  "A10": "The two plans",
+  "B10": "Plan A",
+  "C10": "Plan B",
+  "A11": "Debt / EBITDA",
+  "B11": "4",
+  "C11": "6",
+  "A12": "Debt, $M",
+  "A13": "Fund invests",
+  "A14": "Interest",
+  "A16": "Normal year",
+  "A17": "Tax",
+  "A18": "Cash left",
+  "A19": "(EBITDA - CapEx) / interest",
+  "A21": "Recession",
+  "A22": "Cash left",
+  "A23": "Fall in EBITDA it survives",
+  "A25": "Exit in 5 years",
+  "A26": "Sale if it goes well",
+  "B26": "600",
+  "C26": "600",
+  "A27": "Fund's multiple",
+  "A28": "Return a year",
+  "A29": "Sale if it goes badly",
+  "B29": "350",
+  "C29": "350",
+  "A30": "Fund's multiple",
+  "A32": "If it fails",
+  "A33": "Value after costs",
+  "B33": "250",
+  "C33": "250",
+  "A34": "Asset-based loan, paid first",
+  "B34": "40",
+  "C34": "40",
+  "A35": "Term loan recovers"
+ },
+ "fmt": {},
+ "steps": [
+  {
+   "at": "B12",
+   "f": "=B11*$B$1",
+   "title": "Size the debt",
+   "teach": "The two plans differ in one input: how many times EBITDA they borrow.",
+   "do": "find the debt in Plan A, then copy it across.",
+   "hint": "Leverage times normal EBITDA. Lock B1.",
+   "why": "$240M against $360M.",
+   "fmt": "n1",
+   "fill": "C12"
+  },
+  {
+   "at": "B13",
+   "f": "=$B$6-B12",
+   "title": "The fund fills the gap",
+   "teach": "Whatever lenders do not pay, the owner pays.",
+   "do": "find what the fund invests, then copy it across.",
+   "hint": "Price plus fees, minus debt. Lock B6.",
+   "why": "$260M or $140M. Plan B looks attractive to the fund already.",
+   "fmt": "n1",
+   "fill": "C13"
+  },
+  {
+   "at": "B14",
+   "f": "=B12*$B$5",
+   "title": "What the debt costs",
+   "teach": "Interest is fixed by the contract. It does not care how sales are going.",
+   "do": "find a year of interest, then copy it across.",
+   "hint": "Debt times the rate. Lock B5.",
+   "why": "$21.6M and $32.4M. This bill comes in good years and bad.",
+   "fmt": "n1",
+   "fill": "C14"
+  },
+  {
+   "at": "B17",
+   "f": "=($B$1-$B$3-MIN(B14,30%*$B$1))*$B$7",
+   "title": "Tax, with a limit on interest",
+   "teach": "US rules let a company deduct interest only up to about 30% of EBITDA. MIN picks the smaller of the interest and the limit. Assume depreciation equals CapEx.",
+   "do": "find tax in a normal year, then copy it across.",
+   "hint": "(EBITDA - CapEx - the smaller of interest and 30% of EBITDA) times the tax rate. Lock the inputs.",
+   "why": "$7.5M in both plans. The extra interest in Plan B saves no tax at all.",
+   "fmt": "n1",
+   "fill": "C17"
+  },
+  {
+   "at": "B18",
+   "f": "=$B$1-$B$3-B14-B17",
+   "title": "What is left",
+   "teach": "Take away the bills in turn: CapEx, interest, tax.",
+   "do": "find the cash left in a normal year, then copy it across.",
+   "hint": "EBITDA - CapEx - interest - tax.",
+   "why": "$18.9M against $8.1M. Same company, less than half the breathing room.",
+   "fmt": "n1",
+   "fill": "C18"
+  },
+  {
+   "at": "B19",
+   "f": "=($B$1-$B$3)/B14",
+   "title": "The ratio lenders quote",
+   "teach": "Coverage shows how many times the company could pay its interest after its necessary spending.",
+   "do": "find coverage after CapEx, then copy it across.",
+   "hint": "(EBITDA - CapEx) / interest.",
+   "why": "2.2x against 1.5x. Lenders often want about 2x.",
+   "fmt": "x",
+   "fill": "C19"
+  },
+  {
+   "ex": {
+    "t": "mcq",
+    "id": "project-levfin-q1",
+    "q": "Two plans pay very different interest but the same tax. Why?",
+    "choices": [
+     "Both reach the limit on how much interest can be deducted.",
+     "Interest is never deductible in the US.",
+     "Tax depends only on revenue.",
+     "The second plan has lower EBITDA."
+    ],
+    "answer": 0,
+    "why": "The famous tax benefit of debt has a ceiling. Above it, each extra dollar of interest is paid in full by the company."
+   }
+  },
+  {
+   "at": "B22",
+   "f": "=$B$2-$B$4-$B$8-B14",
+   "title": "Now the bad year",
+   "teach": "EBITDA falls to $35M, as it did last time. CapEx can be cut. Interest cannot.",
+   "do": "find the cash left in the recession, then copy it across.",
+   "hint": "Recession EBITDA - recession CapEx - recession tax - interest.",
+   "why": "Plan A keeps $4.4M. Plan B is short by $6.4M and must draw its revolver or ask for help.",
+   "fmt": "n1",
+   "fill": "C22"
+  },
+  {
+   "at": "B23",
+   "f": "=1-(B14+$B$4+$B$8)/$B$1",
+   "title": "How far can it fall?",
+   "teach": "The bills in a recession are the lowest EBITDA the company can live on. Compare that with a normal year.",
+   "do": "find the fall in EBITDA the company survives, then copy it across.",
+   "hint": "1 minus (interest + recession CapEx + recession tax) / normal EBITDA.",
+   "why": "49% against 31%. The last recession was a 42% fall, so one plan passes and one does not.",
+   "fmt": "pct",
+   "fill": "C23"
+  },
+  {
+   "at": "B27",
+   "f": "=(B26-B12+5*B18)/B13",
+   "title": "If all goes well",
+   "teach": "Each normal year's cash repays debt. Ignore the small interest saving, to keep it simple.",
+   "do": "find the fund's multiple of money, then copy it across.",
+   "hint": "(Sale - debt + 5 years of cash) / what the fund invested.",
+   "why": "1.7x against 2.0x. This is why the fund asks for Plan B.",
+   "fmt": "x",
+   "fill": "C27"
+  },
+  {
+   "at": "B28",
+   "f": "=B27^(1/5)-1",
+   "title": "As a yearly return",
+   "teach": "A multiple hides time. Turn it into a rate, so you can compare it with other deals.",
+   "do": "find the yearly return, then copy it across.",
+   "hint": "Multiple ^ (1/5) minus 1.",
+   "why": "About 12% and 15%. Three more points a year, if nothing goes wrong.",
+   "fmt": "pct",
+   "fill": "C28"
+  },
+  {
+   "at": "B30",
+   "f": "=MAX(0,B29-B12)/B13",
+   "title": "If it goes badly",
+   "teach": "Assume no debt could be repaid. Owners cannot get less than zero, so use MAX.",
+   "do": "find the fund's multiple in the bad case, then copy it across.",
+   "hint": "The larger of zero and (sale - debt), over what the fund invested.",
+   "why": "0.4x against nothing. Plan B can lose everything on a sale at $350M.",
+   "fmt": "x",
+   "fill": "C30"
+  },
+  {
+   "at": "B35",
+   "f": "=MIN(1,(B33-B34)/B12)",
+   "title": "What lenders get back",
+   "teach": "The asset-based loan takes the first $40M. The rest goes to the term loan, up to what it is owed.",
+   "do": "find the share the term loan recovers, then copy it across.",
+   "hint": "(Value - asset-based loan) / debt, and never above 100%.",
+   "why": "88% against 58%. This is the number the credit committee will ask for.",
+   "fmt": "pct",
+   "fill": "C35"
+  },
+  {
+   "ex": {
+    "t": "mcq",
+    "id": "project-levfin-q2",
+    "q": "Plan B earns about three points a year more in the good case. It runs out of cash in a repeat of the last recession. What do you tell the fund?",
+    "choices": [
+     "Take Plan B, since recessions are rare.",
+     "Take Plan A, since debt is always bad.",
+     "Take Plan A. The extra return does not pay for a recession it has already seen once.",
+     "Take Plan B, but at a lower interest rate."
+    ],
+    "answer": 2,
+    "why": "A test the company failed last time is not a remote risk. If the fund wants more debt, it needs steadier cash flow first."
+   }
+  },
+  {
+   "say": {
+    "id": "project-levfin-say",
+    "q": "Recommend a plan to the credit committee, using the numbers on your sheet.",
+    "level": "advanced",
+    "topic": "Project",
+    "points": [
+     {
+      "p": "Recommends a plan and an amount",
+      "k": [
+       "i recommend",
+       "plan a"
+      ]
+     },
+     {
+      "p": "Uses the recession year",
+      "k": [
+       "recession"
+      ]
+     },
+     {
+      "p": "Compares with the other plan",
+      "k": [
+       "plan b",
+       "6 times",
+       "6x"
+      ]
+     },
+     {
+      "p": "Covers recovery",
+      "k": [
+       "get back",
+       "recover"
+      ]
+     },
+     {
+      "p": "Is honest about the return given up",
+      "k": [
+       "return"
+      ]
+     }
+    ],
+    "answer": "I recommend Plan A: $240M, or 4 times EBITDA. In a repeat of the last recession the company still keeps about $4M of cash, while in Plan B it is short by about $6M. If it fails and sells for $250M, the term loan would recover about 88% in place of 58%. The fund gives up about three points of return a year in the good case, but it does not lose everything in the bad one.",
+    "follow": [
+     {
+      "q": "What would let you lend 5 times?",
+      "a": "A contract that steadies sales, or proof that costs can be cut faster. At 5 times it is short by about a million in the recession, so it is close."
+     }
+    ]
+   }
+  }
+ ],
+ "end": {
+  "start": "B11",
+  "text": "You sized the loan on the worst year and not on the best one. That is the whole craft.",
+  "say": "At 6 times it does not survive the recession it already had.",
+  "play": [
+   "Try 5x in C11. How close does the recession year come to breaking even?",
+   "Raise the interest rate in B5 to 11%. Does Plan A still survive?",
+   "Change the good sale in row 26 to 750. How tempting does Plan B become?"
+  ]
+ }
+}

@@ -895,6 +895,23 @@
   ]
  },
  {
+  "year": 2017,
+  "title": "The hole in the contract",
+  "text": "The clothing chain J.Crew had a **$1.6 billion** term loan with a claim on its brand. Using several baskets in its loan agreement, the company moved about 72% of the brand, valued at **$250M**, into a subsidiary the lenders had no claim on. The brand then backed new notes for other creditors. J.Crew paid a fee to use its own name.",
+  "point": "Every step used an exception the lenders had signed. Investors now ask for a \"J.Crew blocker,\" and lawyers use the company's name as a verb.",
+  "lesson": "levfin-5",
+  "lessonTitle": "The rules that come with the money",
+  "units": [
+   "levfin"
+  ],
+  "sources": [
+   {
+    "title": "Torys: The J.Crew trap door",
+    "url": "https://www.torys.com/our-latest-thinking/publications/2019/05/the-j-crew-trap-door-and-its-implications-for-the-future-of-leveraged-finance"
+   }
+  ]
+ },
+ {
   "year": 2018,
   "title": "Berkshire's $20.6 billion swing",
   "text": "Berkshire Hathaway earned $4.0 billion in 2018 under US GAAP. Inside that were $24.8 billion of operating earnings and a **$20.6 billion loss from falling unrealized gains** on its shares. Berkshire had not sold those shares. A new rule simply required price changes to go through net income. Warren Buffett told readers to look at operating earnings instead.",
@@ -1267,6 +1284,23 @@
  },
  {
   "year": 2022,
+  "title": "Stuck with the loan",
+  "text": "Banks led by Bank of America, Credit Suisse and Goldman Sachs promised debt for the buyout of the software maker Citrix. Then interest rates jumped. In September they sold **$4.55B** of loans at 91 cents on the dollar and **$4B** of bonds at 83.6 cents. The banks lost about **$700M**, and still held more of the debt.",
+  "point": "The banks had promised yesterday's price in a market that had moved. For months afterward, few banks would promise large buyout loans, and private lenders took their place.",
+  "lesson": "levfin-6",
+  "lessonTitle": "The bank's promise",
+  "units": [
+   "levfin"
+  ],
+  "sources": [
+   {
+    "title": "Euronews: Banks close Citrix debt chapter with $700M loss",
+    "url": "https://www.euronews.com/next/2022/09/22/citrix-m-a-loans"
+   }
+  ]
+ },
+ {
+  "year": 2022,
   "title": "Twitter: $13 billion the banks could not sell",
   "text": "The buyer tried to leave. The contract would not let him, and the banks paid for it too. In April 2022 Elon Musk agreed to buy Twitter for **$54.20 a share**, about **$44 billion**. He skipped the usual checks before signing. By July markets had dropped, and he said he was ending the deal because of fake accounts.",
   "point": "A breakup fee is not always an exit. And a bank that commits to lend owns the risk until it finds buyers.",
@@ -1321,6 +1355,27 @@
    }
   ],
   "deal": "svb"
+ },
+ {
+  "year": 2023,
+  "title": "When the cushion is gone",
+  "text": "KKR bought Envision, which staffs emergency rooms, for about **$9.9B** in 2018. Then fewer patients came, a large insurer cut its payments, a new law limited surprise medical bills, and staff cost more. In May 2023 it filed for bankruptcy with about **$7.7B** of debt. Lenders agreed to cancel around **$5.6B** of it, and the company was split in two.",
+  "point": "Several bad things arrived together, and the debt left no room for even one of them. Lenders ended up as owners, which none of them had planned.",
+  "lesson": "levfin-8",
+  "lessonTitle": "After the closing",
+  "units": [
+   "levfin"
+  ],
+  "sources": [
+   {
+    "title": "Axios: Envision declares Chapter 11",
+    "url": "https://www.axios.com/2023/05/16/envision-declares-chapter-bankruptcy"
+   },
+   {
+    "title": "Becker's: Envision's last 5 years",
+    "url": "https://www.beckershospitalreview.com/finance/from-private-equity-to-bankruptcy-envisions-last-5-years.html"
+   }
+  ]
  },
  {
   "year": 2023,
