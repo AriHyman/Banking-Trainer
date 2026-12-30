@@ -1,9 +1,7 @@
 # Banking Trainer
 Learn investment banking interview technicals in the browser, on a phone or a computer, until you can answer out loud with nothing in front of you. Nothing to install and no account.
 
-**[Play it here](https://arihyman.github.io/Banking-Trainer/)**
-
-It is also linked from [aribhyman.com](https://aribhyman.com).
+**[Play it here](https://aribhyman.com/banking-trainer/)**
 
 ## What is in it
 - **Nine units, 109 lessons**: core concepts, accounting, enterprise value (two units), valuation, DCF, merger models, leveraged buyouts and capital markets.

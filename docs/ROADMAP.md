@@ -16,3 +16,6 @@ Status 2026-12-30: first half shipped. Nine units, drills, labs, games, recite, 
 7. Check headlines with the real web fonts, dictation on a real phone, and a screen reader.
 
 After editing history cards, run `node scripts/build-timeline.mjs`.
+
+## Publishing
+Players use https://aribhyman.com/banking-trainer/, a copy served by the website repo. After pushing here, run `pigeon-app/sync-trainer.sh <this checkout>` there and merge to its main branch. Keep that one address: saved progress belongs to it.
