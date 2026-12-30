@@ -3,6 +3,8 @@ Learn investment banking interview technicals in the browser, on a phone or a co
 
 **[Play it here](https://arihyman.github.io/Banking-Trainer/)**
 
+It is also linked from [aribhyman.com](https://aribhyman.com).
+
 ## What is in it
 - **Nine units, 109 lessons**: core concepts, accounting, enterprise value (two units), valuation, DCF, merger models, leveraged buyouts and capital markets.
 - **Recite**: 561 interview questions. The model answer fades pass by pass until you give it from a blank page, typed or spoken, and get marked on the points an interviewer listens for.
