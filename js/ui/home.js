@@ -5,7 +5,7 @@ import { useStore } from '../core/store.js';
 import { useLoad, Loading, ErrorCard, plural } from './bits.js';
 import { Icon, Rings } from './icons.js';
 import { Forest } from './forest.js';
-import { nextLesson, dueCount, reciteDue, lessonsDone, recitedCount, unitStyle, seedOf, lessonMinutes } from './units.js';
+import { nextLesson, dueCount, reciteDue, lessonsDone, mainLessons, recitedCount, unitStyle, seedOf, lessonMinutes } from './units.js';
 
 const WAYS = [
   ['build', 'Build', 'Build each model in a spreadsheet, one formula at a time, then take on the projects.', 'var(--bay)', '15 min each'],
@@ -24,7 +24,7 @@ export function Home() {
   const state = useStore();
   const units = load.data || [];
   const fresh = !state.xp;
-  const next = nextLesson(state, units), due = dueCount(state), say = load.data ? reciteDue(state, units).length : 0;
+  const next = nextLesson(state, units), due = dueCount(state, units), say = load.data ? reciteDue(state, units).length : 0;
   const days = streak(state);
   const review = due >= 5 || (due > 0 && !next);
   const main = !load.data ? null : review ? { href: '#/review', label: `Review ${Math.min(due, 15)} due`, title: `${plural(due, 'question')} ready to come back`, sub: 'Mixed from everything you have seen. This is where it sticks.' }
@@ -36,19 +36,19 @@ export function Home() {
       ${main ? html`<div class="nextup"><div><p class="small up">${review ? 'Do this first' : fresh ? 'Start here' : 'Next lesson'}</p><p class="nt">${main.title}</p><p class="small muted2">${main.sub}</p></div><a class="btn bright big" href=${main.href}>${main.label}<${Icon} name="right" /></a></div>
         <p class="alts">${review && next && html`<a href=${`#/lesson/${next.lesson.id}`}>Next lesson: ${next.lesson.title}</a>`}${!review && due > 0 && html`<a href="#/review">Review ${due} due</a>`}${say > 0 && html`<a href="#/recite?round=1">Recite ${plural(say, 'answer')}</a>`}${fresh && html`<a href=${`#/checkpoint/${units[0].id}`}>I know some of this already</a>`}</p>` : null}
     </div></section>
-    <section class="wrap trail" aria-labelledby="trail-h"><div class="trailhead"><h2 id="trail-h">The trail</h2><p class="muted">Nine units, each building on the last. Everything is open, so start wherever you like. A ring fills in as you learn and then recite each unit.</p></div>
+    <section class="wrap trail" aria-labelledby="trail-h"><div class="trailhead"><h2 id="trail-h">The trail</h2><p class="muted">Nine units, each building on the last. Everything is open, so start wherever you like. A ring fills in as you learn each unit.</p></div>
       ${load.status === 'loading' ? html`<${Loading} what="the trail" />` : load.status === 'error' ? html`<${ErrorCard} what="The lessons" retry=${load.retry} />` : html`<ol class="plain stops">${units.map((u, i) => html`<${Stop} key=${u.id} u=${u} i=${i} last=${i === units.length - 1} state=${state} here=${next?.unit === u} next=${next} />`)}</ol>`}</section>
     <section class="wrap ways" aria-labelledby="ways-h"><h2 id="ways-h">Off the trail</h2><ul class="plain records">${WAYS.map(([p, t, b, c, s]) => html`<li><a href=${`#/${p}`}><span class="rt"><span class="dot" style=${`--unit:${c}`}></span>${t}</span><span class="rb">${b}</span><span class="rs">${s}</span></a></li>`)}</ul></section></div>`;
 }
 
 function Stop({ u, i, last, state, here, next }) {
-  const m = mastery(state, u), n = lessonsDone(state, u), all = u.lessons.length, said = recitedCount(state, u);
+  const m = mastery(state, u), n = lessonsDone(state, u), all = mainLessons(u).length, said = recitedCount(state, u);
   const side = i % 2 ? 74 : 26, nx = i % 2 ? 26 : 74; // the trail winds between two columns
   return html`<li class=${`stop ${here ? 'here' : ''} ${n === all ? 'done' : ''}`} style=${`${unitStyle(u.id)};--x:${side}%`}>
     <div class="way" aria-hidden="true">${!last && html`<svg viewBox="0 0 100 100" preserveAspectRatio="none"><path d=${`M${side} 0C${side} 45 ${nx} 55 ${nx} 100`} vector-effect="non-scaling-stroke" class=${n === all ? 'walked' : ''} /></svg>`}
       <span class="ringat"><${Rings} value=${m} size=${76} seed=${seedOf(u.id)} /></span></div>
     <div class="stopbody"><p class="small muted">Unit ${UNIT_ORDER.indexOf(u.id) + 1}${here ? html` <span class="chip fill">You are here</span>` : ''}</p><h3><a href=${`#/unit/${u.id}`}>${u.title}</a></h3><p class="blurb">${u.blurb}</p>
-      <p class="small muted">${n} of ${all} lessons, ${said} of ${u.recite.length} answers from memory</p>
+      <p class="small muted">${n} of ${all} lessons${u.mode === 'understand' ? '' : `, ${said} of ${u.recite.length} answers from memory`}</p>
       <div class="row">${here && next ? html`<a class="btn primary" href=${`#/lesson/${next.lesson.id}`}>${n ? 'Continue' : 'Start'}: ${next.lesson.title}</a>` : html`<a class="btn" href=${`#/unit/${u.id}`}>${n === all ? 'Open' : n ? 'Continue' : 'Open unit'}</a>`}
         ${n < all && html`<a class="linkbtn" href=${`#/checkpoint/${u.id}`}>Skip to checkpoint</a>`}</div></div></li>`;
 }

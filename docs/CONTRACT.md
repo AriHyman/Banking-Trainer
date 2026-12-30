@@ -55,6 +55,11 @@ Text supports only: `**bold**`, `*italic*`, `` `formula` ``, blank line = new pa
 Visual: `{"type":"table","head":[],"rows":[[]]}` | `{"type":"bridge","items":[{"label","value","kind":"total|add|sub"}]}` (positive values; kind gives direction) |
 `{"type":"flow","steps":[]}` | `{"type":"formula","text"}` | `{"type":"bars","unit","items":[{"label","value"}]}` | `{"type":"compare","left":{"title","items":[]},"right":{...}}` | `{"type":"timeline","events":[{"year","text"}]}`
 
+### Story lessons (unit one, the pilot)
+A unit with `"mode":"understand"` counts only lessons toward progress and offers reciting afterwards as interview prep. Its lessons set `"story":true`, which keeps the written order, `"use"` (why it matters) and a `"stage"` label on every step: a real decision, the reasoning worked out before the formula is named, practice, situations not seen before, an explanation in the learner's own words, then back to the decision. `"optional":true` marks background that does not count.
+- `explain` `q`, `answer` (one good answer), `look[]` (2 to 4 ideas to check for). Not graded.
+Questions must make sense alone, because review shows them outside the story. Rewritten lessons take new ids.
+
 ### ReciteItem
 ```
 {"id":"core-r1","q":"interviewer's question","level":"basic|advanced","topic":"short topic",

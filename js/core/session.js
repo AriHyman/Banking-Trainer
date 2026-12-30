@@ -8,7 +8,7 @@ import { makeGen } from './generators.js';
 import { dueIds } from './srs.js';
 import { makeRng, shuffle } from './rng.js';
 
-const PASSIVE = new Set(['teach', 'worked', 'event', 'lab', 'predict']); // never scored, never requeued
+const PASSIVE = new Set(['teach', 'worked', 'event', 'lab', 'predict', 'explain']); // never scored, never requeued
 export const isGraded = (step) => !PASSIVE.has(step?.t);
 const MAX_RETRIES = 2;
 const freshSeed = () => Math.floor(Math.random() * 2 ** 32);
@@ -83,6 +83,9 @@ export function lessonParts(lesson) {
   });
 }
 export function lessonSession(lesson) {
+  if (lesson.story) { // a written story keeps its own order; each step names its stage
+    return build('lesson', lesson.title, lesson.steps.map((s) => ({ ...resolveStep(s), stage: s.stage, phase: s.t === 'teach' ? 'learn' : 'practice', part: 0 })), { lessonId: lesson.id, parts: 1 });
+  }
   const parts = lessonParts(lesson);
   const steps = parts.flatMap(({ learn, practice }, i) => [
     ...learn.map((s, n) => ({ ...s, phase: 'learn', part: i, card: n + 1, cards: learn.length })),
@@ -108,7 +111,7 @@ export function reviewSession(state, units, n = 15, { deals = [], now = Date.now
 /** A test across all of a unit's lessons. */
 export function checkpointSession(unit, n = 12, seed = freshSeed()) {
   const rng = makeRng(seed);
-  const pools = shuffle(unit.lessons, rng).map((l) => shuffle(l.steps.filter(isGraded).map((s) => ({ ...s, unitId: unit.id, lessonId: l.id })), rng));
+  const pools = shuffle(unit.lessons.filter((l) => !l.optional), rng).map((l) => shuffle(l.steps.filter(isGraded).map((s) => ({ ...s, unitId: unit.id, lessonId: l.id })), rng));
   return build('checkpoint', `${unit.title}: checkpoint`, interleave(pools).slice(0, n).map((s, i) => resolveStep(s, `${seed}:${i}`)), { unitId: unit.id, seed });
 }
 

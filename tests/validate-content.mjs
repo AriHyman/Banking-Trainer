@@ -33,10 +33,11 @@ function step(s) {
     fill: () => { const a = arr(s, 'answers', 1); str(s, 'text'); const n = (s.text?.match(/\{\{\d\}\}/g) || []).length; n === a.length || bad('fill blanks do not match answers'); arr(s, 'distractors', 1); uniq([...a, ...(s.distractors || [])], 'word bank'); },
     stmt: () => arr(s, 'lines', 3, 14).forEach((l) => { ['IS', 'CFS', 'BS'].includes(l.s) || bad('stmt s'); str(l, 'label'); fin(l, 'answer'); if (l.s === 'BS') ['A', 'LE'].includes(l.side) || bad('BS lines need side A or LE'); }) || balance(s), predict: () => { fin(s, 'min', 'max', 'step', 'answer', 'close'); str(s, 'reveal'); (s.answer >= s.min && s.answer <= s.max) || bad('predict answer outside range'); UNIT_SYMBOLS.includes(s.unit) || bad(`unit "${s.unit}"`); },
     chain: () => arr(s, 'links', 3, 8).forEach((l) => { str(l, 'label', 'note'); idx(l.answer, l.choices?.length || 0); }), spot: () => { str(s, 'fix'); if (s.table) { const [r, c] = s.answer || []; s.table.rows?.[r]?.[c] !== undefined || bad('spot answer cell'); s.table.rows.forEach((x) => x.length === s.table.head.length || bad('spot row width')); } else idx(s.answer, arr(s, 'sentences', 3, 8).length); },
+    explain: () => { str(s, 'answer'); arr(s, 'look', 2, 4); },
     gen: () => GENS.includes(s.gen) || bad(`unknown generator ${s.gen}`), lab: () => { LABS.includes(s.lab) || bad(`unknown lab ${s.lab}`); str(s, 'task'); } };
   if (!T[s?.t]) return bad(`unknown step type ${s?.t}`);
   const w = where; where = `${w} ${s.id || s.title || s.t}`;
-  if (!['teach', 'event'].includes(s.t)) { str(s, 'id'); id(s.id); if (!['gen'].includes(s.t)) str(s, 'q'); if (!['gen', 'lab', 'predict'].includes(s.t)) str(s, 'why'); }
+  if (!['teach', 'event'].includes(s.t)) { str(s, 'id'); id(s.id); if (!['gen'].includes(s.t)) str(s, 'q'); if (!['gen', 'lab', 'predict', 'explain'].includes(s.t)) str(s, 'why'); }
   T[s.t](); if (/—/.test(JSON.stringify(s))) bad('em-dash'); where = w;
 }
 const points = (a) => a.forEach((p) => { str(p, 'p'); arr(p, 'k', 1).forEach((k) => (typeof k === 'string' && k === k.toLowerCase()) || bad(`keyword must be lower-case: ${k}`)); });
@@ -46,7 +47,7 @@ function selfTest(r) { // the model answer must hit every point it is graded on
 }
 function unit(u) {
   UNITS.includes(u.id) || bad('unit id'); str(u, 'title', 'short', 'blurb');
-  arr(u, 'lessons', 3).forEach((l) => { where = `${u.id} ${l.id}`; id(l.id); str(l, 'title', 'goal'); arr(l, 'steps', 6, 30).forEach(step); });
+  arr(u, 'lessons', 3).forEach((l) => { where = `${u.id} ${l.id}`; id(l.id); str(l, 'title', 'goal'); if (l.story) l.steps.forEach((s) => str(s, 'stage')); arr(l, 'steps', 6, 30).forEach(step); });
   arr(u, 'recite', 8, 90).forEach((r) => { where = `${u.id} ${r.id}`; id(r.id); str(r, 'q', 'answer', 'topic'); ['basic', 'advanced'].includes(r.level) || bad('level'); points(arr(r, 'points', 2, 8)); arr(r, 'follow', 1, 4).forEach((f) => str(f, 'q', 'a')); selfTest(r); if (/—/.test(JSON.stringify(r))) bad('em-dash'); });
   where = `${u.id} reference`; arr(u, 'glossary', 5).forEach((g) => str(g, 'term', 'def')); arr(u, 'formulas', 1).forEach((f) => str(f, 'name', 'formula'));
 }

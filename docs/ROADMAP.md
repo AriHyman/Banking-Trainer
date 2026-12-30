@@ -9,6 +9,7 @@ Status 2026-12-30: nine units, short lessons before practice, a calculator and s
 4. ~~Deal library~~ done: 33 stories in `content/deals.json`, wider history in `content/events.json`. Several 2025 and 2026 deals were still moving (Union Pacific and Norfolk Southern was waiting on regulators), so recheck them.
 5. ~~Five more simulations~~ done: six in all, in `content/sims`.
 6. ~~Second finance check~~ done: worked arithmetic recomputed, US tax rules (Sections 382, 163(j), 338(h)(10)) checked against the IRS, the code and published guidance. Rules of thumb for premiums and discounts vary by source and are taught as ranges. A working banker has not reviewed it.
+8. **Teach for understanding**: unit one is rebuilt as a pilot (one real decision, reasoning before formulas, unfamiliar situations, explain it yourself, reciting last). The other eight units wait for Ari's verdict. See "Story lessons" in CONTRACT.
 7. Check headlines with the real web fonts, dictation on a real phone, and a screen reader.
 
 After editing history cards, deals or events, run `node scripts/build-timeline.mjs`.

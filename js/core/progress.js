@@ -28,9 +28,10 @@ export function streak(state, today = new Date()) {
 /** 0..1. Finishing lessons is worth 60%, being able to recite the answers 40%. @param {object} unit a loaded unit */
 export function mastery(state, unit) {
   const avg = (a) => (a.length ? a.reduce((x, y) => x + y, 0) / a.length : null);
-  const l = avg((unit?.lessons || []).map((x) => (state.lessons?.[x.id]?.done ? 1 : 0)));
+  const l = avg((unit?.lessons || []).filter((x) => !x.optional).map((x) => (state.lessons?.[x.id]?.done ? 1 : 0)));
   const r = avg((unit?.recite || []).map((x) => Math.min(4, state.recite?.[x.id]?.level || 0) / 4));
   if (l === null) return r ?? 0;
+  if (unit.mode === 'understand') return l; // reciting is separate interview prep
   return r === null ? l : 0.6 * l + 0.4 * r;
 }
 /** Everything is open. There are no gates. */
@@ -44,7 +45,7 @@ export const xpFor = ({ correct, confidence }) => (correct ? (confidence === 'su
  */
 export function recordAnswer(step, { correct, confidence }, { now = new Date(), retry = false, review = true } = {}) {
   return update((s) => {
-    const graded = !['predict', 'lab', 'teach', 'event'].includes(step.t);
+    const graded = !['predict', 'explain', 'lab', 'teach', 'event'].includes(step.t);
     if (graded && review && step.id) s.srs[step.id] = schedule(s.srs[step.id], { correct, confidence }, now);
     if (graded && !retry && s.calib[confidence]) { s.calib[confidence][0]++; if (correct) s.calib[confidence][1]++; }
     grant(s, graded ? (retry ? (correct ? 5 : 1) : xpFor({ correct, confidence })) : 5, now);

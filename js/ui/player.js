@@ -5,11 +5,12 @@ import { recordAnswer, completeLesson } from '../core/progress.js';
 import { getState, useStore } from '../core/store.js';
 import { loadUnits, loadDeals } from '../core/content.js';
 import { Exercise } from './exercise.js';
+import { Explain } from './explain.js';
 import { Text, inline } from './text.js';
 import { Visual } from './visual.js';
 import { Icon, Rings } from './icons.js';
 import { Await, NotFound, Sources, useLoad } from './bits.js';
-import { findLesson, unitStyle, seedOf, lessonMinutes } from './units.js';
+import { findLesson, unitStyle, seedOf, lessonMinutes, mainLessons } from './units.js';
 import { fmt } from './numinput.js';
 import { mastery } from '../core/progress.js';
 
@@ -53,7 +54,7 @@ export function Teach({ step, onDone }) {
     <h2 class="q" tabindex="-1">${inline(step.title)}</h2>
     <${Text} class="body" text=${step.body} />
     ${step.visual && html`<${Visual} visual=${step.visual} />`}
-    ${step.say && html`<p class="sayit"><span>Say it</span>${inline(step.say)}</p>`}
+    ${step.say && html`<p class="sayit"><span>${step.stage ? "The idea" : "Say it"}</span>${inline(step.say)}</p>`}
     ${event && html`<p class="sayit"><span>What it teaches</span>${inline(step.point)}</p><details class="src"><summary>Sources</summary><${Sources} sources=${step.sources} /></details>`}
     <div class="bar"><button type="button" class="btn primary big grow" onClick=${() => onDone()}>${event ? 'Continue' : 'Got it'}</button></div>
   </div>`;
@@ -88,10 +89,10 @@ export function Player({ initial, exit, onFinish, result, unitId }) {
     <${TopBar} exit=${exit} value=${sessionProgress(ses)} label=${ses.title} right=${combo >= 3 ? html`<span class="combo" key=${combo}>${combo} in a row</span>` : null} />
     <div class="stagewrap" key=${ses.index}>
       ${step.retry ? html`<p class="chip fill again">Another go at one you missed</p>` : null}
-      ${step.phase === 'learn' ? html`<p class="phase">Lesson${ses.parts > 1 ? ` part ${step.part + 1}` : ''}, ${step.card} of ${step.cards}</p>`
+      ${step.stage && !step.retry ? html`<p class="phase">${step.stage}${step.phase === 'practice' && cards.length > 0 && html`<button type="button" class="linkbtn" onClick=${() => setBack(true)}>Look back at the lesson</button>`}</p>` : step.phase === 'learn' ? html`<p class="phase">Lesson${ses.parts > 1 ? ` part ${step.part + 1}` : ''}, ${step.card} of ${step.cards}</p>`
         : step.phase === 'practice' ? html`<p class="phase">Practice${cards.length > 0 && html`<button type="button" class="linkbtn" onClick=${() => setBack(true)}>Look back at the lesson</button>`}</p>` : null}
       ${back && html`<${LookBack} cards=${cards} onClose=${() => setBack(false)} />`}
-      ${step.t === 'worked' ? html`<${Worked} step=${step} onDone=${next} />` : passive ? html`<${Teach} step=${step} onDone=${next} />`
+      ${step.t === 'explain' ? html`<${Explain} step=${step} onDone=${() => { recordAnswer(step, { correct: true, confidence: 'think' }); next(); }} />` : step.t === 'worked' ? html`<${Worked} step=${step} onDone=${next} />` : passive ? html`<${Teach} step=${step} onDone=${next} />`
         : html`<${Exercise} step=${step} onChecked=${step.t === 'lab' ? null : checked} onDone=${(r) => { if (step.t === 'lab') recordAnswer(step, { correct: true, confidence: 'think' }); next(r); }} />`}
     </div></div>`;
 }
@@ -123,21 +124,22 @@ function Lesson({ unit, lesson, next }) {
   const [on, setOn] = useState(false);
   const initial = useMemo(() => lessonSession(lesson), [lesson]);
   const store = useStore();
-  const idx = unit.lessons.indexOf(lesson);
+  const idx = unit.lessons.indexOf(lesson), own = unit.mode === 'understand', count = mainLessons(unit).length;
   // Lesson n is followed by the recite items nearest to it in the unit's list.
   const per = Math.max(1, Math.round(unit.recite.length / unit.lessons.length));
   const words = new Set(`${lesson.title} ${lesson.goal}`.toLowerCase().match(/[a-z]{4,}/g) || []);
   const say = useMemo(() => unit.recite.map((r, i) => ({ r, s: (r.topic.toLowerCase().match(/[a-z]{4,}/g) || []).filter((w) => words.has(w)).length * 3 - Math.abs(i / per - idx) * 0.4 })).sort((a, b) => b.s - a.s).slice(0, 3).map((x) => x.r), [lesson]);
   useEffect(() => { if (!on) { const k = (e) => { if (e.key === 'Enter' && !e.target.closest?.('a,button')) setOn(true); }; addEventListener('keydown', k); return () => removeEventListener('keydown', k); } }, [on]);
   if (!on) return html`<div class="player" style=${unitStyle(unit.id)}><${TopBar} exit=${`#/unit/${unit.id}`} value=${0} />
-    <div class="stagewrap"><div class="ex intro"><p class="over"><span class="dot"></span> ${unit.title} <span class="muted">Lesson ${idx + 1} of ${unit.lessons.length}</span></p>
+    <div class="stagewrap"><div class="ex intro"><p class="over"><span class="dot"></span> ${unit.title} <span class="muted">${lesson.optional ? 'Optional background' : `Lesson ${idx + 1} of ${count}`}</span></p>
       <h1 tabindex="-1">${lesson.title}</h1><p class="lede">${inline(lesson.goal)}</p>
-      <p class="muted">About ${lessonMinutes(lesson)} minutes. First a short lesson, then practice. You can look back at the lesson at any time while you practice.</p>
+      ${lesson.use && html`<p class="sayit"><span>Why it matters</span>${inline(lesson.use)}</p>`}
+      <p class="muted">About ${lessonMinutes(lesson)} minutes. ${lesson.story ? 'A decision to make, the thinking behind it, then situations you have not seen.' : 'First a short lesson, then practice.'} You can look back at the lesson at any time while you practice.</p>
       <p class="small muted keys">On a keyboard: number keys pick, Enter moves on.</p>
       <div class="bar"><button type="button" class="btn primary big grow" onClick=${() => setOn(true)}>Start the lesson</button></div></div></div></div>`;
   return html`<${Player} initial=${initial} unitId=${unit.id} exit=${`#/unit/${unit.id}`} onFinish=${(s) => completeLesson(lesson.id, s.score)}
     result=${(p) => html`<${Score} ...${p} title="Lesson done" lead=${lesson.goal} ring=${html`<${Rings} value=${mastery(store, unit)} size=${112} seed=${seedOf(unit.id)} label=${`${unit.title}: ${Math.round(mastery(store, unit) * 100)}% learned`} />`}>
-      ${say.length > 0 && html`<section class="card"><h2>Now say it from memory</h2><p class="muted">Knowing it on a screen is not the same as saying it. Try one of these out loud.</p>
+      ${!own && say.length > 0 && html`<section class="card"><h2>Now say it from memory</h2><p class="muted">Knowing it on a screen is not the same as saying it. Try one of these out loud.</p>
         <ul class="plain linklist">${say.map((r) => html`<li><a href=${`#/recite/${unit.id}?id=${r.id}`}><span>${r.q}</span><${Icon} name="right" /></a></li>`)}</ul></section>`}
       <div class="row">${next ? html`<a class="btn primary big" href=${`#/lesson/${next.id}`}>Next: ${next.title}</a>` : html`<a class="btn primary big" href=${`#/checkpoint/${unit.id}`}>Take the checkpoint</a>`}<a class="btn big" href="#/">Back to the trail</a></div><//>`} />`;
 }
@@ -153,11 +155,11 @@ export function CheckpointScreen({ id }) {
 function Checkpoint({ unit, units, again }) {
   const initial = useMemo(() => ({ ...checkpointSession(unit, 12), requeue: false }), [unit]);
   const after = units[units.indexOf(unit) + 1];
-  const finish = (s) => { if (s.score >= 0.8) unit.lessons.forEach((l) => { if (!getState().lessons[l.id]?.done) completeLesson(l.id, s.score); }); };
+  const finish = (s) => { if (s.score >= 0.8) mainLessons(unit).forEach((l) => { if (!getState().lessons[l.id]?.done) completeLesson(l.id, s.score); }); };
   return html`<${Player} initial=${initial} unitId=${unit.id} exit=${`#/unit/${unit.id}`} onFinish=${finish} result=${({ ses, xp }) => {
     const pass = ses.score >= 0.8;
     const weak = Object.values(ses.results.filter((r) => !r.correct).reduce((m, r) => { const s = ses.steps.find((x) => x.id === r.id); const l = unit.lessons.find((x) => x.id === s?.lessonId); if (l) m[l.id] = l; return m; }, {}));
-    return html`<${Score} ses=${ses} xp=${xp} title=${pass ? 'You know this unit' : 'Not there yet'} lead=${pass ? `${unit.title} is marked as learned. The last part is saying it out loud.` : 'Eight in ten passes. The lessons below cover what you missed.'}>
+    return html`<${Score} ses=${ses} xp=${xp} title=${pass ? 'You know this unit' : 'Not there yet'} lead=${pass ? `${unit.title} is marked as learned. ${unit.mode === 'understand' ? 'Saying it smoothly is separate practice for interviews.' : 'The last part is saying it out loud.'}` : 'Eight in ten passes. The lessons below cover what you missed.'}>
       ${!pass && weak.length > 0 && html`<section class="card"><h2>Start with these</h2><ul class="plain linklist">${weak.map((l) => html`<li><a href=${`#/lesson/${l.id}`}><span>${l.title}</span><${Icon} name="right" /></a></li>`)}</ul></section>`}
       <div class="row">${pass ? html`<a class="btn primary big" href=${`#/recite/${unit.id}`}>Recite ${unit.short || unit.title}</a>${after && html`<a class="btn big" href=${`#/unit/${after.id}`}>Next unit: ${after.title}</a>`}` : html`<button type="button" class="btn primary big" onClick=${again}>Try again with new questions</button>`}<a class="btn big" href=${`#/unit/${unit.id}`}>Back to the unit</a></div><//>`;
   }} />`;

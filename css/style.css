@@ -412,3 +412,7 @@ dialog.sheet::backdrop{background:rgba(14,15,12,.45)}
 .build .gridbox{max-height:min(46dvh,30rem)}
 .gridbox{position:relative}.gridbox td.c-input button{color:#1d4f91}.build .task{position:static}
 .result .card ul{padding-left:1.2rem}
+
+/* Explain in your own words */
+.t-explain textarea{width:100%}.yours{border-left:6px solid var(--unit);padding:2px 0 4px 18px}.yours p{white-space:pre-wrap;overflow-wrap:anywhere}
+.looks{border:0;padding:0;margin:0;display:grid;gap:4px}.looks legend{font-weight:500;padding:0;margin-bottom:6px}.looks label{display:flex;gap:12px;align-items:center;min-height:44px}.looks input{width:22px;height:22px;flex:none;accent-color:var(--moss)}
