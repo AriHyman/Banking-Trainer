@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="18 18 220 220">
+  <title>Ari Hyman</title>
+  <style>
+    g { stroke: #121212; }
+    @media (prefers-color-scheme: dark) { g { stroke: #f4f1ea; } }
+  </style>
+  <defs><clipPath id="cap"><rect x="0" y="48" width="300" height="160"/></clipPath></defs>
+  <g fill="none" stroke-width="20" stroke-linejoin="miter" stroke-miterlimit="10" clip-path="url(#cap)">
+    <polyline points="29.3,219 102,48 119.1,219"/>
+    <line x1="149.3" y1="37" x2="226.7" y2="219"/>
+    <line x1="58.2" y1="151" x2="191.3" y2="131"/>
+  </g>
+</svg>
