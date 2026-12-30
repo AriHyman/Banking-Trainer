@@ -1,1 +1,3507 @@
-[]
+[
+ {
+  "id": "ea",
+  "title": "Electronic Arts: the biggest buyout is mostly equity",
+  "year": 2026,
+  "parties": "PIF, Silver Lake and Affinity Partners buy Electronic Arts",
+  "kind": "lbo",
+  "units": [
+   "lbo"
+  ],
+  "hook": "The largest leveraged buyout in history used less debt than equity. Why?",
+  "story": [
+   "Electronic Arts makes sports games that people buy again every year. In August 2026 a group led by Saudi Arabia's Public Investment Fund finished taking it private at **$210 a share**, about **$55 billion** in all. It is the largest leveraged buyout ever.",
+   "The classic image of a buyout is a thin slice of equity under a mountain of debt. This one is the reverse. The buyers put in about $36 billion of equity and borrowed about $20 billion from JPMorgan. The fund owns roughly 93%.",
+   "Two limits explain it. Lenders size debt on cash flow, not on price, and a game company's cash depends on hits. And a state fund can live with a lower return than a buyout firm that promised investors 20% or more."
+  ],
+  "numbers": [
+   {
+    "label": "Price per share",
+    "value": "$210"
+   },
+   {
+    "label": "Total value",
+    "value": "about $55B"
+   },
+   {
+    "label": "Equity",
+    "value": "about $36B"
+   },
+   {
+    "label": "New debt",
+    "value": "about $20B"
+   }
+  ],
+  "lesson": "Price is what the buyer can afford. Debt is what the cash flow can carry. They are set separately.",
+  "tell": {
+   "points": [
+    {
+     "p": "$55 billion, the largest buyout ever",
+     "k": [
+      "55",
+      "largest"
+     ]
+    },
+    {
+     "p": "About $36 billion of equity and $20 billion of debt",
+     "k": [
+      "36",
+      "20 billion",
+      "mostly equity"
+     ]
+    },
+    {
+     "p": "Debt is limited by cash flow, not price",
+     "k": [
+      "cash flow",
+      "ebitda"
+     ]
+    },
+    {
+     "p": "Led by the Saudi fund, which can accept lower returns",
+     "k": [
+      "saudi",
+      "public investment fund",
+      "pif",
+      "sovereign",
+      "lower return"
+     ]
+    }
+   ],
+   "answer": "In 2026 a group led by the Saudi public investment fund took Electronic Arts private for about $55 billion, the largest buyout ever. What stands out is that it was mostly equity: about $36 billion against $20 billion of debt. Lenders look at cash flow, not at price, so at a high multiple the equity has to fill the gap."
+  },
+  "questions": [
+   {
+    "t": "num",
+    "id": "deal-ea-e1",
+    "q": "Equity of $36B and debt of $20B funded the deal. What percent was equity?",
+    "answer": 64.3,
+    "tol": 0.5,
+    "unit": "%",
+    "steps": [
+     "Total: 36 + 20 = 56",
+     "36 / 56 = 64.3%"
+    ],
+    "why": "A buyout in the 1980s might have had 10% to 15%. High prices push the equity share up."
+   },
+   {
+    "t": "mcq",
+    "id": "deal-ea-e2",
+    "q": "The price is a high multiple of EBITDA. What happens to the equity share?",
+    "choices": [
+     "It falls, because lenders are happy to follow the price up.",
+     "It rises, because debt is capped by cash flow and equity fills the gap.",
+     "It stays fixed, because rules set the share of equity.",
+     "It depends only on how many buyers there are."
+    ],
+    "answer": 1,
+    "why": "Debt stops at the turns of EBITDA lenders will accept. Every dollar of price above that is equity."
+   }
+  ],
+  "sources": [
+   {
+    "title": "The Next Web on the closing",
+    "url": "https://thenextweb.com/news/ea-saudi-pif-buyout-closed-private-55bn-debt"
+   },
+   {
+    "title": "TheWrap: buyout closes",
+    "url": "https://thewrap.com/industry-news/deals-ma/electronic-arts-goes-private-55-billion-buyout-closes"
+   }
+  ]
+ },
+ {
+  "id": "wbd",
+  "title": "Warner Bros. Discovery: a signed deal gets beaten",
+  "year": 2026,
+  "parties": "Paramount Skydance buys Warner Bros. Discovery",
+  "kind": "merger",
+  "units": [
+   "merger",
+   "ev"
+  ],
+  "hook": "Netflix had a signed agreement. Then a rival paid Netflix $2.8 billion to go away.",
+  "story": [
+   "Netflix agreed to buy the studio and streaming side of Warner Bros. Discovery in a deal worth $72 billion. It did not want the cable channels. Paramount wanted all of it, and went straight to shareholders with a hostile offer.",
+   "In February 2026 Paramount raised its bid to **$31 a share**, all cash. That was about $77 billion for the equity and more than **$110 billion** with debt. It also covered the **$2.8 billion** termination fee owed to Netflix and promised **$7 billion** if regulators blocked the deal. Netflix chose not to match.",
+   "Holders were promised a ticking fee of 25 cents a quarter if closing slipped past September 30. A group of states sued, a court order held things up, and a settlement cleared the way. The deal closed on October 6, 2026."
+  ],
+  "numbers": [
+   {
+    "label": "Price per share",
+    "value": "$31"
+   },
+   {
+    "label": "Value with debt",
+    "value": "over $110B"
+   },
+   {
+    "label": "Fee paid to Netflix",
+    "value": "$2.8B"
+   },
+   {
+    "label": "Fee if regulators blocked it",
+    "value": "$7B"
+   }
+  ],
+  "lesson": "A board can accept a better offer after signing, but the first buyer gets paid. Certainty is part of price, so bidders put money behind it.",
+  "tell": {
+   "points": [
+    {
+     "p": "Netflix had signed first",
+     "k": [
+      "netflix"
+     ]
+    },
+    {
+     "p": "Paramount won at $31 a share, over $110 billion with debt",
+     "k": [
+      "31",
+      "110",
+      "paramount"
+     ]
+    },
+    {
+     "p": "It paid the $2.8 billion breakup fee",
+     "k": [
+      "2.8",
+      "breakup",
+      "termination"
+     ]
+    },
+    {
+     "p": "It offered $7 billion if regulators said no",
+     "k": [
+      "7 billion",
+      "regulat",
+      "reverse"
+     ]
+    }
+   ],
+   "answer": "Netflix had a signed deal for the studio and streaming parts of Warner Bros. Discovery. Paramount bid for the whole company and won at $31 a share in cash, over $110 billion with debt. It paid Netflix's $2.8 billion termination fee and promised $7 billion if regulators blocked it. It shows that certainty is part of the price."
+  },
+  "questions": [
+   {
+    "t": "num",
+    "id": "deal-wbd-e1",
+    "q": "Equity was about $77B and the whole deal about $110B. Roughly how much net debt came with it, in $B?",
+    "answer": 33,
+    "tol": 0.5,
+    "unit": "",
+    "steps": [
+     "Enterprise value less equity value",
+     "110 - 77 = 33"
+    ],
+    "why": "The cable business carried a lot of debt. The headline per share hides it."
+   },
+   {
+    "t": "mcq",
+    "id": "deal-wbd-e2",
+    "q": "Why would Paramount promise $7B if regulators blocked the deal?",
+    "choices": [
+     "Accounting rules make every hostile bidder set money aside.",
+     "It moves the risk of a failed deal from the seller to the buyer.",
+     "The fee lowers the tax paid by Warner shareholders.",
+     "It replaces the vote that shareholders would normally hold."
+    ],
+    "answer": 1,
+    "why": "This is a reverse termination fee. The seller's board needs a reason to drop a signed deal for one that may take longer to clear."
+   }
+  ],
+  "sources": [
+   {
+    "title": "NBC News on the signing",
+    "url": "https://www.nbcnews.com/business/media/warner-bros-discovery-signs-merger-agreement-paramount-skydance-rcna261035"
+   },
+   {
+    "title": "Settlement Insight on the closing",
+    "url": "https://settlementinsight.com/news/paramount-settlement-approved-september-30-2026-warner-bros-merger-closed-october-6-consent-decree-entered-no-money-for-subscribers"
+   }
+  ]
+ },
+ {
+  "id": "kenvue",
+  "title": "Kimberly-Clark buys Kenvue: buying trouble at a discount",
+  "year": 2026,
+  "parties": "Kimberly-Clark acquires Kenvue",
+  "kind": "merger",
+  "units": [
+   "merger",
+   "valuation"
+  ],
+  "hook": "The maker of Huggies bought the maker of Tylenol while lawsuits and headlines hung over it.",
+  "story": [
+   "Kenvue owns Tylenol, Listerine and Band-Aid. By late 2025 it was in trouble, with slow sales and legal worry around Tylenol. Kimberly-Clark, the maker of Huggies and Kleenex, saw a chance.",
+   "It offered **$3.50 in cash plus 0.14625 of its own shares** for each Kenvue share, worth **$21.01** at the time and **$48.7 billion** including debt. Kimberly holders kept about 54% of the combined company and Kenvue holders got about 46%.",
+   "The case rests on savings: about **$1.9 billion** a year of cost cuts within three years, plus some extra sales. The deal closed on November 2, 2026, after selling a few brands in Europe to satisfy regulators."
+  ],
+  "numbers": [
+   {
+    "label": "Value with debt",
+    "value": "$48.7B"
+   },
+   {
+    "label": "Per Kenvue share",
+    "value": "$3.50 + 0.14625 KMB"
+   },
+   {
+    "label": "Ownership split",
+    "value": "54% / 46%"
+   },
+   {
+    "label": "Cost savings goal",
+    "value": "$1.9B a year"
+   }
+  ],
+  "lesson": "Paying mostly in stock makes the sellers partners. They share the savings and the lawsuits.",
+  "tell": {
+   "points": [
+    {
+     "p": "Huggies maker buys Tylenol maker, $48.7 billion",
+     "k": [
+      "48.7",
+      "tylenol",
+      "kenvue"
+     ]
+    },
+    {
+     "p": "Mostly stock, a little cash",
+     "k": [
+      "stock",
+      "shares"
+     ]
+    },
+    {
+     "p": "Holders split 54 to 46",
+     "k": [
+      "54",
+      "46"
+     ]
+    },
+    {
+     "p": "Savings of about $1.9 billion are the reason",
+     "k": [
+      "1.9",
+      "savings",
+      "synerg",
+      "cost cuts"
+     ]
+    }
+   ],
+   "answer": "Kimberly-Clark bought Kenvue, the maker of Tylenol, for $48.7 billion while the target was under a cloud. It paid mostly in stock, so Kenvue holders own about 46% and share both the savings and the risk. The case depends on about $1.9 billion a year in cost cuts."
+  },
+  "questions": [
+   {
+    "t": "num",
+    "id": "deal-kenvue-e1",
+    "q": "Holders get $3.50 plus 0.14625 of a Kimberly-Clark share. If that share falls to $100, what is each Kenvue share worth?",
+    "answer": 18.13,
+    "tol": 0.02,
+    "unit": "$",
+    "steps": [
+     "0.14625 × 100 = 14.63",
+     "14.63 + 3.50 = 18.13"
+    ],
+    "why": "The offer began at $21.01. A falling buyer price cuts the value of a fixed ratio."
+   },
+   {
+    "t": "mcq",
+    "id": "deal-kenvue-e2",
+    "q": "Why might a buyer prefer to pay in stock when the target faces lawsuits?",
+    "choices": [
+     "Stock is always cheaper than cash or debt.",
+     "The target's holders keep part of the risk if the lawsuits go badly.",
+     "Stock removes legal claims from the target.",
+     "Courts do not allow cash deals during a lawsuit."
+    ],
+    "answer": 1,
+    "why": "With cash, the sellers walk away and the buyer holds all of the risk. With stock, both sides carry it."
+   }
+  ],
+  "sources": [
+   {
+    "title": "Personal Care Insights: deal completed",
+    "url": "https://www.personalcareinsights.com/news/kimberly-clark-kenvue-acquisition-complete.html"
+   },
+   {
+    "title": "Yahoo Finance: the terms",
+    "url": "https://finance.yahoo.com/news/kimberly-clark-buys-troubled-tylenol-122516173.html"
+   }
+  ]
+ },
+ {
+  "id": "spacex",
+  "title": "SpaceX: the largest IPO ever",
+  "year": 2026,
+  "parties": "SpaceX lists on Nasdaq",
+  "kind": "ipo",
+  "units": [
+   "markets"
+  ],
+  "hook": "It raised about $75 billion in one day and still left money on the table.",
+  "story": [
+   "In June 2026 SpaceX sold about **555.6 million shares at $135**. That raised roughly **$75 billion** before any extra shares, the largest stock offering ever, and valued the company near $1.77 trillion.",
+   "Size changes the rules. Banks usually keep 4% to 7% of a US IPO. Here the fee was under 1%. About 30% of the shares went to ordinary investors, far more than normal. A greenshoe let the banks sell another 83.3 million shares, 15% of the deal.",
+   "The stock closed its first day at $161, up about 19%. The founder kept roughly 82% of the votes through shares that carry ten votes each."
+  ],
+  "numbers": [
+   {
+    "label": "Offer price",
+    "value": "$135"
+   },
+   {
+    "label": "Raised",
+    "value": "about $75B"
+   },
+   {
+    "label": "First day",
+    "value": "up about 19%"
+   },
+   {
+    "label": "Bank fee",
+    "value": "under 0.75%"
+   }
+  ],
+  "lesson": "Even the most watched company in the world was priced below what buyers would pay. A first-day jump is a cost to the seller.",
+  "tell": {
+   "points": [
+    {
+     "p": "Largest IPO ever, about $75 billion",
+     "k": [
+      "75",
+      "largest"
+     ]
+    },
+    {
+     "p": "Priced at $135, closed up about 19%",
+     "k": [
+      "135",
+      "19",
+      "161"
+     ]
+    },
+    {
+     "p": "Fee under 1%, far below the usual",
+     "k": [
+      "fee",
+      "under 1",
+      "less than 1"
+     ]
+    },
+    {
+     "p": "Founder keeps control with ten-vote shares",
+     "k": [
+      "control",
+      "votes",
+      "voting",
+      "dual"
+     ]
+    }
+   ],
+   "answer": "SpaceX raised about $75 billion in June 2026, the largest IPO ever. It priced at $135 and closed the first day up about 19%, so it left money on the table. The banks took a fee under 1% because of the size, and the founder kept control through shares with ten votes each."
+  },
+  "questions": [
+   {
+    "t": "num",
+    "id": "deal-spacex-e1",
+    "q": "It sold 555.6M shares at $135 and closed at $161. About how much money was left on the table, in $B?",
+    "answer": 14.4,
+    "tol": 0.2,
+    "unit": "",
+    "steps": [
+     "161 - 135 = 26",
+     "26 × 0.5556B = 14.4"
+    ],
+    "why": "The gap between offer price and first close, times the shares sold. It went to the investors who got shares."
+   },
+   {
+    "t": "mcq",
+    "id": "deal-spacex-e2",
+    "q": "Demand is strong and the banks sell the extra 15% of shares. What if the price then drops below $135?",
+    "choices": [
+     "The company must buy the extra shares back at $161.",
+     "The banks buy shares in the market to cover, which supports the price.",
+     "The extra shares are cancelled and investors get refunds.",
+     "Trading stops until the price is back above the offer."
+    ],
+    "answer": 1,
+    "why": "That is the greenshoe. Banks sell 115% of the deal. If the price falls, they buy in the market. If it rises, they take the extra shares from the company at the offer price."
+   }
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Initial public offering of SpaceX",
+    "url": "https://en.wikipedia.org/wiki/Initial_public_offering_of_SpaceX"
+   }
+  ]
+ },
+ {
+  "id": "wiz",
+  "title": "Google buys Wiz: 32 times sales",
+  "year": 2026,
+  "parties": "Google acquires Wiz",
+  "kind": "merger",
+  "units": [
+   "valuation",
+   "merger"
+  ],
+  "hook": "Wiz said no to $23 billion. A year later it said yes to $32 billion.",
+  "story": [
+   "Wiz sells tools that find security holes in cloud systems. It was a few years old and growing very fast. In 2024 Google offered $23 billion. Wiz walked away and said it would rather go public.",
+   "In March 2025 it agreed to **$32 billion, all cash**, Google's largest purchase ever. The deal closed in March 2026. Wiz was reported to have passed **$1 billion** of yearly recurring revenue in 2025.",
+   "No earnings multiple explains that price. The logic is growth, and what Wiz is worth inside Google, which trails two larger rivals in cloud. A buyer with a strategic hole pays more than the market would."
+  ],
+  "numbers": [
+   {
+    "label": "Price",
+    "value": "$32B in cash"
+   },
+   {
+    "label": "First offer, 2024",
+    "value": "$23B"
+   },
+   {
+    "label": "Recurring revenue",
+    "value": "about $1B"
+   },
+   {
+    "label": "Closed",
+    "value": "March 2026"
+   }
+  ],
+  "lesson": "A real alternative, such as an IPO, is the best negotiating tool a seller has.",
+  "tell": {
+   "points": [
+    {
+     "p": "$32 billion in cash, Google's largest deal",
+     "k": [
+      "32",
+      "largest"
+     ]
+    },
+    {
+     "p": "Wiz rejected $23 billion first",
+     "k": [
+      "23",
+      "rejected",
+      "walked away",
+      "said no"
+     ]
+    },
+    {
+     "p": "About 32 times recurring revenue",
+     "k": [
+      "times",
+      "revenue",
+      "multiple"
+     ]
+    },
+    {
+     "p": "Strategic value to Google in cloud",
+     "k": [
+      "cloud",
+      "strategic"
+     ]
+    }
+   ],
+   "answer": "Google bought Wiz, a cloud security company, for $32 billion in cash, its largest deal ever. Wiz had rejected $23 billion a year before because it could go public instead. The price was about 32 times recurring revenue, which only makes sense because of its growth and what it adds to Google's cloud business."
+  },
+  "questions": [
+   {
+    "t": "num",
+    "id": "deal-wiz-e1",
+    "q": "Google paid $32B for about $1B of recurring revenue. If revenue reaches $4B in three years, what multiple of that did Google pay?",
+    "answer": 8,
+    "tol": 0.05,
+    "unit": "x",
+    "steps": [
+     "32 / 4 = 8.0x"
+    ],
+    "why": "Fast growth shrinks a scary multiple. The whole question is whether the growth arrives."
+   },
+   {
+    "t": "mcq",
+    "id": "deal-wiz-e2",
+    "q": "What gave Wiz the power to refuse $23B?",
+    "choices": [
+     "It had a stronger patent than Google.",
+     "It could credibly go public and stay independent.",
+     "Google was not allowed to make a second offer.",
+     "Its employees had to approve any sale."
+    ],
+    "answer": 1,
+    "why": "Bargaining power comes from a good alternative. A seller with nowhere else to go takes the first offer."
+   }
+  ],
+  "sources": [
+   {
+    "title": "TechCrunch: Google completes the acquisition",
+    "url": "https://techcrunch.com/2026/03/11/google-completes-32b-acquisition-of-wiz"
+   },
+   {
+    "title": "TechCrunch: the 2025 announcement",
+    "url": "https://techcrunch.com/2025/03/18/google-is-buying-wiz-for-32b-to-beef-up-in-cloud-security"
+   }
+  ]
+ },
+ {
+  "id": "unp",
+  "title": "Union Pacific and Norfolk Southern: a coast to coast bet",
+  "year": 2025,
+  "parties": "Union Pacific agrees to buy Norfolk Southern",
+  "kind": "merger",
+  "units": [
+   "merger"
+  ],
+  "hook": "A stock and cash offer worth $320 on day one, with a regulator that can take two years.",
+  "story": [
+   "In July 2025 Union Pacific, a railroad in the western half of the US, agreed to buy Norfolk Southern in the east. Together they would run the first railroad under one owner from coast to coast.",
+   "Each Norfolk share gets **one Union Pacific share plus $88.82 in cash**. On announcement that was worth **$320**, or about $85 billion with debt. The companies promise about **$2.75 billion** a year in savings and new business.",
+   "The hard part is approval. The Surface Transportation Board sent the first application back as incomplete in January 2026, and the companies filed again in April. Late in 2026 it was still being reviewed, and the companies hoped to close in 2027. If the board says no, Union Pacific owes **$2.5 billion**."
+  ],
+  "numbers": [
+   {
+    "label": "Worth at announcement",
+    "value": "$320 a share"
+   },
+   {
+    "label": "Exchange ratio",
+    "value": "1.0 plus $88.82 cash"
+   },
+   {
+    "label": "Promised gains",
+    "value": "$2.75B a year"
+   },
+   {
+    "label": "Breakup fee",
+    "value": "$2.5B"
+   }
+  ],
+  "lesson": "With a fixed exchange ratio, the price moves with the buyer's shares every day until closing. A long review means a long time at risk.",
+  "tell": {
+   "points": [
+    {
+     "p": "Two railroads, one coast to coast network",
+     "k": [
+      "coast",
+      "railroad"
+     ]
+    },
+    {
+     "p": "One share plus $88.82 in cash, $320 at the start",
+     "k": [
+      "320",
+      "88",
+      "one share"
+     ]
+    },
+    {
+     "p": "Fixed ratio, so the value moves with Union Pacific's price",
+     "k": [
+      "fixed",
+      "moves",
+      "exchange ratio"
+     ]
+    },
+    {
+     "p": "Regulators can block it, with a $2.5 billion fee",
+     "k": [
+      "2.5",
+      "regulat",
+      "surface transportation"
+     ]
+    }
+   ],
+   "answer": "In 2025 Union Pacific agreed to buy Norfolk Southern to build the first coast to coast railroad. Holders get one Union Pacific share plus $88.82 in cash, worth $320 at the start. Because the ratio is fixed, the value moves with Union Pacific's stock during a long review. If regulators block it, Union Pacific owes $2.5 billion."
+  },
+  "questions": [
+   {
+    "t": "num",
+    "id": "deal-unp-e1",
+    "q": "Holders get one Union Pacific share plus $88.82. If Union Pacific trades at $220, what is the offer worth per share?",
+    "answer": 308.82,
+    "tol": 0.01,
+    "unit": "$",
+    "steps": [
+     "1 × 220 = 220",
+     "220 + 88.82 = 308.82"
+    ],
+    "why": "The cash part holds steady. The stock part does not."
+   },
+   {
+    "t": "mcq",
+    "id": "deal-unp-e2",
+    "q": "Norfolk Southern trades below the offer value for months. What does the gap mostly show?",
+    "choices": [
+     "Investors think Norfolk's own profits will fall soon.",
+     "The market is pricing in time and the chance the deal fails.",
+     "Dividends are not allowed while a deal is pending.",
+     "The exchange ratio was calculated with an error."
+    ],
+    "answer": 1,
+    "why": "Merger arbitrage investors earn that gap if the deal closes. The bigger the doubt or the wait, the bigger the gap."
+   }
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: proposed merger",
+    "url": "https://en.wikipedia.org/wiki/Proposed_merger_between_Union_Pacific_and_Norfolk_Southern"
+   },
+   {
+    "title": "SEC filing: joint proxy and prospectus",
+    "url": "https://www.sec.gov/Archives/edgar/data/100885/000119312525226560/d908896d424b3.htm"
+   }
+  ]
+ },
+ {
+  "id": "ussteel",
+  "title": "Nippon Steel and US Steel: politics at the table",
+  "year": 2025,
+  "parties": "Nippon Steel acquires US Steel",
+  "kind": "merger",
+  "units": [
+   "merger"
+  ],
+  "hook": "The price never changed. Getting to closing took 18 months and a golden share.",
+  "story": [
+   "In December 2023 Japan's Nippon Steel agreed to pay **$55 a share** in cash for US Steel, about **$14.9 billion**. The business case was simple. The politics were not, because US Steel is based in Pennsylvania, a swing state, and an election was coming.",
+   "President Biden blocked the deal on national security grounds in January 2025. The companies sued. A new review began under President Trump, and the deal closed on June 18, 2025.",
+   "The cost was control. The US government received a **golden share**: no money, but a veto over moving the head office, cutting capacity, or sending jobs abroad. Nippon also promised $11 billion of investment by 2028."
+  ],
+  "numbers": [
+   {
+    "label": "Price per share",
+    "value": "$55 in cash"
+   },
+   {
+    "label": "Total",
+    "value": "$14.9B"
+   },
+   {
+    "label": "Time to close",
+    "value": "18 months"
+   },
+   {
+    "label": "Promised investment",
+    "value": "$11B by 2028"
+   }
+  ],
+  "lesson": "A deal has to clear shareholders, regulators and politics. The last one is hardest to put in a model.",
+  "tell": {
+   "points": [
+    {
+     "p": "Nippon paid $55 a share, $14.9 billion",
+     "k": [
+      "55",
+      "14.9"
+     ]
+    },
+    {
+     "p": "Blocked on national security grounds",
+     "k": [
+      "national security",
+      "blocked",
+      "biden"
+     ]
+    },
+    {
+     "p": "Closed after a golden share for the government",
+     "k": [
+      "golden",
+      "veto"
+     ]
+    },
+    {
+     "p": "Nippon promised billions of investment",
+     "k": [
+      "11 billion",
+      "invest"
+     ]
+    }
+   ],
+   "answer": "Nippon Steel agreed to buy US Steel for $55 a share, about $14.9 billion, in late 2023. It was blocked on national security grounds, then allowed in June 2025. The government got a golden share with veto rights, and Nippon promised $11 billion of investment. The price was the easy part."
+  },
+  "questions": [
+   {
+    "t": "num",
+    "id": "deal-ussteel-e1",
+    "q": "Suppose US Steel traded at $37 while the $55 offer was pending, and would fall to $30 if blocked. What chance of closing does $37 imply?",
+    "answer": 28,
+    "tol": 0.5,
+    "unit": "%",
+    "steps": [
+     "37 = p × 55 + (1 - p) × 30",
+     "p = 7 / 25 = 28%"
+    ],
+    "why": "Ignore time value. The market price is a weighted average of the two outcomes."
+   },
+   {
+    "t": "mcq",
+    "id": "deal-ussteel-e2",
+    "q": "What is a golden share?",
+    "choices": [
+     "A share that pays a higher dividend than the others.",
+     "A special share that gives a veto over certain decisions.",
+     "A share the founder can never sell.",
+     "A bonus share given to advisers when a deal closes."
+    ],
+    "answer": 1,
+    "why": "It often has no economic value. Its worth is in what the holder can stop."
+   }
+  ],
+  "sources": [
+   {
+    "title": "Al Jazeera on the closing",
+    "url": "https://www.aljazeera.com/economy/2025/6/18/nippon-steel-acquires-us-steel-for-14-9bn-after-months-of-struggle"
+   },
+   {
+    "title": "Axios: takeover complete",
+    "url": "https://www.axios.com/2025/06/18/us-steel-trump-nippon-takeover"
+   }
+  ]
+ },
+ {
+  "id": "figma",
+  "title": "Figma: a pop that hurt",
+  "year": 2025,
+  "parties": "Figma lists on the NYSE",
+  "kind": "ipo",
+  "units": [
+   "markets"
+  ],
+  "hook": "The first trade was 158% above the IPO price. That is not a success for the seller.",
+  "story": [
+   "Adobe tried to buy the design company Figma for $20 billion and gave up in 2023 when regulators pushed back. So Figma went public alone on July 31, 2025.",
+   "The bankers first talked about $25 to $28 a share, raised it to $30 to $32, and priced at **$33**. Orders far exceeded the shares on offer. The first trade was at **$85**, and the price passed $100 within minutes.",
+   "About 66% of the 36.9 million shares came from existing holders, not from the company. Those holders sold at $33 something the market was ready to buy at $85."
+  ],
+  "numbers": [
+   {
+    "label": "Offer price",
+    "value": "$33"
+   },
+   {
+    "label": "First trade",
+    "value": "$85"
+   },
+   {
+    "label": "Raised in total",
+    "value": "about $1.2B"
+   },
+   {
+    "label": "Sold by existing holders",
+    "value": "about 66%"
+   }
+  ],
+  "lesson": "A small offering of a loved company can jump wildly. Few shares and many buyers make a noisy price.",
+  "tell": {
+   "points": [
+    {
+     "p": "Priced at $33 after raising the range",
+     "k": [
+      "33",
+      "raised the range"
+     ]
+    },
+    {
+     "p": "Opened at $85",
+     "k": [
+      "85",
+      "more than doubled"
+     ]
+    },
+    {
+     "p": "Two thirds of the shares came from existing holders",
+     "k": [
+      "existing",
+      "secondary",
+      "two thirds"
+     ]
+    },
+    {
+     "p": "Sellers left a lot of money on the table",
+     "k": [
+      "table",
+      "underpriced",
+      "too low"
+     ]
+    }
+   ],
+   "answer": "Figma went public in July 2025 after Adobe's $20 billion offer fell apart. It raised its range twice and priced at $33, and the first trade was $85. About two thirds of the shares came from existing holders, so they left a lot of money on the table."
+  },
+  "questions": [
+   {
+    "t": "num",
+    "id": "deal-figma-e1",
+    "q": "Figma's IPO sold 36.9M shares at $33, and 34% of them were new shares from the company. About how much did the company itself raise, before fees, in $M?",
+    "answer": 414,
+    "tol": 3,
+    "unit": "$M",
+    "steps": [
+     "36.9 × 34% = 12.5M shares",
+     "12.5 × 33 = $414M"
+    ],
+    "why": "Only primary shares bring money to the company. The headline of $1.2B includes shares sold by holders."
+   },
+   {
+    "t": "mcq",
+    "id": "deal-figma-e2",
+    "q": "Why might bankers still defend a price of $33?",
+    "choices": [
+     "The bank earns more when the offer price is lower.",
+     "They aim for steady long-term holders, and nobody could be sure of $85 beforehand.",
+     "Rules cap how far above the first range a deal can price.",
+     "The company must return any proceeds above its first range."
+    ],
+    "answer": 1,
+    "why": "Pricing is a judgment before a market exists. Still, a 158% jump says the judgment was well off."
+   }
+  ],
+  "sources": [
+   {
+    "title": "Renaissance Capital: pricing",
+    "url": "https://www.renaissancecapital.com/IPO-Center/News/112450/by-design-figma-prices-ipo-at-33-above-the-upwardly-revised-range"
+   },
+   {
+    "title": "Fortune: first day",
+    "url": "https://fortune.com/2025/07/31/figma-ipo-stock-pop-triple-valuation-dylan-field/"
+   }
+  ]
+ },
+ {
+  "id": "walgreens",
+  "title": "Walgreens: broken into five",
+  "year": 2025,
+  "parties": "Sycamore Partners buys Walgreens Boots Alliance",
+  "kind": "lbo",
+  "units": [
+   "lbo",
+   "valuation"
+  ],
+  "hook": "A famous drugstore chain left the stock market and became five companies on the same day.",
+  "story": [
+   "Walgreens had thousands of shops, shrinking profit on prescriptions, and an expensive bet on doctors' clinics. In August 2025 the private equity firm Sycamore bought it for **$11.45 a share in cash**.",
+   "Holders may also get **up to $3.00 more** if the VillageMD clinics are sold for enough. That right settles an argument: sellers thought the clinics were worth a lot, and the buyer did not want to pay for a maybe.",
+   "At closing Sycamore split the group into five separate companies: Walgreens, The Boots Group in the UK, Shields Health, CareCentrix and VillageMD. Each can be fixed, funded or sold alone."
+  ],
+  "numbers": [
+   {
+    "label": "Cash per share",
+    "value": "$11.45"
+   },
+   {
+    "label": "Possible extra",
+    "value": "up to $3.00"
+   },
+   {
+    "label": "Companies after closing",
+    "value": "5"
+   },
+   {
+    "label": "Closed",
+    "value": "August 2025"
+   }
+  ],
+  "lesson": "Sometimes the plan is not to run the company but to separate it. A sum of the parts tells you if that pays.",
+  "tell": {
+   "points": [
+    {
+     "p": "Sycamore took it private at $11.45 a share",
+     "k": [
+      "11.45",
+      "sycamore",
+      "private"
+     ]
+    },
+    {
+     "p": "Up to $3 more tied to the clinics",
+     "k": [
+      "3",
+      "contingent",
+      "villagemd",
+      "clinics"
+     ]
+    },
+    {
+     "p": "Split into five companies",
+     "k": [
+      "five",
+      "split"
+     ]
+    },
+    {
+     "p": "Parts can be worth more apart",
+     "k": [
+      "parts",
+      "separate",
+      "alone"
+     ]
+    }
+   ],
+   "answer": "Sycamore took Walgreens private in August 2025 for $11.45 a share, plus up to $3 more if its VillageMD clinics sell well. That contingent payment settled a fight over what the clinics are worth. Then it split the group into five companies, because the parts may be worth more apart."
+  },
+  "questions": [
+   {
+    "t": "num",
+    "id": "deal-walgreens-e1",
+    "q": "You think there is a 40% chance holders get $1.50 of the extra payment and a 60% chance they get nothing. What is the whole offer worth per share?",
+    "answer": 12.05,
+    "tol": 0.01,
+    "unit": "$",
+    "steps": [
+     "40% × 1.50 = 0.60",
+     "11.45 + 0.60 = 12.05"
+    ],
+    "why": "Weigh the maybe by its chance. A careful holder would also discount it for time."
+   },
+   {
+    "t": "mcq",
+    "id": "deal-walgreens-e2",
+    "q": "When does a contingent payment help most?",
+    "choices": [
+     "When buyer and seller agree on value but not on timing.",
+     "When they disagree on what one uncertain piece is worth.",
+     "When the buyer has no cash at all.",
+     "When the target has no debt."
+    ],
+    "answer": 1,
+    "why": "Each side gets its own view. If the seller is right, the payment arrives. If not, the buyer did not overpay."
+   }
+  ],
+  "sources": [
+   {
+    "title": "AOL: Walgreens goes private",
+    "url": "https://www.aol.com/walgreens-goes-private-sycamore-closes-133714615.html"
+   },
+   {
+    "title": "Fierce Healthcare: split into five",
+    "url": "https://www.fiercehealthcare.com/finance/sycamore-partners-closes-acquisition-walgreens-splits-pharmacy-retailer-5-standalone"
+   }
+  ]
+ },
+ {
+  "id": "hyperion",
+  "title": "Meta's data center: debt by another name?",
+  "year": 2025,
+  "parties": "Meta and Blue Owl fund the Hyperion data center",
+  "kind": "debt",
+  "units": [
+   "markets",
+   "evadvanced"
+  ],
+  "hook": "A $27 billion building project that mostly stays out of Meta's debt number.",
+  "story": [
+   "Meta needs huge data centers for AI. In October 2025 it moved its largest project, Hyperion in Louisiana, into a joint venture. Funds run by Blue Owl own **80%** and Meta keeps **20%**. The cost is about **$27 billion**.",
+   "Meta will rent the campus. The first lease runs only four years, with options to extend. Short leases look small in the accounts.",
+   "But investors wanted protection. So Meta guaranteed the value of the buildings for the first 16 years. If it leaves early and they are worth too little, Meta pays, up to a cap. That promise is what let lenders treat this almost like lending to Meta."
+  ],
+  "numbers": [
+   {
+    "label": "Cost of the project",
+    "value": "about $27B"
+   },
+   {
+    "label": "Blue Owl funds / Meta",
+    "value": "80% / 20%"
+   },
+   {
+    "label": "First lease",
+    "value": "4 years"
+   },
+   {
+    "label": "Value guarantee",
+    "value": "16 years"
+   }
+  ],
+  "lesson": "When you compute enterprise value, look for promises that act like debt, wherever they are written.",
+  "tell": {
+   "points": [
+    {
+     "p": "$27 billion joint venture for a data center",
+     "k": [
+      "27",
+      "joint venture"
+     ]
+    },
+    {
+     "p": "Blue Owl funds own 80%, Meta 20%",
+     "k": [
+      "80",
+      "20",
+      "blue owl"
+     ]
+    },
+    {
+     "p": "Meta rents it on a short lease",
+     "k": [
+      "lease",
+      "rent"
+     ]
+    },
+    {
+     "p": "It guarantees the value, which acts like debt",
+     "k": [
+      "guarantee",
+      "like debt",
+      "debt"
+     ]
+    }
+   ],
+   "answer": "In 2025 Meta put its $27 billion Hyperion data center into a joint venture where Blue Owl funds own 80%. Meta rents the campus on a four-year lease, so little debt shows. But it also guaranteed the value of the buildings for 16 years, which acts a lot like debt. An analyst should count that kind of promise."
+  },
+  "questions": [
+   {
+    "t": "num",
+    "id": "deal-hyperion-e1",
+    "q": "Suppose a firm reports $50B of debt and $100B of EBITDA. You decide $20B of guarantees and leases act like debt. By how many turns does its leverage rise?",
+    "answer": 0.2,
+    "tol": 0.005,
+    "unit": "x",
+    "steps": [
+     "Before: 50 / 100 = 0.5x",
+     "After: 70 / 100 = 0.7x",
+     "Rise: 0.2x"
+    ],
+    "why": "For a company this profitable the change is small. For a weak company the same step could break a covenant."
+   },
+   {
+    "t": "mcq",
+    "id": "deal-hyperion-e2",
+    "q": "Which feature makes this look most like borrowing?",
+    "choices": [
+     "Meta owns 20% of the venture.",
+     "The campus is in Louisiana.",
+     "Meta must pay if it leaves and the buildings have lost value.",
+     "Blue Owl also owns other data centers."
+    ],
+    "answer": 2,
+    "why": "A guarantee of value leaves the risk with Meta. A plain short lease would let it walk away."
+   }
+  ],
+  "sources": [
+   {
+    "title": "Meta announcement",
+    "url": "https://about.fb.com/news/2025/10/meta-blue-owl-capital-develop-hyperion-data-center/"
+   },
+   {
+    "title": "Bisnow: off its books",
+    "url": "https://www.bisnow.com/news/national/data-center-capital-markets/meta-pushes-its-largest-data-center-project-off-its-books-with-27b-joint-venture-131490"
+   }
+  ]
+ },
+ {
+  "id": "firstbrands",
+  "title": "First Brands: the debt nobody added up",
+  "year": 2025,
+  "parties": "First Brands Group files for bankruptcy",
+  "kind": "restructuring",
+  "units": [
+   "accounting",
+   "markets"
+  ],
+  "hook": "It sold its customers' invoices for cash, allegedly some of them more than once.",
+  "story": [
+   "First Brands made wipers, filters and brake parts. It grew by buying rivals with borrowed money. Lenders began to question its accounts, and on September 29, 2025 its bankruptcy case became public.",
+   "Court papers showed about **$11.6 billion** of liabilities. Roughly **$2.3 billion** of short-term funding could not be accounted for.",
+   "Much of that came from **factoring**: selling customer invoices to investors for cash today. Done honestly, it is ordinary. Court filings allege that some was kept off the balance sheet and that some invoices may have been sold more than once. A lawyer told the court the company had about $12 million in the bank."
+  ],
+  "numbers": [
+   {
+    "label": "Liabilities",
+    "value": "about $11.6B"
+   },
+   {
+    "label": "Funding not accounted for",
+    "value": "about $2.3B"
+   },
+   {
+    "label": "Cash at the hearing",
+    "value": "about $12M"
+   },
+   {
+    "label": "Filed",
+    "value": "September 2025"
+   }
+  ],
+  "lesson": "Selling receivables makes operating cash flow look strong and debt look small. Read the notes before you trust a leverage ratio.",
+  "tell": {
+   "points": [
+    {
+     "p": "Auto parts maker, bankrupt in September 2025",
+     "k": [
+      "auto parts",
+      "bankrupt"
+     ]
+    },
+    {
+     "p": "About $11.6 billion of liabilities",
+     "k": [
+      "11.6"
+     ]
+    },
+    {
+     "p": "It sold invoices for cash, called factoring",
+     "k": [
+      "factoring",
+      "invoices",
+      "receivables"
+     ]
+    },
+    {
+     "p": "Much of it was off the balance sheet",
+     "k": [
+      "off balance",
+      "off the balance",
+      "hidden"
+     ]
+    }
+   ],
+   "answer": "First Brands, an auto parts maker, went bankrupt in September 2025 with about $11.6 billion of liabilities. It had been selling customer invoices for cash, called factoring, and filings allege much of that was off the balance sheet, with some invoices possibly sold twice. The lesson is to add hidden funding back before you trust a leverage ratio."
+  },
+  "questions": [
+   {
+    "t": "num",
+    "id": "deal-firstbrands-e1",
+    "q": "An invented example. A company reports $5,000M of debt and $1,000M of EBITDA. You find $2,300M of invoice funding in the notes. What is its true leverage?",
+    "answer": 7.3,
+    "tol": 0.05,
+    "unit": "x",
+    "steps": [
+     "5,000 + 2,300 = 7,300",
+     "7,300 / 1,000 = 7.3x"
+    ],
+    "why": "A loan that looks safe at 5x is a different loan at 7.3x."
+   },
+   {
+    "t": "mcq",
+    "id": "deal-firstbrands-e2",
+    "q": "A company sells $200M of receivables just before year end. What do the statements show?",
+    "choices": [
+     "Net income jumps by $200M.",
+     "Cash from operations rises and receivables fall.",
+     "Debt always rises by $200M.",
+     "Nothing, until the customers pay."
+    ],
+    "answer": 1,
+    "why": "Cash arrives early, so the year looks better. Next year has to be better still, or the trick has to be repeated."
+   }
+  ],
+  "sources": [
+   {
+    "title": "InvestmentNews: the fallout",
+    "url": "https://www.investmentnews.com/fixed-income/fallout-from-first-brands-bankruptcy-ripples-through-credit-markets/262497"
+   },
+   {
+    "title": "Transport Topics: the filing",
+    "url": "https://www.ttnews.com/articles/first-brands-bankruptcy-parts"
+   }
+  ]
+ },
+ {
+  "id": "kellanova",
+  "title": "Mars and Kellanova: sixteen months to the finish",
+  "year": 2025,
+  "parties": "Mars acquires Kellanova",
+  "kind": "merger",
+  "units": [
+   "merger"
+  ],
+  "hook": "Agreed in August 2024, closed in December 2025. What happens in between?",
+  "story": [
+   "Mars, the family-owned maker of M&M's, signed a deal in August 2024 to buy Kellanova, owner of Pringles and Cheez-It. The price was **$35.9 billion** with debt.",
+   "Because Mars is private, there was no Mars stock to offer the public, no EPS to protect, and no outside shareholders to persuade. The question was only whether it could fund the deal and get it cleared.",
+   "Clearing it took a while. European regulators looked closely at the power of a bigger snack seller over supermarkets. They approved on December 8, 2025, and the deal closed three days later. The combined snack business sells about $36 billion a year."
+  ],
+  "numbers": [
+   {
+    "label": "Total value",
+    "value": "$35.9B"
+   },
+   {
+    "label": "Signed",
+    "value": "August 2024"
+   },
+   {
+    "label": "Closed",
+    "value": "December 11, 2025"
+   },
+   {
+    "label": "Combined snack sales",
+    "value": "about $36B a year"
+   }
+  ],
+  "lesson": "A private, family-owned buyer can ignore accretion and think in decades. It still has to wait for regulators.",
+  "tell": {
+   "points": [
+    {
+     "p": "Mars bought Kellanova, maker of Pringles, for $35.9 billion",
+     "k": [
+      "35.9",
+      "36 billion",
+      "pringles"
+     ]
+    },
+    {
+     "p": "Mars is private and family owned",
+     "k": [
+      "private",
+      "family"
+     ]
+    },
+    {
+     "p": "So EPS accretion was not a concern",
+     "k": [
+      "eps",
+      "accretion",
+      "shareholders"
+     ]
+    },
+    {
+     "p": "Regulators took 16 months",
+     "k": [
+      "16 months",
+      "sixteen",
+      "regulat",
+      "europe"
+     ]
+    }
+   ],
+   "answer": "Mars bought Kellanova, the maker of Pringles, for $35.9 billion. Mars is private and family owned, so it did not worry about EPS or outside shareholders. The slow part was regulators: it signed in August 2024 and closed in December 2025, once Europe approved."
+  },
+  "questions": [
+   {
+    "t": "num",
+    "id": "deal-kellanova-e1",
+    "q": "Suppose a target trades at $80 while an $83.50 cash deal is pending, and closing is one year away. What return does a buyer of the shares earn if it closes?",
+    "answer": 4.4,
+    "tol": 0.1,
+    "unit": "%",
+    "steps": [
+     "83.50 - 80 = 3.50",
+     "3.50 / 80 = 4.4%"
+    ],
+    "why": "Close to a safe interest rate means the market expects the deal to close."
+   },
+   {
+    "t": "mcq",
+    "id": "deal-kellanova-e2",
+    "q": "Which analysis matters least to a private family buyer?",
+    "choices": [
+     "How much debt the combined company can carry.",
+     "What the target is worth on a DCF.",
+     "Whether the deal lifts earnings per share next year.",
+     "Whether regulators will allow it."
+    ],
+    "answer": 2,
+    "why": "EPS matters to public shareholders and analysts. A family cares about cash and value over many years."
+   }
+  ],
+  "sources": [
+   {
+    "title": "Food Business News: Mars completes acquisition",
+    "url": "https://www.foodbusinessnews.net/articles/29495-mars-completes-acquisition-of-kellanova"
+   },
+   {
+    "title": "Simpson Thacher: deal completed",
+    "url": "https://www.stblaw.com/about-us/news/view/2025/12/12/mars-completes-acquisition-of-kellanova"
+   }
+  ]
+ },
+ {
+  "id": "activision",
+  "title": "Microsoft and Activision: 21 months of regulators",
+  "year": 2023,
+  "parties": "Microsoft acquires Activision Blizzard",
+  "kind": "merger",
+  "units": [
+   "merger"
+  ],
+  "hook": "To close the deal, Microsoft had to give away part of what it was buying.",
+  "story": [
+   "In January 2022 Microsoft offered **$95 a share in cash** for Activision Blizzard, maker of Call of Duty: **$68.7 billion**, its largest deal ever.",
+   "Price was never the issue. Regulators feared Microsoft would keep Call of Duty off rival consoles and own cloud gaming. The US sued and lost. The UK said no.",
+   "So Microsoft changed the deal. It signed ten-year promises with Sony and Nintendo, and sold cloud streaming rights for Activision games to Ubisoft for 15 years. The UK then agreed and it closed on October 13, 2023. Failure would have cost Microsoft a fee of up to $3 billion."
+  ],
+  "numbers": [
+   {
+    "label": "Price per share",
+    "value": "$95 in cash"
+   },
+   {
+    "label": "Announced value",
+    "value": "$68.7B"
+   },
+   {
+    "label": "Time to close",
+    "value": "21 months"
+   },
+   {
+    "label": "Fee if it failed",
+    "value": "up to $3B"
+   }
+  ],
+  "lesson": "A remedy can save a deal: give up the piece that worries regulators and keep the rest.",
+  "tell": {
+   "points": [
+    {
+     "p": "$68.7 billion in cash, $95 a share",
+     "k": [
+      "68.7",
+      "95"
+     ]
+    },
+    {
+     "p": "US and UK regulators tried to stop it",
+     "k": [
+      "regulat",
+      "uk",
+      "sued"
+     ]
+    },
+    {
+     "p": "Microsoft gave up cloud rights to Ubisoft",
+     "k": [
+      "ubisoft",
+      "cloud",
+      "rights"
+     ]
+    },
+    {
+     "p": "It took 21 months",
+     "k": [
+      "21",
+      "two years",
+      "months"
+     ]
+    }
+   ],
+   "answer": "Microsoft bought Activision for $68.7 billion in cash, $95 a share. The US sued, and the UK blocked it over cloud gaming. Microsoft saved the deal by selling cloud rights to Ubisoft and promising to keep Call of Duty on rival consoles. It took 21 months to close."
+  },
+  "questions": [
+   {
+    "t": "num",
+    "id": "deal-activision-e1",
+    "q": "Microsoft paid $68.7B in cash that earned about 4%. Its tax rate is about 20%. How much after-tax interest does it give up each year, in $B?",
+    "answer": 2.2,
+    "tol": 0.05,
+    "unit": "",
+    "steps": [
+     "68.7 × 4% = 2.75",
+     "2.75 × (1 - 20%) = 2.2"
+    ],
+    "why": "For a company this rich, cash is the cheapest way to pay. It is still not free."
+   },
+   {
+    "t": "mcq",
+    "id": "deal-activision-e2",
+    "q": "What kind of remedy was the Ubisoft agreement?",
+    "choices": [
+     "A price cut for Activision shareholders.",
+     "Giving up rights in the area regulators worried about.",
+     "A promise to hire more staff in the UK.",
+     "A larger breakup fee."
+    ],
+    "answer": 1,
+    "why": "Selling or licensing the overlap is a structural remedy. Regulators trust those more than promises about behavior."
+   }
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: the acquisition",
+    "url": "https://en.wikipedia.org/wiki/Acquisition_of_Activision_Blizzard_by_Microsoft"
+   }
+  ]
+ },
+ {
+  "id": "svb",
+  "title": "Silicon Valley Bank: gone in two days",
+  "year": 2023,
+  "parties": "Silicon Valley Bank fails",
+  "kind": "crisis",
+  "units": [
+   "markets",
+   "accounting"
+  ],
+  "hook": "Safe bonds, solid customers, and a bank that died between Wednesday and Friday.",
+  "story": [
+   "Start-ups flooded SVB with deposits in 2021. The bank bought long-dated bonds that paid little. When rates rose in 2022 those bonds lost value: by year end, more than **$15 billion** below cost on a $91 billion book marked as \"hold to maturity\". The loss sat in the notes, not in profit.",
+   "On March 8, 2023 it sold $21 billion of other bonds, lost **$1.8 billion**, and said it would raise $2.25 billion of new equity. The message customers heard was: this bank is short of money.",
+   "Almost 90% of deposits were above the insured limit, and the customers all knew each other. They pulled **$42 billion** the next day. Regulators closed the bank on Friday morning."
+  ],
+  "numbers": [
+   {
+    "label": "Withdrawn in one day",
+    "value": "$42B"
+   },
+   {
+    "label": "Loss on the bond sale",
+    "value": "$1.8B"
+   },
+   {
+    "label": "Hidden loss, year end 2022",
+    "value": "over $15B"
+   },
+   {
+    "label": "Deposits above insurance",
+    "value": "almost 90%"
+   }
+  ],
+  "lesson": "Safe from default is not safe from rates. And money that can leave in a day should not fund bonds that last ten years.",
+  "tell": {
+   "points": [
+    {
+     "p": "Long bonds lost value when rates rose",
+     "k": [
+      "rates rose",
+      "rates",
+      "lost value",
+      "duration"
+     ]
+    },
+    {
+     "p": "Deposits were mostly uninsured",
+     "k": [
+      "uninsured",
+      "insured"
+     ]
+    },
+    {
+     "p": "A loss and a share sale scared customers",
+     "k": [
+      "share sale",
+      "raise",
+      "equity",
+      "1.8"
+     ]
+    },
+    {
+     "p": "$42 billion left in a day",
+     "k": [
+      "42",
+      "one day",
+      "in a day"
+     ]
+    }
+   ],
+   "answer": "Silicon Valley Bank put short-term deposits into long bonds. When rates rose, those bonds lost over $15 billion of value. In March 2023 it sold some at a $1.8 billion loss and announced a share sale, which scared its mostly uninsured customers. They pulled $42 billion in a day, and the bank was closed on Friday."
+  },
+  "questions": [
+   {
+    "t": "num",
+    "id": "deal-svb-e1",
+    "q": "A bank holds $100B of bonds with a duration of 6 and $12B of equity. Rates rise 2 points. About how much equity is left if the bonds are valued at market, in $B?",
+    "answer": 0,
+    "tol": 0.1,
+    "unit": "",
+    "steps": [
+     "Price change: -6 × 2% = -12%",
+     "12% of 100 = 12 lost",
+     "12 - 12 = 0"
+    ],
+    "why": "That is the whole story in one line. The bank looks fine until someone asks what the bonds are worth."
+   },
+   {
+    "t": "mcq",
+    "id": "deal-svb-e2",
+    "q": "Why did the $15B loss not show in SVB's profit?",
+    "choices": [
+     "The bonds had already been sold.",
+     "Bonds labeled held to maturity are carried at cost, with the market value in the notes.",
+     "Banks do not report losses in the first year.",
+     "The government had insured the bonds."
+    ],
+    "answer": 1,
+    "why": "The label assumes you can wait. A run on deposits takes that choice away."
+   }
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Collapse of Silicon Valley Bank",
+    "url": "https://en.wikipedia.org/wiki/Collapse_of_Silicon_Valley_Bank"
+   },
+   {
+    "title": "Federal Reserve review",
+    "url": "https://www.federalreserve.gov/publications/2023-april-svb-evolution-of-silicon-valley-bank.htm"
+   }
+  ]
+ },
+ {
+  "id": "creditsuisse",
+  "title": "UBS and Credit Suisse: a bank for a weekend price",
+  "year": 2023,
+  "parties": "UBS acquires Credit Suisse",
+  "kind": "crisis",
+  "units": [
+   "merger",
+   "accounting"
+  ],
+  "hook": "UBS paid 3 billion francs and booked a $29 billion gain.",
+  "story": [
+   "Credit Suisse had years of scandals and losses. In March 2023, days after Silicon Valley Bank failed, customers rushed to leave. Swiss authorities pushed for a sale before markets opened on Monday.",
+   "UBS agreed to pay about **3 billion Swiss francs** in its own stock. That was a small part of what Credit Suisse said its net assets were worth.",
+   "Paying less than fair value creates **negative goodwill**. The buyer records the gap as a gain on day one. UBS reported about **$29 billion** of it, which was nearly all of its profit for the quarter. No cash came with that gain."
+  ],
+  "numbers": [
+   {
+    "label": "Price",
+    "value": "about CHF 3B in stock"
+   },
+   {
+    "label": "Negative goodwill",
+    "value": "about $29B"
+   },
+   {
+    "label": "Time to agree",
+    "value": "a weekend"
+   }
+  ],
+  "lesson": "When profit jumps, ask how much of it is cash. A bargain gain is accounting, and risky assets come with it.",
+  "tell": {
+   "points": [
+    {
+     "p": "Credit Suisse lost its customers' trust",
+     "k": [
+      "run",
+      "trust",
+      "customers",
+      "collapsing"
+     ]
+    },
+    {
+     "p": "Sold to UBS in a weekend for about 3 billion francs",
+     "k": [
+      "3 billion",
+      "weekend"
+     ]
+    },
+    {
+     "p": "Price was below the value of net assets",
+     "k": [
+      "below",
+      "less than"
+     ]
+    },
+    {
+     "p": "UBS booked $29 billion of negative goodwill",
+     "k": [
+      "negative goodwill",
+      "29",
+      "gain"
+     ]
+    }
+   ],
+   "answer": "In March 2023 Credit Suisse lost the trust of its customers, and Swiss authorities pushed it into a sale to UBS over a weekend for about 3 billion francs. The price was far below the value of its net assets, so UBS booked about $29 billion of negative goodwill. That gain was not cash."
+  },
+  "questions": [
+   {
+    "t": "num",
+    "id": "deal-creditsuisse-e1",
+    "q": "A buyer pays $3B for a bank with $20B of assets above its debts at fair value. How much negative goodwill does it record, in $B? Ignore tax.",
+    "answer": 17,
+    "tol": 0.1,
+    "unit": "",
+    "steps": [
+     "Fair value of net assets: 20",
+     "20 - 3 = 17"
+    ],
+    "why": "It goes straight into profit on day one and is not cash."
+   },
+   {
+    "t": "mcq",
+    "id": "deal-creditsuisse-e2",
+    "q": "Why would anyone sell for less than the value of its net assets?",
+    "choices": [
+     "The accounts are always wrong for banks.",
+     "Without a buyer by Monday, the bank might fail and be worth far less.",
+     "Shareholders prefer stock to cash at any price.",
+     "Swiss law sets the price of every bank."
+    ],
+    "answer": 1,
+    "why": "Value on paper assumes time. A bank losing deposits has none."
+   }
+  ],
+  "sources": [
+   {
+    "title": "Fortune: UBS, Credit Suisse and negative goodwill, August 31, 2023",
+    "url": "https://fortune.com/europe/2023/08/31/ubs-credit-suisse-deal-goodwill-banking/"
+   },
+   {
+    "title": "UBS second quarter 2023 results release",
+    "url": "https://www.businesswire.com/news/home/20230830408307/en/UBS-announces-second-quarter-2023-earnings-and-decision-to-integrate-Credit-Suisse-Schweiz-AG-Ad-hoc-announcement-pursuant-to-Article-53-of-the-SIX-Exchange-Regulation-Listing-Rules/"
+   }
+  ]
+ },
+ {
+  "id": "twitter",
+  "title": "Twitter: $13 billion the banks could not sell",
+  "year": 2022,
+  "parties": "Elon Musk buys Twitter",
+  "kind": "lbo",
+  "units": [
+   "lbo",
+   "markets"
+  ],
+  "hook": "The buyer tried to leave. The contract would not let him, and the banks paid for it too.",
+  "story": [
+   "In April 2022 Elon Musk agreed to buy Twitter for **$54.20 a share**, about **$44 billion**. He skipped the usual checks before signing. By July markets had dropped, and he said he was ending the deal because of fake accounts.",
+   "Twitter sued to make him complete it. The contract had a $1 billion breakup fee, but it also let Twitter ask a court to **force** him to close. In October he agreed to pay the full price, and the deal closed on October 27.",
+   "Banks had promised about **$13 billion** of debt, planning to sell it on. By closing nobody wanted it at that price. They held it for a long time and expected losses. By April 2025 the last of it had been sold near face value."
+  ],
+  "numbers": [
+   {
+    "label": "Price per share",
+    "value": "$54.20"
+   },
+   {
+    "label": "Total",
+    "value": "about $44B"
+   },
+   {
+    "label": "Bank debt",
+    "value": "about $13B"
+   },
+   {
+    "label": "Agreed to closed",
+    "value": "6 months"
+   }
+  ],
+  "lesson": "A breakup fee is not always an exit. And a bank that commits to lend owns the risk until it finds buyers.",
+  "tell": {
+   "points": [
+    {
+     "p": "$54.20 a share, about $44 billion",
+     "k": [
+      "54",
+      "44"
+     ]
+    },
+    {
+     "p": "Musk tried to walk away",
+     "k": [
+      "walk",
+      "terminate",
+      "back out",
+      "leave"
+     ]
+    },
+    {
+     "p": "Twitter sued to force the deal",
+     "k": [
+      "sued",
+      "court",
+      "force"
+     ]
+    },
+    {
+     "p": "Banks were stuck with $13 billion of debt",
+     "k": [
+      "13",
+      "stuck",
+      "banks"
+     ]
+    }
+   ],
+   "answer": "Elon Musk agreed to buy Twitter in 2022 for $54.20 a share, about $44 billion, then tried to walk away. Twitter sued to force him to close, and he paid the full price. The banks were stuck with about $13 billion of debt they had planned to sell. It teaches you that signing is a real commitment for everyone."
+  },
+  "questions": [
+   {
+    "t": "num",
+    "id": "deal-twitter-e1",
+    "q": "Banks hold $13B of loans and mark them down 15%. What is the loss, in $B?",
+    "answer": 1.95,
+    "tol": 0.02,
+    "unit": "",
+    "steps": [
+     "13 × 15% = 1.95"
+    ],
+    "why": "That can wipe out the fees they earned many times over."
+   },
+   {
+    "t": "mcq",
+    "id": "deal-twitter-e2",
+    "q": "Why could Musk not just pay the $1B fee and leave?",
+    "choices": [
+     "The fee was only allowed if Twitter agreed to a higher price.",
+     "The contract let Twitter ask a court to make him close.",
+     "US law bans breakup fees for buyers.",
+     "The banks had already sent him the money."
+    ],
+    "answer": 1,
+    "why": "This is called specific performance. The fee covered certain failures, such as the lenders not showing up, not a change of mind."
+   }
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Acquisition of Twitter by Elon Musk",
+    "url": "https://en.wikipedia.org/wiki/Acquisition_of_Twitter_by_Elon_Musk"
+   }
+  ]
+ },
+ {
+  "id": "carnival",
+  "title": "Carnival: raising money with no customers",
+  "year": 2020,
+  "parties": "Carnival raises emergency funds",
+  "kind": "debt",
+  "units": [
+   "markets"
+  ],
+  "hook": "Every ship was in port. Carnival still raised billions in days, at a price.",
+  "story": [
+   "In spring 2020 cruise ships stopped sailing. Carnival had almost no revenue and large bills. It needed enough cash to live without customers for many months.",
+   "It used three markets at once: **$4 billion** of notes at **11.5%**, backed by its ships; about **$2 billion** of convertibles at 5.75%; and 62.5 million new shares at **$8.00**.",
+   "Each group of investors got what it wanted. Lenders got ships as collateral. Convertible buyers took half the interest for the right to buy shares at $10. Shareholders got a very low price."
+  ],
+  "numbers": [
+   {
+    "label": "Secured notes",
+    "value": "$4B at 11.5%"
+   },
+   {
+    "label": "Convertible",
+    "value": "about $2B at 5.75%"
+   },
+   {
+    "label": "New shares",
+    "value": "62.5M at $8.00"
+   },
+   {
+    "label": "Conversion price",
+    "value": "$10.00"
+   }
+  ],
+  "lesson": "Raise money before you need it. When you need it, you pay with interest, collateral and ownership.",
+  "tell": {
+   "points": [
+    {
+     "p": "Ships stopped and revenue vanished in 2020",
+     "k": [
+      "ships",
+      "revenue",
+      "2020"
+     ]
+    },
+    {
+     "p": "Notes at 11.5% backed by ships",
+     "k": [
+      "11.5",
+      "backed",
+      "secured",
+      "collateral"
+     ]
+    },
+    {
+     "p": "Convertible at 5.75%",
+     "k": [
+      "5.75",
+      "convertible"
+     ]
+    },
+    {
+     "p": "Shares sold at $8",
+     "k": [
+      "8",
+      "shares"
+     ]
+    }
+   ],
+   "answer": "When cruise ships stopped in 2020, Carnival had almost no revenue. It raised about $4 billion of notes at 11.5% backed by its ships, about $2 billion of convertibles at 5.75%, and sold new shares at $8. The right to convert cut the interest rate in half. It shows the price of raising money in a crisis."
+  },
+  "questions": [
+   {
+    "t": "num",
+    "id": "deal-carnival-e1",
+    "q": "New shares sold at $8.00 and the convertible turns into shares at $10.00. What is the conversion premium?",
+    "answer": 25,
+    "tol": 0.1,
+    "unit": "%",
+    "steps": [
+     "10 / 8 - 1 = 25%"
+    ],
+    "why": "Holders profit from converting only if the stock rises more than this."
+   },
+   {
+    "t": "mcq",
+    "id": "deal-carnival-e2",
+    "q": "Why did the convertible pay half the interest of the secured notes?",
+    "choices": [
+     "It was repaid before the notes.",
+     "Holders also got the right to turn it into shares.",
+     "It was backed by newer ships.",
+     "Convertible interest is set by law."
+    ],
+    "answer": 1,
+    "why": "The option was worth a lot, because the shares had fallen so far and swung so much."
+   }
+  ],
+  "sources": [
+   {
+    "title": "Carnival 10-Q, May 31, 2020",
+    "url": "https://www.sec.gov/Archives/edgar/data/815097/000081509720000059/ccl-20200531.htm"
+   },
+   {
+    "title": "Cruise Industry News: pricing of 62,500,000 shares",
+    "url": "https://cruiseindustrynews.com/cruise-news/2020/04/carnival-corp-announces-pricing-of-62-500-000-shares-of-common-stock"
+   }
+  ]
+ },
+ {
+  "id": "wework",
+  "title": "WeWork: the IPO that never was",
+  "year": 2019,
+  "parties": "WeWork withdraws its IPO",
+  "kind": "ipo",
+  "units": [
+   "markets",
+   "evadvanced"
+  ],
+  "hook": "Worth $47 billion in January. Perhaps $10 billion by September.",
+  "story": [
+   "WeWork rented offices for years at a time and let desks by the month. One large investor valued it at **$47 billion** in early 2019.",
+   "In August it published its IPO papers, and strangers read them for the first time. They found heavy losses, long leases against short memberships, a founder with overwhelming control, and a profit measure called \"community adjusted EBITDA\" that left out ordinary costs.",
+   "Talk of the value fell to as low as **$10 billion**. The founder stepped down, and the IPO was withdrawn on September 30. A $6 billion loan that depended on it was thrown into doubt."
+  ],
+  "numbers": [
+   {
+    "label": "Private value",
+    "value": "$47B"
+   },
+   {
+    "label": "Talked about at the end",
+    "value": "as low as $10B"
+   },
+   {
+    "label": "Loan tied to the IPO",
+    "value": "$6B"
+   },
+   {
+    "label": "Withdrawn",
+    "value": "September 30, 2019"
+   }
+  ],
+  "lesson": "A private valuation is one investor's opinion. A roadshow asks everyone.",
+  "tell": {
+   "points": [
+    {
+     "p": "Valued privately at $47 billion",
+     "k": [
+      "47"
+     ]
+    },
+    {
+     "p": "Long leases, short memberships",
+     "k": [
+      "leases",
+      "memberships"
+     ]
+    },
+    {
+     "p": "Losses and founder control worried investors",
+     "k": [
+      "losses",
+      "control",
+      "founder"
+     ]
+    },
+    {
+     "p": "IPO withdrawn in September 2019",
+     "k": [
+      "withdrawn",
+      "pulled",
+      "cancel"
+     ]
+    }
+   ],
+   "answer": "WeWork was valued at $47 billion privately in 2019. When it filed for an IPO, investors saw heavy losses, long leases against short memberships, and a founder with too much control. Talk fell to as low as $10 billion and the IPO was withdrawn that September. One private investor's price is not a market price."
+  },
+  "questions": [
+   {
+    "t": "num",
+    "id": "deal-wework-e1",
+    "q": "A company values itself at $47B and the market will pay $10B. What percent of the value disappears?",
+    "answer": 78.7,
+    "tol": 0.3,
+    "unit": "%",
+    "steps": [
+     "(47 - 10) / 47 = 78.7%"
+    ],
+    "why": "Nothing in the business changed that month. The audience did."
+   },
+   {
+    "t": "mcq",
+    "id": "deal-wework-e2",
+    "q": "What was the deepest problem in WeWork's business model?",
+    "choices": [
+     "It paid its rent monthly and its members paid yearly.",
+     "Its costs were fixed for years, but its income could leave in a month.",
+     "It owned too many buildings outright.",
+     "It had no revenue at all."
+    ],
+    "answer": 1,
+    "why": "Match the length of what you owe with the length of what you are owed. SVB made the same mistake with bonds."
+   }
+  ],
+  "sources": [
+   {
+    "title": "Fortune: WeWork withdraws its IPO filing",
+    "url": "https://fortune.com/2019/09/30/wework-ipo-filing-withdrawn-roadshow-dead-end/"
+   },
+   {
+    "title": "Al Jazeera: WeWork is not going public, for now",
+    "url": "https://www.aljazeera.com/economy/2019/09/30/ipo-postponed-wework-is-not-going-public-for-now/"
+   }
+  ]
+ },
+ {
+  "id": "akorn",
+  "title": "Fresenius and Akorn: the one that got out",
+  "year": 2018,
+  "parties": "Fresenius terminates its purchase of Akorn",
+  "kind": "merger",
+  "units": [
+   "merger"
+  ],
+  "hook": "Buyers often claim the business has changed too much. This was the first time a Delaware court agreed.",
+  "story": [
+   "Fresenius agreed in April 2017 to buy Akorn, a maker of generic drugs. Then Akorn fell apart. EBITDA dropped **86%** in a year. Whistleblowers reported that test data sent to the US drug regulator had been faked.",
+   "Contracts let a buyer leave after a **material adverse effect**, a serious and lasting fall in the business. Buyers had tried this for decades in Delaware, and always lost.",
+   "In October 2018 the judge said this one was real: large, lasting, and particular to Akorn, not to the whole industry. The state Supreme Court agreed that December."
+  ],
+  "numbers": [
+   {
+    "label": "Fall in EBITDA",
+    "value": "86%"
+   },
+   {
+    "label": "Signed",
+    "value": "April 2017"
+   },
+   {
+    "label": "Ruling",
+    "value": "October 2018"
+   },
+   {
+    "label": "Times it had worked before",
+    "value": "0"
+   }
+  ],
+  "lesson": "A bad quarter or a recession is not enough. The harm must be large, last for years, and belong to the target alone.",
+  "tell": {
+   "points": [
+    {
+     "p": "Fresenius agreed to buy Akorn, then left",
+     "k": [
+      "fresenius",
+      "akorn"
+     ]
+    },
+    {
+     "p": "EBITDA fell 86% and data was faked",
+     "k": [
+      "86",
+      "fake",
+      "false",
+      "data"
+     ]
+    },
+    {
+     "p": "Court allowed it as a material adverse effect",
+     "k": [
+      "material adverse",
+      "mae"
+     ]
+    },
+    {
+     "p": "First time in Delaware",
+     "k": [
+      "first"
+     ]
+    }
+   ],
+   "answer": "Fresenius agreed to buy Akorn, a drug maker, in 2017. EBITDA then fell 86%, and test data turned out to be faked. In 2018 a Delaware court let Fresenius walk away because of a material adverse effect, the first time that had happened. The bar is very high: the harm must be big, lasting and specific to the target."
+  },
+  "questions": [
+   {
+    "t": "num",
+    "id": "deal-akorn-e1",
+    "q": "Akorn-style math. EBITDA was $200M when you signed at 10x. It falls 86%. At the same 10x, what is the company worth now, in $M?",
+    "answer": 280,
+    "tol": 1,
+    "unit": "$M",
+    "steps": [
+     "200 × (1 - 86%) = 28",
+     "28 × 10 = 280"
+    ],
+    "why": "You would be paying $2,000M for $280M. No wonder they went to court."
+   },
+   {
+    "t": "mcq",
+    "id": "deal-akorn-e2",
+    "q": "Which event is most likely to count as a material adverse effect?",
+    "choices": [
+     "A recession lowers sales across the whole industry.",
+     "The target misses one quarter by 10%.",
+     "Fraud destroys most of the target's profit for years to come.",
+     "The buyer's own share price falls by half."
+    ],
+    "answer": 2,
+    "why": "Big, lasting and specific to the target. The usual clause leaves out the economy and the industry."
+   }
+  ],
+  "sources": [
+   {
+    "title": "Harvard Law School Forum: A Watershed Development for Material Adverse Effect Clauses",
+    "url": "https://corpgov.law.harvard.edu/2018/10/22/a-watershed-development-for-material-adverse-effect-clauses/"
+   },
+   {
+    "title": "Skadden: Delaware Supreme Court Affirms Akorn",
+    "url": "https://www.skadden.com/-/media/files/publications/2018/12/delaware_supreme_court_affirms_akorn.pdf"
+   }
+  ]
+ },
+ {
+  "id": "foxdisney",
+  "title": "Disney and Fox: a collar in a bidding war",
+  "year": 2018,
+  "parties": "Disney buys most of 21st Century Fox",
+  "kind": "merger",
+  "units": [
+   "merger"
+  ],
+  "hook": "How do you pay in stock and still promise a price?",
+  "story": [
+   "Disney wanted Fox's studio and TV assets. So did Comcast, which offered cash. Disney raised its bid to **$38 a share**, half in cash and half in stock.",
+   "Stock moves, and the closing was a long way off. So Disney added a **collar**. If its own shares averaged between **$93.53 and $114.32**, holders would get exactly $38 worth.",
+   "Below that band the ratio stops at 0.4063 shares, so Fox holders lose. Above it the ratio stops at 0.3324, so they gain. Inside the band the value is fixed. Outside it, the share count is."
+  ],
+  "numbers": [
+   {
+    "label": "Offer per share",
+    "value": "$38"
+   },
+   {
+    "label": "Collar band",
+    "value": "$93.53 to $114.32"
+   },
+   {
+    "label": "Ratio below the band",
+    "value": "0.4063"
+   },
+   {
+    "label": "Ratio above the band",
+    "value": "0.3324"
+   }
+  ],
+  "lesson": "A collar splits the risk: the seller is safe from small moves, and the buyer is safe from issuing endless shares.",
+  "tell": {
+   "points": [
+    {
+     "p": "Disney beat Comcast for Fox assets",
+     "k": [
+      "comcast",
+      "fox"
+     ]
+    },
+    {
+     "p": "$38 a share, half cash and half stock",
+     "k": [
+      "38",
+      "half"
+     ]
+    },
+    {
+     "p": "A collar kept the value fixed inside a band",
+     "k": [
+      "collar",
+      "band"
+     ]
+    },
+    {
+     "p": "Outside the band the ratio is fixed",
+     "k": [
+      "ratio",
+      "outside"
+     ]
+    }
+   ],
+   "answer": "Disney beat Comcast for most of 21st Century Fox at $38 a share, half in cash and half in stock. To protect sellers it used a collar. While Disney traded between about $94 and $114, holders got $38 of stock. Outside that band the ratio was fixed, so value moved but the number of shares was limited."
+  },
+  "questions": [
+   {
+    "t": "num",
+    "id": "deal-foxdisney-e1",
+    "q": "Disney averages $120, above the band, so the ratio is 0.3324. What is the stock option worth per Fox share?",
+    "answer": 39.89,
+    "tol": 0.03,
+    "unit": "$",
+    "steps": [
+     "0.3324 × 120 = 39.89"
+    ],
+    "why": "Above the band the holder starts to gain."
+   },
+   {
+    "t": "mcq",
+    "id": "deal-foxdisney-e2",
+    "q": "Disney's shares fall to $85, far below the band. Who carries the loss?",
+    "choices": [
+     "Disney, because it must issue more shares to reach $38.",
+     "Fox holders, because the ratio stops rising at 0.4063.",
+     "Comcast, because it made the lower bid.",
+     "Nobody, because the $38 is guaranteed at any price."
+    ],
+    "answer": 1,
+    "why": "0.4063 × 85 is about $34.54. The protection ends at the bottom of the band."
+   }
+  ],
+  "sources": [
+   {
+    "title": "The Walt Disney Company: amended acquisition agreement, June 20, 2018",
+    "url": "https://thewaltdisneycompany.com/the-walt-disney-company-signs-amended-acquisition-agreement-to-acquire-twenty-first-century-fox-inc-for-71-3-billion-in-cash-and-stock/"
+   }
+  ]
+ },
+ {
+  "id": "linkedin",
+  "title": "Microsoft and LinkedIn: read the headline",
+  "year": 2016,
+  "parties": "Microsoft acquires LinkedIn",
+  "kind": "merger",
+  "units": [
+   "ev",
+   "merger"
+  ],
+  "hook": "Rich companies borrow to buy. The $26.2 billion price needs one more step.",
+  "story": [
+   "In June 2016 Microsoft agreed to buy LinkedIn for **$196 a share**, all in cash: **$26.2 billion**. Its statement said the price was \"inclusive of LinkedIn's net cash\".",
+   "Read that slowly. The $26.2 billion buys the shares. LinkedIn had more cash than debt, and that cash comes along. The price for the **business** is lower.",
+   "Microsoft had plenty of money, yet it said it would fund the deal mainly with new debt. Much of its cash sat overseas, where bringing it home would have been taxed at the time, and borrowing was cheap."
+  ],
+  "numbers": [
+   {
+    "label": "Price per share",
+    "value": "$196"
+   },
+   {
+    "label": "Headline price",
+    "value": "$26.2B"
+   },
+   {
+    "label": "Paid with",
+    "value": "mostly new debt"
+   }
+  ],
+  "lesson": "Ask of any headline price: is that equity value or enterprise value?",
+  "tell": {
+   "points": [
+    {
+     "p": "$196 a share, $26.2 billion in cash",
+     "k": [
+      "196",
+      "26.2"
+     ]
+    },
+    {
+     "p": "That is an equity price",
+     "k": [
+      "equity"
+     ]
+    },
+    {
+     "p": "LinkedIn had net cash, so enterprise value was lower",
+     "k": [
+      "net cash",
+      "enterprise value",
+      "lower"
+     ]
+    },
+    {
+     "p": "Funded mainly with new debt",
+     "k": [
+      "debt",
+      "borrow"
+     ]
+    }
+   ],
+   "answer": "Microsoft bought LinkedIn in 2016 for $196 a share, or $26.2 billion. That is an equity price. LinkedIn had net cash, so the enterprise value was lower. Microsoft funded it mainly with new debt because borrowing was cheap."
+  },
+  "questions": [
+   {
+    "t": "num",
+    "id": "deal-linkedin-e1",
+    "q": "An invented target sells for $26.2B of equity value. It has $3.2B of cash and $1.1B of debt. What is its enterprise value, in $B?",
+    "answer": 24.1,
+    "tol": 0.05,
+    "unit": "",
+    "steps": [
+     "26.2 + 1.1 - 3.2 = 24.1"
+    ],
+    "why": "Net cash makes enterprise value smaller than equity value."
+   },
+   {
+    "t": "mcq",
+    "id": "deal-linkedin-e2",
+    "q": "Why borrow when you have the cash?",
+    "choices": [
+     "Debt is free for large companies.",
+     "Cheap debt with deductible interest can cost less than using cash that is taxed or needed.",
+     "Buyers are not allowed to use their own cash.",
+     "It makes the target's net income higher."
+    ],
+    "answer": 1,
+    "why": "Compare after-tax costs. If cash carries a tax cost to use, debt can win."
+   }
+  ],
+  "sources": [
+   {
+    "title": "Microsoft: Microsoft to acquire LinkedIn",
+    "url": "https://news.microsoft.com/source/2016/06/13/microsoft-to-acquire-linkedin"
+   }
+  ]
+ },
+ {
+  "id": "whatsapp",
+  "title": "Facebook and WhatsApp: $42 a user",
+  "year": 2014,
+  "parties": "Facebook acquires WhatsApp",
+  "kind": "merger",
+  "units": [
+   "valuation",
+   "merger"
+  ],
+  "hook": "Almost no revenue, about $19 billion, and a board that said yes.",
+  "story": [
+   "In February 2014 Facebook agreed to buy a messaging app with a tiny staff and hardly any revenue. The price was about **$19 billion**: $4 billion in cash, about $12 billion in shares, and $3 billion of restricted stock for the team.",
+   "WhatsApp had more than **450 million** monthly users and was adding over a million a day. No EPS model can support that price, and Facebook did not try to use one.",
+   "The case was strategic. Messaging was where people were moving. Owning the leader kept it away from rivals. Paying largely in richly priced stock made the price easier to bear."
+  ],
+  "numbers": [
+   {
+    "label": "Price",
+    "value": "about $19B"
+   },
+   {
+    "label": "Monthly users",
+    "value": "over 450M"
+   },
+   {
+    "label": "Cash part",
+    "value": "$4B"
+   },
+   {
+    "label": "Added each day",
+    "value": "over 1M users"
+   }
+  ],
+  "lesson": "When profit does not exist yet, value rests on users, what each could be worth, and what a rival would do with them.",
+  "tell": {
+   "points": [
+    {
+     "p": "About $19 billion for an app with little revenue",
+     "k": [
+      "19",
+      "little revenue",
+      "no revenue",
+      "barely"
+     ]
+    },
+    {
+     "p": "Over 450 million users",
+     "k": [
+      "450"
+     ]
+    },
+    {
+     "p": "Paid mostly in stock",
+     "k": [
+      "stock",
+      "shares"
+     ]
+    },
+    {
+     "p": "Strategic: growth and defense",
+     "k": [
+      "strateg",
+      "rival",
+      "defen"
+     ]
+    }
+   ],
+   "answer": "Facebook bought WhatsApp in 2014 for about $19 billion when it had barely any revenue. It had over 450 million users and was growing fast, so the price was about $42 a user. Facebook paid mostly in stock. The reason was strategic: keep the leader in messaging out of a rival's hands."
+  },
+  "questions": [
+   {
+    "t": "num",
+    "id": "deal-whatsapp-e1",
+    "q": "$19B for 450M users. What is the price per user?",
+    "answer": 42.2,
+    "tol": 0.5,
+    "unit": "$",
+    "steps": [
+     "19,000 / 450 = 42.2"
+    ],
+    "why": "Then ask: can each user bring in more than that over time, after costs?"
+   },
+   {
+    "t": "mcq",
+    "id": "deal-whatsapp-e2",
+    "q": "How would you test this price without profits?",
+    "choices": [
+     "Apply the P/E of similar messaging apps.",
+     "Estimate users in five years and the cash each could bring, then discount it.",
+     "Use its book value plus a premium.",
+     "Take the price of the last private round and add 10%."
+    ],
+    "answer": 1,
+    "why": "You still end up at future cash. Users and money per user are just the first drivers."
+   }
+  ],
+  "sources": [
+   {
+    "title": "Facebook 8-K press release, February 19, 2014",
+    "url": "https://www.sec.gov/Archives/edgar/data/1326801/000132680114000010/exhibit991_pressrelease219.htm"
+   },
+   {
+    "title": "Meta Newsroom: Facebook to Acquire WhatsApp",
+    "url": "https://about.fb.com/news/2014/02/facebook-to-acquire-whatsapp/"
+   }
+  ]
+ },
+ {
+  "id": "josabank",
+  "title": "Men's Wearhouse and Jos. A. Bank: the target bites back",
+  "year": 2014,
+  "parties": "Men's Wearhouse acquires Jos. A. Bank",
+  "kind": "merger",
+  "units": [
+   "merger"
+  ],
+  "hook": "The company that started the fight ended up being bought.",
+  "story": [
+   "In late 2013 Jos. A. Bank, a suit seller, offered to buy its larger rival, Men's Wearhouse. Men's Wearhouse said no.",
+   "Then it turned around and bid for Jos. A. Bank. Bankers call that a **Pac-Man defense**. Months of public letters and offers straight to shareholders followed.",
+   "The two signed in March 2014 at **$65 a share in cash, about $1.8 billion**. The logic was the same either way round: fewer rivals, shared buying and fewer head offices."
+  ],
+  "numbers": [
+   {
+    "label": "Price per share",
+    "value": "$65 in cash"
+   },
+   {
+    "label": "Total",
+    "value": "about $1.8B"
+   },
+   {
+    "label": "First bidder",
+    "value": "Jos. A. Bank"
+   }
+  ],
+  "lesson": "If the savings are real, they are real in both directions. Who buys whom depends on size, money and nerve.",
+  "tell": {
+   "points": [
+    {
+     "p": "Jos. A. Bank bid first",
+     "k": [
+      "bid first",
+      "offered",
+      "first"
+     ]
+    },
+    {
+     "p": "Men's Wearhouse refused and bid back",
+     "k": [
+      "refused",
+      "turned",
+      "bid for"
+     ]
+    },
+    {
+     "p": "Called a Pac-Man defense",
+     "k": [
+      "pac"
+     ]
+    },
+    {
+     "p": "Ended at $65 a share, $1.8 billion",
+     "k": [
+      "65",
+      "1.8"
+     ]
+    }
+   ],
+   "answer": "Jos. A. Bank offered to buy its larger rival, Men's Wearhouse, in 2013. Men's Wearhouse refused and bid for Jos. A. Bank instead, which is called a Pac-Man defense. It won in 2014 at $65 a share, about $1.8 billion. The savings were the same whichever way round it went."
+  },
+  "questions": [
+   {
+    "t": "num",
+    "id": "deal-josabank-e1",
+    "q": "The buyer pays $1,800M and expects $100M a year of pre-tax savings. Tax is 35% and the cost of capital is 10%. What are the savings worth, in $M, if they last forever?",
+    "answer": 650,
+    "tol": 2,
+    "unit": "$M",
+    "steps": [
+     "100 × (1 - 35%) = 65",
+     "65 / 10% = 650"
+    ],
+    "why": "Compare that with the premium to see if the fight was worth it."
+   },
+   {
+    "t": "mcq",
+    "id": "deal-josabank-e2",
+    "q": "What is a tender offer?",
+    "choices": [
+     "A loan offered by the target's bank.",
+     "An offer made straight to shareholders to buy their shares.",
+     "A private bid sent only to the board.",
+     "A plan to give the target's staff new shares."
+    ],
+    "answer": 1,
+    "why": "It goes around a board that will not talk. The board can still advise holders to refuse."
+   }
+  ],
+  "sources": [
+   {
+    "title": "Jos. A. Bank 8-K exhibit: merger agreement press release, March 2014",
+    "url": "https://www.sec.gov/Archives/edgar/data/0000920033/000157104914000765/t1400405_ex99-1.htm"
+   },
+   {
+    "title": "CBS News: Men's Wearhouse buying Jos. A. Bank for $1.8 billion",
+    "url": "https://www.cbsnews.com/baltimore/news/mens-wearhouse-buying-jos-a-bank-for-1-8-billion"
+   }
+  ]
+ },
+ {
+  "id": "dell",
+  "title": "Dell: a founder buys his own company",
+  "year": 2013,
+  "parties": "Michael Dell and Silver Lake buy Dell",
+  "kind": "lbo",
+  "units": [
+   "lbo"
+  ],
+  "hook": "The buyer knew more than the sellers. That is a gift and a problem.",
+  "story": [
+   "PC sales were falling and Dell needed years of change that public investors would hate. In 2013 its founder and Silver Lake took it private for about **$24.9 billion**.",
+   "Michael Dell already owned about **14%**. He did not cash out. He **rolled** his shares into the new company and added money. Silver Lake wrote a check, Microsoft lent $2 billion, and four banks arranged the rest.",
+   "Some large holders fought it, saying the founder was buying too cheaply. When insiders buy, boards set up a committee of outside directors to run the sale."
+  ],
+  "numbers": [
+   {
+    "label": "Total",
+    "value": "about $24.9B"
+   },
+   {
+    "label": "Founder's stake before",
+    "value": "about 14%"
+   },
+   {
+    "label": "Loan from Microsoft",
+    "value": "$2B"
+   }
+  ],
+  "lesson": "A rollover is a source of funds and a signal of belief. It also raises a fair question about who is getting the bargain.",
+  "tell": {
+   "points": [
+    {
+     "p": "Founder and Silver Lake took it private in 2013",
+     "k": [
+      "silver lake",
+      "private"
+     ]
+    },
+    {
+     "p": "About $24.9 billion",
+     "k": [
+      "24.9",
+      "25"
+     ]
+    },
+    {
+     "p": "He rolled his 14% stake",
+     "k": [
+      "roll",
+      "14"
+     ]
+    },
+    {
+     "p": "Holders worried the price was too low",
+     "k": [
+      "too low",
+      "cheap",
+      "conflict",
+      "bargain"
+     ]
+    }
+   ],
+   "answer": "In 2013 Michael Dell and Silver Lake took Dell private for about $24.9 billion so it could change away from the stock market. He rolled over his 14% stake instead of cashing out, which cut the money they had to raise. Some holders said the price was too low, because the buyer was the insider."
+  },
+  "questions": [
+   {
+    "t": "num",
+    "id": "deal-dell-e1",
+    "q": "Uses total $25B. Debt is $17B and the founder rolls shares worth $3.5B. How much new equity cash is needed, in $B?",
+    "answer": 4.5,
+    "tol": 0.05,
+    "unit": "",
+    "steps": [
+     "25 - 17 = 8 of equity",
+     "8 - 3.5 = 4.5"
+    ],
+    "why": "Every dollar rolled is a dollar nobody has to find."
+   },
+   {
+    "t": "mcq",
+    "id": "deal-dell-e2",
+    "q": "Why use a committee of outside directors when the founder is the buyer?",
+    "choices": [
+     "To help the founder get better loan terms.",
+     "The founder wants a low price, and the holders want a high one.",
+     "Outside directors must own shares in the buyer.",
+     "It avoids the need for a shareholder vote."
+    ],
+    "answer": 1,
+    "why": "The same person cannot fairly sit on both sides of the table."
+   }
+  ],
+  "sources": [
+   {
+    "title": "Data Center Knowledge: Dell confirms buyout",
+    "url": "https://www.datacenterknowledge.com/investing/dell-confirms-24-billion-buyout-led-by-silver-lake"
+   },
+   {
+    "title": "PCWorld: Shareholders approve $24.9 billion deal",
+    "url": "https://www.pcworld.com/article/447649/dell-goes-private-as-shareholders-approve-24-9-billion-deal.html"
+   }
+  ]
+ },
+ {
+  "id": "verizon",
+  "title": "Verizon: $49 billion of bonds in a day",
+  "year": 2013,
+  "parties": "Verizon issues a record bond",
+  "kind": "debt",
+  "units": [
+   "markets"
+  ],
+  "hook": "One company, many kinds of investor, one afternoon.",
+  "story": [
+   "Verizon wanted full control of its wireless business and agreed to buy Vodafone's share of it. That needed an enormous amount of money.",
+   "In September 2013 it sold **$49 billion** of bonds, the largest corporate bond sale ever at that time. It did not sell one bond. It sold many at once, with different lengths and both fixed and floating rates.",
+   "That is the point. Money market funds want short bonds. Insurers and pension funds want 30 years. Offering each group its own piece brings in far more buyers."
+  ],
+  "numbers": [
+   {
+    "label": "Sold in one day",
+    "value": "$49B"
+   },
+   {
+    "label": "Used for",
+    "value": "buying out Vodafone's stake"
+   }
+  ],
+  "lesson": "A bank's product is its reach. Splitting a deal into pieces finds buyers that no single bond could.",
+  "tell": {
+   "points": [
+    {
+     "p": "Record $49 billion bond sale in 2013",
+     "k": [
+      "49",
+      "record"
+     ]
+    },
+    {
+     "p": "To buy Vodafone's stake in the wireless business",
+     "k": [
+      "vodafone",
+      "stake"
+     ]
+    },
+    {
+     "p": "Many lengths at once",
+     "k": [
+      "maturit",
+      "lengths",
+      "pieces"
+     ]
+    },
+    {
+     "p": "So each kind of investor could join",
+     "k": [
+      "investor",
+      "insurers",
+      "pension",
+      "buyers"
+     ]
+    }
+   ],
+   "answer": "In 2013 Verizon sold a record $49 billion of bonds in one day to buy Vodafone's stake in their wireless business. It offered many lengths at once, so that short-term funds, insurers and pension funds could each buy the piece they wanted. That is how you find that much money in a day."
+  },
+  "questions": [
+   {
+    "t": "num",
+    "id": "deal-verizon-e1",
+    "q": "To sell a deal this size, a company pays 0.40 points more than its old bonds. What does that cost a year on $49B, in $M?",
+    "answer": 196,
+    "tol": 1,
+    "unit": "$M",
+    "steps": [
+     "49,000 × 0.40% = 196"
+    ],
+    "why": "Speed and certainty have a price. It can be worth paying."
+   },
+   {
+    "t": "mcq",
+    "id": "deal-verizon-e2",
+    "q": "Why would a life insurer want the 30-year bond?",
+    "choices": [
+     "It always has the lowest risk of loss.",
+     "It makes payments decades from now and wants income to match.",
+     "Rules stop insurers from buying short bonds.",
+     "Long bonds do not lose value when rates rise."
+    ],
+    "answer": 1,
+    "why": "Matching the length of what you own with what you owe is exactly what SVB failed to do."
+   }
+  ],
+  "sources": [
+   {
+    "title": "CNBC: Verizon bonds hit record high of $49 billion",
+    "url": "https://www.cnbc.com/2013/09/12/verizon-bonds-hit-record-high-of-49-billion.html"
+   },
+   {
+    "title": "CBS News: Verizon has biggest bond sale in history",
+    "url": "https://www.cbsnews.com/news/verizon-has-biggest-bond-sale-in-history"
+   }
+  ]
+ },
+ {
+  "id": "facebookipo",
+  "title": "Facebook's IPO: who sold?",
+  "year": 2012,
+  "parties": "Facebook lists on Nasdaq",
+  "kind": "ipo",
+  "units": [
+   "markets"
+  ],
+  "hook": "About $16 billion was raised. Less than half went to Facebook.",
+  "story": [
+   "In May 2012 Facebook priced at **$38**, the top of a range it had already raised. The deal totaled about **$16 billion**.",
+   "Look at who was selling. The company sold **180 million** shares. Existing holders sold **241 million**. When insiders sell more than the company, buyers should ask why.",
+   "On the first day the stock closed at $38.23, held up by banks buying shares to defend the price. By September it was below **$18**. It later recovered many times over."
+  ],
+  "numbers": [
+   {
+    "label": "Offer price",
+    "value": "$38"
+   },
+   {
+    "label": "Sold by Facebook",
+    "value": "180M shares"
+   },
+   {
+    "label": "Sold by holders",
+    "value": "241M shares"
+   },
+   {
+    "label": "Low in September 2012",
+    "value": "under $18"
+   }
+  ],
+  "lesson": "Primary shares fund the company. Secondary shares pay the sellers. Always ask for the split.",
+  "tell": {
+   "points": [
+    {
+     "p": "Priced at $38, about $16 billion",
+     "k": [
+      "38",
+      "16"
+     ]
+    },
+    {
+     "p": "Holders sold more than the company",
+     "k": [
+      "holders",
+      "insiders",
+      "existing"
+     ]
+    },
+    {
+     "p": "Banks supported the price on day one",
+     "k": [
+      "support",
+      "defend",
+      "stabiliz"
+     ]
+    },
+    {
+     "p": "It fell below $18 by September",
+     "k": [
+      "18",
+      "fell"
+     ]
+    }
+   ],
+   "answer": "Facebook went public in 2012 at $38, raising about $16 billion. Existing holders sold 241 million shares and the company only 180 million, so less than half of the money went to Facebook. Banks supported the price on day one, but by September it was below $18."
+  },
+  "questions": [
+   {
+    "t": "num",
+    "id": "deal-facebookipo-e1",
+    "q": "The company sold 180M shares and holders sold 241M. What percent of the money went to Facebook, before fees?",
+    "answer": 42.8,
+    "tol": 0.3,
+    "unit": "%",
+    "steps": [
+     "180 + 241 = 421",
+     "180 / 421 = 42.8%"
+    ],
+    "why": "Everyone got the same $38, so the split of shares is the split of money."
+   },
+   {
+    "t": "mcq",
+    "id": "deal-facebookipo-e2",
+    "q": "Why does price support only work for a while?",
+    "choices": [
+     "Banks are paid only on the first day.",
+     "Banks can buy back only the extra shares they sold, and then real demand sets the price.",
+     "The exchange bans buying after the first week.",
+     "Support is allowed only above the offer price."
+    ],
+    "answer": 1,
+    "why": "The size of the greenshoe limits how much they can buy."
+   }
+  ],
+  "sources": [
+   {
+    "title": "Facebook: pricing of initial public offering",
+    "url": "https://about.fb.com/news/2012/05/facebook-announces-pricing-of-initial-public-offering/"
+   },
+   {
+    "title": "Wikipedia: Initial public offering of Facebook",
+    "url": "https://en.wikipedia.org/wiki/Facebook_IPO"
+   }
+  ]
+ },
+ {
+  "id": "hca",
+  "title": "HCA: paid before the exit",
+  "year": 2010,
+  "parties": "HCA pays its owners $4.35 billion",
+  "kind": "lbo",
+  "units": [
+   "lbo"
+  ],
+  "hook": "The owners got back most of their money without selling a share.",
+  "story": [
+   "Bain, KKR, Merrill Lynch and the Frist family put about **$5.3 billion** into the 2006 buyout of HCA, a chain of hospitals.",
+   "In 2010 debt was cheap again and HCA had grown. The owners had it borrow more and pay **three dividends** worth about **$4.35 billion**. That is a **dividend recap**.",
+   "They still owned the company. In March 2011 it went public, and they held most of their stake even then. The cost was more debt: from about $10.5 billion before the buyout to $28.2 billion in 2010."
+  ],
+  "numbers": [
+   {
+    "label": "Equity in, 2006",
+    "value": "about $5.3B"
+   },
+   {
+    "label": "Dividends, 2010",
+    "value": "about $4.35B"
+   },
+   {
+    "label": "Debt in 2010",
+    "value": "$28.2B"
+   }
+  ],
+  "lesson": "Cash returned early lifts IRR sharply. The company carries the risk.",
+  "tell": {
+   "points": [
+    {
+     "p": "Owners invested about $5.3 billion in 2006",
+     "k": [
+      "5.3"
+     ]
+    },
+    {
+     "p": "They took $4.35 billion of dividends in 2010",
+     "k": [
+      "4.35",
+      "dividend"
+     ]
+    },
+    {
+     "p": "Paid for with new debt",
+     "k": [
+      "debt",
+      "borrow"
+     ]
+    },
+    {
+     "p": "Early cash raises IRR",
+     "k": [
+      "irr",
+      "early"
+     ]
+    }
+   ],
+   "answer": "The owners of HCA put in about $5.3 billion in 2006. In 2010 they had the company borrow and pay them $4.35 billion of dividends, before it went public in 2011. That returned most of their money early, which lifts IRR, but it left HCA with $28.2 billion of debt."
+  },
+  "questions": [
+   {
+    "t": "num",
+    "id": "deal-hca-e1",
+    "q": "Owners put in $5.3B and got $4.35B back as dividends. What percent of their money did they get back before any exit?",
+    "answer": 82.1,
+    "tol": 0.3,
+    "unit": "%",
+    "steps": [
+     "4.35 / 5.3 = 82.1%"
+    ],
+    "why": "After that, almost everything from the exit is profit."
+   },
+   {
+    "t": "mcq",
+    "id": "deal-hca-e2",
+    "q": "What does a dividend recap do to IRR and to the multiple of money?",
+    "choices": [
+     "Both rise a lot.",
+     "IRR usually rises, and the multiple often slips because of extra interest.",
+     "IRR falls, and the multiple rises.",
+     "Neither changes, because it is only borrowed money."
+    ],
+    "answer": 1,
+    "why": "Earlier cash helps IRR. More interest leaves a bit less at the end."
+   }
+  ],
+  "sources": [
+   {
+    "title": "Fortune: How much did Bain really make on HCA?",
+    "url": "https://fortune.com/2011/03/11/how-much-did-bain-really-make-on-hca/"
+   },
+   {
+    "title": "Fortune: HCA by the numbers",
+    "url": "https://fortune.com/2011/03/08/before-after-hca-by-the-numbers/"
+   }
+  ]
+ },
+ {
+  "id": "bearstearns",
+  "title": "Bear Stearns: $172 to $2",
+  "year": 2008,
+  "parties": "JPMorgan buys Bear Stearns",
+  "kind": "crisis",
+  "units": [
+   "markets",
+   "ev"
+  ],
+  "hook": "An 85-year-old bank lost its cash in four days.",
+  "story": [
+   "Bear Stearns ran on borrowed money: **$395 billion** of assets on **$11.1 billion** of equity, almost 36 to 1. Much of the borrowing was overnight. Every morning lenders decided again whether to lend.",
+   "In March 2008 they stopped. Its cash fell from $18.1 billion on Monday to **$2 billion** on Thursday. The Federal Reserve kept it alive until the weekend.",
+   "On Sunday JPMorgan agreed to pay **$2 a share**. The stock had been at $172 a year earlier. The New York Fed took on $30 billion of Bear's assets with a $29 billion loan. Angry holders could still vote no, so eight days later the price became **$10**, about $1.2 billion."
+  ],
+  "numbers": [
+   {
+    "label": "First price",
+    "value": "$2 a share"
+   },
+   {
+    "label": "Final price",
+    "value": "$10 a share"
+   },
+   {
+    "label": "Assets to equity",
+    "value": "35.6 to 1"
+   },
+   {
+    "label": "Cash lost in four days",
+    "value": "$16B"
+   }
+  ],
+  "lesson": "Leverage decides how small a loss can kill you. Overnight funding decides how fast.",
+  "tell": {
+   "points": [
+    {
+     "p": "Bear had 36 dollars of assets for each dollar of equity",
+     "k": [
+      "35",
+      "36",
+      "leverage"
+     ]
+    },
+    {
+     "p": "Overnight lenders stopped lending",
+     "k": [
+      "lenders",
+      "overnight",
+      "stopped"
+     ]
+    },
+    {
+     "p": "JPMorgan paid $2, then $10",
+     "k": [
+      "2 a share",
+      "10"
+     ]
+    },
+    {
+     "p": "The Fed took on $30 billion of assets",
+     "k": [
+      "fed",
+      "federal reserve",
+      "30"
+     ]
+    }
+   ],
+   "answer": "Bear Stearns had almost 36 dollars of assets for each dollar of equity and borrowed much of it overnight. In March 2008 lenders stopped, and its cash fell from $18 billion to $2 billion in four days. JPMorgan bought it for $2 a share, later raised to $10, with help from the Fed on $30 billion of assets."
+  },
+  "questions": [
+   {
+    "t": "num",
+    "id": "deal-bearstearns-e1",
+    "q": "Assets are $395B and equity is $11.1B. What fall in the value of assets wipes out the equity?",
+    "answer": 2.8,
+    "tol": 0.05,
+    "unit": "%",
+    "steps": [
+     "11.1 / 395 = 2.8%"
+    ],
+    "why": "At 36 to 1, a bad week is enough."
+   },
+   {
+    "t": "mcq",
+    "id": "deal-bearstearns-e2",
+    "q": "Why did JPMorgan raise its price from $2 to $10?",
+    "choices": [
+     "Bear's assets turned out to be worth five times more.",
+     "Holders could vote no, and a delay would put the deal at risk.",
+     "The Fed ordered every bank rescue to pay at least $10.",
+     "Another bank had offered $9."
+    ],
+    "answer": 1,
+    "why": "JPMorgan was already backing Bear's debts. A failed vote would have left it holding the risk without the company."
+   }
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Bear Stearns",
+    "url": "https://en.wikipedia.org/wiki/Bear_Stearns"
+   }
+  ]
+ },
+ {
+  "id": "inbev",
+  "title": "InBev and Anheuser-Busch: a hostile bid in all cash",
+  "year": 2008,
+  "parties": "InBev acquires Anheuser-Busch",
+  "kind": "merger",
+  "units": [
+   "merger"
+  ],
+  "hook": "Five dollars more a share turned a no into a yes.",
+  "story": [
+   "In June 2008 InBev, a Belgian brewer famous for cutting costs, offered **$65 a share** for Anheuser-Busch, the American maker of Budweiser. The board said no.",
+   "InBev kept pushing in public. Markets were sliding and few other buyers could write a check that large. In July the board accepted **$70**, almost **$52 billion** in cash.",
+   "It closed in November 2008, weeks after Lehman failed, with the loans already agreed. Debt reached **$56.6 billion**. The new company sold businesses, cut costs hard, and had debt down to $30.1 billion by the end of 2012."
+  ],
+  "numbers": [
+   {
+    "label": "First offer",
+    "value": "$65 a share"
+   },
+   {
+    "label": "Final price",
+    "value": "$70 a share"
+   },
+   {
+    "label": "Total",
+    "value": "almost $52B"
+   },
+   {
+    "label": "Debt, 2008 to 2012",
+    "value": "$56.6B to $30.1B"
+   }
+  ],
+  "lesson": "Loans agreed before you sign are worth paying for. A few months later nobody could have borrowed that money.",
+  "tell": {
+   "points": [
+    {
+     "p": "InBev bid $65, then $70",
+     "k": [
+      "65",
+      "70"
+     ]
+    },
+    {
+     "p": "Almost $52 billion, all cash",
+     "k": [
+      "52",
+      "cash"
+     ]
+    },
+    {
+     "p": "Board first said no",
+     "k": [
+      "no",
+      "rejected",
+      "hostile"
+     ]
+    },
+    {
+     "p": "It paid down a heavy debt by cutting costs",
+     "k": [
+      "debt",
+      "costs"
+     ]
+    }
+   ],
+   "answer": "InBev offered $65 a share for Anheuser-Busch in 2008, and the board said no. It accepted $70, almost $52 billion in cash. The loans were agreed before the crisis got worse, so the deal closed in November. The company then cut costs and sold businesses, taking debt from $56.6 billion to about $30 billion in four years."
+  },
+  "questions": [
+   {
+    "t": "num",
+    "id": "deal-inbev-e1",
+    "q": "By what percent did InBev raise its offer from $65 to $70?",
+    "answer": 7.7,
+    "tol": 0.1,
+    "unit": "%",
+    "steps": [
+     "70 / 65 - 1 = 7.7%"
+    ],
+    "why": "A small raise at the end lets a board tell its holders that it fought for them."
+   },
+   {
+    "t": "mcq",
+    "id": "deal-inbev-e2",
+    "q": "Why does all cash help a hostile bidder?",
+    "choices": [
+     "Cash bids do not need approval from regulators.",
+     "Holders know exactly what they get, so the board has less to argue with.",
+     "Cash bids are always higher than stock bids.",
+     "A target board cannot refuse a cash bid."
+    ],
+    "answer": 1,
+    "why": "With stock, the board can attack the bidder's own value. With cash, only the price is left to argue about."
+   }
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Anheuser-Busch",
+    "url": "https://en.wikipedia.org/wiki/Anheuser-Busch"
+   }
+  ]
+ },
+ {
+  "id": "txu",
+  "title": "TXU: a giant bet on the price of gas",
+  "year": 2007,
+  "parties": "KKR, TPG and Goldman Sachs buy TXU",
+  "kind": "lbo",
+  "units": [
+   "lbo"
+  ],
+  "hook": "It looked like a safe utility. It was a bet on one number.",
+  "story": [
+   "In 2007 KKR, TPG and Goldman Sachs led the **$45 billion** buyout of TXU, a Texas power company. It was the largest buyout ever at the time.",
+   "Power companies feel safe. People always need light. But in Texas the price of power followed the price of **natural gas**. TXU made its power from cheaper fuels, so high gas prices meant fat profits.",
+   "Then new drilling methods flooded the market with gas. The price fell and so did power prices. The company, renamed Energy Future Holdings, was left with about **$41.6 billion** of debt and filed for bankruptcy in April 2014."
+  ],
+  "numbers": [
+   {
+    "label": "Price",
+    "value": "$45B"
+   },
+   {
+    "label": "Debt near the end",
+    "value": "about $41.6B"
+   },
+   {
+    "label": "Bankrupt",
+    "value": "April 2014"
+   }
+  ],
+  "lesson": "Ask what single number could break the debt. If you cannot control it, borrow less.",
+  "tell": {
+   "points": [
+    {
+     "p": "$45 billion, the largest buyout at the time",
+     "k": [
+      "45",
+      "largest"
+     ]
+    },
+    {
+     "p": "Profit depended on natural gas prices",
+     "k": [
+      "gas"
+     ]
+    },
+    {
+     "p": "New drilling made gas cheap",
+     "k": [
+      "drilling",
+      "cheap",
+      "fell",
+      "shale"
+     ]
+    },
+    {
+     "p": "Bankrupt in 2014 with about $42 billion of debt",
+     "k": [
+      "2014",
+      "bankrupt",
+      "41"
+     ]
+    }
+   ],
+   "answer": "TXU was a $45 billion buyout in 2007, the largest at the time. It looked like a safe utility, but its profit depended on the price of natural gas. New drilling made gas cheap, power prices fell, and it went bankrupt in 2014 with about $42 billion of debt. Always ask what one number could break the deal."
+  },
+  "questions": [
+   {
+    "t": "num",
+    "id": "deal-txu-e1",
+    "q": "EBITDA is $5B and debt is $40B at 8x. Gas prices fall and EBITDA drops 40%. What is leverage now?",
+    "answer": 13.3,
+    "tol": 0.1,
+    "unit": "x",
+    "steps": [
+     "EBITDA: 5 × 60% = 3",
+     "40 / 3 = 13.3x"
+    ],
+    "why": "Nobody borrowed more. The bottom of the ratio fell."
+   },
+   {
+    "t": "mcq",
+    "id": "deal-txu-e2",
+    "q": "What makes a company a good buyout target?",
+    "choices": [
+     "Profit that swings with one commodity.",
+     "Steady cash flow that does not depend on one outside price.",
+     "Fast growth that needs heavy spending.",
+     "A recent record year at the top of its cycle."
+    ],
+    "answer": 1,
+    "why": "Fixed interest needs steady cash. TXU had the look of a utility and the risk of a commodity."
+   }
+  ],
+  "sources": [
+   {
+    "title": "Fortune: The death of private equity's largest deal",
+    "url": "https://fortune.com/2014/02/21/the-death-of-private-equitys-largest-deal/"
+   },
+   {
+    "title": "CNBC: Energy Future files for bankruptcy",
+    "url": "https://www.cnbc.com/2014/04/29/texas-power-company-energy-future-files-for-bankruptcy.html"
+   }
+  ]
+ },
+ {
+  "id": "google",
+  "title": "Google: an auction for everyone",
+  "year": 2004,
+  "parties": "Google lists on Nasdaq",
+  "kind": "ipo",
+  "units": [
+   "markets"
+  ],
+  "hook": "Google tried to skip the banks' way of pricing. It still jumped 18%.",
+  "story": [
+   "Most IPOs are priced in private by banks and large funds. In August 2004 Google used a **Dutch auction** instead. Anyone could enter a price and a number of shares. The price is set at the level where all the shares find buyers.",
+   "It aimed for $108 to $135. Demand was weaker, so the range was cut to $85 to $95, and it priced at **$85**.",
+   "The stock closed its first day at **$100.34**, up 18%. Fairer, perhaps. But no method knows the price before trading starts."
+  ],
+  "numbers": [
+   {
+    "label": "First range",
+    "value": "$108 to $135"
+   },
+   {
+    "label": "Offer price",
+    "value": "$85"
+   },
+   {
+    "label": "First close",
+    "value": "$100.34"
+   }
+  ],
+  "lesson": "An auction lets more people in. It does not remove the guesswork.",
+  "tell": {
+   "points": [
+    {
+     "p": "Used a Dutch auction in 2004",
+     "k": [
+      "auction"
+     ]
+    },
+    {
+     "p": "Cut the range and priced at $85",
+     "k": [
+      "85",
+      "cut"
+     ]
+    },
+    {
+     "p": "Closed the first day up 18%",
+     "k": [
+      "18",
+      "100"
+     ]
+    },
+    {
+     "p": "No method finds the exact price",
+     "k": [
+      "still",
+      "guess",
+      "exact",
+      "hard"
+     ]
+    }
+   ],
+   "answer": "Google used a Dutch auction for its 2004 IPO so that anyone could bid. Demand was softer than hoped, so it cut the range and priced at $85. The stock still closed up 18% on day one. An auction is fairer, but finding a price before trading starts is still hard."
+  },
+  "questions": [
+   {
+    "t": "num",
+    "id": "deal-google-e1",
+    "q": "An auction sells 100 shares. Bids: 40 at $90, 50 at $88, 30 at $85, 60 at $80. What single price sells them all?",
+    "answer": 85,
+    "tol": 0.01,
+    "unit": "$",
+    "steps": [
+     "At $90: 40. At $88: 90",
+     "At $85: 120, which covers 100"
+    ],
+    "why": "Everyone at or above the clearing price pays the same $85."
+   },
+   {
+    "t": "mcq",
+    "id": "deal-google-e2",
+    "q": "Why do banks dislike this method?",
+    "choices": [
+     "It is not legal in most countries.",
+     "They lose the power to choose who gets shares, and earn less.",
+     "It always gives a lower price to the company.",
+     "It needs a longer roadshow."
+    ],
+    "answer": 1,
+    "why": "Choosing who gets shares is worth a lot to a bank, because it rewards good clients."
+   }
+  ],
+  "sources": [
+   {
+    "title": "CNN/Money, August 19, 2004",
+    "url": "https://money.cnn.com/2004/08/19/technology/goog/index.htm"
+   }
+  ]
+ },
+ {
+  "id": "aol",
+  "title": "AOL and Time Warner: paid in bubble money",
+  "year": 2000,
+  "parties": "AOL merges with Time Warner",
+  "kind": "merger",
+  "units": [
+   "merger",
+   "accounting"
+  ],
+  "hook": "The smaller business bought the bigger one, using very expensive stock.",
+  "story": [
+   "In January 2000 AOL, an internet company at the height of the bubble, announced it would buy Time Warner for about **$183 billion** in stock. AOL holders would own **55%**, though Time Warner had more revenue and more assets.",
+   "Stock is a currency. AOL's was at a record high, and it spent it. Time Warner's holders accepted shares whose value rested on hope.",
+   "The bubble burst. In 2002 the company reported a loss of nearly **$99 billion**, mostly goodwill written off. No cash left that year. It had left in 2000, as shares given away. The two split in 2009."
+  ],
+  "numbers": [
+   {
+    "label": "Announced value",
+    "value": "about $183B"
+   },
+   {
+    "label": "AOL holders' share",
+    "value": "55%"
+   },
+   {
+    "label": "Loss in 2002",
+    "value": "nearly $99B"
+   }
+  ],
+  "lesson": "When you are paid in stock, you are buying the buyer. Value it as carefully as they value you.",
+  "tell": {
+   "points": [
+    {
+     "p": "AOL bought Time Warner with stock in 2000",
+     "k": [
+      "stock",
+      "2000"
+     ]
+    },
+    {
+     "p": "AOL got 55% though Time Warner was bigger",
+     "k": [
+      "55"
+     ]
+    },
+    {
+     "p": "The bubble burst",
+     "k": [
+      "bubble",
+      "burst"
+     ]
+    },
+    {
+     "p": "A loss of nearly $99 billion, mostly goodwill",
+     "k": [
+      "99",
+      "goodwill"
+     ]
+    }
+   ],
+   "answer": "In 2000 AOL agreed to buy Time Warner for about $183 billion in stock at the top of the internet bubble. AOL holders got 55%, even though Time Warner brought most of the revenue. The bubble burst, and in 2002 the company lost nearly $99 billion, mostly goodwill. If you are paid in stock, value the buyer too."
+  },
+  "questions": [
+   {
+    "t": "num",
+    "id": "deal-aol-e1",
+    "q": "An acquirer brings 30% of combined EBITDA but gets 55% of the shares. How many points of ownership is that above its contribution?",
+    "answer": 25,
+    "tol": 0.1,
+    "unit": "",
+    "steps": [
+     "55 - 30 = 25"
+    ],
+    "why": "A contribution analysis is this simple. The gap must be justified by growth."
+   },
+   {
+    "t": "mcq",
+    "id": "deal-aol-e2",
+    "q": "What does a $99B loss from goodwill tell you?",
+    "choices": [
+     "The company paid $99B in cash that year.",
+     "The company had paid far more than the business turned out to be worth.",
+     "Revenue fell by $99B that year.",
+     "The company owes $99B in extra tax."
+    ],
+    "answer": 1,
+    "why": "A write-down is a late admission about price. The cash flow statement adds it back."
+   }
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: WarnerMedia",
+    "url": "https://en.wikipedia.org/wiki/WarnerMedia"
+   },
+   {
+    "title": "Knowledge at Wharton: Is It Time to Give Up on AOL Time Warner?",
+    "url": "https://knowledge.wharton.upenn.edu/article/is-it-time-to-give-up-on-aol-time-warner/"
+   },
+   {
+    "title": "AOL Time Warner 10-K for fiscal 2002",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001105705/000095014403004064/g81332e10vk.htm"
+   }
+  ]
+ },
+ {
+  "id": "rjr",
+  "title": "RJR Nabisco: barbarians at the gate",
+  "year": 1988,
+  "parties": "KKR buys RJR Nabisco",
+  "kind": "lbo",
+  "units": [
+   "lbo",
+   "merger"
+  ],
+  "hook": "The chief executive offered $75. Six weeks later the winner paid $109, and $112 lost.",
+  "story": [
+   "Ross Johnson ran RJR Nabisco: cigarettes and Oreos. In October 1988 he proposed to buy it with outside money at **$75 a share**. The board put the company up for auction.",
+   "KKR answered with $90. By the end of November the bids were **$109** from KKR and **$112** from Johnson's group.",
+   "The board chose $109. Part of both bids was paid in new securities whose value could be argued over. KKR **guaranteed** its paper would trade at the promised value, and Johnson's group would not. The deal was worth about **$25 billion**. In 1990 KKR had to put in another $1.7 billion."
+  ],
+  "numbers": [
+   {
+    "label": "First bid",
+    "value": "$75 a share"
+   },
+   {
+    "label": "Winning bid",
+    "value": "$109"
+   },
+   {
+    "label": "Losing bid",
+    "value": "$112"
+   },
+   {
+    "label": "Total",
+    "value": "about $25B"
+   }
+  ],
+  "lesson": "A board compares what an offer is worth, not what it says. And the winner of an auction is often the one who was most wrong about value.",
+  "tell": {
+   "points": [
+    {
+     "p": "The chief executive opened at $75",
+     "k": [
+      "75",
+      "johnson",
+      "ceo"
+     ]
+    },
+    {
+     "p": "KKR won at $109, below $112",
+     "k": [
+      "109",
+      "112"
+     ]
+    },
+    {
+     "p": "KKR guaranteed its securities",
+     "k": [
+      "guarantee",
+      "certain"
+     ]
+    },
+    {
+     "p": "KKR had to add $1.7 billion later",
+     "k": [
+      "1.7",
+      "more equity",
+      "later"
+     ]
+    }
+   ],
+   "answer": "In 1988 the CEO of RJR Nabisco offered $75 a share to take his own company private. The board ran an auction, and KKR won at $109 even though management bid $112, because KKR guaranteed the value of the securities it was paying with. The deal was worth about $25 billion, and in 1990 KKR had to add $1.7 billion of equity."
+  },
+  "questions": [
+   {
+    "t": "num",
+    "id": "deal-rjr-e1",
+    "q": "A bid says $112, of which $84 is cash and $28 is new paper. You think the paper is worth 80 cents on the dollar. What is the bid really worth?",
+    "answer": 106.4,
+    "tol": 0.1,
+    "unit": "$",
+    "steps": [
+     "28 × 80% = 22.40",
+     "84 + 22.40 = 106.40"
+    ],
+    "why": "A guaranteed $109 beats a doubtful $112. The split here is invented to show the idea."
+   },
+   {
+    "t": "mcq",
+    "id": "deal-rjr-e2",
+    "q": "What is the \"winner's curse\"?",
+    "choices": [
+     "The winning bidder always has to sell quickly.",
+     "In an auction, the winner tends to be the one who overestimates value the most.",
+     "The seller must return part of the price if profits fall.",
+     "The losing bidder gets paid the breakup fee."
+    ],
+    "answer": 1,
+    "why": "That is why disciplined buyers set a walk-away price before the auction starts."
+   }
+  ],
+  "sources": [
+   {
+    "title": "RJR Nabisco (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/RJR_Nabisco"
+   },
+   {
+    "title": "Private equity in the 1980s (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Private_equity_in_the_1980s"
+   }
+  ]
+ }
+]

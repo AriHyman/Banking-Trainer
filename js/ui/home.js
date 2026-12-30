@@ -12,7 +12,7 @@ const WAYS = [
   ['interview', 'Mock interview', 'Five to fifteen questions on a clock, with follow-ups and a scorecard.', 'var(--ember)', '10 to 30 min'],
   ['recite', 'Recite', 'Every technical question, faded pass by pass until you can say it cold.', 'var(--fern)', '10 min'],
   ['drill', 'Drills', 'New numbers every time, with the working shown. Or three minutes flat out.', 'var(--sun)', 'Endless'],
-  ['deals', 'History', 'More than fifty real deals, frauds and crises, each tied to the lesson that explains it.', 'var(--bay)', '1626 to now'],
+  ['deals', 'Deals', '33 real deals to learn and tell in 30 seconds, plus a timeline of market history.', 'var(--bay)', '1626 to now'],
   ['sims', 'Simulations', 'Take a seat in the room, run the numbers and live with the choice.', 'var(--bloom)', '12 min'],
   ['labs', 'Labs', 'Move one input and watch the whole model answer.', 'var(--moss)', 'Free play'],
   ['tools', 'Tools', 'A calculator, a time value solver and a spreadsheet that works like Excel.', 'var(--sun)', 'Any time'],

@@ -6,12 +6,12 @@ Status 2026-12-30: nine units, short lessons before practice, a calculator and s
 1. ~~Projects and capstone~~ done, in `content/builds`.
 2. ~~Follow the guides' order~~ done. A few lessons sit where their prerequisites need them (paper LBOs after IRR, IFRS after the statements).
 3. ~~Teach all of it~~ done. Every guide question maps to a lesson or recite item.
-4. **Deal library**: about 30 full deal stories in `content/deals.json` (shape in CONTRACT.md), 8 to 10 from 2025 and 2026. The screen is built and appears as soon as the file has entries. Add wider market history to the timeline.
+4. ~~Deal library~~ done: 33 stories in `content/deals.json`, wider history in `content/events.json`. Several 2025 and 2026 deals were still moving (Union Pacific and Norfolk Southern was waiting on regulators), so recheck them.
 5. **Five more simulations**: RJR Nabisco, AOL/Time Warner, Bear Stearns weekend, an IPO pricing night, Silicon Valley Bank.
 6. **Independent review**: second pair of eyes on every unit's finance, and on facts the writers marked as from general knowledge (tax-loss limits, 338(h)(10), rules of thumb for premiums and discounts).
 7. Check headlines with the real web fonts, dictation on a real phone, and a screen reader.
 
-After editing history cards, run `node scripts/build-timeline.mjs`.
+After editing history cards, deals or events, run `node scripts/build-timeline.mjs`.
 
 ## Publishing
 Players use https://aribhyman.com/banking-trainer/, a copy served by the website repo. After pushing here, run `pigeon-app/sync-trainer.sh <this checkout>` there and merge to its main branch. Keep that one address: saved progress belongs to it.

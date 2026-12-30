@@ -25,7 +25,7 @@ const ROUTES = {
   drill: ['Drills', (r) => html`<${DrillScreen} arg=${r.arg} query=${r.query} />`],
   recite: ['Recite', (r) => html`<${ReciteScreen} unitId=${r.arg} query=${r.query} />`],
   interview: ['Mock interview', () => html`<${InterviewScreen} />`],
-  deals: ['History', (r) => html`<${DealsScreen} id=${r.arg} query=${r.query} />`],
+  deals: ['Deals', (r) => html`<${DealsScreen} id=${r.arg} query=${r.query} />`],
   sims: ['Simulations', (r) => html`<${SimsScreen} id=${r.arg} />`],
   labs: ['Labs', (r) => html`<${PlayScreen} kind="labs" id=${r.arg} />`],
   games: ['Games', (r) => html`<${PlayScreen} kind="games" id=${r.arg} />`],

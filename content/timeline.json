@@ -17,6 +17,37 @@
   ]
  },
  {
+  "year": 1929,
+  "title": "The crash of 1929",
+  "text": "By August 1929 small investors were buying shares with borrowed money, often putting down less than a third. When prices slipped, lenders asked for cash and buyers had to sell. The Dow fell 12.8% on October 28 and 11.7% the next day. By July 1932 it was down 89% from its peak.",
+  "point": "Borrowed money forces people to sell at the worst time.",
+  "units": [
+   "core",
+   "lbo"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Wall Street crash of 1929",
+    "url": "https://en.wikipedia.org/wiki/Wall_Street_crash_of_1929"
+   }
+  ]
+ },
+ {
+  "year": 1933,
+  "title": "The law that split banks in two",
+  "text": "After the crash, the Glass-Steagall Act separated banks that take deposits from banks that sell securities. That is why Wall Street grew up with separate investment banks. A 1999 law removed the parts that kept the two kinds of firm from joining.",
+  "point": "The shape of the industry you want to work in was drawn by a law.",
+  "units": [
+   "markets"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Glass-Steagall legislation",
+    "url": "https://en.wikipedia.org/wiki/Glass–Steagall_legislation"
+   }
+  ]
+ },
+ {
   "year": 1980,
   "title": "Two hours, no numbers",
   "text": "In September 1980 Trans Union's board approved a sale at $55 a share after about two hours. The stock had traded near $38. No valuation study was done. The finance chief had only tested whether a buyout at that price could be funded, and said that was not a valuation. In 1985 Delaware's top court found the directors grossly negligent.",
@@ -68,6 +99,22 @@
   ]
  },
  {
+  "year": 1987,
+  "title": "Black Monday",
+  "text": "On October 19, 1987 the Dow fell 22.6%, still its worst single day. Many funds used computer programs that sold more as prices fell, which probably made it worse. The next day the Federal Reserve promised to supply money to the system.",
+  "point": "Prices can move far more than the news. A market value is what people will pay that day.",
+  "units": [
+   "valuation",
+   "markets"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Black Monday (1987)",
+    "url": "https://en.wikipedia.org/wiki/Black_Monday_(1987)"
+   }
+  ]
+ },
+ {
   "year": 1988,
   "title": "RJR Nabisco: winning the auction",
   "text": "CEO Ross Johnson opened with a $75 a share buyout of his own company. The board ran an auction and by November bids had reached $109 from KKR and $112 from management. The board chose KKR's lower offer because its securities were guaranteed to hold their value. The deal was worth about $25 billion. In 1990 KKR had to put in a further $1.7 billion of equity.",
@@ -86,7 +133,8 @@
     "title": "Private equity in the 1980s (Wikipedia)",
     "url": "https://en.wikipedia.org/wiki/Private_equity_in_the_1980s"
    }
-  ]
+  ],
+  "deal": "rjr"
  },
  {
   "year": 1994,
@@ -123,6 +171,22 @@
    {
     "title": "SEC Litigation Release 17435",
     "url": "https://www.sec.gov/litigation/litreleases/lr17435.htm"
+   }
+  ]
+ },
+ {
+  "year": 1998,
+  "title": "Long-Term Capital Management: right, but too late",
+  "text": "A fund run by star traders and two Nobel winners held about $129 billion of assets on $4.7 billion of its own money. Its trades relied on prices returning to normal. In August 1998 Russia defaulted and prices moved further apart. It lost about $4.6 billion in under four months. Fourteen banks put in about $3.6 billion to avoid a fire sale.",
+  "point": "With leverage above 25 to 1, being right in the end does not help if you cannot wait.",
+  "units": [
+   "lbo",
+   "markets"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Long-Term Capital Management",
+    "url": "https://en.wikipedia.org/wiki/Long-Term_Capital_Management"
    }
   ]
  },
@@ -208,7 +272,8 @@
     "title": "AOL Time Warner 10-K for fiscal 2002",
     "url": "https://www.sec.gov/Archives/edgar/data/0001105705/000095014403004064/g81332e10vk.htm"
    }
-  ]
+  ],
+  "deal": "aol"
  },
  {
   "year": 2001,
@@ -297,7 +362,8 @@
     "title": "CNN/Money, August 19, 2004",
     "url": "https://money.cnn.com/2004/08/19/technology/goog/index.htm"
    }
-  ]
+  ],
+  "deal": "google"
  },
  {
   "year": 2007,
@@ -318,7 +384,8 @@
     "title": "CNBC: Energy Future files for bankruptcy",
     "url": "https://www.cnbc.com/2014/04/29/texas-power-company-energy-future-files-for-bankruptcy.html"
    }
-  ]
+  ],
+  "deal": "txu"
  },
  {
   "year": 2007,
@@ -384,6 +451,54 @@
   ]
  },
  {
+  "year": 2008,
+  "title": "Lehman Brothers fails",
+  "text": "Lehman filed for bankruptcy on September 15, 2008 with over $600 billion of assets. Barclays had backed out the day before, and Bank of America bought Merrill Lynch instead. The Dow fell more than 4% that day. A money market fund that held Lehman paper dropped below $1 a share, and investors everywhere rushed to cash.",
+  "point": "A bank's failure spreads through the people who lent to it.",
+  "units": [
+   "markets"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Bankruptcy of Lehman Brothers",
+    "url": "https://en.wikipedia.org/wiki/Bankruptcy_of_Lehman_Brothers"
+   }
+  ]
+ },
+ {
+  "year": 2008,
+  "title": "Bear Stearns: $172 to $2",
+  "text": "An 85-year-old bank lost its cash in four days. Bear Stearns ran on borrowed money: **$395 billion** of assets on **$11.1 billion** of equity, almost 36 to 1. Much of the borrowing was overnight. Every morning lenders decided again whether to lend.",
+  "point": "Leverage decides how small a loss can kill you. Overnight funding decides how fast.",
+  "deal": "bearstearns",
+  "units": [
+   "markets",
+   "ev"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Bear Stearns",
+    "url": "https://en.wikipedia.org/wiki/Bear_Stearns"
+   }
+  ]
+ },
+ {
+  "year": 2008,
+  "title": "InBev and Anheuser-Busch: a hostile bid in all cash",
+  "text": "Five dollars more a share turned a no into a yes. In June 2008 InBev, a Belgian brewer famous for cutting costs, offered **$65 a share** for Anheuser-Busch, the American maker of Budweiser. The board said no.",
+  "point": "Loans agreed before you sign are worth paying for. A few months later nobody could have borrowed that money.",
+  "deal": "inbev",
+  "units": [
+   "merger"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Anheuser-Busch",
+    "url": "https://en.wikipedia.org/wiki/Anheuser-Busch"
+   }
+  ]
+ },
+ {
   "year": 2010,
   "title": "HCA: paid before the exit",
   "text": "Bain, KKR, Merrill Lynch and the Frist family put about $5.3 billion of equity into the 2006 buyout of hospital operator HCA. In 2010 HCA borrowed to pay three dividends that returned around $4.35 billion to its owners. It then went public in March 2011, with the sponsors still holding much of their stake.",
@@ -402,7 +517,8 @@
     "title": "Fortune: HCA by the numbers",
     "url": "https://fortune.com/2011/03/08/before-after-hca-by-the-numbers/"
    }
-  ]
+  ],
+  "deal": "hca"
  },
  {
   "year": 2012,
@@ -461,7 +577,8 @@
     "title": "Wikipedia: Initial public offering of Facebook",
     "url": "https://en.wikipedia.org/wiki/Facebook_IPO"
    }
-  ]
+  ],
+  "deal": "facebookipo"
  },
  {
   "year": 2013,
@@ -499,7 +616,8 @@
     "title": "PCWorld: Shareholders approve $24.9 billion deal",
     "url": "https://www.pcworld.com/article/447649/dell-goes-private-as-shareholders-approve-24-9-billion-deal.html"
    }
-  ]
+  ],
+  "deal": "dell"
  },
  {
   "year": 2013,
@@ -520,7 +638,8 @@
     "title": "CBS News: Verizon has biggest bond sale in history",
     "url": "https://www.cbsnews.com/news/verizon-has-biggest-bond-sale-in-history"
    }
-  ]
+  ],
+  "deal": "verizon"
  },
  {
   "year": 2014,
@@ -537,7 +656,8 @@
     "title": "Facebook: Facebook to acquire WhatsApp",
     "url": "https://about.fb.com/news/2014/02/facebook-to-acquire-whatsapp/"
    }
-  ]
+  ],
+  "deal": "whatsapp"
  },
  {
   "year": 2014,
@@ -579,7 +699,8 @@
     "title": "Meta Newsroom: Facebook to Acquire WhatsApp",
     "url": "https://about.fb.com/news/2014/02/facebook-to-acquire-whatsapp/"
    }
-  ]
+  ],
+  "deal": "whatsapp"
  },
  {
   "year": 2014,
@@ -600,7 +721,8 @@
     "title": "CBS News: Men's Wearhouse buying Jos. A. Bank for $1.8 billion",
     "url": "https://www.cbsnews.com/baltimore/news/mens-wearhouse-buying-jos-a-bank-for-1-8-billion"
    }
-  ]
+  ],
+  "deal": "josabank"
  },
  {
   "year": 2015,
@@ -655,7 +777,8 @@
     "title": "Microsoft: Microsoft to acquire LinkedIn",
     "url": "https://news.microsoft.com/source/2016/06/13/microsoft-to-acquire-linkedin"
    }
-  ]
+  ],
+  "deal": "linkedin"
  },
  {
   "year": 2016,
@@ -676,7 +799,8 @@
     "title": "TechCrunch on the LinkedIn deal",
     "url": "https://techcrunch.com/?p=1335596"
    }
-  ]
+  ],
+  "deal": "linkedin"
  },
  {
   "year": 2016,
@@ -840,7 +964,8 @@
     "title": "Skadden: Delaware Supreme Court Affirms Akorn",
     "url": "https://www.skadden.com/-/media/files/publications/2018/12/delaware_supreme_court_affirms_akorn.pdf"
    }
-  ]
+  ],
+  "deal": "akorn"
  },
  {
   "year": 2018,
@@ -857,7 +982,8 @@
     "title": "The Walt Disney Company: amended acquisition agreement, June 20, 2018",
     "url": "https://thewaltdisneycompany.com/the-walt-disney-company-signs-amended-acquisition-agreement-to-acquire-twenty-first-century-fox-inc-for-71-3-billion-in-cash-and-stock/"
    }
-  ]
+  ],
+  "deal": "foxdisney"
  },
  {
   "year": 2018,
@@ -975,7 +1101,8 @@
     "title": "Al Jazeera: WeWork is not going public, for now",
     "url": "https://www.aljazeera.com/economy/2019/09/30/ipo-postponed-wework-is-not-going-public-for-now/"
    }
-  ]
+  ],
+  "deal": "wework"
  },
  {
   "year": 2020,
@@ -1017,7 +1144,8 @@
     "title": "Cruise Industry News: pricing of 62,500,000 shares",
     "url": "https://cruiseindustrynews.com/cruise-news/2020/04/carnival-corp-announces-pricing-of-62-500-000-shares-of-common-stock"
    }
-  ]
+  ],
+  "deal": "carnival"
  },
  {
   "year": 2022,
@@ -1079,6 +1207,23 @@
   ]
  },
  {
+  "year": 2022,
+  "title": "Twitter: $13 billion the banks could not sell",
+  "text": "The buyer tried to leave. The contract would not let him, and the banks paid for it too. In April 2022 Elon Musk agreed to buy Twitter for **$54.20 a share**, about **$44 billion**. He skipped the usual checks before signing. By July markets had dropped, and he said he was ending the deal because of fake accounts.",
+  "point": "A breakup fee is not always an exit. And a bank that commits to lend owns the risk until it finds buyers.",
+  "deal": "twitter",
+  "units": [
+   "lbo",
+   "markets"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Acquisition of Twitter by Elon Musk",
+    "url": "https://en.wikipedia.org/wiki/Acquisition_of_Twitter_by_Elon_Musk"
+   }
+  ]
+ },
+ {
   "year": 2023,
   "title": "UBS buys Credit Suisse for less than its books",
   "text": "In March 2023 Swiss authorities pushed through the sale of a collapsing Credit Suisse to its rival UBS for about **3 billion Swiss francs** in stock. That was a small fraction of the bank's stated equity. When UBS reported its second quarter, it booked roughly **$29 billion of negative goodwill**, which produced almost all of a reported quarterly profit of about $29 billion.",
@@ -1097,7 +1242,8 @@
     "title": "UBS second quarter 2023 results release",
     "url": "https://www.businesswire.com/news/home/20230830408307/en/UBS-announces-second-quarter-2023-earnings-and-decision-to-integrate-Credit-Suisse-Schweiz-AG-Ad-hoc-announcement-pursuant-to-Article-53-of-the-SIX-Exchange-Regulation-Listing-Rules/"
    }
-  ]
+  ],
+  "deal": "creditsuisse"
  },
  {
   "year": 2023,
@@ -1113,6 +1259,23 @@
    {
     "title": "Federal Reserve: Evolution of Silicon Valley Bank",
     "url": "https://www.federalreserve.gov/publications/2023-april-svb-evolution-of-silicon-valley-bank.htm"
+   }
+  ],
+  "deal": "svb"
+ },
+ {
+  "year": 2023,
+  "title": "Microsoft and Activision: 21 months of regulators",
+  "text": "To close the deal, Microsoft had to give away part of what it was buying. In January 2022 Microsoft offered **$95 a share in cash** for Activision Blizzard, maker of Call of Duty: **$68.7 billion**, its largest deal ever.",
+  "point": "A remedy can save a deal: give up the piece that worries regulators and keep the rest.",
+  "deal": "activision",
+  "units": [
+   "merger"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: the acquisition",
+    "url": "https://en.wikipedia.org/wiki/Acquisition_of_Activision_Blizzard_by_Microsoft"
    }
   ]
  },
@@ -1155,6 +1318,248 @@
    {
     "title": "Grant Thornton: OBBBA restores previous 163(j) benefits",
     "url": "https://www.grantthornton.com/insights/alerts/tax/2025/legislative-updates/obbba-restores-previous-163-benefits-adds-some-new-limitations"
+   }
+  ]
+ },
+ {
+  "year": 2025,
+  "title": "Union Pacific and Norfolk Southern: a coast to coast bet",
+  "text": "A stock and cash offer worth $320 on day one, with a regulator that can take two years. In July 2025 Union Pacific, a railroad in the western half of the US, agreed to buy Norfolk Southern in the east. Together they would run the first railroad under one owner from coast to coast.",
+  "point": "With a fixed exchange ratio, the price moves with the buyer's shares every day until closing. A long review means a long time at risk.",
+  "deal": "unp",
+  "units": [
+   "merger"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: proposed merger",
+    "url": "https://en.wikipedia.org/wiki/Proposed_merger_between_Union_Pacific_and_Norfolk_Southern"
+   },
+   {
+    "title": "SEC filing: joint proxy and prospectus",
+    "url": "https://www.sec.gov/Archives/edgar/data/100885/000119312525226560/d908896d424b3.htm"
+   }
+  ]
+ },
+ {
+  "year": 2025,
+  "title": "Nippon Steel and US Steel: politics at the table",
+  "text": "The price never changed. Getting to closing took 18 months and a golden share. In December 2023 Japan's Nippon Steel agreed to pay **$55 a share** in cash for US Steel, about **$14.9 billion**. The business case was simple. The politics were not, because US Steel is based in Pennsylvania, a swing state, and an election was coming.",
+  "point": "A deal has to clear shareholders, regulators and politics. The last one is hardest to put in a model.",
+  "deal": "ussteel",
+  "units": [
+   "merger"
+  ],
+  "sources": [
+   {
+    "title": "Al Jazeera on the closing",
+    "url": "https://www.aljazeera.com/economy/2025/6/18/nippon-steel-acquires-us-steel-for-14-9bn-after-months-of-struggle"
+   },
+   {
+    "title": "Axios: takeover complete",
+    "url": "https://www.axios.com/2025/06/18/us-steel-trump-nippon-takeover"
+   }
+  ]
+ },
+ {
+  "year": 2025,
+  "title": "Figma: a pop that hurt",
+  "text": "The first trade was 158% above the IPO price. That is not a success for the seller. Adobe tried to buy the design company Figma for $20 billion and gave up in 2023 when regulators pushed back. So Figma went public alone on July 31, 2025.",
+  "point": "A small offering of a loved company can jump wildly. Few shares and many buyers make a noisy price.",
+  "deal": "figma",
+  "units": [
+   "markets"
+  ],
+  "sources": [
+   {
+    "title": "Renaissance Capital: pricing",
+    "url": "https://www.renaissancecapital.com/IPO-Center/News/112450/by-design-figma-prices-ipo-at-33-above-the-upwardly-revised-range"
+   },
+   {
+    "title": "Fortune: first day",
+    "url": "https://fortune.com/2025/07/31/figma-ipo-stock-pop-triple-valuation-dylan-field/"
+   }
+  ]
+ },
+ {
+  "year": 2025,
+  "title": "Walgreens: broken into five",
+  "text": "A famous drugstore chain left the stock market and became five companies on the same day. Walgreens had thousands of shops, shrinking profit on prescriptions, and an expensive bet on doctors' clinics. In August 2025 the private equity firm Sycamore bought it for **$11.45 a share in cash**.",
+  "point": "Sometimes the plan is not to run the company but to separate it. A sum of the parts tells you if that pays.",
+  "deal": "walgreens",
+  "units": [
+   "lbo",
+   "valuation"
+  ],
+  "sources": [
+   {
+    "title": "AOL: Walgreens goes private",
+    "url": "https://www.aol.com/walgreens-goes-private-sycamore-closes-133714615.html"
+   },
+   {
+    "title": "Fierce Healthcare: split into five",
+    "url": "https://www.fiercehealthcare.com/finance/sycamore-partners-closes-acquisition-walgreens-splits-pharmacy-retailer-5-standalone"
+   }
+  ]
+ },
+ {
+  "year": 2025,
+  "title": "Meta's data center: debt by another name?",
+  "text": "A $27 billion building project that mostly stays out of Meta's debt number. Meta needs huge data centers for AI. In October 2025 it moved its largest project, Hyperion in Louisiana, into a joint venture. Funds run by Blue Owl own **80%** and Meta keeps **20%**. The cost is about **$27 billion**.",
+  "point": "When you compute enterprise value, look for promises that act like debt, wherever they are written.",
+  "deal": "hyperion",
+  "units": [
+   "markets",
+   "evadvanced"
+  ],
+  "sources": [
+   {
+    "title": "Meta announcement",
+    "url": "https://about.fb.com/news/2025/10/meta-blue-owl-capital-develop-hyperion-data-center/"
+   },
+   {
+    "title": "Bisnow: off its books",
+    "url": "https://www.bisnow.com/news/national/data-center-capital-markets/meta-pushes-its-largest-data-center-project-off-its-books-with-27b-joint-venture-131490"
+   }
+  ]
+ },
+ {
+  "year": 2025,
+  "title": "First Brands: the debt nobody added up",
+  "text": "It sold its customers' invoices for cash, allegedly some of them more than once. First Brands made wipers, filters and brake parts. It grew by buying rivals with borrowed money. Lenders began to question its accounts, and on September 29, 2025 its bankruptcy case became public.",
+  "point": "Selling receivables makes operating cash flow look strong and debt look small. Read the notes before you trust a leverage ratio.",
+  "deal": "firstbrands",
+  "units": [
+   "accounting",
+   "markets"
+  ],
+  "sources": [
+   {
+    "title": "InvestmentNews: the fallout",
+    "url": "https://www.investmentnews.com/fixed-income/fallout-from-first-brands-bankruptcy-ripples-through-credit-markets/262497"
+   },
+   {
+    "title": "Transport Topics: the filing",
+    "url": "https://www.ttnews.com/articles/first-brands-bankruptcy-parts"
+   }
+  ]
+ },
+ {
+  "year": 2025,
+  "title": "Mars and Kellanova: sixteen months to the finish",
+  "text": "Agreed in August 2024, closed in December 2025. What happens in between? Mars, the family-owned maker of M&M's, signed a deal in August 2024 to buy Kellanova, owner of Pringles and Cheez-It. The price was **$35.9 billion** with debt.",
+  "point": "A private, family-owned buyer can ignore accretion and think in decades. It still has to wait for regulators.",
+  "deal": "kellanova",
+  "units": [
+   "merger"
+  ],
+  "sources": [
+   {
+    "title": "Food Business News: Mars completes acquisition",
+    "url": "https://www.foodbusinessnews.net/articles/29495-mars-completes-acquisition-of-kellanova"
+   },
+   {
+    "title": "Simpson Thacher: deal completed",
+    "url": "https://www.stblaw.com/about-us/news/view/2025/12/12/mars-completes-acquisition-of-kellanova"
+   }
+  ]
+ },
+ {
+  "year": 2026,
+  "title": "Electronic Arts: the biggest buyout is mostly equity",
+  "text": "The largest leveraged buyout in history used less debt than equity. Why? Electronic Arts makes sports games that people buy again every year. In August 2026 a group led by Saudi Arabia's Public Investment Fund finished taking it private at **$210 a share**, about **$55 billion** in all. It is the largest leveraged buyout ever.",
+  "point": "Price is what the buyer can afford. Debt is what the cash flow can carry. They are set separately.",
+  "deal": "ea",
+  "units": [
+   "lbo"
+  ],
+  "sources": [
+   {
+    "title": "The Next Web on the closing",
+    "url": "https://thenextweb.com/news/ea-saudi-pif-buyout-closed-private-55bn-debt"
+   },
+   {
+    "title": "TheWrap: buyout closes",
+    "url": "https://thewrap.com/industry-news/deals-ma/electronic-arts-goes-private-55-billion-buyout-closes"
+   }
+  ]
+ },
+ {
+  "year": 2026,
+  "title": "Warner Bros. Discovery: a signed deal gets beaten",
+  "text": "Netflix had a signed agreement. Then a rival paid Netflix $2.8 billion to go away. Netflix agreed to buy the studio and streaming side of Warner Bros. Discovery in a deal worth $72 billion. It did not want the cable channels. Paramount wanted all of it, and went straight to shareholders with a hostile offer.",
+  "point": "A board can accept a better offer after signing, but the first buyer gets paid. Certainty is part of price, so bidders put money behind it.",
+  "deal": "wbd",
+  "units": [
+   "merger",
+   "ev"
+  ],
+  "sources": [
+   {
+    "title": "NBC News on the signing",
+    "url": "https://www.nbcnews.com/business/media/warner-bros-discovery-signs-merger-agreement-paramount-skydance-rcna261035"
+   },
+   {
+    "title": "Settlement Insight on the closing",
+    "url": "https://settlementinsight.com/news/paramount-settlement-approved-september-30-2026-warner-bros-merger-closed-october-6-consent-decree-entered-no-money-for-subscribers"
+   }
+  ]
+ },
+ {
+  "year": 2026,
+  "title": "Kimberly-Clark buys Kenvue: buying trouble at a discount",
+  "text": "The maker of Huggies bought the maker of Tylenol while lawsuits and headlines hung over it. Kenvue owns Tylenol, Listerine and Band-Aid. By late 2025 it was in trouble, with slow sales and legal worry around Tylenol. Kimberly-Clark, the maker of Huggies and Kleenex, saw a chance.",
+  "point": "Paying mostly in stock makes the sellers partners. They share the savings and the lawsuits.",
+  "deal": "kenvue",
+  "units": [
+   "merger",
+   "valuation"
+  ],
+  "sources": [
+   {
+    "title": "Personal Care Insights: deal completed",
+    "url": "https://www.personalcareinsights.com/news/kimberly-clark-kenvue-acquisition-complete.html"
+   },
+   {
+    "title": "Yahoo Finance: the terms",
+    "url": "https://finance.yahoo.com/news/kimberly-clark-buys-troubled-tylenol-122516173.html"
+   }
+  ]
+ },
+ {
+  "year": 2026,
+  "title": "SpaceX: the largest IPO ever",
+  "text": "It raised about $75 billion in one day and still left money on the table. In June 2026 SpaceX sold about **555.6 million shares at $135**. That raised roughly **$75 billion** before any extra shares, the largest stock offering ever, and valued the company near $1.77 trillion.",
+  "point": "Even the most watched company in the world was priced below what buyers would pay. A first-day jump is a cost to the seller.",
+  "deal": "spacex",
+  "units": [
+   "markets"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Initial public offering of SpaceX",
+    "url": "https://en.wikipedia.org/wiki/Initial_public_offering_of_SpaceX"
+   }
+  ]
+ },
+ {
+  "year": 2026,
+  "title": "Google buys Wiz: 32 times sales",
+  "text": "Wiz said no to $23 billion. A year later it said yes to $32 billion. Wiz sells tools that find security holes in cloud systems. It was a few years old and growing very fast. In 2024 Google offered $23 billion. Wiz walked away and said it would rather go public.",
+  "point": "A real alternative, such as an IPO, is the best negotiating tool a seller has.",
+  "deal": "wiz",
+  "units": [
+   "valuation",
+   "merger"
+  ],
+  "sources": [
+   {
+    "title": "TechCrunch: Google completes the acquisition",
+    "url": "https://techcrunch.com/2026/03/11/google-completes-32b-acquisition-of-wiz"
+   },
+   {
+    "title": "TechCrunch: the 2025 announcement",
+    "url": "https://techcrunch.com/2025/03/18/google-is-buying-wiz-for-32b-to-beef-up-in-cloud-security"
    }
   ]
  },
