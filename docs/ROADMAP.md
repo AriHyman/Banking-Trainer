@@ -8,7 +8,7 @@ Status 2026-12-30: nine units, short lessons before practice, a calculator and s
 3. ~~Teach all of it~~ done. Every guide question maps to a lesson or recite item.
 4. ~~Deal library~~ done: 33 stories in `content/deals.json`, wider history in `content/events.json`. Several 2025 and 2026 deals were still moving (Union Pacific and Norfolk Southern was waiting on regulators), so recheck them.
 5. ~~Five more simulations~~ done: six in all, in `content/sims`.
-6. **Independent review**: second pair of eyes on every unit's finance, and on facts the writers marked as from general knowledge (tax-loss limits, 338(h)(10), rules of thumb for premiums and discounts).
+6. ~~Second finance check~~ done: worked arithmetic recomputed, US tax rules (Sections 382, 163(j), 338(h)(10)) checked against the IRS, the code and published guidance. Rules of thumb for premiums and discounts vary by source and are taught as ranges. A working banker has not reviewed it.
 7. Check headlines with the real web fonts, dictation on a real phone, and a screen reader.
 
 After editing history cards, deals or events, run `node scripts/build-timeline.mjs`.

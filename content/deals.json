@@ -837,8 +837,8 @@
     "tol": 3,
     "unit": "$M",
     "steps": [
-     "36.9 × 34% = 12.5M shares",
-     "12.5 × 33 = $414M"
+     "36.9 × 34% = 12.55M shares",
+     "12.55 × 33 = $414M"
     ],
     "why": "Only primary shares bring money to the company. The headline of $1.2B includes shares sold by holders."
    },
