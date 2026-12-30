@@ -77,6 +77,108 @@
  },
  "steps": [
   {
+   "guide": true,
+   "title": "The whole thing in one picture",
+   "teach": "Before any formulas, see where you are going. Each part feeds the next. If you get lost later, come back to this.",
+   "visual": {
+    "type": "flow",
+    "steps": [
+     "Discount rate (WACC)",
+     "Revenue to free cash flow, five years",
+     "Terminal value for every year after",
+     "Discount all of it to today",
+     "Enterprise value",
+     "Take off net debt: price per share"
+    ]
+   }
+  },
+  {
+   "guide": true,
+   "title": "Every input, and where it comes from",
+   "teach": "A model is only as good as what you put in. Tap each one to see where to find it, what is normal, and what it does to the answer.",
+   "visual": {
+    "type": "statement",
+    "title": "The numbers you are given",
+    "rows": [
+     [
+      "Risk-free rate",
+      "4%",
+      "The yield on a long government bond in the **same currency** as the cash flows. Look up today's 10-year or 20-year Treasury."
+     ],
+     [
+      "Equity risk premium",
+      "5%",
+      "The extra return investors want for owning shares. Published estimates mostly fall around 4% to 6%. Pick one source and stay with it."
+     ],
+     [
+      "Levered beta",
+      "1.2",
+      "How hard the stock swings with the market. Take peers' betas, remove the effect of their debt, average them, and add your company's debt back in."
+     ],
+     [
+      "Pre-tax cost of debt",
+      "6%",
+      "What it would pay to borrow **today**: the yield on its bonds, or on bonds with a similar rating."
+     ],
+     [
+      "Tax rate",
+      "25%",
+      "The rate it is expected to pay over time, federal and state together."
+     ],
+     [
+      "Equity, % of capital",
+      "80%",
+      "Equity as a share of debt plus equity, at **market** value. Compare with peers."
+     ],
+     [
+      "EBIT margin",
+      "20%",
+      "Start from the past three years. Any rise needs a reason."
+     ],
+     [
+      "D&A, % of revenue",
+      "4%",
+      "From past statements. In a steady company it sits a little below CapEx."
+     ],
+     [
+      "Capex, % of revenue",
+      "5%",
+      "From past statements and what managers say they plan to build."
+     ],
+     [
+      "Working capital, % of revenue",
+      "10%",
+      "Receivables plus inventory less payables, over revenue."
+     ],
+     [
+      "Terminal FCF growth",
+      "2.5%",
+      "Growth forever. Stay at or below long-run growth of the economy. A small change moves the value a lot."
+     ],
+     [
+      "Exit EV / EBITDA",
+      "9.0",
+      "What similar companies trade at. Used as a second opinion on the terminal value."
+     ],
+     [
+      "Net debt, $M",
+      "400",
+      "Debt less cash, latest balance sheet."
+     ],
+     [
+      "Diluted shares, M",
+      "50",
+      "Counting options, as in the EV bridge."
+     ],
+     [
+      "Revenue growth, by year",
+      "10%",
+      "Row 20 holds growth for each year. Early years come from company plans and analysts. Later years should **fade** toward the long-run rate."
+     ]
+    ]
+   }
+  },
+  {
    "at": "B16",
    "f": "=B1+B3*B2",
    "title": "Cost of equity",
@@ -273,6 +375,11 @@
    "hint": "(SUM(C28:G28) + B31/(1+B17)^G19 − B13)/B14.",
    "why": "Within a dollar of the other method. You would show a range, not one number.",
    "fmt": "usd"
+  },
+  {
+   "guide": true,
+   "title": "What usually goes wrong",
+   "teach": "You have built it. These are the mistakes people make when they do it alone.\n\n- Taking interest out of the cash flows, when WACC already covers it\n- Forgetting to discount the terminal value\n- Forever growth above the economy's growth\n- CapEx below D&A forever, in a company that is supposed to grow\n- Calling enterprise value the equity value\n\n**What a bank's version adds:** Revenue built from units and prices, cash arriving mid-year, a longer forecast, tax losses, and tables showing the price at several WACC and growth rates.\n\nNow try the **blank sheet**. You get the inputs and the row names, and you fill in everything else yourself."
   }
  ],
  "end": {

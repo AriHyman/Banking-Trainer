@@ -64,6 +64,83 @@
  },
  "steps": [
   {
+   "guide": true,
+   "title": "The whole thing in one picture",
+   "teach": "Before any formulas, see where you are going. Each part feeds the next. If you get lost later, come back to this.",
+   "visual": {
+    "type": "flow",
+    "steps": [
+     "Assumptions",
+     "Income statement",
+     "Net income goes to cash flow",
+     "Cash flow gives closing cash",
+     "Balance sheet",
+     "Check: it balances"
+    ]
+   }
+  },
+  {
+   "guide": true,
+   "title": "Every input, and where it comes from",
+   "teach": "A model is only as good as what you put in. Tap each one to see where to find it, what is normal, and what it does to the answer.",
+   "visual": {
+    "type": "statement",
+    "title": "The numbers you are given",
+    "rows": [
+     [
+      "Revenue growth",
+      "10%",
+      "From past growth, company guidance and the state of its market."
+     ],
+     [
+      "Cash costs, % of revenue",
+      "70%",
+      "Everything paid in cash to run the business: materials, wages, rent. Look at three years of history. Real models split it into COGS and SG&A."
+     ],
+     [
+      "D&A, % of revenue",
+      "5%",
+      "From the cash flow statement, over revenue."
+     ],
+     [
+      "Capex, % of revenue",
+      "6%",
+      "Same place. Check it against what managers say they will build."
+     ],
+     [
+      "Working capital, % of revenue",
+      "10%",
+      "Receivables plus inventory less payables, over revenue. If customers start paying faster, this falls."
+     ],
+     [
+      "Interest rate",
+      "6%",
+      "Interest expense over average debt, or the rates in the debt note."
+     ],
+     [
+      "Tax rate",
+      "25%",
+      "Tax expense over pre-tax income, for a normal year."
+     ],
+     [
+      "Debt repaid a year",
+      "20",
+      "From the repayment table in the debt note."
+     ],
+     [
+      "Revenue",
+      "1000",
+      "Last year's revenue, from the income statement."
+     ],
+     [
+      "Opening balance sheet: cash",
+      "100",
+      "Rows 22 to 26 in column B are last year's **balance sheet**. It must balance before you start. If history does not balance, nothing after it will."
+     ]
+    ]
+   }
+  },
+  {
    "title": "The order of work",
    "teach": "Rows 10 to 16 are the income statement. Rows 17 to 21 are cash flow. Rows 22 to 26 are the balance sheet.\n\nWork top to bottom. Net income feeds cash flow, and cash flow feeds the balance sheet. Costs are shown here as positive numbers, and you subtract them."
   },
@@ -273,6 +350,11 @@
    "why": "Zero, zero, zero. You never forced it. It balances because every change hit two places.",
    "fill": "C27:D27",
    "fmt": "n1"
+  },
+  {
+   "guide": true,
+   "title": "What usually goes wrong",
+   "teach": "You have built it. These are the mistakes people make when they do it alone.\n\n- Typing cash into the balance sheet instead of taking it from cash flow\n- Adding an increase in receivables or inventory, when it uses cash\n- Forgetting to roll net income into equity\n- Fixing a balance sheet that is off by typing in the difference. Find the error instead\n\n**What a bank's version adds:** Separate receivables, inventory and payables, shares issued and bought, dividends, a credit line that fills any cash gap, and forecasts for each quarter.\n\nNow try the **blank sheet**. You get the inputs and the row names, and you fill in everything else yourself."
   }
  ],
  "end": {

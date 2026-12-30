@@ -53,6 +53,73 @@
  },
  "steps": [
   {
+   "guide": true,
+   "title": "The whole thing in one picture",
+   "teach": "Before any formulas, see where you are going. Each part feeds the next. If you get lost later, come back to this.",
+   "visual": {
+    "type": "flow",
+    "steps": [
+     "List every payment",
+     "Discount at the market yield",
+     "Add up: the price",
+     "Work back to the yield",
+     "Compare old debt with new",
+     "NPV of refinancing"
+    ]
+   }
+  },
+  {
+   "guide": true,
+   "title": "Every input, and where it comes from",
+   "teach": "A model is only as good as what you put in. Tap each one to see where to find it, what is normal, and what it does to the answer.",
+   "visual": {
+    "type": "statement",
+    "title": "The numbers you are given",
+    "rows": [
+     [
+      "Par value, $",
+      "1000",
+      "What is paid back at the end. $1,000 is standard for US company bonds, and prices are quoted per $100."
+     ],
+     [
+      "Coupon rate",
+      "8%",
+      "Set when the bond was sold. It never changes on a fixed-rate bond."
+     ],
+     [
+      "Market yield",
+      "6%",
+      "What investors demand **today** for this risk and length. Look at similar bonds."
+     ],
+     [
+      "Bonds outstanding, $M",
+      "500",
+      "From the debt note in the 10-K."
+     ],
+     [
+      "New bond rate",
+      "6%",
+      "What the company would pay to borrow now. Bankers get it from recent deals by similar companies."
+     ],
+     [
+      "Call premium",
+      "4%",
+      "What it must pay above par to buy the bonds back early. It is in the bond contract and falls over time."
+     ],
+     [
+      "New issue fees",
+      "2%",
+      "Paid to the banks that sell the new bonds."
+     ],
+     [
+      "Tax rate",
+      "25%",
+      "Interest is deductible, so every saving is smaller after tax."
+     ]
+    ]
+   }
+  },
+  {
    "at": "C11",
    "f": "=$B$1*$B$2",
    "title": "The yearly coupon",
@@ -224,6 +291,11 @@
    "hint": "B18 over B19.",
    "why": "Three years. If Hollis plans to pay off its debt in two, it should wait.",
    "fmt": "n1"
+  },
+  {
+   "guide": true,
+   "title": "What usually goes wrong",
+   "teach": "You have built it. These are the mistakes people make when they do it alone.\n\n- Discounting at the coupon rate, which always gives par\n- Forgetting the $1,000 in the last year\n- Comparing rates and ignoring the cost of switching\n- Using WACC for savings that are as certain as the debt\n\n**What a bank's version adds:** Two payments a year, exact dates, a schedule of call prices, and bonds with floating rates.\n\nNow try the **blank sheet**. You get the inputs and the row names, and you fill in everything else yourself."
   }
  ],
  "end": {

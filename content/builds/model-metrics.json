@@ -59,6 +59,102 @@
  },
  "steps": [
   {
+   "guide": true,
+   "title": "The whole thing in one picture",
+   "teach": "Before any formulas, see where you are going. Each part feeds the next. If you get lost later, come back to this.",
+   "visual": {
+    "type": "flow",
+    "steps": [
+     "Raw statements",
+     "Take out what will not repeat",
+     "Clean EBIT and EBITDA",
+     "Free cash flow",
+     "Pair each one with EV or equity value"
+    ]
+   }
+  },
+  {
+   "guide": true,
+   "title": "Every input, and where it comes from",
+   "teach": "A model is only as good as what you put in. Tap each one to see where to find it, what is normal, and what it does to the answer.",
+   "visual": {
+    "type": "statement",
+    "title": "The numbers you are given",
+    "rows": [
+     [
+      "Revenue",
+      "2000",
+      "Top of the income statement."
+     ],
+     [
+      "Cost of goods sold",
+      "1200",
+      "Income statement. Check whether D&A is hidden inside."
+     ],
+     [
+      "SG&A, all in",
+      "500",
+      "Income statement. Here it contains both D&A and restructuring, so you must know what is inside before you adjust."
+     ],
+     [
+      "Restructuring, in SG&A",
+      "30",
+      "From the notes or the management discussion. Only add it back if it is truly rare."
+     ],
+     [
+      "D&A, in SG&A",
+      "100",
+      "From the **cash flow statement**, where the full amount is always shown."
+     ],
+     [
+      "Interest",
+      "40",
+      "Income statement. It matters for equity measures and never for EV measures."
+     ],
+     [
+      "Tax rate",
+      "25%",
+      "Tax expense over pre-tax income, or the normal rate if this year was odd."
+     ],
+     [
+      "Capex",
+      "120",
+      "Cash flow statement, under investing."
+     ],
+     [
+      "Increase in working capital",
+      "15",
+      "Cash flow statement, under operations. An increase uses cash."
+     ],
+     [
+      "Share price, $",
+      "$30.00",
+      "Market data."
+     ],
+     [
+      "Diluted shares, M",
+      "100",
+      "From the share count you learned to build in the EV bridge model."
+     ],
+     [
+      "Debt",
+      "700",
+      "Balance sheet, current and long-term together."
+     ],
+     [
+      "Cash",
+      "200",
+      "Balance sheet."
+     ],
+     [
+      "Book equity",
+      "1200",
+      "Balance sheet. It is what was put in and kept, not what the shares are worth today."
+     ]
+    ]
+   }
+  },
+  {
    "at": "B16",
    "f": "=B1-B2-B3+B4",
    "title": "Adjusted EBIT",
@@ -187,6 +283,11 @@
    "hint": "Put debt + book equity − cash in brackets.",
    "why": "About 14.6%. If that is above the cost of capital, growth creates value. If it is below, growth destroys it.",
    "fmt": "pct"
+  },
+  {
+   "guide": true,
+   "title": "What usually goes wrong",
+   "teach": "You have built it. These are the mistakes people make when they do it alone.\n\n- Dividing enterprise value by net income\n- Adding D&A back twice, or never\n- Calling a cost one-time when it appears every year\n- Taking interest out of unlevered free cash flow\n\n**What a bank's version adds:** The last twelve months instead of a calendar year, forecasts for next year, and the same clean-up done the same way for every company in the set.\n\nNow try the **blank sheet**. You get the inputs and the row names, and you fill in everything else yourself."
   }
  ],
  "end": {

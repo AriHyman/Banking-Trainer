@@ -56,6 +56,63 @@
  },
  "steps": [
   {
+   "guide": true,
+   "title": "The whole thing in one picture",
+   "teach": "Before any formulas, see where you are going. Each part feeds the next. If you get lost later, come back to this.",
+   "visual": {
+    "type": "flow",
+    "steps": [
+     "Pick companies that look alike",
+     "Find EV and EBITDA for each",
+     "Divide: each peer's multiple",
+     "Low, median, high",
+     "Apply to your company",
+     "Take off net debt, divide by shares"
+    ]
+   }
+  },
+  {
+   "guide": true,
+   "title": "Every input, and where it comes from",
+   "teach": "A model is only as good as what you put in. Tap each one to see where to find it, what is normal, and what it does to the answer.",
+   "visual": {
+    "type": "statement",
+    "title": "The numbers you are given",
+    "rows": [
+     [
+      "Peers: EV, $M",
+      "1800",
+      "Column B is each peer's enterprise value, built with the EV bridge. All of them on the **same date**."
+     ],
+     [
+      "Peers: EBITDA, $M",
+      "200",
+      "Column C is each peer's EBITDA for the same period, cleaned the same way."
+     ],
+     [
+      "EBITDA, $M",
+      "150",
+      "Your own company's EBITDA. It must match the peers: same year, same adjustments."
+     ],
+     [
+      "Net debt, $M",
+      "300",
+      "Debt less cash, from its latest balance sheet."
+     ],
+     [
+      "Diluted shares, M",
+      "60",
+      "All shares, counting options."
+     ],
+     [
+      "Price today, $",
+      "$16.00",
+      "What the market pays now, so you can compare."
+     ]
+    ]
+   }
+  },
+  {
    "at": "D2",
    "f": "=B2/C2",
    "title": "Each peer's multiple",
@@ -139,6 +196,11 @@
    "why": "From about −6% to +28%. Debt magnifies this: the multiples differ by 28%, but the share prices differ by 37%.",
    "fill": "C17:D17",
    "fmt": "pct"
+  },
+  {
+   "guide": true,
+   "title": "What usually goes wrong",
+   "teach": "You have built it. These are the mistakes people make when they do it alone.\n\n- Choosing peers because their multiples suit you\n- Mixing last year's EBITDA for one peer with next year's for another\n- Letting one odd company drag the average\n- Applying an EV multiple and forgetting to take off net debt\n\n**What a bank's version adds:** Ten or more columns: revenue growth, margins, several multiples and two or three years, plus a note explaining every company left out.\n\nNow try the **blank sheet**. You get the inputs and the row names, and you fill in everything else yourself."
   }
  ],
  "end": {

@@ -6,7 +6,7 @@
   "unit": "core",
   "minutes": 10,
   "blurb": "Discount five years of cash, get NPV and IRR, and check your work with the built-in functions.",
-  "steps": 7
+  "steps": 10
  },
  {
   "id": "project-core",
@@ -24,7 +24,7 @@
   "unit": "accounting",
   "minutes": 25,
   "blurb": "Project the income statement, cash flow and balance sheet for two years, and make the check row hit zero.",
-  "steps": 20
+  "steps": 23
  },
  {
   "id": "project-accounting",
@@ -42,7 +42,7 @@
   "unit": "ev",
   "minutes": 12,
   "blurb": "Run the treasury stock method, build enterprise value, then redo it at a takeover price.",
-  "steps": 11
+  "steps": 14
  },
  {
   "id": "project-ev",
@@ -60,7 +60,7 @@
   "unit": "evadvanced",
   "minutes": 14,
   "blurb": "Strip out a one-time cost, build EBITDA, two kinds of free cash flow, and the multiples that pair with each.",
-  "steps": 13
+  "steps": 16
  },
  {
   "id": "project-evadvanced",
@@ -78,7 +78,7 @@
   "unit": "valuation",
   "minutes": 12,
   "blurb": "Turn five peers into a range of multiples, then into a price per share for a target.",
-  "steps": 8
+  "steps": 11
  },
  {
   "id": "project-valuation",
@@ -96,7 +96,7 @@
   "unit": "dcf",
   "minutes": 25,
   "blurb": "Build WACC with CAPM, project five years of free cash flow, find terminal value two ways, and land on a price per share.",
-  "steps": 19
+  "steps": 22
  },
  {
   "id": "project-dcf",
@@ -114,7 +114,7 @@
   "unit": "merger",
   "minutes": 20,
   "blurb": "Buy a company with cash, debt and stock, allocate the price, and see whether earnings per share go up.",
-  "steps": 21
+  "steps": 24
  },
  {
   "id": "project-merger",
@@ -132,7 +132,7 @@
   "unit": "lbo",
   "minutes": 25,
   "blurb": "Buy a company with 6 turns of debt, sweep the cash for five years, sell it, and find the IRR.",
-  "steps": 24
+  "steps": 27
  },
  {
   "id": "project-lbo",
@@ -150,7 +150,7 @@
   "unit": "markets",
   "minutes": 15,
   "blurb": "Discount a bond by hand, check it with the functions, then see if paying a fee to replace it saves money.",
-  "steps": 17
+  "steps": 20
  },
  {
   "id": "project-markets",

@@ -32,3 +32,22 @@ export function check(build, i, raw) {
   if (s.fill) for (const to of span(s.fill)) if (!same(calc(fillFrom({ ...before, [s.at]: mine }, s.at, s.fill))(to), calc(fillFrom({ ...before, [s.at]: s.f }, s.at, s.fill))(to))) return { ok: false, why: 'copy', got };
   return { ok: true, got };
 }
+
+/** The cells a learner must fill on a blank sheet, in build order: [{ref, step}]. Copied cells belong to the step they came from. */
+export const targets = (build) => { const seen = new Set(), out = []; build.steps.forEach((s, step) => { for (const ref of s.at ? [s.at, ...span(s.fill)] : []) if (!seen.has(ref)) { seen.add(ref); out.push({ ref, step }); } }); return out; };
+/**
+ * Mark a sheet built with no guidance. Each cell is judged on a sheet where the others are right,
+ * so one early slip does not turn everything after it wrong. -> [{ref, step, state:'empty'|'right'|'wrong', why?}]
+ */
+export function mark(build, cells) {
+  const full = solved(build), sets = [full, ...[1, 2, 3].map((k) => nudge(full, k))], wants = sets.map((c) => calc(c));
+  return targets(build).map((t) => {
+    const mine = String(cells[t.ref] ?? '').trim(), no = (why) => ({ ...t, state: 'wrong', why });
+    if (!mine) return { ...t, state: 'empty' };
+    const got = calc({ ...full, [t.ref]: mine })(t.ref);
+    if (got?.error) return no('error');
+    if (!same(got, wants[0](t.ref))) return no('value');
+    if (!mine.startsWith('=') || !/[A-Z]\$?\d/i.test(mine)) return no('typed');
+    return sets.slice(1).every((c, k) => same(calc({ ...c, [t.ref]: mine })(t.ref), wants[k + 1](t.ref))) ? { ...t, state: 'right' } : no('fixed');
+  });
+}

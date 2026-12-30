@@ -71,6 +71,99 @@
  },
  "steps": [
   {
+   "guide": true,
+   "title": "The whole thing in one picture",
+   "teach": "Before any formulas, see where you are going. Each part feeds the next. If you get lost later, come back to this.",
+   "visual": {
+    "type": "flow",
+    "steps": [
+     "Price: EBITDA times a multiple",
+     "Borrow what lenders allow",
+     "The PE firm pays the rest",
+     "Cash flow pays down debt",
+     "Sell in year five",
+     "Lenders first, the PE firm keeps the rest",
+     "MoM multiple and IRR"
+    ]
+   }
+  },
+  {
+   "guide": true,
+   "title": "Every input, and where it comes from",
+   "teach": "A model is only as good as what you put in. Tap each one to see where to find it, what is normal, and what it does to the answer.",
+   "visual": {
+    "type": "statement",
+    "title": "The numbers you are given",
+    "rows": [
+     [
+      "Entry EBITDA, $M",
+      "100",
+      "The last twelve months, after removing one-time items. Every other number at entry hangs on it, so sellers push it up. Check each adjustment."
+     ],
+     [
+      "Entry multiple",
+      "10.0",
+      "From similar deals and listed peers. The higher the price, the harder everything else becomes."
+     ],
+     [
+      "Term loan, x EBITDA",
+      "4.0",
+      "What banks will lend against EBITDA. It depends on how steady the cash is and on the market that month."
+     ],
+     [
+      "Bonds, x EBITDA",
+      "2.0",
+      "More expensive debt on top. Total debt in many deals is about 4x to 7x EBITDA."
+     ],
+     [
+      "Fees, $M",
+      "20",
+      "Advisers, lawyers and lenders. Often about 2% to 4% of the deal."
+     ],
+     [
+      "Minimum cash, $M",
+      "10",
+      "What the business needs in the bank on day one. Ask how much cash it uses in its worst month."
+     ],
+     [
+      "EBITDA growth",
+      "8%",
+      "Split it: more customers, higher prices, or lower costs. Then ask what happens in a recession."
+     ],
+     [
+      "D&A, $M a year",
+      "20",
+      "From past statements. It lowers tax and uses no cash."
+     ],
+     [
+      "Capex, $M a year",
+      "25",
+      "Enough to keep the business running. Cutting it helps cash now and hurts the price at exit."
+     ],
+     [
+      "Term loan rate",
+      "8%",
+      "A base rate plus a margin. It usually floats, so test a rise."
+     ],
+     [
+      "Bond rate",
+      "10%",
+      "Usually fixed, and higher because bondholders are paid after the banks."
+     ],
+     [
+      "Tax rate",
+      "25%",
+      "Note that US law may limit how much interest lowers tax."
+     ],
+     [
+      "Exit multiple",
+      "10.0",
+      "Assume the **same** multiple you paid. If the deal only works at a higher one, it does not work."
+     ]
+    ]
+   }
+  },
+  {
    "at": "B15",
    "f": "=B1*B2",
    "title": "The purchase price",
@@ -319,6 +412,11 @@
    "hint": "(B13 − B2) times G20.",
    "why": "Zero. Add the three pieces and subtract the $20M of fees, and you get exactly the PE firm's gain.",
    "fmt": "n0"
+  },
+  {
+   "guide": true,
+   "title": "What usually goes wrong",
+   "teach": "You have built it. These are the mistakes people make when they do it alone.\n\n- Taking D&A out of the cash available for debt\n- Repaying more debt than there is\n- Dividing the exit value by the equity, before paying lenders\n- Assuming a higher exit multiple to rescue a weak deal\n- Forgetting fees and minimum cash in the uses\n\n**What a bank's version adds:** A full three statement forecast, several loans with their own rules, a credit line, shares for managers, a purchase price allocation, and tables of IRR by price, exit multiple and debt.\n\nNow try the **blank sheet**. You get the inputs and the row names, and you fill in everything else yourself."
   }
  ],
  "end": {

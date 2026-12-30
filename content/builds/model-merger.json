@@ -69,6 +69,113 @@
  },
  "steps": [
   {
+   "guide": true,
+   "title": "The whole thing in one picture",
+   "teach": "Before any formulas, see where you are going. Each part feeds the next. If you get lost later, come back to this.",
+   "visual": {
+    "type": "flow",
+    "steps": [
+     "Offer price and how it is paid",
+     "Goodwill and new intangibles",
+     "Buyer plus seller net income",
+     "Adjust for lost interest, new interest, savings",
+     "Divide by old plus new shares",
+     "Compare with the buyer's own EPS"
+    ]
+   }
+  },
+  {
+   "guide": true,
+   "title": "Every input, and where it comes from",
+   "teach": "A model is only as good as what you put in. Tap each one to see where to find it, what is normal, and what it does to the answer.",
+   "visual": {
+    "type": "statement",
+    "title": "The numbers you are given",
+    "rows": [
+     [
+      "Buyer share price, $",
+      "$50.00",
+      "Market price before anyone knew about the deal. New shares are issued at this price."
+     ],
+     [
+      "Buyer shares, M",
+      "200",
+      "Diluted, from filings."
+     ],
+     [
+      "Buyer net income, $M",
+      "600",
+      "Forecast for the first year after closing, usually the analyst consensus."
+     ],
+     [
+      "Seller share price, $",
+      "$20.00",
+      "The price **before** rumors. Otherwise you pay a premium on top of a premium."
+     ],
+     [
+      "Seller shares, M",
+      "100",
+      "Diluted, counted again at the **offer** price."
+     ],
+     [
+      "Seller net income, $M",
+      "125",
+      "Forecast for the same year as the buyer. Match the calendars."
+     ],
+     [
+      "Seller book equity, $M",
+      "900",
+      "From its balance sheet. Remove any goodwill it already had."
+     ],
+     [
+      "Premium",
+      "25%",
+      "Look at what buyers paid in similar deals. Often about 20% to 40%, with wide exceptions."
+     ],
+     [
+      "Paid from cash",
+      "20%",
+      "Limited by the buyer's spare cash, after what it needs to run."
+     ],
+     [
+      "Paid from new debt",
+      "40%",
+      "Limited by how much lenders accept: check debt over EBITDA after the deal. Whatever is left is paid in **stock**."
+     ],
+     [
+      "Lost interest on cash",
+      "4%",
+      "What the cash earned before it was spent."
+     ],
+     [
+      "Interest on new debt",
+      "7%",
+      "The rate for the **combined** company, which may be riskier."
+     ],
+     [
+      "Tax rate",
+      "25%",
+      "The buyer's rate, since every adjustment happens at the buyer."
+     ],
+     [
+      "Cost savings a year, $M",
+      "80",
+      "Count real things: offices, jobs, suppliers. Then assume only part arrives in year 1."
+     ],
+     [
+      "Intangibles found, $M",
+      "400",
+      "Brands, customers and technology that an appraiser would value. Before that, people assume a share of the price."
+     ],
+     [
+      "Life of intangibles, years",
+      "10",
+      "How long those last. Longer life means a smaller yearly cost."
+     ]
+    ]
+   }
+  },
+  {
    "at": "B18",
    "f": "=B4*(1+B8)*B5",
    "title": "What Granite pays",
@@ -277,6 +384,11 @@
    "hint": "(B36*B34 − (B33−B31))/(1−B13).",
    "why": "About $43M, against the $80M planned. Now you can say how wrong the plan can be before EPS falls.",
    "fmt": "n1"
+  },
+  {
+   "guide": true,
+   "title": "What usually goes wrong",
+   "teach": "You have built it. These are the mistakes people make when they do it alone.\n\n- Adding the seller's old shares to the new count\n- Issuing shares at the seller's price\n- Adjusting for interest and savings before tax, then forgetting the tax\n- Saying \"accretive\" as if it meant \"good\"\n\n**What a bank's version adds:** Full balance sheets for both companies, savings phased in over years, debt repaid from combined cash flow, and a table of EPS at several prices and payment mixes.\n\nNow try the **blank sheet**. You get the inputs and the row names, and you fill in everything else yourself."
   }
  ],
  "end": {

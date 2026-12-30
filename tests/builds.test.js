@@ -3,7 +3,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync, readdirSync } from 'node:fs';
 import { calc } from '../js/core/sheet.js';
-import { check, solved, span } from '../js/core/model.js';
+import { check, mark, solved, span, targets } from '../js/core/model.js';
 import { gradeRecite } from '../js/core/grade.js';
 import * as fin from '../js/core/finance.js';
 const dir = new URL('../content/builds/', import.meta.url), load = (id) => JSON.parse(readFileSync(new URL(id + '.json', dir)));
@@ -28,6 +28,14 @@ for (const b of all) test(`${b.id}: every step's formula passes and gives a numb
     if (typeof v === 'number' && !Number.isInteger(v)) assert.equal(check(b, i, String(v)).ok, false, `${s.at} accepts a typed number`);
     for (const r of [s.at, ...span(s.fill)]) assert.equal(typeof get(r), 'number', `${r} is ${JSON.stringify(get(r))}`);
   });
+});
+test('a blank sheet accepts the full solution and finds one bad cell without blaming the rest', () => {
+  for (const b of all.filter((x) => x.kind === 'model')) {
+    const full = solved(b), all = mark(b, full), t = targets(b);
+    assert.deepEqual(all.filter((m) => m.state !== 'right'), [], b.id);
+    assert.ok(mark(b, b.cells).every((m) => m.state === 'empty'), b.id);
+    const bad = mark(b, { ...full, [t[0].ref]: '=1+1' }); assert.deepEqual(bad.filter((m) => m.state !== 'right').map((m) => m.ref), [t[0].ref], b.id);
+  }
 });
 test('checks catch the usual mistakes', () => {
   const b = load('model-npv'), i = b.steps.findIndex((s) => s.at === 'D5');

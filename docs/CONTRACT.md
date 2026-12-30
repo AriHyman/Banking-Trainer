@@ -124,6 +124,8 @@ A build is `{id, kind, unit, title, minutes, blurb, intro, rows, cols, cells, fm
 - a question: `{ex: <any lesson step>}`
 - a spoken answer: `{say: <recite item>}`
 
+Models (`kind:"model"`) open with a picture of the parts and a list of every input with where to find it, and end with common mistakes (steps marked `guide`). `mark(build, cells)` checks a **blank sheet**, where the learner writes every formula with no steps.
+
 `js/core/model.js` compares the learner's formula with `f` on the real inputs and on three changed sets, so any correct formula passes and typed numbers do not. `tests/builds.test.js` runs every step.
 
 ## Terms
