@@ -1,0 +1,524 @@
+{
+ "id": "hilton",
+ "title": "Hilton: the best buyout, eventually",
+ "year": 2007,
+ "role": "Vice president on the sponsor deal team",
+ "intro": "You work for the private equity firm buying Hilton at the very top of the 2007 credit boom. For two years you will look like a fool. What you do in those years decides how the story ends.\n\nFacts are marked as history after each decision. Everything your choices cause is invented.",
+ "units": [
+  "lbo",
+  "ev",
+  "markets"
+ ],
+ "start": "n1",
+ "meters": [
+  {
+   "id": "equity",
+   "label": "Equity value",
+   "start": 45
+  },
+  {
+   "id": "cash",
+   "label": "Liquidity",
+   "start": 60
+  },
+  {
+   "id": "trust",
+   "label": "Lender trust",
+   "start": 55
+  }
+ ],
+ "nodes": {
+  "n1": {
+   "title": "July 2007: sign or walk",
+   "text": "It is the last week of June 2007. Credit is easy, hotel rates are climbing, and your team has spent ten months circling Hilton. The board already turned down $45 a share in May. The price that will get it done is $47.50, about $26 billion with debt.\n\nThe lenders will fund most of it. You own the model. The partner wants one number before he picks up the phone, then your view on the structure.",
+   "exhibit": {
+    "type": "table",
+    "head": [
+     "Source or use",
+     "$ billions"
+    ],
+    "rows": [
+     [
+      "Debt",
+      "20.5"
+     ],
+     [
+      "Sponsor equity",
+      "5.6"
+     ],
+     [
+      "Purchase price, including debt",
+      "about 26"
+     ]
+    ]
+   },
+   "ask": {
+    "t": "num",
+    "q": "Debt of $20,500M was reported as 12.5 times EBITDA. The purchase price is $26,000M. What entry EV/EBITDA multiple are you paying?",
+    "answer": 15.8537,
+    "tol": 0.2,
+    "unit": "x",
+    "steps": [
+     "EBITDA = 20,500 / 12.5 = $1,640M",
+     "26,000 / 1,640 = 15.9x"
+    ],
+    "why": "Back out EBITDA from the leverage multiple, then put enterprise value over it. A lender's 12.5x and a buyer's 15.9x describe the same EBITDA from two seats.",
+    "id": "sim-hilton-e1"
+   },
+   "choices": [
+    {
+     "label": "Sign at $47.50 with about $20.5 billion of debt and long maturities",
+     "result": "You win the company with roughly 12.5 times leverage. The interest bill is heavy, but you spent your negotiating chips on time: no big maturities for years. Remember that choice.",
+     "effects": {
+      "equity": 8,
+      "cash": -15,
+      "trust": 5
+     },
+     "next": "n2"
+    },
+    {
+     "label": "Sign, but trade the long maturities for a cheaper interest rate",
+     "result": "The model likes it. You save interest every year and the base case IRR ticks up. In exchange, the loans carry earnings tests and an early maturity. In 2007 nobody around the table thinks that matters.",
+     "effects": {
+      "equity": 10,
+      "cash": -8,
+      "trust": 0
+     },
+     "next": "n2b"
+    },
+    {
+     "label": "Hold at $45 and refuse to move",
+     "result": "The seller's advisers thank you and stop calling. Two days later the partner reopens talks at $47.50 himself. You kept your discipline and lost your influence. The deal is signed with long-dated debt.",
+     "effects": {
+      "equity": -5,
+      "cash": -15,
+      "trust": -8
+     },
+     "next": "n2"
+    }
+   ],
+   "history": "Hilton's board rejected $45 a share in May 2007. Blackstone reached agreement on July 3, 2007 at $47.50, about a 40 percent premium and about $26 billion in total. Accounts put equity at $5.6 to $5.7 billion and debt at $20.5 to $20.8 billion."
+  },
+  "n2": {
+   "title": "2008: the growth plan",
+   "text": "The deal is closed and the credit market has shut behind you. Rooms are still filling, but forward bookings have gone soft. Hilton can grow in two ways. It can build and own hotels, or it can sign franchise and management contracts and let other people pay for the concrete.\n\nThe operating team wants a decision before the budget is locked.",
+   "ask": {
+    "t": "mcq",
+    "q": "Two plans each add $100M of EBITDA. The owned-hotel plan needs $1,000M of capital spending, the franchise plan needs $50M. Why does the franchise plan suit an LBO better?",
+    "choices": [
+     "It leaves far more free cash flow to pay down debt",
+     "Its EBITDA is taxed at a lower rate",
+     "EBITDA from franchises is worth less, so tax falls",
+     "Franchise fees do not appear in EBITDA"
+    ],
+    "answer": 0,
+    "why": "Both plans raise EBITDA equally, so EBITDA alone cannot separate them. Debt is paid from cash after capital spending, and that is where they differ by $950M.",
+    "id": "sim-hilton-e2"
+   },
+   "choices": [
+    {
+     "label": "Shift growth to franchise and management contracts",
+     "result": "Fees arrive with almost no capital spending behind them. The pipeline keeps growing while your own cash stays home. Owners in new markets start asking for the flag.",
+     "effects": {
+      "equity": 8,
+      "cash": 8
+     },
+     "next": "n3"
+    },
+    {
+     "label": "Buy distressed hotels while they are cheap",
+     "result": "The prices are good. The timing is not. Each hotel swallows cash for renovation just as revenue starts to fall.",
+     "effects": {
+      "equity": -4,
+      "cash": -18
+     },
+     "next": "n3"
+    },
+    {
+     "label": "Freeze all growth and wait",
+     "result": "You save a little cash and lose a year of new hotels. Competitors sign the owners you had been courting.",
+     "effects": {
+      "equity": -8,
+      "cash": 5
+     },
+     "next": "n3"
+    }
+   ],
+   "history": "Hilton added 1,180 hotels between 2007 and 2013, and by 2013 about 92 percent of its hotels were under franchise or management contracts."
+  },
+  "n2b": {
+   "title": "2008: the covenant call",
+   "text": "The cheaper loan has a price after all. Business travel is falling and the first earnings test is one quarter away. Your model shows Hilton missing it. A miss lets the lenders demand new terms or their money.\n\nYou can go to them now, while you still have a clean record, or wait for the number.",
+   "ask": {
+    "t": "num",
+    "q": "The test caps debt at 14.0 times EBITDA. Debt is $20,500M. What is the lowest EBITDA that still passes, in $M?",
+    "answer": 1464.2857,
+    "tol": 8,
+    "unit": "$M",
+    "steps": [
+     "20,500 / 14.0 = $1,464M",
+     "That is only about 11% below the opening $1,640M"
+    ],
+    "why": "Turn the ratio around: minimum EBITDA is debt over the limit. The gap between that and actual EBITDA is the cushion, and here it is thin.",
+    "id": "sim-hilton-e3"
+   },
+   "choices": [
+    {
+     "label": "Go early, bring the bad forecast, and offer cash for relief",
+     "result": "The meeting is unpleasant and useful. The lenders loosen the test and extend the maturity. You pay a fee and a higher rate, which hands back the saving you were proud of in 2007.",
+     "effects": {
+      "cash": -12,
+      "trust": 12,
+      "equity": -5
+     },
+     "next": "n3"
+    },
+    {
+     "label": "Stay quiet and hope the quarter improves",
+     "result": "It does not. The lenders learn about the miss from the compliance certificate. They reset the terms on a Friday night, and this time they write them.",
+     "effects": {
+      "cash": -15,
+      "trust": -20,
+      "equity": -10
+     },
+     "next": "n3"
+    },
+    {
+     "label": "Sell a few trophy hotels fast to get under the test",
+     "result": "Two buyers show up and both know why you are selling. You pass the test and give away some of the best real estate in the portfolio.",
+     "effects": {
+      "cash": 8,
+      "trust": 2,
+      "equity": -15
+     },
+     "next": "n3"
+    }
+   ],
+   "history": "This branch is a what-if. The covenant and its level are invented to show how a cheaper loan can cost more later."
+  },
+  "n3": {
+   "title": "2009: the write-down",
+   "text": "Revenue is down about 15 percent. EBITDA is running at roughly half of what the plan promised. Your own firm has marked its investment down by 70 percent, and that line is now being read aloud in client meetings.\n\nAn associate suggests handing the keys to the lenders. The partner asks whether the company can pay its interest this year. That is the only question that counts tonight.",
+   "exhibit": {
+    "type": "bars",
+    "unit": "% change",
+    "items": [
+     {
+      "label": "2009 revenue",
+      "value": -15
+     },
+     {
+      "label": "Investment mark",
+      "value": -70
+     }
+    ]
+   },
+   "ask": {
+    "t": "num",
+    "q": "Working figures for this exercise: 2009 EBITDA $950M, average interest rate 4% on $20,500M of debt. What is EBITDA interest coverage?",
+    "answer": 1.1585,
+    "tol": 0.03,
+    "unit": "x",
+    "steps": [
+     "Interest = 20,500 x 4% = $820M",
+     "950 / 820 = 1.16x"
+    ],
+    "why": "Above 1.0x the company can pay. It is a tight margin, but leverage by itself does not kill a company. Missing a payment or a maturity does.",
+    "id": "sim-hilton-e4"
+   },
+   "choices": [
+    {
+     "label": "Cut costs, protect the brand, and keep paying interest",
+     "result": "Head office shrinks and moves faster. Marketing and guest standards survive. It is grim work, but coverage stays above one, and time is the thing you bought in 2007.",
+     "effects": {
+      "equity": 6,
+      "cash": 10,
+      "trust": 8
+     },
+     "next": "n4"
+    },
+    {
+     "label": "Ask the lenders for a full restructuring now",
+     "result": "The advisers' fees start at once. Lenders see panic where there was only pain, and they ask for a large share of the equity.",
+     "effects": {
+      "equity": -15,
+      "trust": -12,
+      "cash": 4
+     },
+     "next": "n4b"
+    },
+    {
+     "label": "Hand over the keys and move on",
+     "result": "You explain option value to yourself on the train home. The partner does not accept the memo. There is no large maturity due and the interest is being paid, so there is nothing to surrender to.",
+     "effects": {
+      "equity": -20,
+      "trust": -15
+     },
+     "next": "n4b"
+    }
+   ],
+   "history": "In 2009 Hilton's revenue fell about 15 percent and its EBITDA came in at about half of projections. Blackstone wrote its investment down by about 70 percent. The coverage figures in the exercise are invented."
+  },
+  "n4": {
+   "title": "Early 2010: buying your own debt",
+   "text": "Some of Hilton's junior lenders are tired. They need cash and they do not believe in the recovery. A block of mezzanine debt with a face value of $1.8 billion can be bought at a 54 percent discount.\n\nUsing cash now feels reckless. That is why the price is low.",
+   "exhibit": {
+    "type": "bridge",
+    "items": [
+     {
+      "label": "Face value",
+      "value": 1800,
+      "kind": "total"
+     },
+     {
+      "label": "Discount",
+      "value": 972,
+      "kind": "sub"
+     },
+     {
+      "label": "Cash paid",
+      "value": 828,
+      "kind": "total"
+     }
+    ]
+   },
+   "ask": {
+    "t": "num",
+    "q": "Face value is $1,800M and the discount is 54 percent. How much cash does the repurchase take, in $M?",
+    "answer": 828,
+    "tol": 10,
+    "unit": "$M",
+    "steps": [
+     "Price paid = 100% - 54% = 46% of face",
+     "1,800 x 0.46 = $828M",
+     "Debt erased beyond the cash paid = $972M"
+    ],
+    "why": "The discount is what you save, so you pay the other 46 percent. Buying a senior claim below face shifts value to the equity underneath it.",
+    "id": "sim-hilton-e5"
+   },
+   "choices": [
+    {
+     "label": "Put in new equity and buy the debt at the discount",
+     "result": "You pay cents on the dollar to erase a claim that ranks ahead of you. Interest falls, leverage falls, and the lenders who sold are relieved. In a year, everyone will say it was obvious.",
+     "effects": {
+      "equity": 18,
+      "cash": 4,
+      "trust": 8
+     },
+     "next": "n5"
+    },
+    {
+     "label": "Ask the lenders to convert to equity instead",
+     "result": "Some agree. Debt falls without new cash, but you give away a slice of the recovery just before it arrives.",
+     "effects": {
+      "equity": 4,
+      "cash": 8,
+      "trust": 4
+     },
+     "next": "n5"
+    },
+    {
+     "label": "Keep the cash and do nothing",
+     "result": "The discount closes over the following year. Your cash is safe and so is the full face value you still owe.",
+     "effects": {
+      "equity": -10,
+      "cash": 6
+     },
+     "next": "n5"
+    }
+   ],
+   "history": "In 2010 Hilton's debt was restructured, including the repurchase of $1.8 billion of mezzanine debt at a 54 percent discount. One account puts total debt removed at about $3.5 billion. Another puts the reduction at $4 billion."
+  },
+  "n4b": {
+   "title": "Early 2010: the table you did not need to sit at",
+   "text": "The restructuring talks have a life of their own now. There are four sets of advisers in the room and each one bills by the hour. The senior lenders want equity. The junior lenders want out.\n\nThen a junior lender's banker leans over and mentions, quietly, the price at which his client would sell.",
+   "ask": {
+    "t": "spot",
+    "q": "One line in the adviser's note is wrong. Tap it.",
+    "sentences": [
+     "The mezzanine debt ranks behind the senior loans.",
+     "If it trades at 46 cents, holders expect less than full recovery.",
+     "Buying it at 46 cents raises the company's total debt.",
+     "Every dollar of face value retired moves the equity one dollar closer to being paid."
+    ],
+    "answer": 2,
+    "fix": "Buying debt back and cancelling it lowers total debt by the full face value.",
+    "why": "The cash paid is 46 cents, but the claim that disappears is a full dollar. That gap is why distressed repurchases help the owner.",
+    "id": "sim-hilton-e6"
+   },
+   "choices": [
+    {
+     "label": "Stop the talks and buy the junior debt at the discount",
+     "result": "You turn a negotiation about control into a trade about price. It costs you cash and an apology. The equity is still mostly yours.",
+     "effects": {
+      "equity": 14,
+      "cash": -6,
+      "trust": 6
+     },
+     "next": "n5"
+    },
+    {
+     "label": "Trade a third of the equity for debt forgiveness",
+     "result": "The balance sheet is clean and the deal is safe. The upside now has new owners.",
+     "effects": {
+      "equity": -15,
+      "cash": 12,
+      "trust": 6
+     },
+     "next": "n5"
+    }
+   ],
+   "history": "This branch is a what-if. In reality Blackstone kept control and used the downturn to cut debt, including a discounted repurchase of $1.8 billion of mezzanine debt."
+  },
+  "n5": {
+   "title": "December 2013: the way out",
+   "text": "Travel is back. EBITDA grew 13 percent last year. The IPO window is open and the bankers want to sell shares at $20. At that price Hilton's equity is worth $19.7 billion and the whole enterprise $33.6 billion.\n\nYour investors have been waiting six years. They would like some money. You would like all of the upside.",
+   "exhibit": {
+    "type": "bridge",
+    "items": [
+     {
+      "label": "Enterprise value",
+      "value": 33.6,
+      "kind": "total"
+     },
+     {
+      "label": "Net debt and other claims",
+      "value": 13.9,
+      "kind": "sub"
+     },
+     {
+      "label": "Equity value",
+      "value": 19.7,
+      "kind": "total"
+     }
+    ]
+   },
+   "ask": {
+    "t": "num",
+    "q": "Equity is worth $19,700M at the IPO price and your firm keeps 76.2 percent. What is your remaining stake worth, in $M?",
+    "answer": 15011.4,
+    "tol": 60,
+    "unit": "$M",
+    "steps": [
+     "19,700 x 76.2% = $15,011M"
+    ],
+    "why": "Use equity value, not the $33.6 billion enterprise value. You own shares, and lenders are paid first.",
+    "id": "sim-hilton-e7"
+   },
+   "choices": [
+    {
+     "label": "Float a small piece and keep most of the shares",
+     "result": "The IPO goes well and you still own about three quarters of the company. Now the market sets a price on your stake every day, and you can sell down in steps.",
+     "effects": {
+      "equity": 12,
+      "cash": 8,
+      "trust": 6
+     },
+     "next": "n6"
+    },
+    {
+     "label": "Sell the whole company to a rival in one go",
+     "result": "The bid is full and clean, and the antitrust lawyers are thrilled for years. You get cash now and give up what comes next.",
+     "effects": {
+      "equity": -4,
+      "cash": 18,
+      "trust": 2
+     },
+     "next": "n6b"
+    },
+    {
+     "label": "Wait two more years for a better price",
+     "result": "The business keeps growing, but your fund is old and your investors are restless. Each extra year pulls the IRR down even as the multiple rises.",
+     "effects": {
+      "equity": 4,
+      "cash": -8,
+      "trust": -8
+     },
+     "next": "n6"
+    }
+   ],
+   "history": "Hilton went public on December 11, 2013 at $20 a share, selling about 117.6 million shares. Equity value was $19.7 billion and enterprise value $33.6 billion. Blackstone kept 76.2 percent."
+  },
+  "n6": {
+   "title": "2014 to 2018: how to sell",
+   "text": "You hold a mountain of stock. If you sell it all at once, you move the price against yourself. If you hold it all, one bad year of travel could undo a decade of work.\n\nThe desk calls with a bid for 90 million shares at $22.50.",
+   "ask": {
+    "t": "num",
+    "q": "Total profit was about $14 billion. Say the firm put in $5.6 billion at the start and about $0.8 billion for the debt repurchase. What is the multiple of money?",
+    "answer": 3.1875,
+    "tol": 0.06,
+    "unit": "x",
+    "steps": [
+     "Total invested = 5.6 + 0.8 = $6.4 billion",
+     "Total returned = 6.4 + 14 = $20.4 billion",
+     "20.4 / 6.4 = 3.2x"
+    ],
+    "why": "Profit is not proceeds. Add the capital back before dividing, or you will report 2.2x and undersell a famous deal by a full turn.",
+    "id": "sim-hilton-e8"
+   },
+   "choices": [
+    {
+     "label": "Sell in blocks over several years",
+     "result": "Each sale is a little boring and very profitable. Your investors get cash along the way, and the rest keeps compounding.",
+     "effects": {
+      "equity": 14,
+      "cash": 12,
+      "trust": 8
+     },
+     "next": "end"
+    },
+    {
+     "label": "Refuse every bid and hold to the end",
+     "result": "The final price is fine. The cash came late, so the IRR looks thinner than the multiple, and you spent years with far too much riding on one stock.",
+     "effects": {
+      "equity": 8,
+      "cash": -10,
+      "trust": -6
+     },
+     "next": "end"
+    }
+   ],
+   "history": "Blackstone sold 90 million shares at $22.50 in 2014 and completed its exit in May 2018, with an estimated profit of about $14 billion. The multiple in the exercise uses rounded inputs, not Blackstone's reported figure."
+  },
+  "n6b": {
+   "title": "2014: the clean exit",
+   "text": "The sale has closed. The money is in the bank and your investors are happy. A year later you read that hotel stocks have risen again, and the buyer is having a very good time with your company.\n\nThe partner asks what you would write in the case study.",
+   "choices": [
+    {
+     "label": "A sure price now was worth more to us than an uncertain one later",
+     "result": "A fair answer, and an honest one. You took deal certainty and a better IRR, and gave up a larger multiple.",
+     "effects": {
+      "equity": 4,
+      "trust": 6
+     },
+     "next": "end"
+    },
+    {
+     "label": "We should have rolled over some equity",
+     "result": "Good instinct. Keeping a minority stake is how sellers stay in the upside while still taking cash off the table.",
+     "effects": {
+      "equity": 7,
+      "trust": 4
+     },
+     "next": "end"
+    }
+   ],
+   "history": "This branch is a what-if. Blackstone chose an IPO and sold down in stages."
+  }
+ },
+ "ending": {
+  "text": "Eleven years, one crash and one very large profit. The entry price was high and the leverage was higher. What saved the deal was time to wait, a business that grew without much capital, and the nerve to buy debt when it was cheap.",
+  "lesson": "**LBO returns come from EBITDA growth, debt paydown and the exit multiple.** Leverage only destroys you if cash runs out or a maturity arrives. Long-dated debt and a capital-light model bought Hilton the time that its entry price did not deserve.",
+  "history": "Blackstone took Hilton private in 2007 for about $26 billion with an equity check of roughly 20 percent. It wrote the investment down by about 70 percent, restructured the debt in 2010, listed the company in December 2013 at $20 a share and sold its last shares in May 2018. The estimated profit was about $14 billion.",
+  "sources": [
+   {
+    "title": "Vintage private equity: Blackstone and Hilton (Bocconi Students Investment Club)",
+    "url": "https://bsic.it/vintage-private-equity-the-best-leveraged-buyout-ever-blackstone-x-hilton/"
+   },
+   {
+    "title": "Blackstone and Hilton, PEI feature (Blackstone)",
+    "url": "https://www.blackstone.com/wp-content/uploads/sites/2/2019/03/pei_blackstone_hilton.pdf"
+   }
+  ]
+ }
+}

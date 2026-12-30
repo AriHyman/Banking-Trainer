@@ -1,0 +1,3424 @@
+{
+ "id": "ev",
+ "title": "Equity value and enterprise value",
+ "short": "EV basics",
+ "blurb": "Two prices for one company: what the owners hold, and what the business is worth to everyone.",
+ "lessons": [
+  {
+   "id": "ev-1",
+   "title": "Two prices for one company",
+   "goal": "Explain equity value and enterprise value to someone who has never opened a balance sheet.",
+   "steps": [
+    {
+     "t": "predict",
+     "id": "ev-1-e1",
+     "q": "Rosa's food truck is for sale. The truck business itself (truck, recipes, regulars) is worth $100,000. The business also owes the bank $30,000 and has $10,000 in the cash tin. What should you pay Rosa for her ownership? Guess in $ thousands.",
+     "min": 40,
+     "max": 140,
+     "step": 5,
+     "unit": "$",
+     "answer": 80,
+     "close": 5,
+     "reveal": "$80 thousand. You get a $100k business plus $10k of cash, but you also take on a $30k loan. So her ownership is worth 100 + 10 - 30 = 80. You just did a valuation bridge."
+    },
+    {
+     "t": "teach",
+     "title": "Two questions, two answers",
+     "body": "A company can be priced in two ways.\n\n**Equity value** answers: what is the *owners'* stake worth? For Rosa, $80k.\n\n**Enterprise value** answers: what is the *business itself* worth, no matter who paid for it? For the truck, $100k.\n\nNeither number is wrong. They measure different things, for different people.",
+     "visual": {
+      "type": "bridge",
+      "items": [
+       {
+        "label": "Equity value ($k)",
+        "value": 80,
+        "kind": "total"
+       },
+       {
+        "label": "Loan",
+        "value": 30,
+        "kind": "add"
+       },
+       {
+        "label": "Cash",
+        "value": 10,
+        "kind": "sub"
+       },
+       {
+        "label": "Enterprise value ($k)",
+        "value": 100,
+        "kind": "total"
+       }
+      ]
+     },
+     "say": "Equity value is what the shareholders own. Enterprise value is what the business is worth to everyone who funded it."
+    },
+    {
+     "t": "bucket",
+     "id": "ev-1-e2",
+     "q": "Rosa's truck again. Is each item part of the core business, or a side item?",
+     "buckets": [
+      "Core business",
+      "Side item"
+     ],
+     "items": [
+      [
+       "The truck and grill",
+       0
+      ],
+      [
+       "The $10,000 sitting in the cash tin",
+       1
+      ],
+      [
+       "The secret salsa recipe",
+       0
+      ],
+      [
+       "The regular lunch customers",
+       0
+      ],
+      [
+       "Shares of a tech company Rosa bought on a whim",
+       1
+      ]
+     ],
+     "why": "Ask whether the truck could still sell lunch tomorrow without the item. Spare cash and a stock punt do not cook anything, so they are side items."
+    },
+    {
+     "t": "teach",
+     "title": "Equity value on the stock market",
+     "body": "For a public company, the market does the math all day long.\n\n`Equity value = share price x shares outstanding`\n\nPeople also call it **market capitalization**, or market cap. When a headline says \"a $10 billion company\", it nearly always means this number.",
+     "visual": {
+      "type": "formula",
+      "text": "Equity value = share price x diluted shares"
+     },
+     "say": "Equity value is share price times share count."
+    },
+    {
+     "t": "num",
+     "id": "ev-1-e3",
+     "q": "Harbor Bikes has 40 million shares. Each trades at $25. What is its equity value?",
+     "answer": 1000,
+     "tol": 0,
+     "unit": "$M",
+     "steps": [
+      "Share price x shares",
+      "$25 x 40M = $1,000M"
+     ],
+     "why": "Price times count. A high share price alone tells you nothing about size, because you also need to know how many shares exist."
+    },
+    {
+     "t": "mcq",
+     "id": "ev-1-e4",
+     "q": "Company A trades at $400 a share. Company B trades at $20 a share. Which is the bigger company by equity value?",
+     "choices": [
+      "You cannot tell without the number of shares",
+      "Company A, because each of its shares costs more",
+      "Company B, because cheaper shares are easier to buy",
+      "They are equal once you adjust for the share price"
+     ],
+     "answer": 0,
+     "why": "A slice price means nothing until you know how many slices were cut. Reading share price as size is a classic beginner mistake."
+    },
+    {
+     "t": "teach",
+     "title": "Enterprise value sees past the financing",
+     "body": "Two identical trucks sit side by side. One owner borrowed to buy hers. The other paid cash. The *owners'* stakes differ, but the trucks sell the same lunches.\n\n**Enterprise value** looks through who funded what. It puts everyone's claim back in (lenders too) and takes the spare cash out.",
+     "visual": {
+      "type": "compare",
+      "left": {
+       "title": "Truck with no loan",
+       "items": [
+        "Enterprise value $100k",
+        "Loan $0",
+        "Equity value $100k"
+       ]
+      },
+      "right": {
+       "title": "Truck with a $30k loan",
+       "items": [
+        "Enterprise value $100k",
+        "Loan $30k",
+        "Equity value $70k"
+       ]
+      }
+     },
+     "say": "Same truck, same enterprise value, whoever paid for it."
+    },
+    {
+     "t": "fill",
+     "id": "ev-1-e5",
+     "q": "Complete the pair of definitions.",
+     "text": "Equity value belongs to the {{0}}. Enterprise value is the worth of the {{1}} to {{2}} investors, including lenders.",
+     "answers": [
+      "shareholders",
+      "core business",
+      "all"
+     ],
+     "distractors": [
+      "cash balance",
+      "managers",
+      "new"
+     ],
+     "why": "The two values differ on two things: what is counted (everything vs the core business) and who is counted (shareholders vs everyone)."
+    },
+    {
+     "t": "num",
+     "id": "ev-1-e6",
+     "q": "You buy a $900,000 house using a $650,000 mortgage and your own money for the rest. If the whole house is like enterprise value, what is your equity? Answer in $ thousands.",
+     "answer": 250,
+     "tol": 0,
+     "unit": "$",
+     "steps": [
+      "House value - mortgage",
+      "900 - 650 = 250"
+     ],
+     "why": "The house is worth $900k whoever funds it. Your stake is only what is left after the lender. People who say the equity is $900k forget the bank gets paid first."
+    },
+    {
+     "t": "intern",
+     "id": "ev-1-e7",
+     "q": "Sam, summer analyst, says this. How do you reply?",
+     "claim": "I looked up the market cap, so I know what the whole business is worth. Lenders are just creditors, they do not affect the value.",
+     "choices": [
+      "Right, and that is why bankers ignore debt when they compare two companies in one sector",
+      "Market cap already includes the debt, because investors read the balance sheet before buying",
+      "Close, but you should use book equity from the balance sheet for the shareholders' slice",
+      "Market cap is only the shareholders' slice, so add back the lenders' claim"
+     ],
+     "answer": 3,
+     "why": "Shareholders know about the debt, but they pay for what is left *after* it. To see the whole business you have to put the lenders' share back in."
+    },
+    {
+     "t": "event",
+     "title": "Volkswagen, for one day, the biggest company on earth",
+     "year": 2008,
+     "body": "In October 2008 Porsche revealed it held 42.6% of Volkswagen's ordinary shares plus cash-settled options over another 31.5%. The state of Lower Saxony held about 20%. Under 6% of the shares were left to trade, while roughly 12% had been sold short. Short sellers scrambled. The price ran from about 211 euros to over 1,000 euros in two days and VW was briefly the most valuable listed company in the world. The factories had not changed at all.",
+     "point": "Equity value is only the last traded price times the share count. When few shares really trade, that price can say little about the business.",
+     "sources": [
+      {
+       "title": "International Banker: The Volkswagen short squeeze (2008)",
+       "url": "https://internationalbanker.com/history-of-financial-crises/the-volkswagen-short-squeeze-2008/"
+      },
+      {
+       "title": "Harvard Law School Forum: Evidence from the Volkswagen short squeeze",
+       "url": "https://corpgov.law.harvard.edu/2021/09/15/market-efficiency-and-limits-to-arbitrage-evidence-from-the-volkswagen-short-squeeze/"
+      }
+     ]
+    },
+    {
+     "t": "tf",
+     "id": "ev-1-e8",
+     "q": "During the squeeze, the jump in VW's share price showed that its car business had become about five times more valuable in two days.",
+     "answer": false,
+     "why": "Nothing happened to the car business. A shortage of tradable shares moved the price, and price times share count did the rest."
+    },
+    {
+     "t": "match",
+     "id": "ev-1-e9",
+     "q": "Match each phrase to what it means.",
+     "pairs": [
+      [
+       "Sticker price of the shares",
+       "Equity value"
+      ],
+      [
+       "Worth of the operations to all funders",
+       "Enterprise value"
+      ],
+      [
+       "Funding that must be paid back",
+       "Debt"
+      ],
+      [
+       "Money left over in the bank",
+       "Excess cash"
+      ]
+     ],
+     "why": "Get these four straight and the rest of the unit is just adding and subtracting."
+    }
+   ]
+  },
+  {
+   "id": "ev-2",
+   "title": "Counting every share",
+   "goal": "Turn a basic share count into a diluted one with the treasury stock method.",
+   "steps": [
+    {
+     "t": "teach",
+     "title": "Shares that might exist",
+     "body": "Harbor Bikes pays staff partly with **stock options**: the right to buy a brand-new share at a fixed **exercise price**. If the market price is higher, using the option is free money.\n\n**Basic shares** are the ones that exist today. **Diluted shares** add the ones that would appear if these rights were used.",
+     "say": "Basic is what exists. Diluted adds what would exist if everyone with a good deal took it."
+    },
+    {
+     "t": "predict",
+     "id": "ev-2-e1",
+     "q": "Harbor trades at $30. Staff hold 10 million options with a $12 exercise price. By how many million shares does the diluted count rise?",
+     "min": 0,
+     "max": 10,
+     "step": 0.5,
+     "unit": "M shares",
+     "answer": 6,
+     "close": 0.5,
+     "reveal": "6 million. Ten million new shares appear, but the staff pay in 10M x $12 = $120M. The convention says the company spends that money buying back shares at $30, which removes 4 million."
+    },
+    {
+     "t": "teach",
+     "title": "The treasury stock method",
+     "body": "Three moves, always the same:\n\n- Options in the money are used, so new shares appear.\n- The company collects the exercise price on each one.\n- It uses that cash to buy back shares at today's price.\n\nWhat is left is the **net dilution**. Real companies may spend the money elsewhere. The buyback is a convention that keeps everyone comparable.",
+     "visual": {
+      "type": "formula",
+      "text": "Net new shares = options x (1 - exercise price / share price)"
+     },
+     "say": "New shares, minus the shares the option money buys back."
+    },
+    {
+     "t": "order",
+     "id": "ev-2-e2",
+     "q": "Put the treasury stock method in order.",
+     "items": [
+      "Check that the exercise price is below the share price",
+      "Create one new share for each option",
+      "Multiply options by the exercise price to get cash received",
+      "Divide that cash by the current share price to get shares bought back",
+      "Add new shares minus repurchased shares to the basic count"
+     ],
+     "why": "The in-the-money test comes first. Skip it and you will \"dilute\" with options nobody would use."
+    },
+    {
+     "t": "num",
+     "id": "ev-2-e3",
+     "q": "Alder Labs has 100 million basic shares at $20. It has 8 million options with a $5 exercise price. What is the diluted share count, in millions?",
+     "answer": 106,
+     "tol": 0.01,
+     "unit": "M shares",
+     "steps": [
+      "New shares: 8M",
+      "Cash in: 8M x $5 = $40M",
+      "Bought back: $40M / $20 = 2M",
+      "Diluted: 100 + 8 - 2 = 106M"
+     ],
+     "why": "Adding all 8 million forgets that staff pay to exercise. The 2 million bought back brings net dilution to 6 million."
+    },
+    {
+     "t": "teach",
+     "title": "In or out of the money",
+     "body": "An option with an exercise price **below** the share price is **in the money**. One **above** it is **out of the money**. Nobody pays $50 for a share they can buy at $20, so out-of-the-money options add **zero** shares.\n\nCompanies grant options every year at different prices. So test each batch, called a **tranche**, on its own.",
+     "say": "Test each tranche separately. Out of the money means zero."
+    },
+    {
+     "t": "spot",
+     "id": "ev-2-e4",
+     "q": "Share price is $40. One cell in this option table is wrong. Tap it.",
+     "table": {
+      "head": [
+       "Tranche",
+       "Options (M)",
+       "Exercise price",
+       "Net new shares (M)"
+      ],
+      "rows": [
+       [
+        "A",
+        "4.0",
+        "$10",
+        "3.0"
+       ],
+       [
+        "B",
+        "6.0",
+        "$30",
+        "1.5"
+       ],
+       [
+        "C",
+        "5.0",
+        "$50",
+        "1.0"
+       ],
+       [
+        "D",
+        "2.0",
+        "$20",
+        "1.0"
+       ]
+      ]
+     },
+     "answer": [
+      2,
+      3
+     ],
+     "fix": "Tranche C should be 0. Its $50 exercise price is above the $40 share price.",
+     "why": "The formula would give 5 x (1 - 50/40) = -1.25, a sign that something is off. Out-of-the-money options are never exercised, so they add nothing."
+    },
+    {
+     "t": "mcq",
+     "id": "ev-2-e5",
+     "q": "Why does the method assume the company buys back shares with the option money?",
+     "choices": [
+      "Companies are required by law to repurchase after each exercise",
+      "It is a shared convention that keeps diluted counts comparable",
+      "It cancels the dilution so that basic and diluted counts match",
+      "It raises the share price enough to cover the staff's tax bill"
+     ],
+     "answer": 1,
+     "why": "Nobody forces the company to buy anything. The assumption gives one consistent answer and credits the cash received."
+    },
+    {
+     "t": "intern",
+     "id": "ev-2-e6",
+     "q": "Sam, summer analyst, says this. How do you reply?",
+     "claim": "Our target has options, but the acquirer is offering a big premium. I will still run the treasury stock method at the current share price.",
+     "choices": [
+      "Use the exercise price, because that is the amount the option holders will be paid out",
+      "Use the current price, because the offer is not final until the deal has been signed",
+      "Use the average of the two prices, because the deal could still fall through before closing",
+      "Use the offer price, because more options are in the money and dilute more at that price"
+     ],
+     "answer": 3,
+     "why": "A higher price pulls more tranches into the money and means fewer shares bought back. In a deal, dilution is measured at the offer price."
+    },
+    {
+     "t": "chain",
+     "id": "ev-2-e7",
+     "q": "Harbor's share price rises from $30 to $60. The 10 million options at $12 stay the same. Trace it.",
+     "links": [
+      {
+       "label": "Cash received from exercising",
+       "choices": [
+        "up",
+        "down",
+        "no change"
+       ],
+       "answer": 2,
+       "note": "Still 10M x $12 = $120M."
+      },
+      {
+       "label": "Shares bought back",
+       "choices": [
+        "up",
+        "down",
+        "no change"
+       ],
+       "answer": 1,
+       "note": "$120M now buys only 2M shares, not 4M."
+      },
+      {
+       "label": "Net dilution",
+       "choices": [
+        "up",
+        "down",
+        "no change"
+       ],
+       "answer": 0,
+       "note": "10 - 2 = 8M, up from 6M."
+      },
+      {
+       "label": "Diluted equity value",
+       "choices": [
+        "up",
+        "down",
+        "no change"
+       ],
+       "answer": 0,
+       "note": "Both the price and the count went up."
+      }
+     ],
+     "why": "Dilution grows as the share price rises, because the same exercise money buys back fewer shares."
+    },
+    {
+     "t": "num",
+     "id": "ev-2-e8",
+     "q": "A company has 1,000 shares at $50 and 40 options with a $65 exercise price. What is its diluted equity value, in dollars?",
+     "answer": 50000,
+     "tol": 0,
+     "unit": "$",
+     "steps": [
+      "$65 is above $50, so the options are out of the money",
+      "Diluted shares stay at 1,000",
+      "1,000 x $50 = $50,000"
+     ],
+     "why": "This is a favorite interview trap. The options are out of the money, so basic and diluted are the same."
+    },
+    {
+     "t": "gen",
+     "id": "ev-2-e9",
+     "gen": "tsm"
+    },
+    {
+     "t": "fill",
+     "id": "ev-2-e10",
+     "q": "Say it back.",
+     "text": "Options are included only when the exercise price is {{0}} the share price. The company uses the {{1}} to {{2}} shares.",
+     "answers": [
+      "below",
+      "proceeds",
+      "repurchase"
+     ],
+     "distractors": [
+      "above",
+      "dividends",
+      "split"
+     ],
+     "why": "If you can say this sentence cleanly, you can answer any version of the options question."
+    }
+   ]
+  },
+  {
+   "id": "ev-3",
+   "title": "RSUs, converts and other new shares",
+   "goal": "Handle every security that can turn into stock, and know which method goes with which.",
+   "steps": [
+    {
+     "t": "teach",
+     "title": "Three methods, one question",
+     "body": "Every dilutive security asks: *will this become a share, and does anyone pay for it?*\n\n- **Holder pays**: treasury stock method. Options and warrants.\n- **Holder swaps a bond or preferred share**: if-converted method. Convertibles.\n- **Nobody pays or swaps**: just add them. Restricted stock units (RSUs).",
+     "visual": {
+      "type": "table",
+      "head": [
+       "Security",
+       "Method"
+      ],
+      "rows": [
+       [
+        "Options, warrants",
+        "Treasury stock method"
+       ],
+       [
+        "Convertible bonds, convertible preferred",
+        "If-converted"
+       ],
+       [
+        "RSUs",
+        "Straight addition"
+       ]
+      ]
+     },
+     "say": "Pay, swap, or just add."
+    },
+    {
+     "t": "bucket",
+     "id": "ev-3-e1",
+     "q": "Sort each security by the method you would use.",
+     "buckets": [
+      "Treasury stock",
+      "If-converted",
+      "Just add"
+     ],
+     "items": [
+      [
+       "Employee stock options",
+       0
+      ],
+      [
+       "Convertible bonds",
+       1
+      ],
+      [
+       "Restricted stock units",
+       2
+      ],
+      [
+       "Warrants issued to a lender",
+       0
+      ],
+      [
+       "Convertible preferred stock",
+       1
+      ],
+      [
+       "Restricted stock not yet in the basic count",
+       2
+      ]
+     ],
+     "why": "Warrants work like options because the holder pays to exercise. RSUs have no exercise price, so there is no money and no buyback."
+    },
+    {
+     "t": "teach",
+     "title": "RSUs and performance shares",
+     "body": "An **RSU** is a promise of a real share once an employee has stayed long enough. No payment, so add the full count.\n\n**Performance shares** arrive only if a target is met, often a share price. Target met: add them. Target missed: ignore them. They do *not* turn into debt.\n\nBefore adding RSUs, check they are not already in the basic count."
+    },
+    {
+     "t": "num",
+     "id": "ev-3-e2",
+     "q": "Birch Foods has 50 million basic shares at $18, 1.5 million RSUs, and 2 million performance shares that only pay out above $25. How many diluted shares, in millions?",
+     "answer": 51.5,
+     "tol": 0.001,
+     "unit": "M shares",
+     "steps": [
+      "Basic: 50M",
+      "RSUs: + 1.5M",
+      "Performance shares: $18 is below $25, so 0",
+      "Diluted: 51.5M"
+     ],
+     "why": "The price test fails, so performance shares count as nothing. RSUs have no price test at all."
+    },
+    {
+     "t": "predict",
+     "id": "ev-3-e3",
+     "q": "A firm has $200M of convertible bonds. Each bond has a $1,000 face value and can convert at $25 a share. The stock trades at $40. How many million new shares?",
+     "min": 0,
+     "max": 20,
+     "step": 1,
+     "unit": "M shares",
+     "answer": 8,
+     "close": 1,
+     "reveal": "8 million. $200M / $1,000 = 200,000 bonds. Each becomes $1,000 / $25 = 40 shares. 200,000 x 40 = 8 million. The $40 price only told you *whether* they convert, not how many shares you get."
+    },
+    {
+     "t": "teach",
+     "title": "The if-converted method",
+     "body": "A **convertible bond** pays interest like a normal bond, but the holder can swap it for shares.\n\n- Share price **above** the conversion price: count the shares, and count **no debt**.\n- Share price **below** it: count **debt**, and no shares.\n\nNever both. And no treasury stock method, because the holder hands over the bond, not cash.",
+     "visual": {
+      "type": "formula",
+      "text": "New shares = (total face / par per bond) x (par per bond / conversion price)"
+     },
+     "say": "A convert is debt or shares, never both."
+    },
+    {
+     "t": "spot",
+     "id": "ev-3-e4",
+     "q": "One sentence in this associate's note is wrong. Tap it.",
+     "sentences": [
+      "The convert has a $30 conversion price and the stock trades at $45.",
+      "It is in the money, so we count the underlying shares.",
+      "We also keep the bond's face value in debt to be conservative.",
+      "No exercise cash comes in, so there is no buyback to model."
+     ],
+     "answer": 2,
+     "fix": "Remove the bond from debt once you count its shares.",
+     "why": "Counting both double-counts one claim. It is not conservative, it is wrong, and it is the most common error in real comps."
+    },
+    {
+     "t": "num",
+     "id": "ev-3-e5",
+     "q": "Same $200M convert at a $25 conversion price, but the stock falls to $19. How much goes into debt in the bridge?",
+     "answer": 200,
+     "tol": 0,
+     "unit": "$M",
+     "steps": [
+      "$19 is below $25, so nobody converts",
+      "New shares: 0",
+      "Count the full $200M as debt"
+     ],
+     "why": "Out of the money, a convert is just a bond. Ignoring it altogether would make a lender vanish."
+    },
+    {
+     "t": "teach",
+     "title": "Which options count?",
+     "body": "Filings list options **outstanding** (all of them) and options **exercisable** (those staff may use today).\n\nMost bankers use **outstanding**, because unvested awards often vest or roll over when a company is sold. Others argue for exercisable, because vesting is not certain. Either can be defended. Mixing them across companies cannot.",
+     "say": "Pick outstanding or exercisable, and use the same one for every company."
+    },
+    {
+     "t": "mcq",
+     "id": "ev-3-e6",
+     "q": "A company has 1 million options outstanding but only 600,000 exercisable. What is the best practice?",
+     "choices": [
+      "Always use exercisable, since the other options do not exist yet",
+      "Average the two counts, because the truth sits somewhere between",
+      "Choose one definition and apply it to every company in the set",
+      "Use whichever count gives the lower diluted equity value today"
+     ],
+     "answer": 2,
+     "why": "There is no single right answer, but consistency is not optional. Most banks default to outstanding."
+    },
+    {
+     "t": "intern",
+     "id": "ev-3-e7",
+     "q": "Sam, summer analyst, says this. How do you reply?",
+     "claim": "The convert has a $1,000 par and a $50 conversion price, so with 10,000 bonds we add 200,000 shares. Done.",
+     "choices": [
+      "Check the share price first, because below $50 the bonds stay in debt",
+      "Use the treasury stock method next, because the bonds raise $10M in cash",
+      "Divide par by the share price instead, because that sets the share count",
+      "Halve the shares, because only about half of holders usually convert"
+     ],
+     "answer": 0,
+     "why": "The arithmetic is right, but the decision was skipped. Without the current share price you cannot say whether any shares are created."
+    },
+    {
+     "t": "tf",
+     "id": "ev-3-e8",
+     "q": "Warrants are treated the same way as employee stock options when you compute diluted shares.",
+     "answer": true,
+     "why": "Both give the right to buy a new share for cash at a set price, so both use the treasury stock method. The holder is different, the math is not."
+    },
+    {
+     "t": "gen",
+     "id": "ev-3-e9",
+     "gen": "if-converted"
+    },
+    {
+     "t": "match",
+     "id": "ev-3-e10",
+     "q": "Match each security to how it behaves when its price test fails.",
+     "pairs": [
+      [
+       "Options",
+       "Ignored completely, with no debt"
+      ],
+      [
+       "Convertible bonds",
+       "Counted as debt at face value"
+      ],
+      [
+       "Convertible preferred",
+       "Counted as preferred stock"
+      ],
+      [
+       "RSUs",
+       "No price test, so always added"
+      ]
+     ],
+     "why": "Only the converts leave something behind, because a holder already gave the company money for them."
+    }
+   ]
+  },
+  {
+   "id": "ev-4",
+   "title": "Building the bridge",
+   "goal": "Walk from equity value to enterprise value with cash, debt and preferred stock, and say why each line is there.",
+   "steps": [
+    {
+     "t": "mcq",
+     "id": "ev-4-e1",
+     "q": "Before any theory. Two bakeries have the same $50M equity value and identical shops. Bakery X owes $30M. Bakery Y owes nothing. Neither has cash. Which *business* is the market pricing higher?",
+     "choices": [
+      "Bakery Y, because owing nothing always makes a business worth more in total",
+      "Bakery X, because its owners and lenders together hold more value",
+      "They are priced the same, because the two equity values are both $50M",
+      "Neither, because you would need to know the interest rate on the debt"
+     ],
+     "answer": 1,
+     "why": "X's business supports $80M of claims, Y's only $50M. You judged enterprise value without using the name."
+    },
+    {
+     "t": "teach",
+     "title": "The basic bridge",
+     "body": "Start with equity value. Then:\n\n- **Add debt**: lenders have a claim on the business too.\n- **Add preferred stock**: another group ahead of common shareholders.\n- **Add noncontrolling interests**: next lesson.\n- **Subtract cash**: it is not part of the operations.",
+     "visual": {
+      "type": "bridge",
+      "items": [
+       {
+        "label": "Equity value",
+        "value": 1200,
+        "kind": "total"
+       },
+       {
+        "label": "Debt",
+        "value": 400,
+        "kind": "add"
+       },
+       {
+        "label": "Preferred stock",
+        "value": 100,
+        "kind": "add"
+       },
+       {
+        "label": "Cash",
+        "value": 250,
+        "kind": "sub"
+       },
+       {
+        "label": "Enterprise value",
+        "value": 1450,
+        "kind": "total"
+       }
+      ]
+     },
+     "say": "Equity value plus debt, plus preferred, plus noncontrolling interests, minus cash."
+    },
+    {
+     "t": "num",
+     "id": "ev-4-e2",
+     "q": "Equity value $900M, debt $350M, preferred stock $50M, cash $200M. Enterprise value?",
+     "answer": 1100,
+     "tol": 0,
+     "unit": "$M",
+     "steps": [
+      "900 + 350 + 50 = 1,300",
+      "1,300 - 200 = 1,100"
+     ],
+     "why": "Debt and preferred are other investors' claims, so they go in. Cash is not operations, so it comes out."
+    },
+    {
+     "t": "teach",
+     "title": "Why add debt?",
+     "body": "Shareholders are paid last. The price they pay already allows for the lenders ahead of them. To see the *whole* business, put the lenders back.\n\nThere is a deal reason too. Most loans must be repaid or refinanced when a company changes hands, so a buyer normally deals with the debt.\n\nAnd consistency: if you add it for one company, add it for all.",
+     "say": "Debt is another investor group's claim on the same business."
+    },
+    {
+     "t": "teach",
+     "title": "Why subtract cash?",
+     "body": "Spare cash does not make or sell anything. It is a side item that comes with the shares.\n\nA buyer who pays for the shares also gets the cash, which softens the price.\n\nStrictly, you should remove only **excess** cash, because every business needs some in the till. But companies rarely disclose the minimum, so in practice everyone removes it all.",
+     "say": "In theory excess cash. In practice, all of it."
+    },
+    {
+     "t": "num",
+     "id": "ev-4-e3",
+     "q": "Cove Cafes has a $600M equity value, $150M of debt and $90M of cash. It says it needs $25M of cash to run its tills. What would the strict version of enterprise value be?",
+     "answer": 685,
+     "tol": 0,
+     "unit": "$M",
+     "steps": [
+      "Excess cash: 90 - 25 = 65",
+      "600 + 150 - 65 = 685"
+     ],
+     "why": "The everyday version gives $660M. The strict one leaves the working $25M inside the business. In an interview, state the rule and then the shortcut."
+    },
+    {
+     "t": "teach",
+     "title": "Why add preferred stock?",
+     "body": "**Preferred stock** is called stock but acts a lot like debt. It pays a fixed dividend, ranks ahead of common shareholders, and usually has to be redeemed or dealt with in a sale.\n\nWe want the *common* shareholders' value on one side, so preferred joins the other claims."
+    },
+    {
+     "t": "spot",
+     "id": "ev-4-e4",
+     "q": "This bridge has one wrong cell. Tap it.",
+     "table": {
+      "head": [
+       "Line",
+       "Amount ($M)",
+       "Direction"
+      ],
+      "rows": [
+       [
+        "Equity value",
+        "2,000",
+        "Start"
+       ],
+       [
+        "Debt",
+        "600",
+        "Add"
+       ],
+       [
+        "Preferred stock",
+        "150",
+        "Subtract"
+       ],
+       [
+        "Cash",
+        "300",
+        "Subtract"
+       ],
+       [
+        "Enterprise value",
+        "2,450",
+        "Result"
+       ]
+      ]
+     },
+     "answer": [
+      2,
+      2
+     ],
+     "fix": "Preferred stock should be added.",
+     "why": "2,000 + 600 + 150 - 300 = 2,450, so the total was right and the label was wrong. Preferred holders are another investor group, so they are added."
+    },
+    {
+     "t": "intern",
+     "id": "ev-4-e5",
+     "q": "Sam, summer analyst, says this. How do you reply?",
+     "claim": "Cash gets subtracted because it is the opposite of debt. The company could always use it to pay the loans off tomorrow.",
+     "choices": [
+      "Cash comes out because it is not an operating asset, whatever the debt is",
+      "Exactly, which is why we should also subtract inventory that could be sold to pay lenders",
+      "Cash comes out because auditors do not verify it, so investors give it no value at all",
+      "True, but only when the cash balance is larger than the total debt of the company"
+     ],
+     "answer": 0,
+     "why": "Netting works in the arithmetic, but it is not the reason. Many bonds have limits or penalties on early repayment."
+    },
+    {
+     "t": "event",
+     "title": "Microsoft buys LinkedIn, cash included",
+     "year": 2016,
+     "body": "Microsoft agreed to buy LinkedIn for $196 a share, all in cash. It described the $26.2 billion price as \"inclusive of LinkedIn's net cash\". In other words, the headline paid for the shares, and those shares came with more cash than debt. Microsoft said it would fund the deal mainly with new borrowing.",
+     "point": "A headline price is usually an equity value. When the target has net cash, the price paid for the *business* is lower than the headline.",
+     "sources": [
+      {
+       "title": "Microsoft: Microsoft to acquire LinkedIn",
+       "url": "https://news.microsoft.com/source/2016/06/13/microsoft-to-acquire-linkedin"
+      }
+     ]
+    },
+    {
+     "t": "mcq",
+     "id": "ev-4-e6",
+     "q": "A target has net cash, like LinkedIn did. How does its enterprise value compare with its equity value?",
+     "choices": [
+      "Higher, because cash makes the overall company more valuable",
+      "Equal, because cash is already part of the price of the shares",
+      "Undefined, because enterprise value only works for borrowers",
+      "Lower, because removing net cash leaves just the operations"
+     ],
+     "answer": 3,
+     "why": "Net cash means cash exceeds debt and similar claims, so the bridge goes down. Equity value includes the cash, enterprise value does not."
+    },
+    {
+     "t": "lab",
+     "id": "ev-4-e7",
+     "lab": "ev-bridge",
+     "q": "Bend the bridge",
+     "task": "Set debt equal to cash and see which two numbers match. Then raise cash until enterprise value drops below zero. Write down what you had to do to get there."
+    },
+    {
+     "t": "gen",
+     "id": "ev-4-e8",
+     "gen": "ev-bridge"
+    },
+    {
+     "t": "fill",
+     "id": "ev-4-e9",
+     "q": "Reverse it. You have a value for the business and want the value of the shares.",
+     "text": "Equity value = enterprise value {{0}} debt and preferred stock {{1}} cash",
+     "answers": [
+      "minus",
+      "plus"
+     ],
+     "distractors": [
+      "times",
+      "divided by"
+     ],
+     "why": "Going back, every sign flips. Pay the lenders and preferred holders first, then add the cash that comes with the shares."
+    }
+   ]
+  },
+  {
+   "id": "ev-5",
+   "title": "The lines that trip people up",
+   "goal": "Handle partly owned companies, leases, pensions, and tax losses in the bridge.",
+   "steps": [
+    {
+     "t": "predict",
+     "id": "ev-5-e1",
+     "q": "Parent owns 80% of a subsidiary. The subsidiary earns $50M of revenue. How much of it appears in the parent's reported revenue?",
+     "min": 0,
+     "max": 60,
+     "step": 5,
+     "unit": "$M",
+     "answer": 50,
+     "close": 2,
+     "reveal": "All $50M. Once you control a company (usually over 50%), you report 100% of its sales and costs, then hand back the outsiders' share of profit near the bottom."
+    },
+    {
+     "t": "teach",
+     "title": "Noncontrolling interests",
+     "body": "The parent reports 100% of a company it controls. But its *equity value* only includes the part it owns, say 80%.\n\nSo EV / revenue would compare 80% of the value with 100% of the sales. The fix: **add the noncontrolling interest** (the outsiders' 20%). Now both sides show 100%.\n\nThe outsiders are also another investor group.",
+     "say": "The sales are counted at 100%, so the value must be too."
+    },
+    {
+     "t": "num",
+     "id": "ev-5-e2",
+     "q": "Parent's equity value is $900M. It owns 75% of a subsidiary worth $240M in total. No debt or cash anywhere. What is enterprise value?",
+     "answer": 960,
+     "tol": 0,
+     "unit": "$M",
+     "steps": [
+      "Outsiders own 25%: 0.25 x 240 = 60",
+      "900 + 60 = 960"
+     ],
+     "why": "The parent's equity value already holds its 75%. You add only the slice it does **not** own. Adding the full $240M would double-count."
+    },
+    {
+     "t": "teach",
+     "title": "The opposite case: minority stakes",
+     "body": "Own roughly 20% to 50% and you have influence, not control. This is an **equity investment**, or associate. None of its revenue or EBITDA appears in yours.\n\nBut your share price does include the stake. So **subtract** it. Again, both sides now match, this time at 0%.",
+     "visual": {
+      "type": "compare",
+      "left": {
+       "title": "You own 80%",
+       "items": [
+        "Sales counted: 100%",
+        "Equity value includes: 80%",
+        "Fix: add the missing 20%"
+       ]
+      },
+      "right": {
+       "title": "You own 30%",
+       "items": [
+        "Sales counted: 0%",
+        "Equity value includes: 30%",
+        "Fix: subtract the 30%"
+       ]
+      }
+     },
+     "say": "Over 50%, add what you do not own. Under 50%, subtract what you do own."
+    },
+    {
+     "t": "chain",
+     "id": "ev-5-e3",
+     "q": "A parent owns 30% of an associate. The associate's value doubles, and nothing else changes. Follow the parent's numbers.",
+     "links": [
+      {
+       "label": "Parent's equity value",
+       "choices": [
+        "up",
+        "down",
+        "no change"
+       ],
+       "answer": 0,
+       "note": "The stake belongs to the shareholders, so they gain."
+      },
+      {
+       "label": "Parent's reported EBITDA",
+       "choices": [
+        "up",
+        "down",
+        "no change"
+       ],
+       "answer": 2,
+       "note": "Associates never enter EBITDA."
+      },
+      {
+       "label": "Amount subtracted in the bridge",
+       "choices": [
+        "up",
+        "down",
+        "no change"
+       ],
+       "answer": 0,
+       "note": "The investment line is bigger, at market value."
+      },
+      {
+       "label": "Parent's enterprise value",
+       "choices": [
+        "up",
+        "down",
+        "no change"
+       ],
+       "answer": 2,
+       "note": "The two increases cancel. The core business did not change."
+      }
+     ],
+     "why": "If you forget to subtract the stake, enterprise value would rise although the business is the same."
+    },
+    {
+     "t": "teach",
+     "title": "Other claims that act like debt",
+     "body": "Some items are not called debt but fund the business for years:\n\n- **Finance leases** (once called capital leases): fixed payments, like a loan.\n- **Unfunded pensions**: money owed to retirees that has not been set aside.\n- **Big restructuring or environmental bills**: sizable, and not part of normal trading.\n\nThese are usually added. Banks differ, so be consistent."
+    },
+    {
+     "t": "teach",
+     "title": "Items that act like cash",
+     "body": "- **Short and long-term investments**: subtract if they could be sold.\n- **Equity investments**: subtract.\n- **Net operating losses** (NOLs): past losses that reduce future tax bills. Many subtract their value because they are an asset outside operations.\n\nAll are judgment calls. In a first answer, say the simple formula, and offer these only if asked."
+    },
+    {
+     "t": "bucket",
+     "id": "ev-5-e4",
+     "q": "Going from equity value to enterprise value, what do you do with each?",
+     "buckets": [
+      "Add",
+      "Subtract",
+      "Leave alone"
+     ],
+     "items": [
+      [
+       "Unfunded pension obligation",
+       0
+      ],
+      [
+       "Finance leases",
+       0
+      ],
+      [
+       "Value of net operating losses",
+       1
+      ],
+      [
+       "Liquid long-term investments",
+       1
+      ],
+      [
+       "Accounts payable",
+       2
+      ],
+      [
+       "Inventory",
+       2
+      ],
+      [
+       "A 35% stake in another company",
+       1
+      ],
+      [
+       "Noncontrolling interests",
+       0
+      ]
+     ],
+     "why": "Payables and inventory are part of everyday trading. They are already inside the operations, so they stay put."
+    },
+    {
+     "t": "teach",
+     "title": "Why pensions but not payables?",
+     "body": "Both must be paid. Two differences:\n\n- **Source**: suppliers get paid from normal sales, week after week. A pension gap often needs new money, such as borrowing.\n- **Size and time**: payables are small and roll over. A pension gap can be huge and last decades.\n\nSo payables are operations. The pension gap is long-term funding.",
+     "say": "Payables roll over with sales. A pension gap needs outside money."
+    },
+    {
+     "t": "intern",
+     "id": "ev-5-e5",
+     "q": "Sam, summer analyst, says this. How do you reply?",
+     "claim": "Accounts payable is money we owe, just like the pension gap, so I added both to get enterprise value.",
+     "choices": [
+      "Take the pension out, because employees are never treated as funders of the company",
+      "Take payables out, because they are repaid from everyday trading",
+      "Keep both in, because every liability on the balance sheet belongs in enterprise value",
+      "Keep both in, but multiply payables by one minus the tax rate before you add them"
+     ],
+     "answer": 1,
+     "why": "If every liability went in, you would be adding operations to operations. The test is long-term funding, not \"do we owe it\"."
+    },
+    {
+     "t": "spot",
+     "id": "ev-5-e6",
+     "q": "Tap the sentence that is wrong.",
+     "sentences": [
+      "Harbor owns 30% of Dockside and 70% of Quay.",
+      "Quay's full EBITDA is in Harbor's EBITDA.",
+      "We add the 30% of Quay that outsiders own.",
+      "We also add our 30% stake in Dockside."
+     ],
+     "answer": 3,
+     "fix": "Subtract the Dockside stake. It is an equity investment.",
+     "why": "Dockside adds nothing to Harbor's EBITDA, yet its value is already in Harbor's share price. Adding it would count it twice."
+    },
+    {
+     "t": "tf",
+     "id": "ev-5-e7",
+     "q": "In theory every line in the bridge should be at market value, even though people usually take debt and preferred from the balance sheet.",
+     "answer": true,
+     "why": "Market value is the ideal. Equity has a live price, but most of the rest does not, so book value is the practical stand-in. For distressed debt trading far below face value, that shortcut can mislead badly."
+    },
+    {
+     "t": "num",
+     "id": "ev-5-e8",
+     "q": "Equity value $1,500M, debt $500M, finance leases $80M, unfunded pension $120M, cash $200M, 30% associate stake worth $90M. Fuller enterprise value?",
+     "answer": 1910,
+     "tol": 0,
+     "unit": "$M",
+     "steps": [
+      "Add: 1,500 + 500 + 80 + 120 = 2,200",
+      "Subtract: 200 + 90 = 290",
+      "2,200 - 290 = 1,910"
+     ],
+     "why": "Funding goes in, non-operating assets come out. Some teams would tax-effect the pension, which lowers it a little."
+    }
+   ]
+  },
+  {
+   "id": "ev-6",
+   "title": "Which value goes with which number",
+   "goal": "Pair any metric, even one you have never seen, with the right value.",
+   "steps": [
+    {
+     "t": "teach",
+     "title": "Why divide at all?",
+     "body": "Is a $1.1 billion company expensive? You cannot say until you compare it with what it earns.\n\nA **multiple** divides a value by a yearly metric. `EV / EBITDA` of 8x means investors pay $8 for each $1 of EBITDA.\n\n**EBITDA** is operating profit before depreciation and amortization: a rough stand-in for operating cash flow."
+    },
+    {
+     "t": "predict",
+     "id": "ev-6-e1",
+     "q": "A company has $1,100M of enterprise value and $140M of EBITDA. What is EV / EBITDA? Estimate it in your head.",
+     "min": 2,
+     "max": 16,
+     "step": 0.5,
+     "unit": "x",
+     "answer": 7.8571,
+     "close": 0.75,
+     "reveal": "1,100 / 140 = 7.9x. A quick way: 140 x 8 = 1,120, so just under 8."
+    },
+    {
+     "t": "teach",
+     "title": "Follow the money down",
+     "body": "Picture profit flowing down the income statement:\n\n- Revenue, EBITDA, EBIT: nobody has been paid yet. Lenders *and* shareholders have a claim.\n- **Interest** comes out: lenders are paid.\n- **Net income**: only shareholders are left.\n\nAbove interest, use **enterprise value**. Below it, use **equity value**.",
+     "visual": {
+      "type": "flow",
+      "steps": [
+       "Revenue",
+       "EBITDA",
+       "EBIT",
+       "Interest paid to lenders",
+       "Net income"
+      ]
+     },
+     "say": "Before interest, enterprise value. After interest, equity value."
+    },
+    {
+     "t": "bucket",
+     "id": "ev-6-e2",
+     "q": "Pair each metric with a value.",
+     "buckets": [
+      "Enterprise value",
+      "Equity value"
+     ],
+     "items": [
+      [
+       "Revenue",
+       0
+      ],
+      [
+       "EBITDA",
+       0
+      ],
+      [
+       "EBIT",
+       0
+      ],
+      [
+       "Net income",
+       1
+      ],
+      [
+       "Unlevered free cash flow",
+       0
+      ],
+      [
+       "Levered free cash flow",
+       1
+      ],
+      [
+       "Earnings per share (use the share price)",
+       1
+      ]
+     ],
+     "why": "Ask one question: has interest been taken out? If yes, only shareholders are left, so use equity value."
+    },
+    {
+     "t": "mcq",
+     "id": "ev-6-e3",
+     "q": "Why is EV / net income a bad multiple?",
+     "choices": [
+      "Net income is smaller than EBITDA, so the multiple comes out too high",
+      "Net income includes taxes, and tax never belongs in any multiple",
+      "The top counts lenders' value but the bottom has already paid them",
+      "Enterprise value is measured today but net income covers a full year"
+     ],
+     "answer": 2,
+     "why": "It is a mismatch of people, not of size. The value belongs to everyone, the profit to shareholders only."
+    },
+    {
+     "t": "teach",
+     "title": "Two kinds of free cash flow",
+     "body": "**Unlevered free cash flow** ignores interest and debt repayments. It could go to any investor. Pair it with **enterprise value**.\n\n**Levered free cash flow** is after interest and, usually, required debt repayments. Only shareholders can claim it. Pair it with **equity value**.\n\nBoth are cash flow. The difference is who is still waiting to be paid."
+    },
+    {
+     "t": "match",
+     "id": "ev-6-e4",
+     "q": "Match each multiple to what it says.",
+     "pairs": [
+      [
+       "EV / revenue of 2x",
+       "$2 of business value per $1 of sales"
+      ],
+      [
+       "EV / EBITDA of 9x",
+       "$9 of business value per $1 of EBITDA"
+      ],
+      [
+       "P / E of 15x",
+       "$15 of share price per $1 of earnings"
+      ],
+      [
+       "Price / levered cash flow of 12x",
+       "$12 of equity value per $1 of cash left for owners"
+      ]
+     ],
+     "why": "EV-based multiples talk about the business. Price-based ones talk about the owners' slice."
+    },
+    {
+     "t": "num",
+     "id": "ev-6-e5",
+     "q": "Equity value $800M, debt $300M, cash $100M. EBITDA $125M, net income $50M. What is EV / EBITDA?",
+     "answer": 8,
+     "tol": 0.01,
+     "unit": "x",
+     "steps": [
+      "EV = 800 + 300 - 100 = 1,000",
+      "1,000 / 125 = 8.0x"
+     ],
+     "why": "Dividing 800 by 125 gives 6.4x, which leaves the lenders out of the top while their share of profit is still in the bottom."
+    },
+    {
+     "t": "num",
+     "id": "ev-6-e6",
+     "q": "Same company. What is its P / E?",
+     "answer": 16,
+     "tol": 0.01,
+     "unit": "x",
+     "steps": [
+      "Equity value / net income",
+      "800 / 50 = 16.0x"
+     ],
+     "why": "Net income is after interest, so it pairs with equity value, not the $1,000M enterprise value."
+    },
+    {
+     "t": "intern",
+     "id": "ev-6-e7",
+     "q": "Sam, summer analyst, says this. How do you reply?",
+     "claim": "My boss invented a metric called \"cash store profit\": store sales minus store costs and store upkeep. It is cash flow, so I paired it with equity value.",
+     "choices": [
+      "Correct, because cash belongs to shareholders whatever the metric includes or leaves out",
+      "Use neither, because only metrics defined by accounting rules may be used in multiples",
+      "It is before interest, so it belongs to all investors and pairs with EV",
+      "Use the average of the two values, because it falls between EBITDA and net income"
+     ],
+     "answer": 2,
+     "why": "The name does not matter. Ask whether interest has been subtracted. Here it has not."
+    },
+    {
+     "t": "spot",
+     "id": "ev-6-e8",
+     "q": "One pairing in this comps sheet is wrong. Tap it.",
+     "table": {
+      "head": [
+       "Metric",
+       "Numerator used",
+       "Result"
+      ],
+      "rows": [
+       [
+        "EBITDA",
+        "Enterprise value",
+        "8.0x"
+       ],
+       [
+        "EBIT",
+        "Enterprise value",
+        "10.0x"
+       ],
+       [
+        "Levered free cash flow",
+        "Enterprise value",
+        "22.0x"
+       ],
+       [
+        "Net income",
+        "Equity value",
+        "16.0x"
+       ]
+      ]
+     },
+     "answer": [
+      2,
+      1
+     ],
+     "fix": "Levered free cash flow pairs with equity value.",
+     "why": "Interest and required repayments are already gone, so nothing is left for lenders. The 22x is inflated because the top still includes them."
+    },
+    {
+     "t": "teach",
+     "title": "An industry with no enterprise value",
+     "body": "For banks and insurers, borrowing *is* the business. Deposits are raw material, and interest is the main product.\n\nYou cannot split operations from financing, so enterprise value means nothing there. Bankers use equity value multiples instead: P / E and price to book.",
+     "say": "For banks, debt is an ingredient, not just funding."
+    },
+    {
+     "t": "gen",
+     "id": "ev-6-e9",
+     "gen": "ev-multiple"
+    },
+    {
+     "t": "tf",
+     "id": "ev-6-e10",
+     "q": "Because equity value is what shareholders care about, bankers can skip enterprise value when they compare two companies with very different debt loads.",
+     "answer": false,
+     "why": "Different debt loads are exactly when you need it. Enterprise value multiples put both companies on the same footing before financing."
+    }
+   ]
+  },
+  {
+   "id": "ev-7",
+   "title": "When the numbers go strange",
+   "goal": "Explain negative enterprise value, why market equity cannot go below zero, and how book equity differs.",
+   "steps": [
+    {
+     "t": "predict",
+     "id": "ev-7-e1",
+     "q": "A biotech has an $80M equity value, $130M of cash and no debt. What is its enterprise value?",
+     "min": -150,
+     "max": 150,
+     "step": 10,
+     "unit": "$M",
+     "answer": -50,
+     "close": 5,
+     "reveal": "80 - 130 = -$50M. The market prices the whole company below the cash in its own bank account."
+    },
+    {
+     "t": "teach",
+     "title": "Negative enterprise value",
+     "body": "It happens when cash is bigger than equity value plus debt and other claims. It does **not** mean free money.\n\nThe usual story: the company is burning cash, and investors expect today's pile to shrink before anyone can reach it. You also see it near bankruptcy, and sometimes when a very cash-rich company is out of favor.",
+     "say": "Negative enterprise value means the market expects the cash to be burned, not handed over."
+    },
+    {
+     "t": "event",
+     "title": "Over 200 biotechs worth less than their cash",
+     "year": 2022,
+     "body": "In mid-2022, after biotech shares had fallen about 40% in the year, analysts at Evercore ISI counted more than 200 public biotechs valued below the cash they held. About 30 had enterprise values at least $100 million below zero. That group held roughly $14 billion of cash against about $8 billion of market value. Galapagos was the most extreme, at around negative $1.4 billion.",
+     "point": "Negative enterprise value is rare, but it is real. It is a verdict on how management will spend the cash.",
+     "sources": [
+      {
+       "title": "STAT: More and more biotechs are worth less than their checking accounts",
+       "url": "https://www.statnews.com/2022/06/01/more-and-more-biotechs-are-worth-less-than-their-checking-accounts/"
+      }
+     ]
+    },
+    {
+     "t": "num",
+     "id": "ev-7-e2",
+     "q": "Use the event above. About 30 biotechs held $14 billion of cash and had $8 billion of market value. Ignoring debt, what was their combined enterprise value, in $ billions?",
+     "answer": -6,
+     "tol": 0,
+     "unit": "$",
+     "steps": [
+      "Enterprise value = equity value - cash",
+      "8 - 14 = -6"
+     ],
+     "why": "The market assigned about negative $6 billion to the research itself, because future trials were expected to eat the cash."
+    },
+    {
+     "t": "teach",
+     "title": "Why market equity value cannot be negative",
+     "body": "Shares have limited liability. The worst that can happen to a shareholder is losing everything, so a share price stops at zero. The share count is positive.\n\nZero or more, times a positive number, is never negative.\n\nLater you will meet *implied* equity value, which comes from your own model. That one can go below zero.",
+     "say": "A share price stops at zero, so market equity value does too."
+    },
+    {
+     "t": "teach",
+     "title": "Equity value vs shareholders' equity",
+     "body": "Similar names, different things.\n\n**Equity value** is what the *market* pays today, looking ahead. Never negative.\n\n**Shareholders' equity** is the *book* figure: money raised plus profits kept, minus dividends, buybacks and losses, looking back. It can be negative.\n\nHealthy companies are usually worth far more than book. Banks tend to sit closer to book.",
+     "say": "Equity value is the market looking forward. Shareholders' equity is the accounts looking back."
+    },
+    {
+     "t": "bucket",
+     "id": "ev-7-e3",
+     "q": "Can each one be negative?",
+     "buckets": [
+      "Can be negative",
+      "Cannot be negative"
+     ],
+     "items": [
+      [
+       "Current enterprise value",
+       0
+      ],
+      [
+       "Shareholders' equity on the balance sheet",
+       0
+      ],
+      [
+       "Market capitalization",
+       1
+      ],
+      [
+       "Share price",
+       1
+      ],
+      [
+       "Net income",
+       0
+      ],
+      [
+       "Shares outstanding",
+       1
+      ]
+     ],
+     "why": "Anything built from share price times share count is stuck at zero or above. Anything found by subtracting can go below."
+    },
+    {
+     "t": "mcq",
+     "id": "ev-7-e4",
+     "q": "A profitable company has spent years buying back stock with borrowed money. What is most likely true?",
+     "choices": [
+      "Shareholders' equity may be negative while its equity value is large",
+      "Equity value will turn negative once debt is larger than its assets",
+      "Shareholders' equity rises, because fewer shares are left outstanding",
+      "Both figures move together, since each one measures the same stake"
+     ],
+     "answer": 0,
+     "why": "Buybacks reduce book equity by the full price paid. The market can still value the future profits very highly."
+    },
+    {
+     "t": "event",
+     "title": "Yahoo: a company worth less than its side bet",
+     "year": 2015,
+     "body": "By December 2015 Yahoo's market value was about $32 billion. Its 384 million Alibaba shares were worth about the same, and its Yahoo Japan stake was worth about $8.5 billion more. Subtract the stakes and Yahoo's own internet business came out below zero before tax, even though it still produced cash. One reason: selling the stake could have cost billions in tax. Yahoo dropped its plan to spin off the Alibaba shares and chose to split out everything else instead.",
+     "point": "Side holdings can be bigger than the business. Subtract them to see what the market says about operations, and remember that tax makes the stakes worth less than their sticker price.",
+     "sources": [
+      {
+       "title": "Fortune: Yahoo's spin-off and the Alibaba taxes",
+       "url": "https://fortune.com/2015/12/09/yahoo-spin-off-alibaba-taxes/"
+      },
+      {
+       "title": "Fortune: What's Yahoo worth now that Alibaba is public?",
+       "url": "https://www.fortune.com/2014/09/22/whats-yahoo-worth-now-that-alibaba-is-public"
+      }
+     ]
+    },
+    {
+     "t": "num",
+     "id": "ev-7-e5",
+     "q": "Yahoo in December 2015, in $ billions: market value 32, Alibaba stake 32, Yahoo Japan stake 8.5. Ignore cash, debt and tax. What value is left for the core business?",
+     "answer": -8.5,
+     "tol": 0.05,
+     "unit": "$",
+     "steps": [
+      "32 - 32 - 8.5 = -8.5"
+     ],
+     "why": "The core business was not worthless. Allow about $3 billion of tax on the Alibaba stake, as one expert estimated, and the gap shrinks to about negative $5.5 billion."
+    },
+    {
+     "t": "intern",
+     "id": "ev-7-e6",
+     "q": "Sam, summer analyst, says this. How do you reply?",
+     "claim": "Enterprise value is negative $40M, so we can buy the company, keep the cash, and make $40M risk free.",
+     "choices": [
+      "Buy it at once, because the market almost never offers this and someone else will act soon",
+      "Recheck the arithmetic, because no public company can have an enterprise value below zero",
+      "Raise the offer price until enterprise value reaches zero, since that is the fair price",
+      "Check the burn, liabilities and deal costs, because the cash may be gone by then"
+     ],
+     "answer": 3,
+     "why": "Sometimes it really is a bargain, and activists do hunt for these. But the discount usually prices in losses to come."
+    },
+    {
+     "t": "spot",
+     "id": "ev-7-e7",
+     "q": "Which sentence is wrong?",
+     "sentences": [
+      "Its market cap is $90M and its cash is $120M.",
+      "With no debt, its enterprise value is negative $30M.",
+      "Its shareholders' equity is negative $10M after years of losses.",
+      "So its equity value must be negative too."
+     ],
+     "answer": 3,
+     "fix": "Equity value is $90M. It is the market value, not the book value.",
+     "why": "Book equity and market equity are separate measurements. A negative book figure does not pull the market cap below zero."
+    },
+    {
+     "t": "tf",
+     "id": "ev-7-e8",
+     "q": "If basic equity value is $100M and diluted equity value comes out at $150M, that is a normal result you can send to a client.",
+     "answer": false,
+     "why": "Most companies show dilution in single digits. Past about 10%, recheck the tranches and the units. At 50%, assume a mistake until proven otherwise."
+    }
+   ]
+  },
+  {
+   "id": "ev-8",
+   "title": "Cap table to enterprise value, start to finish",
+   "goal": "Do the full interview calculation on paper, and say each step out loud.",
+   "steps": [
+    {
+     "t": "teach",
+     "title": "The whole routine",
+     "body": "One order, every time:\n\n- Test each security against the share price.\n- Add net option shares, RSUs, and in-the-money converts.\n- Multiply by the share price.\n- Add debt, preferred and noncontrolling interests.\n- Subtract cash.\n\nMeet Juniper Tools: 20,000 shares at $40. 400 options at $10. 100 RSUs. 500 convertible bonds, $200 par, $20 conversion price.",
+     "say": "Test, count, multiply, add claims, subtract cash."
+    },
+    {
+     "t": "num",
+     "id": "ev-8-e1",
+     "q": "Juniper step 1. Net new shares from 400 options at $10, with the stock at $40?",
+     "answer": 300,
+     "tol": 0,
+     "unit": "shares",
+     "steps": [
+      "Cash in: 400 x $10 = $4,000",
+      "Bought back: $4,000 / $40 = 100",
+      "400 - 100 = 300"
+     ],
+     "why": "The exercise price is a quarter of the share price, so a quarter of the new shares get bought back."
+    },
+    {
+     "t": "num",
+     "id": "ev-8-e2",
+     "q": "Juniper step 2. New shares from 500 convertible bonds, $200 par, $20 conversion price?",
+     "answer": 5000,
+     "tol": 0,
+     "unit": "shares",
+     "steps": [
+      "$40 is above $20, so they convert",
+      "Shares per bond: $200 / $20 = 10",
+      "500 x 10 = 5,000"
+     ],
+     "why": "Use the conversion price for the count, and the share price only for the yes or no test."
+    },
+    {
+     "t": "num",
+     "id": "ev-8-e3",
+     "q": "Juniper step 3. Total diluted shares, with 20,000 basic and 100 RSUs?",
+     "answer": 25400,
+     "tol": 0,
+     "unit": "shares",
+     "steps": [
+      "20,000 + 300 + 100 + 5,000 = 25,400"
+     ],
+     "why": "That is 27% dilution, far above normal, nearly all from the convert. In real life you would double-check it. Here the numbers hold."
+    },
+    {
+     "t": "num",
+     "id": "ev-8-e4",
+     "q": "Juniper step 4. Diluted equity value, in dollars?",
+     "answer": 1016000,
+     "tol": 0,
+     "unit": "$",
+     "steps": [
+      "25,400 x $40 = $1,016,000"
+     ],
+     "why": "Multiply the diluted count by the share price, not the conversion or exercise price."
+    },
+    {
+     "t": "num",
+     "id": "ev-8-e5",
+     "q": "Juniper step 5. Cash $50,000, regular debt $120,000, noncontrolling interests $30,000. Enterprise value, in dollars?",
+     "answer": 1116000,
+     "tol": 0,
+     "unit": "$",
+     "steps": [
+      "1,016,000 + 120,000 + 30,000 = 1,166,000",
+      "1,166,000 - 50,000 = 1,116,000"
+     ],
+     "why": "The convert is already counted as shares, so its $100,000 face value must not appear in debt."
+    },
+    {
+     "t": "chain",
+     "id": "ev-8-e6",
+     "q": "Now Juniper's share price drops to $15. Trace the convert.",
+     "links": [
+      {
+       "label": "Shares from the convert",
+       "choices": [
+        "up",
+        "down",
+        "no change"
+       ],
+       "answer": 1,
+       "note": "$15 is below the $20 conversion price, so 5,000 falls to 0."
+      },
+      {
+       "label": "Debt in the bridge",
+       "choices": [
+        "up",
+        "down",
+        "no change"
+       ],
+       "answer": 0,
+       "note": "The $100,000 face value comes back as debt."
+      },
+      {
+       "label": "Option dilution",
+       "choices": [
+        "up",
+        "down",
+        "no change"
+       ],
+       "answer": 1,
+       "note": "400 - 400 x 10 / 15 = 133, down from 300."
+      },
+      {
+       "label": "Diluted share count",
+       "choices": [
+        "up",
+        "down",
+        "no change"
+       ],
+       "answer": 1,
+       "note": "Only the 100 RSUs and 133 option shares are left on top of basic."
+      }
+     ],
+     "why": "One price move switches the convert from equity to debt. Always retest when the price changes."
+    },
+    {
+     "t": "order",
+     "id": "ev-8-e7",
+     "q": "Put a full equity-to-enterprise-value answer in order.",
+     "items": [
+      "Get the current share price and basic share count",
+      "Add net shares from options, RSUs and converts",
+      "Multiply by the share price for diluted equity value",
+      "Add debt, preferred and noncontrolling interests",
+      "Subtract cash and similar assets"
+     ],
+     "why": "You cannot reach enterprise value without equity value first. That is why sloppy share counts poison everything after."
+    },
+    {
+     "t": "spot",
+     "id": "ev-8-e8",
+     "q": "An analyst built Fern Media's numbers at a $50 share price. One cell is wrong.",
+     "table": {
+      "head": [
+       "Item",
+       "Input",
+       "Counted as"
+      ],
+      "rows": [
+       [
+        "Options",
+        "2M at $20",
+        "1.2M shares"
+       ],
+       [
+        "RSUs",
+        "0.5M",
+        "0.5M shares"
+       ],
+       [
+        "Convertible bond",
+        "$90M, converts at $60",
+        "1.5M shares"
+       ],
+       [
+        "Term loan",
+        "$200M",
+        "$200M debt"
+       ]
+      ]
+     },
+     "answer": [
+      2,
+      2
+     ],
+     "fix": "It should be $90M of debt. The $60 conversion price is above the $50 share price.",
+     "why": "$90M / $60 = 1.5M shares is the right count for the wrong case. Out of the money, the bond stays a bond."
+    },
+    {
+     "t": "intern",
+     "id": "ev-8-e9",
+     "q": "Sam, summer analyst, says this. How do you reply?",
+     "claim": "Does dilution really matter? It is only a few percent. I used basic shares in the bridge to save time.",
+     "choices": [
+      "It does not matter, because options are usually cancelled for nothing when a company is sold",
+      "It matters, because the buyer must pay for those awards as well",
+      "It matters only for private companies, since public ones report the count on the cover page",
+      "It does not matter for enterprise value, because dilution is offset by a larger cash balance"
+     ],
+     "answer": 1,
+     "why": "In a deal, in-the-money awards are cashed out or swapped for the buyer's own. On a $10 billion deal, 4% is $400 million."
+    },
+    {
+     "t": "mcq",
+     "id": "ev-8-e10",
+     "q": "A sharp interviewer says: \"$5M of converts, $1,000 par, $20 conversion price. How many new shares?\" What is the best reply?",
+     "choices": [
+      "Say 250,000 shares, since $5M divided by $20 gives that",
+      "Say zero shares, since converts are always held as debt",
+      "Say 5,000 shares, since each bond becomes a single share",
+      "Ask for the current share price before giving any number"
+     ],
+     "answer": 3,
+     "why": "It is a trap by omission. If the price is above $20, the answer is 250,000 shares. If not, it is zero, and $5M of debt."
+    },
+    {
+     "t": "fill",
+     "id": "ev-8-e11",
+     "q": "The answer to give when asked \"walk me from share price to enterprise value\".",
+     "text": "Multiply {{0}} shares by the share price, add debt, {{1}} and noncontrolling interests, then subtract {{2}}.",
+     "answers": [
+      "diluted",
+      "preferred stock",
+      "cash"
+     ],
+     "distractors": [
+      "basic",
+      "inventory",
+      "net income"
+     ],
+     "why": "Thirty seconds, no hesitation. Then stop talking and let them ask the follow-up."
+    },
+    {
+     "t": "gen",
+     "id": "ev-8-e12",
+     "gen": "ev-bridge"
+    }
+   ]
+  }
+ ],
+ "recite": [
+  {
+   "id": "ev-r1",
+   "q": "Why do we look at both equity value and enterprise value?",
+   "level": "basic",
+   "topic": "Meaning",
+   "points": [
+    {
+     "p": "Equity value is the shareholders' stake",
+     "k": [
+      "shareholder",
+      "equity investor",
+      "common stock",
+      "owners"
+     ]
+    },
+    {
+     "p": "Enterprise value covers all investors, including lenders",
+     "k": [
+      "all investors",
+      "all the investors",
+      "every investor",
+      "lenders",
+      "debt holder",
+      "debt investor",
+      "everyone who funded"
+     ]
+    },
+    {
+     "p": "Neither is better; they answer different questions",
+     "k": [
+      "neither",
+      "different question",
+      "different audience",
+      "not better",
+      "both matter",
+      "complement"
+     ]
+    }
+   ],
+   "answer": "They answer different questions for different people. Equity value is what the shareholders' stake is worth, and it is what the public sees as market cap. Enterprise value is what the core business is worth to all investors, lenders and preferred holders included. Neither one is more accurate. Enterprise value makes it easier to compare companies with different debt levels, because it moves much less when financing changes. But a public shareholder cares about the share price, so if I value a business at the enterprise level I still walk back to equity value and a price per share.",
+   "follow": [
+    {
+     "q": "Which one is on the news when they say \"a $10 billion company\"?",
+     "a": "Almost always equity value, meaning market cap. It says nothing about how much debt sits behind it."
+    },
+    {
+     "q": "So why not just use enterprise value?",
+     "a": "Because shareholders buy and sell shares, not the whole capital structure. You need equity value to say whether a stock is cheap."
+    }
+   ]
+  },
+  {
+   "id": "ev-r2",
+   "q": "How do you decide whether a multiple should use equity value or enterprise value?",
+   "level": "basic",
+   "topic": "Pairing",
+   "points": [
+    {
+     "p": "Ask who has a claim on the metric",
+     "k": [
+      "a claim on",
+      "who can claim",
+      "available to",
+      "who gets",
+      "which investors",
+      "belongs to",
+      "who is entitled"
+     ]
+    },
+    {
+     "p": "Before interest, enterprise value",
+     "k": [
+      "before interest",
+      "excludes interest",
+      "not subtracted interest",
+      "ebitda"
+     ]
+    },
+    {
+     "p": "After interest, equity value",
+     "k": [
+      "after interest",
+      "net income",
+      "interest has been",
+      "includes interest"
+     ]
+    }
+   ],
+   "answer": "I ask who still has a claim on the metric. If it is before interest, like revenue, EBITDA, EBIT or unlevered free cash flow, then lenders and shareholders both have a claim, so I use enterprise value. If it is after interest and preferred dividends, like net income or levered free cash flow, only common shareholders are left, so I use equity value, or the share price if it is a per-share number. Operating counts such as subscribers normally go with enterprise value, because they serve the whole business.",
+   "follow": [
+    {
+     "q": "What goes wrong if you mix them?",
+     "a": "The top and bottom describe different groups. EV over net income would rise and fall with debt even if the business never changed."
+    },
+    {
+     "q": "Any sector where this breaks?",
+     "a": "Banks and insurers. Interest is part of operations there, so you stay with equity value multiples."
+    }
+   ]
+  },
+  {
+   "id": "ev-r3",
+   "q": "What is the formula for enterprise value?",
+   "level": "basic",
+   "topic": "Bridge",
+   "points": [
+    {
+     "p": "Start from (diluted) equity value",
+     "k": [
+      "equity value",
+      "market cap"
+     ]
+    },
+    {
+     "p": "Add debt",
+     "k": [
+      "plus debt",
+      "add debt",
+      "adding debt",
+      "debt plus",
+      "and debt"
+     ]
+    },
+    {
+     "p": "Add preferred stock",
+     "k": [
+      "preferred"
+     ]
+    },
+    {
+     "p": "Add noncontrolling interests",
+     "k": [
+      "noncontrolling",
+      "minority interest",
+      "non controlling"
+     ]
+    },
+    {
+     "p": "Subtract cash",
+     "k": [
+      "minus cash",
+      "subtract cash",
+      "less cash",
+      "subtracting cash",
+      "take out cash",
+      "net of cash"
+     ]
+    }
+   ],
+   "answer": "Enterprise value is diluted equity value, plus debt, plus preferred stock, plus noncontrolling interests, minus cash. The logic is that I add back the claims of every other investor group, and take out assets that are not part of the core operations. There are further items, such as leases, unfunded pensions, equity investments and tax losses, but how they are treated varies from bank to bank, so I would start with the simple version and expand if you would like.",
+   "follow": [
+    {
+     "q": "How do you get back to equity value?",
+     "a": "Flip the signs. Start with enterprise value, subtract debt, preferred and noncontrolling interests, and add cash."
+    },
+    {
+     "q": "Which number in the formula do people get wrong most often?",
+     "a": "The share count. They use basic shares, or count a convertible as both debt and shares."
+    }
+   ]
+  },
+  {
+   "id": "ev-r4",
+   "q": "Why do you add noncontrolling interests when you go to enterprise value?",
+   "level": "basic",
+   "topic": "Bridge",
+   "points": [
+    {
+     "p": "Majority-owned subsidiaries are consolidated at 100%",
+     "k": [
+      "consolidat",
+      "100%",
+      "all of its revenue",
+      "reports all",
+      "full revenue"
+     ]
+    },
+    {
+     "p": "Equity value only includes the owned percentage",
+     "k": [
+      "only the part",
+      "only its share",
+      "only the 80%",
+      "only reflects",
+      "only includes",
+      "portion it owns",
+      "percentage it owns"
+     ]
+    },
+    {
+     "p": "Adding it makes numerator and denominator match",
+     "k": [
+      "match",
+      "consistent",
+      "apples to apples",
+      "like for like",
+      "comparab"
+     ]
+    },
+    {
+     "p": "Outside owners are another investor group",
+     "k": [
+      "investor group",
+      "other investors",
+      "outside owner",
+      "outside investor",
+      "outside shareholder",
+      "minority holder"
+     ]
+    }
+   ],
+   "answer": "When a company controls another business, usually by owning more than 50%, it has to consolidate 100% of that subsidiary's revenue and EBITDA. But the parent's equity value only includes the part it owns. Say it owns 80%. The metric shows the whole subsidiary, and the value shows 80% of it. Adding the outsiders' 20% makes the top and bottom of the multiple consistent. It also fits the definition, because those outside owners are another investor group with a claim on the business.",
+   "follow": [
+    {
+     "q": "How much do you add if the subsidiary is worth $240M and you own 75%?",
+     "a": "$60M, the 25% you do not own. The other $180M is already inside the parent's equity value."
+    },
+    {
+     "q": "Could you scale down EBITDA instead?",
+     "a": "In theory, but companies rarely disclose subsidiary numbers in enough detail, so everyone adjusts the value."
+    }
+   ]
+  },
+  {
+   "id": "ev-r5",
+   "q": "How would you build a public company's diluted equity value?",
+   "level": "basic",
+   "topic": "Dilution",
+   "points": [
+    {
+     "p": "Start with basic shares",
+     "k": [
+      "basic"
+     ]
+    },
+    {
+     "p": "Treasury stock method for in-the-money options and warrants",
+     "k": [
+      "treasury stock"
+     ]
+    },
+    {
+     "p": "If-converted for convertibles",
+     "k": [
+      "convert"
+     ]
+    },
+    {
+     "p": "Add RSUs directly",
+     "k": [
+      "rsu",
+      "restricted stock"
+     ]
+    },
+    {
+     "p": "Multiply by the current share price",
+     "k": [
+      "share price",
+      "times the price",
+      "multiply"
+     ]
+    }
+   ],
+   "answer": "I start with the basic share count from the latest filing. For options and warrants, I use the treasury stock method on each tranche that is in the money: new shares are created, the company collects the exercise price, and that cash buys back shares at today's price. For convertible bonds and convertible preferred, if the share price is above the conversion price I count the shares, otherwise they stay as debt or preferred. RSUs are simply added. Then I multiply the diluted count by the current share price to get diluted equity value.",
+   "follow": [
+    {
+     "q": "Which share price do you use in an acquisition?",
+     "a": "The offer price. It brings more options into the money and buys back fewer shares, so dilution is higher."
+    },
+    {
+     "q": "Where do you find the data?",
+     "a": "Basic shares are on the cover of the latest 10-K or 10-Q. Options, RSUs and converts are in the notes."
+    }
+   ]
+  },
+  {
+   "id": "ev-r6",
+   "q": "Why do we bother with dilution? Does it make much difference?",
+   "level": "basic",
+   "topic": "Dilution",
+   "points": [
+    {
+     "p": "A buyer has to pay for the awards",
+     "k": [
+      "buyer",
+      "acquirer",
+      "cost to acquire",
+      "cost of buying",
+      "cashed out"
+     ]
+    },
+    {
+     "p": "They are cashed out or rolled into the buyer's securities",
+     "k": [
+      "cashed out",
+      "cash out",
+      "converted into",
+      "rolled",
+      "exchanged"
+     ]
+    },
+    {
+     "p": "Often a few percent, sometimes 5 to 10%",
+     "k": [
+      "5 to 10",
+      "few percent",
+      "single digit",
+      "5%",
+      "10%"
+     ]
+    }
+   ],
+   "answer": "Because basic shares understate what the equity is really worth. In an acquisition, in-the-money options and other awards do not disappear. They are normally cashed out or exchanged for the buyer's own securities, and either way the buyer pays. The size varies. Often it is a few percent, but 5 to 10% is not rare at companies that pay heavily in stock. On a $10 billion deal even 4% is $400 million, so nobody ignores it. It also matters when I turn a valuation into an implied share price.",
+   "follow": [
+    {
+     "q": "How does it affect an implied share price?",
+     "a": "You divide the same implied equity value by more shares, so the price per share falls."
+    },
+    {
+     "q": "When is dilution zero?",
+     "a": "When there are no awards or converts, or all the options and converts are out of the money."
+    }
+   ]
+  },
+  {
+   "id": "ev-r7",
+   "q": "Why do you subtract cash, and is it right to subtract all of it?",
+   "level": "basic",
+   "topic": "Bridge",
+   "points": [
+    {
+     "p": "Cash is not part of core operations",
+     "k": [
+      "not part of the core",
+      "non core",
+      "not core",
+      "not an operating",
+      "non operating",
+      "not needed to"
+     ]
+    },
+    {
+     "p": "A buyer gets the cash with the shares",
+     "k": [
+      "buyer",
+      "acquirer"
+     ]
+    },
+    {
+     "p": "Strictly only excess cash above an operating minimum",
+     "k": [
+      "excess",
+      "minimum"
+     ]
+    },
+    {
+     "p": "In practice all of it, because the minimum is hard to know",
+     "k": [
+      "in practice",
+      "hard to",
+      "rarely disclose",
+      "convention",
+      "everyone subtracts"
+     ]
+    }
+   ],
+   "answer": "I subtract cash because it is not part of the core business. The company could sell its products without the spare balance, and equity value already includes it. A buyer also receives the cash with the shares, so it softens the price. Strictly speaking, only excess cash should come out, because every company needs a minimum to operate. If it holds $90 million and needs $25 million to run, I would subtract $65 million. In practice companies rarely disclose that minimum, so everyone subtracts the full balance, which also keeps companies comparable.",
+   "follow": [
+    {
+     "q": "Is cash just the opposite of debt?",
+     "a": "Not really. It comes out because it is non-operating. Many bonds cannot be repaid early without a penalty, so cash does not automatically cancel debt."
+    },
+    {
+     "q": "When would you push back on subtracting all of it?",
+     "a": "When cash is trapped: held for customers, stuck overseas with a tax cost, or needed for seasonal working capital."
+    }
+   ]
+  },
+  {
+   "id": "ev-r8",
+   "q": "Is it always accurate to add debt when you calculate enterprise value?",
+   "level": "basic",
+   "topic": "Bridge",
+   "points": [
+    {
+     "p": "Lenders are another investor group with a claim",
+     "k": [
+      "lender",
+      "investor group",
+      "claim"
+     ]
+    },
+    {
+     "p": "Debt usually must be repaid or refinanced on a change of control",
+     "k": [
+      "repaid",
+      "refinanc",
+      "change of control",
+      "paid off"
+     ]
+    },
+    {
+     "p": "Consistency across companies",
+     "k": [
+      "consisten",
+      "comparab",
+      "same way",
+      "every company"
+     ]
+    }
+   ],
+   "answer": "Nearly always, yes. Lenders are an investor group with a claim on the business, so leaving them out would only show the shareholders' part. There is a deal reason as well: most debt has to be repaid or refinanced when there is a change of control, so a buyer has to deal with it. And I add it for every company so the multiples stay comparable. The one refinement is that market value is better than book value. If bonds trade at 40 cents on the dollar, using face value overstates what those claims are worth.",
+   "follow": [
+    {
+     "q": "Does raising debt increase enterprise value then?",
+     "a": "No. Adding debt is a step in the walk from equity value. New debt arrives with new cash, so the two cancel."
+    },
+    {
+     "q": "Are there deals where the debt stays?",
+     "a": "Yes. Some loans are portable or assumed by the buyer, but that is the exception."
+    }
+   ]
+  },
+  {
+   "id": "ev-r9",
+   "q": "Can enterprise value be negative? What would that tell you?",
+   "level": "basic",
+   "topic": "Odd cases",
+   "points": [
+    {
+     "p": "Yes",
+     "k": [
+      "yes"
+     ]
+    },
+    {
+     "p": "Cash exceeds equity value plus debt and other claims",
+     "k": [
+      "more cash",
+      "cash is larger",
+      "cash balance is",
+      "cash exceed",
+      "cash is bigger",
+      "cash pile"
+     ]
+    },
+    {
+     "p": "Common reasons: cash burn, distress, or neglected cash-rich firms",
+     "k": [
+      "burn",
+      "bankrupt",
+      "distress",
+      "losses"
+     ]
+    }
+   ],
+   "answer": "Yes. It happens when a company has more cash than its equity value and all its other claims put together. For example, an $80 million market cap with $130 million of cash and no debt gives negative $50 million. It usually means investors expect the cash to be burned before shareholders can get it, so you see it at unprofitable biotechs or companies near bankruptcy. In mid-2022 more than 200 biotechs traded below their cash. It is a possible bargain, but only if you can get control before the cash is spent.",
+   "follow": [
+    {
+     "q": "Why does nobody just buy the company and take the cash?",
+     "a": "Some investors do try. But burn, leases, severance and deal costs eat the cash, and boards often refuse to sell."
+    },
+    {
+     "q": "What happens to EV / EBITDA in that case?",
+     "a": "It turns negative or meaningless, so you switch to other methods, such as a sum of the parts or cash less expected burn."
+    }
+   ]
+  },
+  {
+   "id": "ev-r10",
+   "q": "Can a company's equity value be negative?",
+   "level": "basic",
+   "topic": "Odd cases",
+   "points": [
+    {
+     "p": "No, for market equity value",
+     "k": [
+      "cannot",
+      "not possible",
+      "not the market",
+      "never",
+      "impossible",
+      "cant be"
+     ]
+    },
+    {
+     "p": "Share price cannot be below zero, share count is positive",
+     "k": [
+      "share price",
+      "below zero",
+      "limited liability"
+     ]
+    },
+    {
+     "p": "Book equity or implied equity value can be negative",
+     "k": [
+      "book",
+      "shareholders equity",
+      "implied"
+     ]
+    }
+   ],
+   "answer": "Not the market value. Equity value is the share price times the share count. Shareholders have limited liability, so a share price cannot fall below zero, and you cannot have a negative number of shares. Two related numbers can be negative, though. Shareholders' equity on the balance sheet can be negative after big losses or buybacks. And implied equity value, the one from my own model, can be negative if I think the business is worth less than its debt.",
+   "follow": [
+    {
+     "q": "What does it mean if your model shows negative implied equity value?",
+     "a": "On your assumptions the lenders are not fully covered, so the shares are worth about nothing. Check the assumptions first."
+    },
+    {
+     "q": "Why might such a stock still trade above zero?",
+     "a": "It works like an option. If the business recovers, shareholders win, and their loss is capped."
+    }
+   ]
+  },
+  {
+   "id": "ev-r11",
+   "q": "Why is preferred stock added to get to enterprise value?",
+   "level": "basic",
+   "topic": "Bridge",
+   "points": [
+    {
+     "p": "Fixed dividend, like interest",
+     "k": [
+      "fixed dividend",
+      "like interest",
+      "set dividend"
+     ]
+    },
+    {
+     "p": "Ranks ahead of common shareholders",
+     "k": [
+      "ahead of common",
+      "higher claim",
+      "senior to common",
+      "rank",
+      "before common"
+     ]
+    },
+    {
+     "p": "Different investor group from common, usually redeemed in a deal",
+     "k": [
+      "investor group",
+      "redeem",
+      "repaid",
+      "different investor",
+      "change of control"
+     ]
+    }
+   ],
+   "answer": "Because preferred holders are a different investor group from common shareholders, and enterprise value counts every group. Preferred stock behaves a lot like debt. It pays a fixed dividend, it ranks ahead of common stock if things go wrong, and it usually has to be redeemed or otherwise dealt with in an acquisition. Equity value only covers the common, so preferred has to be added on the way to enterprise value.",
+   "follow": [
+    {
+     "q": "What if the preferred is convertible?",
+     "a": "Test it. If the share price is above the conversion price, count the common shares it becomes and leave it out of preferred."
+    },
+    {
+     "q": "How is it different from debt?",
+     "a": "The dividends are not tax-deductible, and missing one normally does not trigger bankruptcy."
+    }
+   ]
+  },
+  {
+   "id": "ev-r12",
+   "q": "How do convertible bonds affect the enterprise value calculation?",
+   "level": "basic",
+   "topic": "Dilution",
+   "points": [
+    {
+     "p": "Compare the share price with the conversion price",
+     "k": [
+      "conversion price"
+     ]
+    },
+    {
+     "p": "In the money: count shares, not debt",
+     "k": [
+      "in the money",
+      "above the conversion",
+      "count the shares",
+      "as shares"
+     ]
+    },
+    {
+     "p": "Out of the money: count as debt",
+     "k": [
+      "as debt",
+      "out of the money",
+      "stay as debt"
+     ]
+    },
+    {
+     "p": "Never both",
+     "k": [
+      "never both",
+      "not both",
+      "double count",
+      "one or the other",
+      "either or"
+     ]
+    }
+   ],
+   "answer": "I compare the current share price with the conversion price. If the stock is above the conversion price, the bond is in the money, so I assume holders convert and I count the shares in diluted equity value, with nothing in debt. If the stock is below, I treat it as debt at face value and add no shares. It is one or the other. Counting both would double count one claim. There is no treasury stock method either, because holders give up the bond instead of paying cash.",
+   "follow": [
+    {
+     "q": "Does the choice change enterprise value?",
+     "a": "Somewhat. Deep in the money the shares are worth more than the bond's face value, so the equity treatment gives a higher number. Near the conversion price they are about equal."
+    },
+    {
+     "q": "How do you get the number of shares?",
+     "a": "Total face value divided by par gives the number of bonds. Par divided by the conversion price gives shares per bond. Multiply the two."
+    }
+   ]
+  },
+  {
+   "id": "ev-r13",
+   "q": "What is the difference between equity value and shareholders' equity?",
+   "level": "basic",
+   "topic": "Odd cases",
+   "points": [
+    {
+     "p": "Equity value is market value",
+     "k": [
+      "market value",
+      "market cap",
+      "market says",
+      "market pays"
+     ]
+    },
+    {
+     "p": "Shareholders' equity is book value",
+     "k": [
+      "book"
+     ]
+    },
+    {
+     "p": "Book can be negative, market cannot",
+     "k": [
+      "negative"
+     ]
+    },
+    {
+     "p": "Healthy companies trade well above book; banks closer",
+     "k": [
+      "above book",
+      "more than book",
+      "far higher",
+      "bank",
+      "exceed"
+     ]
+    }
+   ],
+   "answer": "Equity value is the market value of the common stock today: share price times diluted shares. It looks forward. Shareholders' equity is the book value on the balance sheet: capital raised plus retained earnings, less things like buybacks and losses. It looks back. Book equity can be negative, while market equity value cannot. Most healthy companies are worth far more than book, because the balance sheet misses brands, people and future growth. Banks tend to trade closer to book because most of their assets are financial and carried near their real value.",
+   "follow": [
+    {
+     "q": "How does a healthy company end up with negative book equity?",
+     "a": "Usually large debt-funded buybacks or dividends over many years. Those cut retained earnings although the business is fine."
+    },
+    {
+     "q": "Which would you use to value a company?",
+     "a": "Market or implied equity value. Book is mainly a reference point, except for banks and insurers."
+    }
+   ]
+  },
+  {
+   "id": "ev-r14",
+   "q": "Should net income go with equity value or enterprise value?",
+   "level": "basic",
+   "topic": "Pairing",
+   "points": [
+    {
+     "p": "Equity value",
+     "k": [
+      "p e",
+      "price to earnings",
+      "use equity value",
+      "equity value over",
+      "pairs with equity",
+      "equity value because",
+      "goes with equity"
+     ]
+    },
+    {
+     "p": "Net income is after interest",
+     "k": [
+      "after interest",
+      "interest"
+     ]
+    },
+    {
+     "p": "Only shareholders are left",
+     "k": [
+      "shareholder",
+      "equity investor"
+     ]
+    }
+   ],
+   "answer": "Equity value. Net income is what is left after interest has gone to the lenders and tax to the government, so only shareholders still have a claim on it. That is why the standard multiple is P / E: equity value over net income, or share price over earnings per share. If the company has preferred stock, I use net income to common, which also takes off the preferred dividends.",
+   "follow": [
+    {
+     "q": "Is P / E on a per-share basis the same thing?",
+     "a": "Yes, as long as both parts use the same diluted share count."
+    },
+    {
+     "q": "What is the drawback of P / E?",
+     "a": "It moves with the amount of debt, the tax rate and side income, so it is weaker for comparing companies."
+    }
+   ]
+  },
+  {
+   "id": "ev-r15",
+   "q": "Unlevered and levered free cash flow are both cash flow. Why do they pair with different values?",
+   "level": "basic",
+   "topic": "Pairing",
+   "points": [
+    {
+     "p": "Unlevered is before interest and debt repayment",
+     "k": [
+      "before interest",
+      "ignores interest",
+      "excludes interest"
+     ]
+    },
+    {
+     "p": "So it goes to all investors and pairs with enterprise value",
+     "k": [
+      "pairs with enterprise value",
+      "with enterprise value",
+      "use enterprise value",
+      "goes with enterprise",
+      "all investors",
+      "lenders and shareholders"
+     ]
+    },
+    {
+     "p": "Levered is after interest and usually mandatory repayments",
+     "k": [
+      "after interest",
+      "repayment"
+     ]
+    },
+    {
+     "p": "So it goes to shareholders and pairs with equity value",
+     "k": [
+      "pairs with equity value",
+      "with equity value",
+      "use equity value",
+      "goes with equity",
+      "belongs to shareholders",
+      "only shareholders"
+     ]
+    }
+   ],
+   "answer": "Because different people can claim them. Unlevered free cash flow is before interest and before any debt repayment, so lenders and shareholders both still have a claim. That pairs with enterprise value. Levered free cash flow is after interest and, in most definitions, after mandatory debt repayments. The lenders have been paid, so what is left belongs to shareholders, and it pairs with equity value. If someone just says \"free cash flow\", meaning cash from operations minus CapEx, it is after interest too, so I would also use equity value.",
+   "follow": [
+    {
+     "q": "What is the quick test?",
+     "a": "Look for interest. If it has been taken out, use equity value."
+    },
+    {
+     "q": "Which one goes into a standard DCF?",
+     "a": "Unlevered, discounted at WACC, which gives implied enterprise value."
+    }
+   ]
+  },
+  {
+   "id": "ev-r16",
+   "q": "I invent a new cash flow metric for a company. Which value goes on top of the multiple?",
+   "level": "basic",
+   "topic": "Pairing",
+   "points": [
+    {
+     "p": "Depends on whether interest is included",
+     "k": [
+      "interest"
+     ]
+    },
+    {
+     "p": "Excludes interest: enterprise value",
+     "k": [
+      "use enterprise value",
+      "with enterprise value",
+      "goes on enterprise",
+      "enterprise value on top",
+      "ev on top"
+     ]
+    },
+    {
+     "p": "After interest: equity value",
+     "k": [
+      "with equity value",
+      "use equity value",
+      "equity value on top",
+      "goes with equity"
+     ]
+    },
+    {
+     "p": "Reason: who has a claim",
+     "k": [
+      "claim",
+      "who gets",
+      "available to",
+      "left for"
+     ]
+    }
+   ],
+   "answer": "I would ask whether the metric is before or after interest. If interest has not been deducted, everyone who funds the company still has a claim, so I use enterprise value. If interest, and preferred dividends if there are any, have already come out, what is left for shareholders pairs with equity value. The name of the metric does not matter. For example, store-level profit before head office interest goes with enterprise value, even if management calls it cash flow.",
+   "follow": [
+    {
+     "q": "What if it excludes rent as well?",
+     "a": "Then rent has become like a financing cost, so the value on top should also include the leases."
+    },
+    {
+     "q": "What if it deducts interest but not preferred dividends?",
+     "a": "That sits halfway. I would finish the job and deduct the preferred dividends, then use equity value."
+    }
+   ]
+  },
+  {
+   "id": "ev-r17",
+   "q": "Beyond cash, debt, preferred and noncontrolling interests, what else can go in the bridge?",
+   "level": "advanced",
+   "topic": "Bridge",
+   "points": [
+    {
+     "p": "Add leases",
+     "k": [
+      "lease"
+     ]
+    },
+    {
+     "p": "Add unfunded pensions",
+     "k": [
+      "pension"
+     ]
+    },
+    {
+     "p": "Subtract investments or equity investments",
+     "k": [
+      "investment",
+      "associate"
+     ]
+    },
+    {
+     "p": "Subtract net operating losses",
+     "k": [
+      "net operating loss",
+      "nol",
+      "tax loss"
+     ]
+    },
+    {
+     "p": "Treatment is judgment and varies; be consistent",
+     "k": [
+      "judg",
+      "varies",
+      "vary",
+      "consisten",
+      "discretion"
+     ]
+    }
+   ],
+   "answer": "On the add side, I would look at finance leases, unfunded pension obligations, and sizable restructuring or environmental liabilities, because they fund the company for years like debt. On the subtract side, liquid investments, equity investments in associates, assets held for sale, and the value of net operating losses, because they are not part of core operations. These are judgment calls and banks vary, so the key is to treat every company in the set the same way. Illiquid investments, for example, might not deserve full credit.",
+   "follow": [
+    {
+     "q": "Would you add operating leases?",
+     "a": "Only if the metric leaves out the rent, as with EBITDAR or IFRS EBITDA. If rent is already deducted, adding the lease counts it twice."
+    },
+    {
+     "q": "Would you raise these in a first answer?",
+     "a": "I would give the simple formula first, and offer the extras if asked."
+    }
+   ]
+  },
+  {
+   "id": "ev-r18",
+   "q": "Why add an unfunded pension but not accounts payable? Both have to be paid.",
+   "level": "advanced",
+   "topic": "Bridge",
+   "points": [
+    {
+     "p": "Payables are paid from normal operations",
+     "k": [
+      "normal operation",
+      "everyday",
+      "normal cash flow",
+      "day to day",
+      "ordinary",
+      "operating cash"
+     ]
+    },
+    {
+     "p": "Pension gaps often need outside funding",
+     "k": [
+      "borrow",
+      "raise",
+      "outside money",
+      "outside funding",
+      "extra funding",
+      "new money"
+     ]
+    },
+    {
+     "p": "Pension is long-term funding, large in size",
+     "k": [
+      "long term",
+      "large",
+      "years",
+      "bigger",
+      "decades"
+     ]
+    }
+   ],
+   "answer": "The difference is where the money comes from and how long it is outstanding. Accounts payable gets paid from day-to-day operations and rolls over every few weeks. It is part of running the business. An unfunded pension is different. The company has in effect borrowed from its employees for years, and closing the gap often means raising new money. General Motors sold about $17.6 billion of bonds in 2003, mostly to fill a pension hole. So the pension acts like long-term debt, and payables act like operations.",
+   "follow": [
+    {
+     "q": "What if payables were unusually stretched?",
+     "a": "If suppliers are being used as a lender, with formal financing and interest, some analysts do reclassify that part as debt."
+    },
+    {
+     "q": "Gross or after tax?",
+     "a": "Many use the after-tax gap, because contributions are tax-deductible. Just be consistent."
+    }
+   ]
+  },
+  {
+   "id": "ev-r19",
+   "q": "Do you use book value or market value for the items in enterprise value?",
+   "level": "advanced",
+   "topic": "Bridge",
+   "points": [
+    {
+     "p": "Market value in theory",
+     "k": [
+      "in theory",
+      "ideally",
+      "technically",
+      "market value for everything"
+     ]
+    },
+    {
+     "p": "Equity uses the market price",
+     "k": [
+      "share price",
+      "live market price",
+      "stock price",
+      "only the equity",
+      "market price for the equity"
+     ]
+    },
+    {
+     "p": "Book value in practice for the rest",
+     "k": [
+      "balance sheet",
+      "book value is",
+      "use book",
+      "book number",
+      "from the filings"
+     ]
+    },
+    {
+     "p": "Because market values are hard to find, and usually close",
+     "k": [
+      "hard to",
+      "difficult",
+      "close to",
+      "not available"
+     ]
+    }
+   ],
+   "answer": "In theory, market value for everything, because enterprise value is a market concept. In practice, only the equity uses a live market price. For debt, preferred and noncontrolling interests, I use the balance sheet number, because a market value is hard to find and book value is usually close. I would make an exception when the gap is big. If a distressed company's bonds trade at 40 cents, or a listed subsidiary is worth many times its book value, I would use the market number.",
+   "follow": [
+    {
+     "q": "Which item is most often wrong at book value?",
+     "a": "Noncontrolling interests and equity investments, because their book value can be years out of date."
+    },
+    {
+     "q": "How could you estimate the market value of a noncontrolling interest?",
+     "a": "Apply a peer multiple to the subsidiary's earnings and take the outsiders' share, or use the share price if it is listed."
+    }
+   ]
+  },
+  {
+   "id": "ev-r20",
+   "q": "How much dilution is too much?",
+   "level": "advanced",
+   "topic": "Dilution",
+   "points": [
+    {
+     "p": "No strict rule",
+     "k": [
+      "no strict",
+      "no hard",
+      "no fixed",
+      "rule of thumb",
+      "no official"
+     ]
+    },
+    {
+     "p": "Above about 10% is unusual",
+     "k": [
+      "10%",
+      "ten percent"
+     ]
+    },
+    {
+     "p": "Treat it as a prompt to recheck the work",
+     "k": [
+      "check",
+      "recheck",
+      "error",
+      "mistake"
+     ]
+    }
+   ],
+   "answer": "There is no strict rule, but above about 10% I would stop and check. Most established companies sit in single digits. If basic equity value is $100 million and diluted comes out at $115 million, I would confirm the units, the exercise prices, and whether RSUs or a convert were counted twice. It could still be right, for example at a young company with a deep in-the-money convert. Something like 50% would almost certainly be a mistake.",
+   "follow": [
+    {
+     "q": "What is the most common mistake behind a big number?",
+     "a": "Putting options in the wrong units, or including out-of-the-money tranches."
+    },
+    {
+     "q": "Which companies really do have high dilution?",
+     "a": "Young technology companies that pay in stock, and companies rescued with converts or warrants."
+    }
+   ]
+  },
+  {
+   "id": "ev-r21",
+   "q": "How do you treat convertible preferred stock?",
+   "level": "advanced",
+   "topic": "Dilution",
+   "points": [
+    {
+     "p": "Compare share price with conversion price",
+     "k": [
+      "conversion price"
+     ]
+    },
+    {
+     "p": "In the money: count common shares",
+     "k": [
+      "common share",
+      "new shares",
+      "count the shares"
+     ]
+    },
+    {
+     "p": "Out of the money: leave as preferred, added like debt",
+     "k": [
+      "stays as preferred",
+      "remains preferred",
+      "like debt",
+      "treat it as preferred",
+      "leave it as preferred",
+      "no new shares"
+     ]
+    },
+    {
+     "p": "One or the other, not both",
+     "k": [
+      "not both",
+      "never both",
+      "one or the other",
+      "double count"
+     ]
+    }
+   ],
+   "answer": "The same way as a convertible bond. I compare the share price with the conversion price. If the stock is above it, I assume conversion, count the common shares in the diluted total and take the preferred out of the bridge. If the stock is below it, no new shares, and the full amount stays as preferred, which I add on the way to enterprise value, much like debt. It has to be one or the other.",
+   "follow": [
+    {
+     "q": "Is there a treasury stock step?",
+     "a": "No. The holder gives up the preferred share and pays no cash."
+    },
+    {
+     "q": "What about its dividend in earnings per share?",
+     "a": "If you assume it converts, add the preferred dividend back to net income to common, because it would no longer be paid."
+    }
+   ]
+  },
+  {
+   "id": "ev-r22",
+   "q": "How do RSUs and performance shares enter the diluted share count?",
+   "level": "advanced",
+   "topic": "Dilution",
+   "points": [
+    {
+     "p": "RSUs are added in full",
+     "k": [
+      "add"
+     ]
+    },
+    {
+     "p": "No exercise price",
+     "k": [
+      "no exercise price",
+      "no cash",
+      "pay nothing",
+      "nothing to pay"
+     ]
+    },
+    {
+     "p": "Performance shares count only if the target is met",
+     "k": [
+      "target",
+      "hurdle",
+      "threshold"
+     ]
+    },
+    {
+     "p": "If not met, ignored and not treated as debt",
+     "k": [
+      "ignore",
+      "zero",
+      "nothing at all",
+      "not debt",
+      "leave them out"
+     ]
+    }
+   ],
+   "answer": "RSUs are just added to the share count. There is no exercise price, so no cash comes in and there is no buyback. The employee simply has to stay until they vest. Performance shares depend on a target, often a share price. If the target is met, I add them like normal shares. If it is not, I ignore them. Unlike a convertible bond, they do not fall back into debt, because nobody lent the company money for them.",
+   "follow": [
+    {
+     "q": "Do you include unvested RSUs?",
+     "a": "Usually yes in deal work, because unvested awards often accelerate or roll over. Be consistent across companies."
+    },
+    {
+     "q": "What should you check before adding RSUs?",
+     "a": "That they are not already in the basic share count."
+    }
+   ]
+  },
+  {
+   "id": "ev-r23",
+   "q": "Options outstanding or options exercisable: which do you use for dilution?",
+   "level": "advanced",
+   "topic": "Dilution",
+   "points": [
+    {
+     "p": "Outstanding is all options, exercisable is those usable today",
+     "k": [
+      "vested",
+      "can be used today",
+      "exercised today",
+      "exercisable today",
+      "right now"
+     ]
+    },
+    {
+     "p": "Case for outstanding: awards often vest in a sale",
+     "k": [
+      "accelerat",
+      "vest in",
+      "vest when",
+      "acquisition",
+      "sale of the company"
+     ]
+    },
+    {
+     "p": "Case for exercisable: vesting is uncertain",
+     "k": [
+      "uncertain",
+      "not certain",
+      "may never",
+      "not guaranteed"
+     ]
+    },
+    {
+     "p": "Be consistent",
+     "k": [
+      "consisten",
+      "same"
+     ]
+    }
+   ],
+   "answer": "Outstanding means every option granted. Exercisable means only the vested ones staff can use right now. I would default to outstanding, because in an acquisition unvested options often accelerate or get swapped for the buyer's, so the cost is real. The argument for exercisable is that vesting is uncertain and may never happen. There is no single correct answer, and what matters most is consistency: use the same definition for every company in the analysis.",
+   "follow": [
+    {
+     "q": "Which gives the higher diluted count?",
+     "a": "Outstanding, or the same if everything has vested."
+    },
+    {
+     "q": "Do vested but out-of-the-money options count?",
+     "a": "No. The price test applies whichever definition you use."
+    }
+   ]
+  },
+  {
+   "id": "ev-r24",
+   "q": "A company has 200 shares at $30 and 30 options with a $10 exercise price. What is its diluted equity value?",
+   "level": "basic",
+   "topic": "Calculation",
+   "points": [
+    {
+     "p": "Options are in the money",
+     "k": [
+      "in the money",
+      "below the share price",
+      "below the current"
+     ]
+    },
+    {
+     "p": "$300 of proceeds",
+     "k": [
+      "300"
+     ]
+    },
+    {
+     "p": "10 shares bought back",
+     "k": [
+      "buys back 10",
+      "buy back 10",
+      "bought back 10",
+      "repurchase 10",
+      "repurchases 10",
+      "10 shares"
+     ]
+    },
+    {
+     "p": "220 diluted shares",
+     "k": [
+      "220"
+     ]
+    },
+    {
+     "p": "$6,600",
+     "k": [
+      "6 600",
+      "6600"
+     ]
+    }
+   ],
+   "answer": "The exercise price of $10 is below the $30 share price, so the options are in the money. Thirty new shares are created, and the company receives 30 times $10, which is $300. At $30 a share, that buys back 10 shares. So the net new shares are 20, the diluted count is 220, and diluted equity value is 220 times $30, or $6,600. Basic equity value was $6,000, so dilution is 10%.",
+   "follow": [
+    {
+     "q": "What if the share price goes to $60?",
+     "a": "Proceeds are still $300 but buy back only 5 shares. Net dilution is 25, so 225 shares, and equity value is $13,500."
+    },
+    {
+     "q": "Why assume a buyback?",
+     "a": "It is a convention that credits the cash received, so companies can be compared."
+    }
+   ]
+  },
+  {
+   "id": "ev-r25",
+   "q": "Same company, 200 shares at $30, but the 30 options have a $45 exercise price. Diluted equity value?",
+   "level": "basic",
+   "topic": "Calculation",
+   "points": [
+    {
+     "p": "Options are out of the money",
+     "k": [
+      "out of the money",
+      "above the share price",
+      "above the current"
+     ]
+    },
+    {
+     "p": "No dilution",
+     "k": [
+      "no dilut",
+      "no new shares",
+      "zero",
+      "do not add"
+     ]
+    },
+    {
+     "p": "$6,000",
+     "k": [
+      "6 000",
+      "6000"
+     ]
+    }
+   ],
+   "answer": "It is $6,000, the same as the basic figure. The exercise price of $45 is above the $30 share price, so the options are out of the money. Nobody would pay $45 for a share they can buy at $30, so there are no new shares and the diluted count stays at 200. Two hundred times $30 is $6,000.",
+   "follow": [
+    {
+     "q": "At what share price do they start to matter?",
+     "a": "Just above $45. At $60, for instance, the net new shares would be 30 minus 22.5, or 7.5."
+    },
+    {
+     "q": "Would you still mention them to a client?",
+     "a": "Yes, in a deal. An offer above $45 would bring them into the money."
+    }
+   ]
+  },
+  {
+   "id": "ev-r26",
+   "q": "A company has 5 million shares at $60 and $30 million of convertible bonds with $1,000 par and a $40 conversion price. How many diluted shares?",
+   "level": "basic",
+   "topic": "Calculation",
+   "points": [
+    {
+     "p": "Converts are in the money because $60 is above $40",
+     "k": [
+      "in the money",
+      "above the conversion",
+      "above $40",
+      "above 40"
+     ]
+    },
+    {
+     "p": "30,000 bonds",
+     "k": [
+      "30 000",
+      "30000"
+     ]
+    },
+    {
+     "p": "25 shares per bond",
+     "k": [
+      "25 shares",
+      "25 new shares",
+      "into 25",
+      "25 per bond",
+      "is 25"
+     ]
+    },
+    {
+     "p": "750,000 new shares",
+     "k": [
+      "750 000",
+      "750000",
+      "0.75 million"
+     ]
+    },
+    {
+     "p": "5.75 million diluted shares",
+     "k": [
+      "5.75"
+     ]
+    }
+   ],
+   "answer": "First the test: $60 is above the $40 conversion price, so the bonds are in the money and count as shares. Thirty million dollars divided by $1,000 par is 30,000 bonds. Each converts into $1,000 over $40, which is 25 shares. So 30,000 times 25 gives 750,000 new shares, and the diluted count is 5.75 million. I would not use the treasury stock method, because holders do not pay cash to convert. And I would take the $30 million out of debt.",
+   "follow": [
+    {
+     "q": "What if the stock were at $35?",
+     "a": "No conversion. The count stays at 5 million and $30 million sits in debt."
+    },
+    {
+     "q": "A shortcut for the share count?",
+     "a": "Total face value over the conversion price: $30 million over $40 is 750,000."
+    }
+   ]
+  },
+  {
+   "id": "ev-r27",
+   "q": "A company has 8,000 shares at $25, 200 options at $5, 40 RSUs, and 60 convertible bonds with $500 par and a $20 conversion price. Diluted equity value?",
+   "level": "basic",
+   "topic": "Calculation",
+   "points": [
+    {
+     "p": "Options add 160 net shares",
+     "k": [
+      "160"
+     ]
+    },
+    {
+     "p": "RSUs add 40",
+     "k": [
+      "rsus add",
+      "rsus are added",
+      "add the 40",
+      "add 40",
+      "plus 40",
+      "40 more"
+     ]
+    },
+    {
+     "p": "Converts add 1,500",
+     "k": [
+      "1 500",
+      "1500"
+     ]
+    },
+    {
+     "p": "9,700 diluted shares",
+     "k": [
+      "9 700",
+      "9700"
+     ]
+    },
+    {
+     "p": "$242,500",
+     "k": [
+      "242 500",
+      "242500"
+     ]
+    }
+   ],
+   "answer": "Options first. They are in the money: 200 new shares, and $1,000 of proceeds buys back 40 shares at $25, so net 160. The RSUs add 40. For the converts, $25 is above the $20 conversion price, so they convert. Each bond gives $500 over $20, or 25 shares, and 60 bonds give 1,500. Total new shares are 1,700, so the diluted count is 9,700. Times $25, diluted equity value is $242,500.",
+   "follow": [
+    {
+     "q": "How would it change at a $15 share price?",
+     "a": "The converts drop out and become $30,000 of debt. Options net 200 minus 66.7, or about 133, plus 40 RSUs, so roughly 8,173 shares."
+    },
+    {
+     "q": "Which piece matters most here?",
+     "a": "The convert. It adds 1,500 of the 1,700 new shares, so its price test is the one to get right."
+    }
+   ]
+  },
+  {
+   "id": "ev-r28",
+   "q": "The same company, with diluted equity value of $242,500, has $20,000 of cash, $45,000 of regular debt and $12,500 of noncontrolling interests. Enterprise value?",
+   "level": "basic",
+   "topic": "Calculation",
+   "points": [
+    {
+     "p": "Add debt",
+     "k": [
+      "add debt",
+      "plus debt",
+      "add the debt",
+      "plus 45 000",
+      "add 45 000",
+      "plus the debt"
+     ]
+    },
+    {
+     "p": "Add noncontrolling interests",
+     "k": [
+      "noncontrolling interests of",
+      "and noncontrolling",
+      "add noncontrolling",
+      "plus noncontrolling",
+      "add the noncontrolling",
+      "minority interest",
+      "plus 12 500",
+      "300 000"
+     ]
+    },
+    {
+     "p": "Subtract cash",
+     "k": [
+      "subtract"
+     ]
+    },
+    {
+     "p": "$280,000",
+     "k": [
+      "280 000",
+      "280000"
+     ]
+    }
+   ],
+   "answer": "I start from $242,500. I add debt of $45,000 and noncontrolling interests of $12,500, which takes me to $300,000. Then I subtract cash of $20,000, so enterprise value is $280,000. I would point out that the convertible bonds are already in the share count, so their $30,000 of face value should not also be in debt.",
+   "follow": [
+    {
+     "q": "What if the stock fell and the converts were out of the money?",
+     "a": "I would remove their 1,500 shares, and add $30,000 to debt."
+    },
+    {
+     "q": "What is net debt here?",
+     "a": "$45,000 minus $20,000, which is $25,000, before counting noncontrolling interests."
+    }
+   ]
+  },
+  {
+   "id": "ev-r29",
+   "q": "You are buying an $800,000 home with a $560,000 mortgage. What are the parallels to equity value and enterprise value?",
+   "level": "basic",
+   "topic": "Meaning",
+   "points": [
+    {
+     "p": "Enterprise value is the full $800,000 house",
+     "k": [
+      "house itself",
+      "whole house",
+      "full value",
+      "total value",
+      "800 000 for",
+      "whoever pays",
+      "full 800"
+     ]
+    },
+    {
+     "p": "Equity value is the $240,000 down payment",
+     "k": [
+      "240",
+      "down payment",
+      "my own money",
+      "my stake"
+     ]
+    },
+    {
+     "p": "Mortgage is the lender's claim, like debt",
+     "k": [
+      "is the debt",
+      "is like debt",
+      "like debt",
+      "is debt",
+      "lender",
+      "acts as debt",
+      "bank s claim"
+     ]
+    },
+    {
+     "p": "Side items left behind are like cash: in equity value, not enterprise value",
+     "k": [
+      "furniture",
+      "leftover",
+      "side item",
+      "extras",
+      "come with",
+      "left behind"
+     ]
+    }
+   ],
+   "answer": "The house itself is like enterprise value: $800,000 for the land, the walls and the rooms, whoever pays for it. My $240,000 down payment is like equity value, because it is my stake after the lender. The $560,000 mortgage is the debt. To be precise, suppose the seller left behind some furniture I plan to sell. That comes with my ownership, so it would add to equity value, but it is not part of the house, just as spare cash is not part of the core business.",
+   "follow": [
+    {
+     "q": "If the house rises to $900,000, what happens?",
+     "a": "Enterprise value rises by 100. The mortgage is unchanged, so all of the gain goes to my equity, now $340,000."
+    },
+    {
+     "q": "And if I repay $50,000 of the mortgage with my savings?",
+     "a": "The house is still worth the same. Only who funds it has changed."
+    }
+   ]
+  },
+  {
+   "id": "ev-r30",
+   "q": "Why don't you use the treasury stock method for convertible bonds?",
+   "level": "basic",
+   "topic": "Dilution",
+   "points": [
+    {
+     "p": "Holders pay no cash to convert",
+     "k": [
+      "paying cash",
+      "no cash",
+      "receives none",
+      "not pay",
+      "dont pay",
+      "pay nothing",
+      "pays nothing",
+      "without paying",
+      "hands over the bond"
+     ]
+    },
+    {
+     "p": "They swap the bond for shares",
+     "k": [
+      "swap",
+      "exchange",
+      "give up",
+      "hand over",
+      "hand back"
+     ]
+    },
+    {
+     "p": "So there are no proceeds for a buyback",
+     "k": [
+      "no proceeds",
+      "no money",
+      "buy back",
+      "buyback",
+      "repurchase"
+     ]
+    },
+    {
+     "p": "But debt goes down by the bond",
+     "k": [
+      "remove it from debt",
+      "out of debt",
+      "bond disappears",
+      "debt goes down",
+      "debt falls",
+      "debt drops",
+      "no longer debt"
+     ]
+    }
+   ],
+   "answer": "Because the treasury stock method is about what the company does with cash it receives, and here it receives none. An option holder pays the exercise price. A convertible holder just hands over the bond in exchange for a set number of shares. With no proceeds there is nothing to buy back shares with, so I add the full share count. The benefit to the company shows up in another place: the bond disappears, so I remove it from debt.",
+   "follow": [
+    {
+     "q": "What do US accounting rules use in earnings per share?",
+     "a": "The if-converted method, which also adds back the after-tax interest on the bond to net income."
+    },
+    {
+     "q": "Then where did the holder's money go?",
+     "a": "They paid it when they bought the bond. The company already has it or has spent it."
+    }
+   ]
+  }
+ ],
+ "glossary": [
+  {
+   "term": "Equity value",
+   "def": "What the common shareholders' stake is worth in the market: share price times diluted shares. Also called market cap."
+  },
+  {
+   "term": "Enterprise value",
+   "def": "What the core business is worth to all investors, however it is funded."
+  },
+  {
+   "term": "Basic shares",
+   "def": "Shares that exist today."
+  },
+  {
+   "term": "Diluted shares",
+   "def": "Basic shares plus those that would appear if options, RSUs and converts turned into stock."
+  },
+  {
+   "term": "Exercise price",
+   "def": "The fixed price an option holder pays for a new share. Also called the strike price."
+  },
+  {
+   "term": "In the money",
+   "def": "The right is worth using today: share price above the exercise or conversion price."
+  },
+  {
+   "term": "Treasury stock method",
+   "def": "Assume options are used and the cash received buys back shares at the current price."
+  },
+  {
+   "term": "If-converted method",
+   "def": "Treat a convertible as shares if the stock is above the conversion price, and as debt if not."
+  },
+  {
+   "term": "Restricted stock unit (RSU)",
+   "def": "A promise of a share once an employee has stayed long enough. No exercise price."
+  },
+  {
+   "term": "Performance shares",
+   "def": "Shares granted only if a target is met, such as a share price."
+  },
+  {
+   "term": "Convertible bond",
+   "def": "A bond the holder can swap for a set number of shares."
+  },
+  {
+   "term": "Warrant",
+   "def": "A right to buy new shares, like an option, often given to lenders or investors."
+  },
+  {
+   "term": "Preferred stock",
+   "def": "Stock with a fixed dividend that ranks ahead of common stock."
+  },
+  {
+   "term": "Noncontrolling interest",
+   "def": "The part of a controlled subsidiary that other people own."
+  },
+  {
+   "term": "Equity investment",
+   "def": "A stake, usually 20% to 50%, that gives influence but not control. Also called an associate."
+  },
+  {
+   "term": "Net debt",
+   "def": "Debt minus cash."
+  },
+  {
+   "term": "Shareholders' equity",
+   "def": "The book value of equity on the balance sheet."
+  }
+ ],
+ "formulas": [
+  {
+   "name": "Equity value",
+   "formula": "Share price x diluted shares",
+   "note": "Use the offer price in a deal."
+  },
+  {
+   "name": "Enterprise value",
+   "formula": "Equity value + debt + preferred stock + noncontrolling interests - cash",
+   "note": "The interview version."
+  },
+  {
+   "name": "Back to equity value",
+   "formula": "Enterprise value - debt - preferred stock - noncontrolling interests + cash",
+   "note": "Every sign flips."
+  },
+  {
+   "name": "Treasury stock method",
+   "formula": "Net new shares = options x (1 - exercise price / share price)",
+   "note": "Only when the exercise price is below the share price."
+  },
+  {
+   "name": "Convertible bond shares",
+   "formula": "(Total face / par) x (par / conversion price)",
+   "note": "Only when the share price is above the conversion price. Then take the bond out of debt."
+  },
+  {
+   "name": "Conversion ratio",
+   "formula": "Par value / conversion price",
+   "note": "Shares per bond."
+  }
+ ]
+}
