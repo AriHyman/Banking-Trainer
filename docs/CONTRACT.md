@@ -46,7 +46,7 @@ Text supports only: `**bold**`, `*italic*`, `` `formula` ``, blank line = new pa
 - `order` `items[]` in the correct order (3 to 7). - `match` `pairs` [[left,right]] (3 to 5, all distinct).
 - `bucket` `buckets[]` (2 to 4), `items` [[text,bucketIndex]] (4 to 9).
 - `fill` `text` with `{{0}}` `{{1}}` blanks, `answers[]`, `distractors[]` (word bank).
-- `stmt` `lines` [{"s":"IS|CFS|BS","label","answer":number}] learner enters the signed change of each line; balance must hold; include `"check":"Assets ... = L+E ..."`.
+- `stmt` `lines` [{"s":"IS|CFS|BS","label","answer":number,"side":"A|LE" (BS lines only)}] learner enters the signed change of each line. List each balance sheet line once, no subtotals: sum of A lines must equal sum of LE lines. Include `"check":"Assets ... = L+E ..."`.
 - `predict` `min,max,step,unit,answer,close` (within `close` = right); `reveal` text shown after. Low stakes: XP for trying.
 - `chain` `links` [{"label","choices":["up","down","no change"],"answer":idx,"note"}] revealed one at a time (3 to 7).
 - `spot` `table` {"head":[],"rows":[[]]} with `answer` [row,col] of the wrong cell (row index excludes head), OR `sentences[]` with `answer` index; plus `fix` (the correction).

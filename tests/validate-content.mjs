@@ -23,6 +23,7 @@ function visual(v) {
   need[v.type] ? need[v.type]() : bad(`unknown visual ${v.type}`);
   if (v.type === 'bridge') { let run = null; for (const i of v.items) { if (i.kind === 'total') { if (run !== null && Math.abs(run - i.value) > 0.11) bad(`bridge does not foot: ${run} vs ${i.value} (${i.label})`); run = i.value; } else run = (run ?? 0) + (i.kind === 'add' ? i.value : -i.value); } }
 }
+function balance(s) { const t = (k) => s.lines.filter((l) => l.side === k).reduce((a, l) => a + l.answer, 0); Math.abs(t('A') - t('LE')) < 0.01 || bad(`balance sheet off: assets ${t('A')} vs L+E ${t('LE')}`); }
 function step(s) {
   const T = { teach: () => { str(s, 'title', 'body'); if ((s.body || '').split(/\s+/).length > 110) bad(`teach body over 110 words: ${s.title}`); if (s.visual) visual(s.visual); }, event: () => { str(s, 'title', 'body', 'point'); sources(s); },
     mcq: () => { idx(s.answer, arr(s, 'choices', 2, 6).length); uniq(s.choices, 'choices'); }, intern: () => { str(s, 'claim'); idx(s.answer, arr(s, 'choices', 2, 5).length); },
@@ -30,7 +31,7 @@ function step(s) {
     num: () => { fin(s, 'answer', 'tol'); s.tol >= 0 || bad('tol'); arr(s, 'steps', 1); UNIT_SYMBOLS.includes(s.unit) || bad(`unit "${s.unit}"`); }, order: () => uniq(arr(s, 'items', 3, 8), 'items'),
     match: () => { const p = arr(s, 'pairs', 3, 6); uniq(p.map((x) => x[0]), 'pairs'); uniq(p.map((x) => x[1]), 'pairs'); }, bucket: () => { const b = arr(s, 'buckets', 2, 4); arr(s, 'items', 3, 10).forEach((i) => idx(i[1], b.length, 'items')); },
     fill: () => { const a = arr(s, 'answers', 1); str(s, 'text'); const n = (s.text?.match(/\{\{\d\}\}/g) || []).length; n === a.length || bad('fill blanks do not match answers'); arr(s, 'distractors', 1); uniq([...a, ...(s.distractors || [])], 'word bank'); },
-    stmt: () => arr(s, 'lines', 3, 14).forEach((l) => { ['IS', 'CFS', 'BS'].includes(l.s) || bad('stmt s'); str(l, 'label'); fin(l, 'answer'); }), predict: () => { fin(s, 'min', 'max', 'step', 'answer', 'close'); str(s, 'reveal'); (s.answer >= s.min && s.answer <= s.max) || bad('predict answer outside range'); UNIT_SYMBOLS.includes(s.unit) || bad(`unit "${s.unit}"`); },
+    stmt: () => arr(s, 'lines', 3, 14).forEach((l) => { ['IS', 'CFS', 'BS'].includes(l.s) || bad('stmt s'); str(l, 'label'); fin(l, 'answer'); if (l.s === 'BS') ['A', 'LE'].includes(l.side) || bad('BS lines need side A or LE'); }) || balance(s), predict: () => { fin(s, 'min', 'max', 'step', 'answer', 'close'); str(s, 'reveal'); (s.answer >= s.min && s.answer <= s.max) || bad('predict answer outside range'); UNIT_SYMBOLS.includes(s.unit) || bad(`unit "${s.unit}"`); },
     chain: () => arr(s, 'links', 3, 8).forEach((l) => { str(l, 'label', 'note'); idx(l.answer, l.choices?.length || 0); }), spot: () => { str(s, 'fix'); if (s.table) { const [r, c] = s.answer || []; s.table.rows?.[r]?.[c] !== undefined || bad('spot answer cell'); s.table.rows.forEach((x) => x.length === s.table.head.length || bad('spot row width')); } else idx(s.answer, arr(s, 'sentences', 3, 8).length); },
     gen: () => GENS.includes(s.gen) || bad(`unknown generator ${s.gen}`), lab: () => { LABS.includes(s.lab) || bad(`unknown lab ${s.lab}`); str(s, 'task'); } };
   if (!T[s?.t]) return bad(`unknown step type ${s?.t}`);
