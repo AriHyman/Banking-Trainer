@@ -417,7 +417,7 @@
   "title": "Volkswagen, for one day, the biggest company on earth",
   "text": "In October 2008 Porsche revealed it held 42.6% of Volkswagen's ordinary shares plus cash-settled options over another 31.5%. The state of Lower Saxony held about 20%. Under 6% of the shares were left to trade, while roughly 12% had been sold short. Short sellers scrambled. The price ran from about 211 euros to over 1,000 euros in two days and VW was briefly the most valuable listed company in the world. The factories had not changed at all.",
   "point": "Equity value is only the last traded price times the share count. When few shares really trade, that price can say little about the business.",
-  "lesson": "ev-1",
+  "lesson": "ev-s1",
   "lessonTitle": "Two prices for one company",
   "units": [
    "ev"
@@ -771,7 +771,7 @@
   "title": "Yahoo: a company worth less than its side bet",
   "text": "By December 2015 Yahoo's market value was about $32 billion. Its 384 million Alibaba shares were worth about the same, and its Yahoo Japan stake was worth about $8.5 billion more. Subtract the stakes and Yahoo's own internet business came out below zero before tax, even though it still produced cash. One reason: selling the stake could have cost billions in tax. Yahoo dropped its plan to spin off the Alibaba shares and chose to split out everything else instead.",
   "point": "Side holdings can be bigger than the business. Subtract them to see what the market says about operations, and remember that tax makes the stakes worth less than their sticker price.",
-  "lesson": "ev-7",
+  "lesson": "ev-s7",
   "lessonTitle": "When the numbers go strange",
   "units": [
    "ev"
@@ -792,7 +792,7 @@
   "title": "Microsoft buys LinkedIn, cash included",
   "text": "Microsoft agreed to buy LinkedIn for $196 a share, all in cash. It described the $26.2 billion price as \"inclusive of LinkedIn's net cash\". In other words, the headline paid for the shares, and those shares came with more cash than debt. Microsoft said it would fund the deal mainly with new borrowing.",
   "point": "A headline price is usually an equity value. When the target has net cash, the price paid for the *business* is lower than the headline.",
-  "lesson": "ev-4",
+  "lesson": "ev-s4",
   "lessonTitle": "Building the bridge",
   "units": [
    "ev"
@@ -1228,7 +1228,7 @@
   "title": "Over 200 biotechs worth less than their cash",
   "text": "In mid-2022, after biotech shares had fallen about 40% in the year, analysts at Evercore ISI counted more than 200 public biotechs valued below the cash they held. About 30 had enterprise values at least $100 million below zero. That group held roughly $14 billion of cash against about $8 billion of market value. Galapagos was the most extreme, at around negative $1.4 billion.",
   "point": "Negative enterprise value is rare, but it is real. It is a verdict on how management will spend the cash.",
-  "lesson": "ev-7",
+  "lesson": "ev-s7",
   "lessonTitle": "When the numbers go strange",
   "units": [
    "ev"
