@@ -4,11 +4,11 @@ Learn investment banking interview technicals in the browser, on a phone or a co
 **[Play it here](https://aribhyman.com/banking-trainer/)**
 
 ## What is in it
-- **Twelve units, 144 lessons**: core concepts, accounting, enterprise value (two units), valuation, DCF, merger models, leveraged buyouts, capital markets, the stock pitch, how a company gets sold and how a buyout is financed.
+- **Twelve units, 152 lessons**: core concepts, accounting, enterprise value (two units), valuation, DCF, merger models, leveraged buyouts, capital markets, the stock pitch, how a company gets sold and how a buyout is financed.
 - **Recite**: 561 interview questions. The model answer fades pass by pass until you give it from a blank page, typed or spoken, and get marked on the points an interviewer listens for.
 - **Practice that is not just multiple choice**: guess before you are taught, trace a change through the three statements, find the broken cell in a model, correct an intern, bet on your own confidence.
 - **Drills**: 40 kinds of problem with new numbers every time and full working.
-- **Build the models**: twelve models built one formula at a time in a built-in spreadsheet, from NPV to a full LBO, merger and DCF with every schedule, then again from a blank sheet with no instructions, with a TI-84 style TVM Solver and a finance calculator alongside.
+- **Build the models**: thirteen models built one formula at a time in a built-in spreadsheet, from NPV to a full LBO, merger and DCF with every schedule, then again from a blank sheet with no instructions, with a TI-84 style TVM Solver and a finance calculator alongside.
 - **Projects**: one for each unit, then a capstone that takes one company through all nine.
 - **Labs and games**: eight live models, a buyout bidding war and an IPO to price.
 - **Deals**: 33 real deals told as stories with sources, a timeline of deals, frauds and crises, and six simulations where you make the calls, from RJR Nabisco to Silicon Valley Bank.

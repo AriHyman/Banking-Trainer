@@ -81,6 +81,15 @@
   "steps": 11
  },
  {
+  "id": "full-comps",
+  "kind": "model",
+  "title": "Comps and deals, from the filings",
+  "unit": "valuation",
+  "minutes": 60,
+  "blurb": "Spread a peer from its 10-K and 10-Q, clean it, dilute it, line up the calendars, take a deal apart, and give a company a price.",
+  "steps": 64
+ },
+ {
   "id": "project-valuation",
   "kind": "project",
   "title": "Draw the football field",

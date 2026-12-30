@@ -1,6 +1,6 @@
 # What is left
 
-Status 2026-12-30: nine units, short lessons before practice, a calculator and spreadsheet, nine guided models, nine unit projects, the Kestrel capstone, drills, labs, games, recite, interview and one simulation work.
+Status 2026-12-30: twelve units, short lessons before practice, a calculator and spreadsheet, thirteen guided models, twelve unit projects, the Kestrel capstone, drills, labs, games, recite, interview and one simulation work.
 
 ## To do, in order
 1. ~~Projects and capstone~~ done, in `content/builds`.
@@ -12,10 +12,11 @@ Status 2026-12-30: nine units, short lessons before practice, a calculator and s
 8. **Teach for understanding**: unit one is rebuilt as a pilot (one real decision, reasoning before formulas, unfamiliar situations, explain it yourself, reciting last). The other eight units wait for Ari's verdict. See "Story lessons" in CONTRACT.
 9. ~~Stock pitch, statement rows, blank sheets~~ done: unit ten, eight row by row accounting lessons with the `row-impact` drill, and a blank sheet mode for all nine models.
 10. ~~Fuller model builds~~ done: `full-lbo`, `full-merger` and `full-dcf`, each with every schedule and checks.
+11. ~~Sell-side process and leveraged finance units~~ done: units eleven and twelve, each with a project sheet.
+12. ~~Comps and precedents from scratch~~ done: `valuation-n1` to `valuation-n8` and the `full-comps` build.
 7. Check headlines with the real web fonts, dictation on a real phone, and a screen reader.
 
 After editing history cards, deals or events, run `node scripts/build-timeline.mjs`.
 
 ## Publishing
 Players use https://aribhyman.com/banking-trainer/, a copy served by the website repo. After pushing here, run `pigeon-app/sync-trainer.sh <this checkout>` there and merge to its main branch. Keep that one address: saved progress belongs to it.
-11. ~~Sell-side process and leveraged finance units~~ done: units eleven and twelve, each with a project sheet.

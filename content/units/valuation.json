@@ -1590,6 +1590,1880 @@
    ]
   },
   {
+   "id": "valuation-n1",
+   "title": "Study the company first",
+   "goal": "Learn what makes a company valuable, then use it to decide who really belongs beside it.",
+   "use": "\"How would you choose peers for this company?\" Good answers start with the business and not with a database.",
+   "story": true,
+   "steps": [
+    {
+     "t": "teach",
+     "stage": "The decision",
+     "title": "What is Larkspur worth?",
+     "body": "The Larkspur family owns **Larkspur Pet**. It makes premium dry dog food and sells it through US supermarkets and pet shops.\n\n- Sales: **$800M**, growing 6% a year\n- EBITDA: **$120M**\n- Net debt: **$200M**\n\nThe family asks your bank what it could be sold for. You will start from a blank page and finish with a number you can defend. It takes eight lessons."
+    },
+    {
+     "t": "teach",
+     "stage": "Work it out",
+     "title": "Do not open the database yet",
+     "body": "It is tempting to search \"pet companies\" and take what appears. You would get pet shops, vets, toy makers and an app for dog walkers.\n\nThey share a **word** with Larkspur. They do not share what drives its value. So first ask: **what would have to happen for Larkspur to earn more, or less?**\n\nMeat and grain prices. Supermarkets squeezing it. Owners switching to cheaper food. Good peers feel the same things on the same day."
+    },
+    {
+     "t": "teach",
+     "stage": "Work it out",
+     "title": "Five questions about the business",
+     "body": "A bank calls this the **business profile**. For Larkspur:",
+     "visual": {
+      "type": "table",
+      "head": [
+       "Ask",
+       "Larkspur"
+      ],
+      "rows": [
+       [
+        "Sector and sub-sector?",
+        "Packaged food, then pet food"
+       ],
+       [
+        "What does it sell?",
+        "A premium product, bought again every month"
+       ],
+       [
+        "Customers and end market?",
+        "It sells to shops. The end market is pet owners"
+       ],
+       [
+        "Distribution channels?",
+        "Supermarkets, pet shops, some online"
+       ],
+       [
+        "Where?",
+        "The US"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "teach",
+     "stage": "Work it out",
+     "title": "Customers are not the end market",
+     "body": "Supermarkets pay Larkspur, so they are its **customers**. But demand comes from people with dogs. That is the **end market**.\n\nWhy care? One supermarket chain can drop you even when dog owners are happy. And when owners feel poor, every customer orders less at once.\n\nThe first risk belongs to Larkspur. The second is shared with its peers."
+    },
+    {
+     "t": "teach",
+     "stage": "Work it out",
+     "title": "Five questions about the numbers",
+     "body": "Then the **financial profile**:\n\n- **Size**: large companies buy cheaper, and their shares are easier to trade\n- **Profitability**: margins\n- **Growth**: past and expected. Growth from within is usually worth more than growth that was bought\n- **Return on investment**: how much profit each dollar put in brings\n- **Credit profile**: how much debt it has, and how easily it pays\n\nTwo companies can sell the same thing and deserve very different multiples because of these."
+    },
+    {
+     "t": "teach",
+     "stage": "Work it out",
+     "title": "Now go looking",
+     "body": "Good places, roughly in order:\n\n1. The competitors a company names in its own **10-K**\n2. The peer group in its yearly **proxy statement**, used to set executive pay\n3. The first long report an analyst writes on a company, called **initiating coverage**\n4. The **fairness opinion** in the papers for a recent merger in the sector, which lists the peers another bank chose\n5. An industry code search, last, to catch anyone you missed\n\nThen ask a senior banker. Five minutes with somebody who knows the sector beats a day of searching."
+    },
+    {
+     "t": "bucket",
+     "id": "valuation-n1-e1",
+     "stage": "Your turn",
+     "q": "Larkspur sells premium dry dog food. Sort these listed companies.",
+     "buckets": [
+      "Close peer",
+      "Useful from a distance",
+      "Leave out"
+     ],
+     "items": [
+      [
+       "A US maker of premium dog and cat food",
+       0
+      ],
+      [
+       "A maker of dog treats sold in supermarkets",
+       0
+      ],
+      [
+       "A baby food brand that parents buy every week in the same shops",
+       1
+      ],
+      [
+       "A pet food maker that sells only in Japan",
+       1
+      ],
+      [
+       "A chain of pet shops",
+       2
+      ],
+      [
+       "A food giant with 3% of its sales from pet food",
+       2
+      ]
+     ],
+     "why": "The pet shops are a customer, with a shop's margins. The giant's value comes from the other 97%. Baby food shares the shops, the loyalty and the ingredient costs, so it helps as a second circle."
+    },
+    {
+     "t": "chain",
+     "id": "valuation-n1-e2",
+     "stage": "Your turn",
+     "q": "Meat prices jump 30%. Which way does each company's profit go in the next few months?",
+     "links": [
+      {
+       "label": "Larkspur Pet",
+       "choices": [
+        "up",
+        "down",
+        "no change"
+       ],
+       "answer": 1,
+       "note": "Meat is its largest cost, and price rises take time."
+      },
+      {
+       "label": "A rival pet food maker",
+       "choices": [
+        "up",
+        "down",
+        "no change"
+       ],
+       "answer": 1,
+       "note": "Same cost, same delay. That is what a peer looks like."
+      },
+      {
+       "label": "An app that books dog walkers",
+       "choices": [
+        "up",
+        "down",
+        "no change"
+       ],
+       "answer": 2,
+       "note": "It buys no meat."
+      }
+     ],
+     "why": "This is a fast test for a peer. Imagine one piece of news. If the two companies do not react alike, the multiple will not carry over."
+    },
+    {
+     "t": "match",
+     "id": "valuation-n1-e3",
+     "stage": "Your turn",
+     "q": "Match each fact to the question it answers.",
+     "pairs": [
+      [
+       "It sells to three supermarket chains",
+       "Customers"
+      ],
+      [
+       "It depends on how many people own dogs",
+       "End market"
+      ],
+      [
+       "A third of orders now come from its website",
+       "Distribution channel"
+      ],
+      [
+       "It earns 15 cents of EBITDA per dollar of sales",
+       "Profitability"
+      ],
+      [
+       "It earns $66M after tax on $440M invested",
+       "Return on investment"
+      ]
+     ],
+     "why": "You will reuse this list for any company. The last one gives 15% a year on the money put in."
+    },
+    {
+     "t": "event",
+     "stage": "It really happened",
+     "title": "A tech company, or an office landlord?",
+     "year": "2019",
+     "body": "WeWork planned to go public after investors had valued it at about $47 billion. It called itself a technology company. The business was renting offices, dividing them up and renting them out again.\n\nA listed company, IWG, did almost the same thing. The two had about the same number of desks: around 604,000 and 603,000. IWG had more revenue and made a profit. The market valued it at **$3.7 billion**.\n\nWeWork cancelled its offering within weeks, and went bankrupt in 2023.",
+     "point": "Choosing the peers is choosing the answer. Compared with software companies, WeWork looked reasonable. Compared with its real twin, it looked more than ten times too expensive.",
+     "sources": [
+      {
+       "title": "Renaissance Capital",
+       "url": "https://renaissancecapital.com/IPO-Center/News/64653/Sharing-Spaces-How-WeWork-Compares-to-the-Largest-Player-in-Coworking"
+      }
+     ]
+    },
+    {
+     "t": "mcq",
+     "id": "valuation-n1-e4",
+     "stage": "A new situation",
+     "q": "A company makes windows for new houses. No other listed company makes windows. Whom do you compare it with?",
+     "choices": [
+      "Nobody. Skip comps.",
+      "Glass makers around the world.",
+      "Makers of roofs, doors and cabinets, because house building drives them all.",
+      "Any company of the same size."
+     ],
+     "answer": 2,
+     "why": "Step out one circle and keep the driver. When people stop building houses, windows, doors and roofs all stop together."
+    },
+    {
+     "t": "intern",
+     "id": "valuation-n1-e5",
+     "stage": "A new situation",
+     "q": "What do you tell Sam?",
+     "claim": "Orla Pet Health sells pet vitamins and is valued at 21 times EBITDA. It is a pet company, so it goes in and pulls our average up. The family will love it.",
+     "choices": [
+      "Great. A higher number wins the client.",
+      "Look at why it earns 21 times. It grows 22% a year, and Larkspur grows 6%. You may show it, but do not rest the value on it.",
+      "Remove every company above 15 times.",
+      "Use only Orla, since it is the best company."
+     ],
+     "answer": 1,
+     "why": "A family that is promised too much gets no buyers, and then blames you. Exclude for a business reason and never because of the multiple itself."
+    },
+    {
+     "t": "explain",
+     "id": "valuation-n1-e6",
+     "stage": "In your own words",
+     "q": "Explain how you would choose peers for Larkspur, to someone who only wants to search for \"pet companies\".",
+     "answer": "I would start with what drives Larkspur: people buying premium dog food every month, ingredient costs and supermarkets. Then I want companies that react the same way, so other pet food and treat makers in the US of a similar size and growth. A pet shop has a different business, even though it says pet. If there are too few, I would add packaged food with loyal buyers, and keep it as a second group.",
+     "look": [
+      "Started with what drives the business",
+      "Gave a reason to leave one out",
+      "Said what to do if there are too few"
+     ]
+    },
+    {
+     "t": "teach",
+     "stage": "Back to the decision",
+     "title": "Your list",
+     "body": "You keep three close peers: **Tamsin Pet Foods**, **Corbel Nutrition** and **Harbor Treats**. **Kessler Baby Foods** goes in a second group. **Orla Pet Health** stays on the page with a note.\n\nNow you need their numbers. Where are they?"
+    },
+    {
+     "t": "teach",
+     "stage": "Where interviewers use this",
+     "title": "Lead with the driver",
+     "body": "If you are asked for peers of a real company, say what drives it first: \"It earns money when people fly, so I would look at...\" Then name two or three, and one that looks similar but does not belong. That last part is what shows you understand."
+    }
+   ]
+  },
+  {
+   "id": "valuation-n2",
+   "title": "Where the numbers live",
+   "goal": "Know which public paper holds each number, so you can find it in minutes.",
+   "use": "Your first months as an analyst are spent in these filings. Interviewers check that you know them by name.",
+   "story": true,
+   "steps": [
+    {
+     "t": "teach",
+     "stage": "The decision",
+     "title": "Twenty numbers per company",
+     "body": "For each peer you need sales, profit, D&A, debt, cash, shares, options and a forecast. A data service gives them in one click, and some will be **wrong**: old share counts, one-time costs left in, a convertible bond counted twice.\n\nIf your boss asks \"where is this from?\", the answer must be a page in a filing."
+    },
+    {
+     "t": "teach",
+     "stage": "Work it out",
+     "title": "Three reports that repeat",
+     "body": "US public companies file with the **SEC**. Anyone can read the filings free on a site called **EDGAR**.\n\n- **10-K**: the yearly report. Audited. Long. It holds the business description, risks, full accounts and notes\n- **10-Q**: the quarterly report, three times a year. Reviewed but not audited. The fourth quarter has none, because the 10-K covers it\n- **8-K**: news. Filed within four business days of something important, such as results, a deal or a new CEO\n\nIn 2026 the SEC proposed letting companies choose reports twice a year instead of quarterly. Check whether the rule has changed when you read this."
+    },
+    {
+     "t": "teach",
+     "stage": "Work it out",
+     "title": "Two sections worth reading",
+     "body": "**MD&A**, or management's discussion and analysis, is where managers explain in words why the numbers moved. \"Sales rose 8%, of which 6% was price\" is worth more than any table.\n\n**The notes** come after the accounts. Debt by loan, options and their prices, one-time costs, leases, lawsuits, and sales by product are all there.\n\nPeople who are in a hurry skip both. That is where the mistakes come from."
+    },
+    {
+     "t": "teach",
+     "stage": "Work it out",
+     "title": "The scavenger hunt",
+     "body": "Keep this list next to you for your first few companies. After that you will not need it.",
+     "visual": {
+      "type": "table",
+      "head": [
+       "You need",
+       "Look in"
+      ],
+      "rows": [
+       [
+        "Shares today",
+        "First page of the newest 10-Q or 10-K"
+       ],
+       [
+        "Options and their prices",
+        "Notes to the 10-K"
+       ],
+       [
+        "Debt, cash",
+        "Newest balance sheet"
+       ],
+       [
+        "D&A",
+        "Cash flow statement"
+       ],
+       [
+        "One-time costs",
+        "MD&A, the notes, the results press release"
+       ],
+       [
+        "Fourth quarter results",
+        "8-K with the press release"
+       ],
+       [
+        "Forecasts",
+        "Analysts' average, called **consensus**"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "teach",
+     "stage": "Work it out",
+     "title": "Why the first page?",
+     "body": "The balance sheet shows shares on the last day of the quarter. The cover shows them **weeks later**, close to the filing date. If the company bought back 2% of its shares in between, only the cover knows.\n\nAnd never take the share count used for earnings per share. That is an **average over the period**. You are buying the company today and not on average."
+    },
+    {
+     "t": "match",
+     "id": "valuation-n2-e1",
+     "stage": "Your turn",
+     "q": "Where would you look first?",
+     "pairs": [
+      [
+       "Why did margins fall last quarter?",
+       "MD&A"
+      ],
+      [
+       "How many shares exist right now?",
+       "The cover of the newest 10-Q"
+      ],
+      [
+       "What is the exercise price of the options?",
+       "Notes to the 10-K"
+      ],
+      [
+       "Did the company announce a deal yesterday?",
+       "8-K"
+      ],
+      [
+       "What peer group does the board use for pay?",
+       "Yearly proxy statement"
+      ]
+     ],
+     "why": "After a week of doing this you stop searching and start opening the right page."
+    },
+    {
+     "t": "mcq",
+     "id": "valuation-n2-e2",
+     "stage": "Your turn",
+     "q": "It is February 20. A peer with a December year end put out its yearly results last week, but no 10-K yet. Where do you get the fourth quarter?",
+     "choices": [
+      "Wait for the 10-K.",
+      "From the 10-Q for the fourth quarter.",
+      "From the press release attached to an 8-K.",
+      "Take the third quarter and grow it."
+     ],
+     "answer": 2,
+     "why": "There is no 10-Q for the fourth quarter. The press release comes first and usually has all three statements. Replace the numbers with the audited ones later."
+    },
+    {
+     "t": "spot",
+     "id": "valuation-n2-e3",
+     "stage": "Your turn",
+     "q": "Sam wrote down his sources. Tap the one that will give a wrong number.",
+     "sentences": [
+      "Debt: balance sheet in the newest 10-Q",
+      "D&A: cash flow statement",
+      "Shares: weighted average diluted shares on the income statement",
+      "Options: the stock compensation note in the 10-K"
+     ],
+     "answer": 2,
+     "fix": "Shares: the cover of the newest filing, plus options",
+     "why": "The weighted average mixes shares from the whole period. After a big buyback or a share sale it can be far from today's count."
+    },
+    {
+     "t": "bucket",
+     "id": "valuation-n2-e4",
+     "stage": "A new situation",
+     "q": "Which of these would make you change a peer's numbers, and which only help you understand it?",
+     "buckets": [
+      "Changes the numbers",
+      "Explains the story"
+     ],
+     "items": [
+      [
+       "An 8-K says it borrowed $300M yesterday to buy a rival",
+       0
+      ],
+      [
+       "The cover shows 4% fewer shares than the balance sheet",
+       0
+      ],
+      [
+       "MD&A says a new chief executive started",
+       1
+      ],
+      [
+       "A note says $20M of legal costs sit inside office costs",
+       0
+      ],
+      [
+       "The 10-K lists its main competitors",
+       1
+      ],
+      [
+       "A 2-for-1 stock split took effect last week",
+       0
+      ]
+     ],
+     "why": "The split halves the price and doubles the shares. Mix an old count with a new price and the company loses half its value on your page."
+    },
+    {
+     "t": "num",
+     "id": "valuation-n2-e5",
+     "stage": "A new situation",
+     "q": "A data service shows a peer with 50M shares at $40 and net debt of $300M. The newest 10-Q cover shows 46M shares. Net debt on that 10-Q already includes the money spent on buybacks. By how much was enterprise value overstated, in $M?",
+     "answer": 160,
+     "tol": 0.5,
+     "unit": "$M",
+     "steps": [
+      "Wrong equity value = 50M x $40 = $2,000M",
+      "Right equity value = 46M x $40 = $1,840M",
+      "Difference = $160M. Net debt is the same in both"
+     ],
+     "why": "The buyback was counted once in the higher debt, but the shares it removed were still there. One stale number, 7% off."
+    },
+    {
+     "t": "intern",
+     "id": "valuation-n2-e6",
+     "stage": "A new situation",
+     "q": "What do you tell Sam?",
+     "claim": "The analyst forecasts are from 12 different banks, so the average must be right.",
+     "choices": [
+      "Yes. Errors cancel out.",
+      "No. Use only our own bank's forecast.",
+      "Check that each one is recent and uses the same definitions. One old forecast, or one that leaves out stock pay, moves the average.",
+      "Forecasts are useless, so use only the past."
+     ],
+     "answer": 2,
+     "why": "After a big announcement, some analysts update in a day and others in three weeks. Until then the average mixes two different companies."
+    },
+    {
+     "t": "explain",
+     "id": "valuation-n2-e7",
+     "stage": "In your own words",
+     "q": "Your boss points at a share count and asks where it came from and why. What do you say?",
+     "answer": "It is from the first page of the latest 10-Q, which gives the count a few weeks after the quarter ended. I did not use the average on the income statement, because that covers the whole period and the company has been buying back shares. Then I added the options from the note in the 10-K, using the treasury stock method.",
+     "look": [
+      "Named the filing and the page",
+      "Said why the average is wrong",
+      "Added options"
+     ]
+    },
+    {
+     "t": "teach",
+     "stage": "Back to the decision",
+     "title": "You have the papers",
+     "body": "You open the newest 10-K and 10-Q for Tamsin and print the pages. Now you turn them into one line of a table. Bankers call this **spreading** a company."
+    },
+    {
+     "t": "teach",
+     "stage": "Where interviewers use this",
+     "title": "Name the document",
+     "body": "\"Where would you find the data?\" is a common question for new analysts. \"The internet\" ends the conversation. \"The 10-K and the latest 10-Q for the financials, the cover for the share count, the notes for options, and consensus for forecasts\" sounds like someone who has done it."
+    }
+   ]
+  },
+  {
+   "id": "valuation-n3",
+   "title": "Spread one company",
+   "goal": "Turn a pile of filings into last twelve months, diluted shares, enterprise value and a multiple.",
+   "use": "This is the most common first task on the job. Do it once by hand, and no comps question can surprise you.",
+   "story": true,
+   "steps": [
+    {
+     "t": "teach",
+     "stage": "The decision",
+     "title": "Tamsin Pet Foods",
+     "body": "It is November 2026. Tamsin's year ends in December, and it has just filed its 10-Q for nine months to September. The share price is **$40**.\n\nYou want one fair number: what does the market pay for each dollar of Tamsin's EBITDA?\n\nYou need the bottom of that fraction first, then the top."
+    },
+    {
+     "t": "teach",
+     "stage": "Work it out",
+     "title": "The last twelve months",
+     "body": "The last 10-K stops in December 2025. That is old. You want the 12 months to **September 2026**.\n\nTake the full year. **Add** the nine new months. **Subtract** the same nine months of last year, because they are already in the full year.",
+     "visual": {
+      "type": "table",
+      "head": [
+       "$M",
+       "2025",
+       "+ 9m 2026",
+       "- 9m 2025",
+       "LTM"
+      ],
+      "rows": [
+       [
+        "Sales",
+        "1,040",
+        "830",
+        "770",
+        "1,100"
+       ],
+       [
+        "EBIT",
+        "130",
+        "104",
+        "96",
+        "138"
+       ],
+       [
+        "D&A",
+        "36",
+        "28",
+        "26",
+        "38"
+       ],
+       [
+        "EBITDA",
+        "166",
+        "132",
+        "122",
+        "176"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "teach",
+     "stage": "Work it out",
+     "title": "Shares, layer by layer",
+     "body": "The 10-Q cover says **48.375M** shares. Two groups can still become owners.\n\n**Options.** 3M at $25, and 1M at $55. At a $40 price nobody pays $55, so ignore those. The 3M holders pay $75M. That buys back $75M / $40 = 1.875M shares. The net increase is **1.125M**. This is the **treasury stock method**, one group of options at a time.\n\n**A convertible bond.** $80M, which can become shares at **$32** each. At $40, holders would convert, and get $80M / $32 = **2.5M** shares."
+    },
+    {
+     "t": "teach",
+     "stage": "Work it out",
+     "title": "Do not count it twice",
+     "body": "Total: 48.375 + 1.125 + 2.5 = **52.0M** shares, times $40 = **$2,080M** of equity value.\n\nThe balance sheet shows $400M of debt, which includes the $80M convertible. You just turned that bond into shares. So take it **out of debt**: $320M.\n\nA bond that converts is equity. One that does not is debt. It is never both, and never neither."
+    },
+    {
+     "t": "teach",
+     "stage": "Work it out",
+     "title": "Up to enterprise value",
+     "body": "Cash is $112M.\n\n$2,080M + $320M - $112M = **$2,288M**\n\n$2,288M / $176M = **13.0x**\n\nOne company is done. Notice how many judgments hid inside one multiple: which months, which shares, which options, and what a bond really is.",
+     "visual": {
+      "type": "flow",
+      "steps": [
+       "LTM EBITDA from three columns",
+       "Shares on the cover",
+       "+ options, + convertibles",
+       "x price = equity value",
+       "+ debt that stays debt, - cash",
+       "/ EBITDA"
+      ]
+     }
+    },
+    {
+     "t": "num",
+     "id": "valuation-n3-e1",
+     "stage": "Your turn",
+     "q": "A peer had sales of $500M in the year to June 2026. In the quarter to September 2026 it sold $140M, against $120M in the same quarter of 2025. What are LTM sales, in $M?",
+     "answer": 520,
+     "tol": 0.5,
+     "unit": "$M",
+     "steps": [
+      "$500M + $140M - $120M = $520M"
+     ],
+     "why": "If you forget to subtract, you have 15 months. The result looks like wonderful growth, which is why nobody notices."
+    },
+    {
+     "t": "num",
+     "id": "valuation-n3-e2",
+     "stage": "Your turn",
+     "q": "A peer trades at $50. It has 80M shares, 4M options at $20, and 2M options at $60. How many diluted shares are there, in millions?",
+     "answer": 82.4,
+     "tol": 0.05,
+     "unit": "M shares",
+     "steps": [
+      "The $60 options are out of the money. Ignore them",
+      "4M x $20 = $80M, which buys back $80M / $50 = 1.6M shares",
+      "80M + 4M - 1.6M = 82.4M"
+     ],
+     "why": "If you use one average exercise price for all 6M, you get $33.33 and 82.0M. Close, but wrong. Go group by group."
+    },
+    {
+     "t": "num",
+     "id": "valuation-n3-e3",
+     "stage": "Your turn",
+     "q": "A peer trades at $30. It has a $120M convertible that can become shares at $24. How many new shares do you add, in millions?",
+     "answer": 5,
+     "tol": 0.02,
+     "unit": "M shares",
+     "steps": [
+      "$30 is above $24, so holders convert",
+      "$120M / $24 = 5.0M shares"
+     ],
+     "why": "Then take the $120M out of debt. At $20 a share, you would add no shares and leave the $120M in debt."
+    },
+    {
+     "t": "num",
+     "id": "valuation-n3-e4",
+     "stage": "A new situation",
+     "q": "Tamsin's price falls to $30, below the $32 conversion price. It still has 48.375M shares, 3M options at $25, $400M of debt including the convertible, and $112M of cash. What is enterprise value now, in $M?",
+     "answer": 1754.25,
+     "tol": 3,
+     "unit": "$M",
+     "steps": [
+      "Options: 3M - $75M / $30 = 0.5M",
+      "The convertible stays debt, so shares = 48.875M",
+      "Equity = 48.875M x $30 = $1,466.25M",
+      "+ $400M - $112M = $1,754.25M"
+     ],
+     "why": "The same bond changed sides because the price changed. That is why a comps table must be rebuilt when prices move a lot, and not only refreshed."
+    },
+    {
+     "t": "teach",
+     "stage": "A new situation",
+     "title": "A newer kind of convertible",
+     "body": "Many companies now promise to repay the face value of a convertible **in cash**, and give shares only for the extra value. This is **net share settlement**.\n\nTamsin's bond is worth 2.5M x $40 = $100M in shares. It repays $80M in cash, so the extra $20M becomes $20M / $40 = **0.5M** shares. The $80M **stays in debt**.\n\nShares: 48.375 + 1.125 + 0.5 = 50.0M, or $2,000M. Add $400M, less $112M: **$2,288M**. The same enterprise value as before. Either way is right, if you treat both sides the same."
+    },
+    {
+     "t": "spot",
+     "id": "valuation-n3-e5",
+     "stage": "A new situation",
+     "q": "Sam spread a peer. Tap the mistake.",
+     "sentences": [
+      "LTM = full year + new nine months - old nine months",
+      "Convertible is in the money, so I added its shares",
+      "Debt = the total on the balance sheet, including the convertible",
+      "EV = equity value + debt - cash"
+     ],
+     "answer": 2,
+     "fix": "Debt = balance sheet total minus the convertible that was turned into shares",
+     "why": "He counted the same bond as shares and as debt. The multiple comes out too high, and the peer looks expensive for no reason."
+    },
+    {
+     "t": "chain",
+     "id": "valuation-n3-e6",
+     "stage": "A new situation",
+     "q": "You forget to subtract last year's nine months when you build LTM EBITDA. What happens?",
+     "links": [
+      {
+       "label": "LTM EBITDA",
+       "choices": [
+        "up",
+        "down",
+        "no change"
+       ],
+       "answer": 0,
+       "note": "You have 21 months in it."
+      },
+      {
+       "label": "The peer's multiple",
+       "choices": [
+        "up",
+        "down",
+        "no change"
+       ],
+       "answer": 1,
+       "note": "A bigger bottom."
+      },
+      {
+       "label": "The value you give Larkspur",
+       "choices": [
+        "up",
+        "down",
+        "no change"
+       ],
+       "answer": 1,
+       "note": "You apply a multiple that is too low."
+      }
+     ],
+     "why": "One missing minus sign, and a family sells its company too cheaply. Always compare LTM with the full year. A jump of 80% should stop you."
+    },
+    {
+     "t": "explain",
+     "id": "valuation-n3-e7",
+     "stage": "In your own words",
+     "q": "Explain to a new analyst why the convertible bond leaves the debt when you add its shares.",
+     "answer": "The bond holder can either be repaid like a lender or become a shareholder. It cannot be both. When the share price is above the conversion price, becoming a shareholder is worth more, so I assume that happens and add the new shares. Then the company no longer owes the bond, so I take it out of debt. If I left it in, I would count the same money twice and enterprise value would be too high.",
+     "look": [
+      "The holder is one or the other",
+      "Compared the share price with the conversion price",
+      "Said what double counting does"
+     ]
+    },
+    {
+     "t": "teach",
+     "stage": "Back to the decision",
+     "title": "13.0x for Tamsin",
+     "body": "One line of the table is full: Tamsin trades at **13.0x** LTM EBITDA.\n\nThen you open Corbel's filing and find a plant closing, a write-down and a building sale, all in the same year. Is its profit real?"
+    },
+    {
+     "t": "teach",
+     "stage": "Where interviewers use this",
+     "title": "Walk through it in order",
+     "body": "\"How do you calculate a peer's EV / EBITDA?\" Say: \"I build LTM EBITDA from the 10-K and 10-Q and clean it. I take the share count from the cover, add options and in-the-money convertibles, and multiply by today's price. Then I add debt, less any convertible I turned into shares, and subtract cash.\""
+    }
+   ]
+  },
+  {
+   "id": "valuation-n4",
+   "title": "Clean the numbers",
+   "goal": "Remove what will not happen again, from the right line and with the right tax.",
+   "use": "\"This company had a restructuring charge. What do you do?\" The easy answer is \"add it back\". The good answer asks questions first.",
+   "story": true,
+   "steps": [
+    {
+     "t": "teach",
+     "stage": "The decision",
+     "title": "Three odd things at Corbel",
+     "body": "**Corbel Nutrition** trades at an enterprise value of **$4,992M**. It reports EBITDA of **$396M**, so it looks like 12.6x.\n\nBut its notes mention:\n\n- $24M to close a plant\n- $12M of spoiled stock written off, inside cost of goods\n- A $16M gain from selling a building, which lowered office costs\n\nWhat would Corbel earn in a **normal** year? That is what a buyer pays for."
+    },
+    {
+     "t": "teach",
+     "stage": "Work it out",
+     "title": "Ask before you adjust",
+     "body": "The point is to see the profit that will **continue**. For each odd item ask:\n\n1. Will it happen again? If it comes back every few years, it is a cost of doing business\n2. Did it help or hurt? Take out **gains** as well as losses\n3. Which line is it in? If it is not in EBITDA, do not touch EBITDA"
+    },
+    {
+     "t": "teach",
+     "stage": "Work it out",
+     "title": "Adjust EBITDA",
+     "body": "Closing the plant and writing off the stock hurt profit, so add them back. The building sale helped, so subtract it.\n\n$396M + $24M + $12M - $16M = **$416M**\n\n$4,992M / $416M = **12.0x**\n\nIf you had added back the two costs and missed the gain, you would have $432M and 11.6x. Companies are happy to tell you about the costs. You must find the gains yourself."
+    },
+    {
+     "t": "teach",
+     "stage": "Work it out",
+     "title": "Net income needs one more step",
+     "body": "The adjustments change taxable profit too. If Corbel had not closed the plant, it would have earned more **and paid more tax**.\n\nSo take the total, $20M, and keep the part after tax: $20M x (1 - 25%) = **$15M**. Net income goes from $195M to **$210M**.\n\nWith 100M shares, EPS goes from $1.95 to **$2.10**. EBITDA is before tax, so it takes the full $20M."
+    },
+    {
+     "t": "teach",
+     "stage": "Work it out",
+     "title": "When the note gives an after-tax number",
+     "body": "Sometimes the text says \"a charge of $9M, net of tax\". Then go the other way.\n\n- **Net income**: add $9M. The tax is already done\n- **EBITDA**: you need the amount before tax. $9M / (1 - 25%) = **$12M**\n\nBankers say you **gross it up**. Reading \"net of tax\" too quickly is a classic mistake."
+    },
+    {
+     "t": "teach",
+     "stage": "Work it out",
+     "title": "A deal that is only half in the numbers",
+     "body": "**Harbor Treats** bought a small rival three months ago with borrowed money.\n\nThe new debt is **all** on the balance sheet. But LTM EBITDA includes the rival for only **three months**. The top of the fraction has the whole deal, and the bottom has a quarter of it.\n\nSo add the missing nine months. This is called **pro forma**: as if it had owned the rival all year."
+    },
+    {
+     "t": "num",
+     "id": "valuation-n4-e1",
+     "stage": "Your turn",
+     "q": "A peer reports EBITDA of $210M. That includes a $15M lawsuit payment in office costs and an $8M gain from selling land. Neither is expected again. What is adjusted EBITDA, in $M?",
+     "answer": 217,
+     "tol": 0.5,
+     "unit": "$M",
+     "steps": [
+      "Add back the cost: $210M + $15M = $225M",
+      "Take out the gain: $225M - $8M = $217M"
+     ],
+     "why": "Costs come back in, gains go out. The question is always what a normal year looks like."
+    },
+    {
+     "t": "num",
+     "id": "valuation-n4-e2",
+     "stage": "Your turn",
+     "q": "The same peer reports net income of $80M and pays 25% tax. The two items were before tax: a $15M cost and an $8M gain. What is adjusted net income, in $M?",
+     "answer": 85.25,
+     "tol": 0.3,
+     "unit": "$M",
+     "steps": [
+      "Net adjustment = $15M - $8M = $7M",
+      "After tax: $7M x 0.75 = $5.25M",
+      "$80M + $5.25M = $85.25M"
+     ],
+     "why": "If you add the full $7M, you pretend that the extra profit would be tax free."
+    },
+    {
+     "t": "num",
+     "id": "valuation-n4-e3",
+     "stage": "Your turn",
+     "q": "A note says: \"restructuring charges of $18M, net of tax\". The tax rate is 25%. How much do you add to EBITDA, in $M?",
+     "answer": 24,
+     "tol": 0.2,
+     "unit": "$M",
+     "steps": [
+      "$18M / (1 - 0.25) = $24M"
+     ],
+     "why": "Net income gets $18M, and EBITDA gets $24M. Same event, two lines, two numbers."
+    },
+    {
+     "t": "num",
+     "id": "valuation-n4-e4",
+     "stage": "Your turn",
+     "q": "Harbor has an enterprise value of $900M, including the debt for its purchase. LTM EBITDA is $63M, with only three months of the rival, which earns $12M in a normal year. What is the pro forma EV / EBITDA?",
+     "answer": 12.5,
+     "tol": 0.05,
+     "unit": "x",
+     "steps": [
+      "Three months are in. The missing nine months = $12M x 9 / 12 = $9M",
+      "$63M + $9M = $72M",
+      "$900M / $72M = 12.5x"
+     ],
+     "why": "Without this fix it looks like 14.3x. Always check for 8-Ks since the last balance sheet."
+    },
+    {
+     "t": "mcq",
+     "id": "valuation-n4-e5",
+     "stage": "A new situation",
+     "q": "A clothing chain shows \"one-time\" store closing costs of $24M, $21M and $26M in the last three years. What do you do?",
+     "choices": [
+      "Add back all three. The company calls them one-time.",
+      "Leave them in. Closing weak stores is part of how this business runs.",
+      "Add back only the largest.",
+      "Remove the company from the peers."
+     ],
+     "answer": 1,
+     "why": "Ask what the company would look like if it never closed a store again. It would be full of bad stores. So the cost is real and regular."
+    },
+    {
+     "t": "event",
+     "stage": "It really happened",
+     "title": "The regulator's own rule",
+     "year": "2022",
+     "body": "Companies may publish \"adjusted\" profits, but there are limits. In its guidance on such measures, last updated in December 2022, the staff of the SEC says that leaving out **normal, recurring, cash operating expenses** can make a measure misleading.\n\nIt also explains \"recurring\": an expense counts as recurring when it happens **repeatedly or occasionally, even at irregular intervals**.",
+     "point": "That is a good test for you as well. The word the company chooses does not decide it. The history does.",
+     "sources": [
+      {
+       "title": "SEC, Non-GAAP Financial Measures",
+       "url": "https://www.sec.gov/corpfin/non-gaap-financial-measures"
+      }
+     ]
+    },
+    {
+     "t": "bucket",
+     "id": "valuation-n4-e6",
+     "stage": "A new situation",
+     "q": "Adjust for it, or leave it alone?",
+     "buckets": [
+      "Adjust",
+      "Leave it in"
+     ],
+     "items": [
+      [
+       "A flood destroyed one warehouse, the first time in 40 years",
+       0
+      ],
+      [
+       "Yearly bonuses to staff",
+       1
+      ],
+      [
+       "Fees paid to advisors for one acquisition",
+       0
+      ],
+      [
+       "A factory's repair costs, higher this year",
+       1
+      ],
+      [
+       "A gain from selling an old headquarters",
+       0
+      ],
+      [
+       "Advertising for a new product",
+       1
+      ]
+     ],
+     "why": "An unusually high normal cost is still normal. A company that buys a rival every year might even have to keep those advisor fees in."
+    },
+    {
+     "t": "intern",
+     "id": "valuation-n4-e7",
+     "stage": "A new situation",
+     "q": "What do you tell Sam?",
+     "claim": "Employees were paid $30M in shares. No cash left the company, so I added it back to EBITDA.",
+     "choices": [
+      "Right. Only cash matters.",
+      "Right, but take off tax first.",
+      "Wrong. Shares have no value until they are sold.",
+      "Be careful. Staff would want cash if they did not get shares, and owners are diluted. Whatever you choose, do the same for every peer."
+     ],
+     "answer": 3,
+     "why": "Many technology companies add it back, and many investors disagree. If two peers do it and three do not, your table compares different things."
+    },
+    {
+     "t": "explain",
+     "id": "valuation-n4-e8",
+     "stage": "In your own words",
+     "q": "Why does an adjustment change EBITDA by the full amount, but net income by less?",
+     "answer": "EBITDA is measured before tax, so a $20M cost lowered it by $20M, and I add back $20M. Net income is after tax. When the company had that cost, it also paid less tax, about $5M less at 25%. So the cost lowered net income by only $15M, and I add back $15M. If I added the full amount, I would count a tax saving that would not exist in a normal year.",
+     "look": [
+      "EBITDA is before tax",
+      "The cost had saved some tax",
+      "Gave the after-tax calculation"
+     ]
+    },
+    {
+     "t": "teach",
+     "stage": "Back to the decision",
+     "title": "Two more lines",
+     "body": "Corbel is at **12.0x** and Harbor at **12.5x**, both after cleaning. Kessler Baby Foods is at 9.0x and Orla at 21.0x.\n\nThat is a table of five numbers. Which one is Larkspur most like?"
+    },
+    {
+     "t": "teach",
+     "stage": "Where interviewers use this",
+     "title": "Question the word \"one-time\"",
+     "body": "Say: \"I would check whether it has happened in past years, find which line it sits in, then adjust EBITDA by the full amount and net income by the after-tax amount. I would also look for gains, because companies do not point those out.\" Few candidates mention gains."
+    }
+   ]
+  },
+  {
+   "id": "valuation-n5",
+   "title": "Where does it belong?",
+   "goal": "Compare the company with its peers on growth, margins, returns and debt, and choose a range you can defend.",
+   "use": "\"Why did you use 11.5 to 12.5 times?\" is the question every senior banker asks. \"It is the median\" is not enough.",
+   "story": true,
+   "steps": [
+    {
+     "t": "teach",
+     "stage": "The decision",
+     "title": "9x or 21x?",
+     "body": "Your peers trade from **9.0x** to **21.0x**. Applied to Larkspur's $120M of EBITDA, that is $1,080M to $2,520M. A range that wide helps nobody.\n\nThe next step is called **benchmarking**: line up the companies and find where Larkspur really stands."
+    },
+    {
+     "t": "teach",
+     "stage": "Work it out",
+     "title": "First compare the companies",
+     "body": "Cover the multiples with your hand. Look only at the businesses.",
+     "visual": {
+      "type": "table",
+      "head": [
+       "",
+       "Sales $M",
+       "Growth",
+       "EBITDA margin",
+       "Debt / EBITDA"
+      ],
+      "rows": [
+       [
+        "Corbel",
+        "2,400",
+        "5%",
+        "17%",
+        "1.8x"
+       ],
+       [
+        "Tamsin",
+        "1,100",
+        "8%",
+        "16%",
+        "1.8x"
+       ],
+       [
+        "Harbor",
+        "450",
+        "9%",
+        "16%",
+        "3.9x"
+       ],
+       [
+        "Kessler",
+        "1,600",
+        "2%",
+        "12%",
+        "3.1x"
+       ],
+       [
+        "Orla",
+        "300",
+        "22%",
+        "24%",
+        "0.2x"
+       ],
+       [
+        "**Larkspur**",
+        "**800**",
+        "**6%**",
+        "**15%**",
+        "**1.7x**"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "teach",
+     "stage": "Work it out",
+     "title": "Then read the stories",
+     "body": "Numbers show that companies differ. The story shows **why**, and if it will last.\n\n- Tamsin grows 8% because it is winning space in supermarkets\n- Harbor's 9% came mostly from **buying** a rival. Without it, about 5%\n- Kessler sells to fewer babies each year\n- Orla is new, and nobody knows its size in ten years\n\nLarkspur is close to Tamsin, but a little smaller, slower and less profitable."
+    },
+    {
+     "t": "teach",
+     "stage": "Work it out",
+     "title": "Now lift your hand",
+     "body": "Here is what the market pays for each one. Does the order make sense to you, after reading the stories?",
+     "visual": {
+      "type": "table",
+      "head": [
+       "",
+       "EV / EBITDA",
+       "How close?"
+      ],
+      "rows": [
+       [
+        "Tamsin",
+        "13.0x",
+        "Closest"
+       ],
+       [
+        "Harbor",
+        "12.5x",
+        "Close, more debt"
+       ],
+       [
+        "Corbel",
+        "12.0x",
+        "Close, three times the size"
+       ],
+       [
+        "Kessler",
+        "9.0x",
+        "Second group"
+       ],
+       [
+        "Orla",
+        "21.0x",
+        "Different company"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "teach",
+     "stage": "Work it out",
+     "title": "Choose a range",
+     "body": "The median of all five is **12.5x**. The average is 13.5x, pulled up by Orla.\n\nThe three close peers sit between 12.0x and 13.0x. Larkspur is slightly weaker than the best of them, so you choose **11.5x to 12.5x**.\n\nThat is much tighter than 9x to 21x. Often two or three good peers decide the range, and the rest show that you looked.\n\n$120M x 11.5 to 12.5 = **$1,380M to $1,500M**. Less $200M of net debt: **$1,180M to $1,300M** for the family."
+    },
+    {
+     "t": "teach",
+     "stage": "Work it out",
+     "title": "Returns and credit",
+     "body": "Two more columns that people skip:\n\n**ROIC**, return on invested capital: after-tax operating profit / money invested in the business. Two companies grow 6%, but one needs twice the money to do it. It deserves a lower multiple.\n\n**Credit**: debt / EBITDA and EBITDA / interest. In theory debt does not change enterprise value. In practice a company close to trouble loses customers and good staff, and trades lower."
+    },
+    {
+     "t": "num",
+     "id": "valuation-n5-e1",
+     "stage": "Your turn",
+     "q": "Five peers trade at 7.0x, 8.0x, 8.4x, 9.0x and 15.1x. By how many turns is the average above the median?",
+     "answer": 1.1,
+     "tol": 0.03,
+     "unit": "x",
+     "steps": [
+      "Average = 47.5 / 5 = 9.5x",
+      "Median = 8.4x",
+      "9.5x - 8.4x = 1.1x"
+     ],
+     "why": "One odd company moved the average by more than a turn. A \"turn\" is banker talk for 1.0x."
+    },
+    {
+     "t": "num",
+     "id": "valuation-n5-e2",
+     "stage": "Your turn",
+     "q": "A company earns $88M of EBIT and pays 25% tax. Lenders and owners have put $440M into the business. What is its ROIC, in percent?",
+     "answer": 15,
+     "tol": 0.1,
+     "unit": "%",
+     "steps": [
+      "After-tax operating profit = $88M x 0.75 = $66M",
+      "$66M / $440M = 15%"
+     ],
+     "why": "If its WACC is 9%, each new dollar it invests creates value. At a 7% ROIC, growing faster would make it worth less."
+    },
+    {
+     "t": "num",
+     "id": "valuation-n5-e3",
+     "stage": "Your turn",
+     "q": "You choose 10.0x to 11.0x for a company with $90M of EBITDA and $150M of net debt. What is the top of the equity value range, in $M?",
+     "answer": 840,
+     "tol": 1,
+     "unit": "$M",
+     "steps": [
+      "11.0 x $90M = $990M",
+      "$990M - $150M = $840M"
+     ],
+     "why": "The bottom is $750M. One turn of multiple moved equity by $90M, or 12%. Debt makes small changes in the multiple feel bigger to the owners."
+    },
+    {
+     "t": "num",
+     "id": "valuation-n5-e4",
+     "stage": "A new situation",
+     "q": "Peers trade at 11.0x next year's EBITDA. Larkspur expects $130M next year and has $200M of net debt. What equity value does that give, in $M?",
+     "answer": 1230,
+     "tol": 1,
+     "unit": "$M",
+     "steps": [
+      "11.0 x $130M = $1,430M",
+      "$1,430M - $200M = $1,230M"
+     ],
+     "why": "This lands inside the $1,180M to $1,300M from last year's numbers. When past and future agree, you can relax. When they do not, somebody expects a big change."
+    },
+    {
+     "t": "chain",
+     "id": "valuation-n5-e5",
+     "stage": "A new situation",
+     "q": "You learn that half of Larkspur's sales go to one supermarket. No peer has that problem. What changes?",
+     "links": [
+      {
+       "label": "Larkspur's risk",
+       "choices": [
+        "up",
+        "down",
+        "no change"
+       ],
+       "answer": 0,
+       "note": "One phone call could cost half its sales."
+      },
+      {
+       "label": "The multiple you choose",
+       "choices": [
+        "up",
+        "down",
+        "no change"
+       ],
+       "answer": 1,
+       "note": "Move toward the low end, or below."
+      },
+      {
+       "label": "Last year's EBITDA",
+       "choices": [
+        "up",
+        "down",
+        "no change"
+       ],
+       "answer": 2,
+       "note": "It is already earned. The risk is in the future."
+      }
+     ],
+     "why": "This is why the choice cannot be left to a formula. No column in the table is called \"one customer\"."
+    },
+    {
+     "t": "multi",
+     "id": "valuation-n5-e6",
+     "stage": "A new situation",
+     "q": "Larkspur's range is below Tamsin's 13.0x. Which reasons are fair?",
+     "choices": [
+      "Larkspur grows 6%, and Tamsin 8%",
+      "Larkspur is smaller",
+      "The family needs a quick sale",
+      "Larkspur's margin is slightly lower",
+      "You dislike the brand"
+     ],
+     "answers": [
+      0,
+      1,
+      3
+     ],
+     "why": "A quick sale may lower the price somebody pays, but not what the business is worth beside its peers. Keep those two questions apart."
+    },
+    {
+     "t": "intern",
+     "id": "valuation-n5-e7",
+     "stage": "A new situation",
+     "q": "What do you tell Sam?",
+     "claim": "I used the 25th to the 75th percentile, like in the last three projects. No need to look at each company.",
+     "choices": [
+      "Good. It is objective.",
+      "Use the high and low instead.",
+      "Percentiles describe the group. They do not say where Larkspur belongs in it. Start with the closest peers and explain the difference.",
+      "Always choose the 75th."
+     ],
+     "answer": 2,
+     "why": "With five companies, a percentile is one company with a scientific name."
+    },
+    {
+     "t": "explain",
+     "id": "valuation-n5-e8",
+     "stage": "In your own words",
+     "q": "Defend 11.5 to 12.5 times for Larkspur to a sceptical boss.",
+     "answer": "The three closest peers trade between 12 and 13 times. Tamsin is the best match at 13, but it grows faster and is a bit more profitable, so I went slightly lower. Corbel is at 12 with better margins and three times the size. I left out Kessler and Orla because one is shrinking its market and the other grows four times as fast. Next year's numbers give a similar value.",
+     "look": [
+      "Named the closest peers",
+      "Explained why above or below them",
+      "Said why others count less"
+     ]
+    },
+    {
+     "t": "teach",
+     "stage": "Back to the decision",
+     "title": "The first answer",
+     "body": "From listed peers, Larkspur's business is worth **$1,380M to $1,500M**.\n\nBut the family is not selling 100 shares on the stock market. It is selling **all of it**. What have buyers paid for whole companies like this?"
+    },
+    {
+     "t": "teach",
+     "stage": "Where interviewers use this",
+     "title": "Explain the difference, not the average",
+     "body": "\"This company trades at 9 times and its peers at 12. Why?\" Go through growth, margins, risk and returns, and name the one that you think explains it. Then say what would close the gap. That is a real opinion, and you can build it from a table like the one here."
+    }
+   ]
+  },
+  {
+   "id": "valuation-n6",
+   "title": "Find the deals and read the papers",
+   "goal": "Search for past deals and know which filing holds the price, the story and the numbers.",
+   "use": "\"Where would you find the multiple for that deal?\" Knowing five form names here sets you apart.",
+   "story": true,
+   "steps": [
+    {
+     "t": "teach",
+     "stage": "The decision",
+     "title": "What did others pay?",
+     "body": "To value all of Larkspur, you look for whole companies that were bought: **precedent transactions**.\n\nPeers trade every day. Deals happen a few times a year, and each has its own paperwork. You need to find them, then find the price."
+    },
+    {
+     "t": "teach",
+     "stage": "Work it out",
+     "title": "Where deals hide",
+     "body": "- Search a deal database by sector, size and date\n- Look at what **each peer** has bought and sold. Tamsin and Corbel will be in several\n- Read the fairness opinion in a recent merger document. Another bank has already listed the deals it used\n- Read analysts' reports on the sector\n\nStart wide, then cut. Two or three years back is best. Older ones come from a different market."
+    },
+    {
+     "t": "teach",
+     "stage": "Work it out",
+     "title": "If shareholders vote",
+     "body": "The common way to buy a listed company is a merger that its shareholders approve. They receive a **proxy statement**, form **DEFM14A**.\n\nIt is the best document in finance for learning. The \"Background of the merger\" tells who called whom, who offered what, and when. It also holds the fairness opinion, the managers' forecasts and the contract.\n\nIf the buyer pays in **new shares**, it registers them on an **S-4**, and the proxy is often inside."
+    },
+    {
+     "t": "teach",
+     "stage": "Work it out",
+     "title": "If the buyer goes straight to the owners",
+     "body": "In a **tender offer**, the buyer asks shareholders to sell directly. No meeting. It can close in about a month.\n\n- The buyer files a **Schedule TO**\n- The target's board answers within ten business days on a **Schedule 14D-9**, saying accept or refuse, and why. The story and the fairness opinion are here\n\nWhen managers or a large owner are part of the buying group, there is a conflict. They must file a **Schedule 13E-3**, which reveals even the banks' presentations to the board."
+    },
+    {
+     "t": "teach",
+     "stage": "Work it out",
+     "title": "The first day, and the quiet ones",
+     "body": "On the day a deal is announced, look for the **8-K**: press release, price, reasons and the contract.\n\n**Private targets are harder.** If the buyer is listed and the deal is large for it, the buyer's 8-K may help, and later include the target's accounts. If a fund buys a private company with bank loans, there may be nothing at all. Then you leave it out, or mark it as an estimate. Do not invent a multiple."
+    },
+    {
+     "t": "teach",
+     "stage": "Work it out",
+     "title": "Does the buyer's side vote?",
+     "body": "Usually not. But under New York Stock Exchange and Nasdaq rules, a buyer that issues new shares equal to **20% or more** of its existing shares needs a vote from its own shareholders too.\n\nSo a company with 100M shares can issue 19M for a deal without asking. At 25M, its owners have a say, and they can say no. You will see deals built to land just under 20%."
+    },
+    {
+     "t": "match",
+     "id": "valuation-n6-e1",
+     "stage": "Your turn",
+     "q": "Match the paper to what it is.",
+     "pairs": [
+      [
+       "DEFM14A",
+       "Asks the target's shareholders to vote on a merger"
+      ],
+      [
+       "Schedule TO",
+       "A buyer's offer straight to shareholders"
+      ],
+      [
+       "Schedule 14D-9",
+       "The target board's answer to a tender offer"
+      ],
+      [
+       "S-4",
+       "Registers new shares used to pay for a deal"
+      ],
+      [
+       "Schedule 13E-3",
+       "Extra disclosure when insiders are buying"
+      ]
+     ],
+     "why": "You need only the logic: who is speaking, and what are they asking for?"
+    },
+    {
+     "t": "mcq",
+     "id": "valuation-n6-e2",
+     "stage": "Your turn",
+     "q": "A listed company is bought for cash through a tender offer. You want to know how the board negotiated the price. Where do you look?",
+     "choices": [
+      "DEFM14A",
+      "Schedule 14D-9",
+      "S-4",
+      "The buyer's 10-K"
+     ],
+     "answer": 1,
+     "why": "No vote means no proxy statement. The background story moves to the board's answer, the 14D-9."
+    },
+    {
+     "t": "num",
+     "id": "valuation-n6-e3",
+     "stage": "Your turn",
+     "q": "A buyer has 200M shares at $50. It buys a company for $2,400M, half in cash and half in new shares. New shares are what percent of its existing shares?",
+     "answer": 12,
+     "tol": 0.05,
+     "unit": "%",
+     "steps": [
+      "Paid in stock: $1,200M",
+      "$1,200M / $50 = 24M new shares",
+      "24M / 200M = 12%"
+     ],
+     "why": "Below 20%, so no vote by the buyer's shareholders. All in stock it would be 24%, and they would vote."
+    },
+    {
+     "t": "order",
+     "id": "valuation-n6-e4",
+     "stage": "Your turn",
+     "q": "A listed company is sold in a merger. Put the papers in the order they appear.",
+     "items": [
+      "8-K with the press release",
+      "Preliminary proxy, PREM14A",
+      "Definitive proxy, DEFM14A",
+      "8-K with the result of the vote",
+      "8-K that the deal has closed"
+     ],
+     "why": "The preliminary version lets the SEC staff comment first. The numbers are mostly the same, so you can start work with it."
+    },
+    {
+     "t": "bucket",
+     "id": "valuation-n6-e5",
+     "stage": "A new situation",
+     "q": "How likely are you to find a reliable multiple?",
+     "buckets": [
+      "Likely",
+      "Hard or impossible"
+     ],
+     "items": [
+      [
+       "A listed company bought by another listed company for shares",
+       0
+      ],
+      [
+       "A fund buys a family business with bank loans",
+       1
+      ],
+      [
+       "A chief executive and a fund take a listed company private",
+       0
+      ],
+      [
+       "A huge private company buys a small private one",
+       1
+      ],
+      [
+       "A listed company makes the biggest purchase in its history, of a private rival",
+       0
+      ]
+     ],
+     "why": "Ask one question: did anyone have to tell public investors? If yes, there is a filing."
+    },
+    {
+     "t": "intern",
+     "id": "valuation-n6-e6",
+     "stage": "A new situation",
+     "q": "What do you tell Sam?",
+     "claim": "A news site says the fund paid \"around 14 times\" for a private rival. I put 14.0x in the table.",
+     "choices": [
+      "Fine. Any number is better than none.",
+      "Remove every private deal.",
+      "Call the fund and ask.",
+      "Around 14 times what, and says who? It could be forecast EBITDA, or before adjustments. Leave it out of the median and put it in a footnote."
+     ],
+     "answer": 3,
+     "why": "One unsupported number can shift the median of a small table. And a reader who catches it stops trusting the rest."
+    },
+    {
+     "t": "explain",
+     "id": "valuation-n6-e7",
+     "stage": "In your own words",
+     "q": "Tell a friend how you would find out what a buyer paid for a listed company, and why it was sold.",
+     "answer": "First I would open the 8-K from the day of the announcement for the price and the press release. If shareholders voted, I would read the DEFM14A. If it was a tender offer, I would read the Schedule 14D-9. Both have a section on the background, with the other bidders and offers, and the bank's fairness opinion. For the target's earnings I would use its last 10-K and 10-Q before the announcement.",
+     "look": [
+      "The 8-K first",
+      "The proxy, or the 14D-9 for a tender offer",
+      "Target's own filings for the earnings"
+     ]
+    },
+    {
+     "t": "teach",
+     "stage": "Back to the decision",
+     "title": "Six deals",
+     "body": "You find six pet food deals with real papers behind them. The first looks perfect: **Hollis Foods** bought **Bramble Pet**, a listed company, last year.\n\nThe press release says \"$30 per share\". The word \"approximately\" is in front of it. Better check."
+    },
+    {
+     "t": "teach",
+     "stage": "Where interviewers use this",
+     "title": "Read one before your interview",
+     "body": "Pick a deal you like and read only \"Background of the merger\" in its DEFM14A or 14D-9. It takes twenty minutes and reads like a story. You will have a better answer to \"tell me about a recent deal\" than people who read the news about it."
+    }
+   ]
+  },
+  {
+   "id": "valuation-n7",
+   "title": "Take one deal apart",
+   "goal": "Work out the real price, the real premium and the multiple with and without synergies.",
+   "use": "A deal multiple is only as good as the price you put on top. This is where most mistakes happen.",
+   "story": true,
+   "steps": [
+    {
+     "t": "teach",
+     "stage": "The decision",
+     "title": "Hollis buys Bramble",
+     "body": "For each Bramble share, Hollis Foods pays **$18 in cash and 0.25 of a Hollis share**. Hollis closed at **$48** the day before.\n\n- Bramble has 60M shares and 5M options at $12\n- Net debt: $270M\n- LTM EBITDA: $150M\n- Savings the buyer expects: $30M a year\n\nWhat multiple did Hollis really pay?"
+    },
+    {
+     "t": "teach",
+     "stage": "Work it out",
+     "title": "The offer price",
+     "body": "Turn everything into dollars on the day before the announcement:\n\n$18 + 0.25 x $48 = $18 + $12 = **$30**\n\nThe 0.25 is the **exchange ratio**. It is usually **fixed**: Bramble's owners get 0.25 of a share whatever happens to Hollis later. In a **floating** ratio, the dollar value is fixed and the number of shares moves.\n\nFor your table, keep the price on announcement day. That is when both sides agreed what was fair."
+    },
+    {
+     "t": "teach",
+     "stage": "Work it out",
+     "title": "Options at the offer price",
+     "body": "Yesterday Bramble traded at $27. But every option holder will be paid at **$30**. So use $30 in the treasury stock method.\n\n5M x $12 = $60M, which buys back $60M / $30 = 2M. The net increase is 3M.\n\n63M x $30 = **$1,890M** of equity value. Add $270M of net debt: **$2,160M**.\n\nA higher price also brings more options into the money. In a takeover, all of them usually count, even those staff could not use yet."
+    },
+    {
+     "t": "teach",
+     "stage": "Work it out",
+     "title": "Two multiples",
+     "body": "$2,160M / $150M = **14.4x**. That goes in the table.\n\nBut Hollis does not think it paid 14.4x. It expects to save $30M a year. On $180M, it paid **12.0x**. This is the **synergy-adjusted multiple**.\n\nThe table uses the first, because every buyer has different savings. The second explains why a sensible buyer would pay so much."
+    },
+    {
+     "t": "teach",
+     "stage": "Work it out",
+     "title": "The premium, and the leak",
+     "body": "Bramble closed at $27 the day before. A premium of 11%? That seems low.\n\nA newspaper had reported the talks a week earlier, and the shares jumped. Before the story they traded at **$24**. That is the **unaffected price**: what the market paid before it smelled a deal.\n\n$30 / $24 - 1 = **25%**\n\nThis is why banks show the premium over one day, one week and one month, and look for the date of the leak."
+    },
+    {
+     "t": "num",
+     "id": "valuation-n7-e1",
+     "stage": "Your turn",
+     "q": "A buyer offers $20 in cash and 0.40 of its own share. Its shares closed at $35 before the announcement. What is the offer price per share?",
+     "answer": 34,
+     "tol": 0.05,
+     "unit": "$",
+     "steps": [
+      "0.40 x $35 = $14",
+      "$20 + $14 = $34"
+     ],
+     "why": "Always look for the exchange ratio. \"Cash and stock\" in a headline tells you nothing about the value."
+    },
+    {
+     "t": "num",
+     "id": "valuation-n7-e2",
+     "stage": "Your turn",
+     "q": "An offer is made at $40. The target has 100M shares and 8M options at $15. It traded at $30 before. How many diluted shares go into the purchase price, in millions?",
+     "answer": 105,
+     "tol": 0.05,
+     "unit": "M shares",
+     "steps": [
+      "Use the offer price: 8M x $15 = $120M",
+      "$120M / $40 = 3M bought back",
+      "100M + 8M - 3M = 105M"
+     ],
+     "why": "With the old $30 price you would get 104M, and the equity value would be $40M too low."
+    },
+    {
+     "t": "num",
+     "id": "valuation-n7-e3",
+     "stage": "Your turn",
+     "q": "A company closed at $51 the day before a $60 offer. A week earlier, before rumors, it traded at $48. What is the premium over the unaffected price, in percent?",
+     "answer": 25,
+     "tol": 0.2,
+     "unit": "%",
+     "steps": [
+      "$60 / $48 - 1 = 25%"
+     ],
+     "why": "Over the last close it is only 17.6%. A board that quotes the smaller number is being hard on itself."
+    },
+    {
+     "t": "num",
+     "id": "valuation-n7-e4",
+     "stage": "Your turn",
+     "q": "A buyer pays an enterprise value of $1,540M for a company with $110M of EBITDA. It expects $30M of yearly savings. What is the multiple with synergies?",
+     "answer": 11,
+     "tol": 0.03,
+     "unit": "x",
+     "steps": [
+      "$110M + $30M = $140M",
+      "$1,540M / $140M = 11.0x"
+     ],
+     "why": "Without savings it is 14.0x. If the buyer itself trades at 12x, the deal makes sense only if the savings are real."
+    },
+    {
+     "t": "event",
+     "stage": "It really happened",
+     "title": "A jam maker buys Twinkies",
+     "year": "2023",
+     "body": "J. M. Smucker agreed to buy Hostess Brands for **$34.25** a share: $30.00 in cash and 0.03002 of a Smucker share, worth $4.25. The whole deal was about $5.6 billion, including debt.\n\nThe press release gave the premium as about **54%**. It did not use the last close. It used $22.18, the price on August 24, the last day before reports that Hostess might be sold.\n\nThe structure was an exchange offer straight to shareholders. No meeting was needed.",
+     "point": "Everything from this lesson is in one press release: an exchange ratio, a leak and an unaffected date. Check it: $34.25 / $22.18 - 1 = 54%.",
+     "sources": [
+      {
+       "title": "J. M. Smucker press release",
+       "url": "https://www.businesswire.com/news/home/20230910114263/en"
+      }
+     ]
+    },
+    {
+     "t": "chain",
+     "id": "valuation-n7-e5",
+     "stage": "A new situation",
+     "q": "The exchange ratio is fixed at 0.25. After the announcement, Hollis shares fall from $48 to $40. Follow Bramble's owners.",
+     "links": [
+      {
+       "label": "Hollis shares they will get",
+       "choices": [
+        "up",
+        "down",
+        "no change"
+       ],
+       "answer": 2,
+       "note": "0.25 each. That is what fixed means."
+      },
+      {
+       "label": "Dollar value of the offer",
+       "choices": [
+        "up",
+        "down",
+        "no change"
+       ],
+       "answer": 1,
+       "note": "$18 + 0.25 x $40 = $28."
+      },
+      {
+       "label": "The multiple in your precedent table",
+       "choices": [
+        "up",
+        "down",
+        "no change"
+       ],
+       "answer": 2,
+       "note": "It uses the price on the day of the announcement."
+      }
+     ],
+     "why": "With a floating ratio, the value would hold at $30 and Hollis would have to issue more shares. Someone always carries the risk of the falling price. Ask who."
+    },
+    {
+     "t": "spot",
+     "id": "valuation-n7-e6",
+     "stage": "A new situation",
+     "q": "Sam spread a deal. Tap the mistake.",
+     "sentences": [
+      "Offer price = cash + exchange ratio x buyer's share price",
+      "Diluted shares at the target's price before the offer",
+      "Enterprise value = equity value + net debt",
+      "EBITDA from the last filings before the announcement"
+     ],
+     "answer": 1,
+     "fix": "Diluted shares at the offer price",
+     "why": "Option holders are paid at the offer price. At the old price you count too few shares, and miss options that only the offer brings into the money."
+    },
+    {
+     "t": "mcq",
+     "id": "valuation-n7-e7",
+     "stage": "A new situation",
+     "q": "A buyer purchases 60% of a listed company for $480M. The company has $100M of net debt and $90M of EBITDA. What multiple goes in the table?",
+     "choices": [
+      "5.3x",
+      "6.4x",
+      "10.0x",
+      "9.4x"
+     ],
+     "answer": 2,
+     "why": "$480M / 60% = $800M for all of the equity. Add $100M: $900M. Divide by $90M: 10.0x. The EBITDA is for the whole company, so the price must be too."
+    },
+    {
+     "t": "explain",
+     "id": "valuation-n7-e8",
+     "stage": "In your own words",
+     "q": "A colleague says Hollis overpaid, because it paid 14.4x when peers trade at 12x to 13x. What do you say?",
+     "answer": "Peers trade at the price of a small share. Hollis bought control, so it can change how Bramble is run. It expects to save $30M a year. If you add that, it paid 12.0 times, which is in line with the peers. So it has not overpaid if the savings come true. The risk is that Bramble's owners were paid for those savings today, and Hollis still has to find them.",
+     "look": [
+      "Control is worth something",
+      "Used the multiple with synergies",
+      "Said who carries the risk"
+     ]
+    },
+    {
+     "t": "teach",
+     "stage": "Back to the decision",
+     "title": "14.4x, with a footnote",
+     "body": "Bramble goes in the table at **14.4x**, with a note: \"12.0x with synergies, 25% premium to the unaffected price.\"\n\nFive more deals to go. They run from 6.0x to 16.8x. Before you take a median, find out what was happening in each."
+    },
+    {
+     "t": "teach",
+     "stage": "Where interviewers use this",
+     "title": "Ask which price",
+     "body": "When you hear a deal multiple in an interview, ask yourself: at which price, on which earnings, with or without synergies? If you discuss a real deal, give both multiples. \"They paid 14 times, or 12 with the savings they expect\" is how bankers say it."
+    }
+   ]
+  },
+  {
+   "id": "valuation-n8",
+   "title": "The story behind each multiple",
+   "goal": "Read market conditions and deal dynamics, then combine deals and peers into one answer.",
+   "use": "\"Which deals would you give more weight, and why?\" is about judgment. There is no formula to hide behind.",
+   "story": true,
+   "steps": [
+    {
+     "t": "teach",
+     "stage": "The decision",
+     "title": "Six deals, one family",
+     "body": "Here is your table. The median is about **12.2x**, but the lowest is 6.0x and the highest 16.8x.\n\nThe Larkspur family will ask: \"Someone got 16.8 times. Why not us?\"",
+     "visual": {
+      "type": "table",
+      "head": [
+       "Bought",
+       "Year",
+       "Buyer",
+       "EV / EBITDA"
+      ],
+      "rows": [
+       [
+        "Bramble",
+        "2025",
+        "Rival",
+        "14.4x"
+       ],
+       [
+        "Juniper Treats",
+        "2025",
+        "Rival",
+        "12.8x"
+       ],
+       [
+        "Cattail Pet",
+        "2024",
+        "Fund",
+        "11.5x"
+       ],
+       [
+        "Marlow",
+        "2023",
+        "Merger of equals",
+        "10.5x"
+       ],
+       [
+        "Ridgeway",
+        "2023",
+        "Fund",
+        "6.0x"
+       ],
+       [
+        "Biscuit & Co",
+        "2021",
+        "Fund",
+        "16.8x"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "teach",
+     "stage": "Work it out",
+     "title": "What was the market like?",
+     "body": "**Biscuit & Co, 2021, 16.8x.** Interest rates were close to zero, and lenders offered a lot of debt. Funds could pay more and still earn their return.\n\nToday debt costs far more. The same fund, wanting the same return, would have to pay less. That multiple belongs to another market.\n\nSo check the date of each deal, and ask: could a buyer finance it today on those terms?"
+    },
+    {
+     "t": "teach",
+     "stage": "Work it out",
+     "title": "Who was buying, and why?",
+     "body": "A **strategic buyer**, such as a rival, can save costs and often accepts a lower return than a fund. So it can usually pay more: Bramble and Juniper.\n\nA **financial buyer** pays what its return allows, unless it already owns something similar. Cattail at 11.5x shows about what a fund will pay without savings.\n\nMotives matter too. A buyer that will never get another chance pays for scarcity."
+    },
+    {
+     "t": "teach",
+     "stage": "Work it out",
+     "title": "Who was selling, and how?",
+     "body": "**Ridgeway, 6.0x.** It was close to bankruptcy and its lenders forced a sale in three weeks. That is the price of having no time.\n\n**Marlow, 10.5x.** A merger of equals, all in shares, with almost no premium. Both groups of owners stay and share what comes next.\n\nOwners who take **cash** leave for good, so they ask for more. An **auction** with several bidders also lifts the price. A quiet talk with one buyer may not."
+    },
+    {
+     "t": "teach",
+     "stage": "Work it out",
+     "title": "What is left?",
+     "body": "For a healthy company, sold today, with time and several bidders, three deals matter: **Bramble** (14.4x), **Juniper** (12.8x) and **Cattail** (11.5x).\n\nBramble's buyer had unusually large savings. So you choose **12.0x to 13.5x**.\n\n$120M x 12.0 to 13.5 = **$1,440M to $1,620M**. Less $200M of net debt: $1,240M to $1,420M for the family."
+    },
+    {
+     "t": "teach",
+     "stage": "Work it out",
+     "title": "Put the two together",
+     "body": "You now have two views of the same business. They overlap, which is a good sign.",
+     "visual": {
+      "type": "table",
+      "head": [
+       "Method",
+       "Multiple",
+       "Enterprise value"
+      ],
+      "rows": [
+       [
+        "Listed peers",
+        "11.5x to 12.5x",
+        "$1,380M to $1,500M"
+       ],
+       [
+        "Past deals",
+        "12.0x to 13.5x",
+        "$1,440M to $1,620M"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "teach",
+     "stage": "Work it out",
+     "title": "Why they differ",
+     "body": "Deals are higher because they include **control**. The gap here is about 6%, which is reasonable.\n\nOne more thought. Larkspur is private. If the family sold only **10%**, a buyer could not control it or easily sell the shares, and would want a discount to the listed peers. Selling **all** of it is different. The buyer gets control, so past deals are the better guide."
+    },
+    {
+     "t": "bucket",
+     "id": "valuation-n8-e1",
+     "stage": "Your turn",
+     "q": "Would each fact push a deal multiple higher or lower?",
+     "buckets": [
+      "Higher",
+      "Lower"
+     ],
+     "items": [
+      [
+       "Five bidders in the last round",
+       0
+      ],
+      [
+       "The seller must repay a loan next month",
+       1
+      ],
+      [
+       "The buyer can close three duplicate factories",
+       0
+      ],
+      [
+       "Lenders have stopped lending to buyouts",
+       1
+      ],
+      [
+       "It is the only brand of its kind left",
+       0
+      ],
+      [
+       "Owners take shares and stay in",
+       1
+      ]
+     ],
+     "why": "You are reading how much the buyer could pay, and how much the seller could refuse."
+    },
+    {
+     "t": "mcq",
+     "id": "valuation-n8-e2",
+     "stage": "Your turn",
+     "q": "You are valuing a healthy company today. Which deal tells you the most?",
+     "choices": [
+      "A direct rival, sold last year in an auction, at a similar growth rate.",
+      "A much larger rival, sold in 2021 when debt was nearly free.",
+      "A failed rival, sold by its lenders in three weeks.",
+      "A 15% stake bought by a pension fund."
+     ],
+     "answer": 0,
+     "why": "Same business, same market, a normal process, full control. One deal like that beats ten that need excuses."
+    },
+    {
+     "t": "num",
+     "id": "valuation-n8-e3",
+     "stage": "Your turn",
+     "q": "You choose 9.0x to 10.0x from past deals. The company has $75M of EBITDA and $125M of net debt. What is the middle of the equity value range, in $M?",
+     "answer": 587.5,
+     "tol": 1,
+     "unit": "$M",
+     "steps": [
+      "Middle multiple = 9.5x",
+      "9.5 x $75M = $712.5M",
+      "$712.5M - $125M = $587.5M"
+     ],
+     "why": "Give the range, $550M to $625M, and keep the middle for yourself. If you say one number, it is the only one they will remember."
+    },
+    {
+     "t": "chain",
+     "id": "valuation-n8-e4",
+     "stage": "A new situation",
+     "q": "Interest rates rise three points. Funds still want the same return. What happens to new deals?",
+     "links": [
+      {
+       "label": "Debt a company can carry",
+       "choices": [
+        "up",
+        "down",
+        "no change"
+       ],
+       "answer": 1,
+       "note": "The same cash pays for less interest."
+      },
+      {
+       "label": "Price a fund can pay",
+       "choices": [
+        "up",
+        "down",
+        "no change"
+       ],
+       "answer": 1,
+       "note": "Less debt, at a higher cost."
+      },
+      {
+       "label": "A cash-rich rival's advantage over funds",
+       "choices": [
+        "up",
+        "down",
+        "no change"
+       ],
+       "answer": 0,
+       "note": "It depends less on borrowed money."
+      },
+      {
+       "label": "Usefulness of multiples from the cheap-money years",
+       "choices": [
+        "up",
+        "down",
+        "no change"
+       ],
+       "answer": 1,
+       "note": "They describe a different market."
+      }
+     ],
+     "why": "This is what happened after 2021. Older books describe the same cycle around 2007. The dates change, and the logic does not."
+    },
+    {
+     "t": "intern",
+     "id": "valuation-n8-e5",
+     "stage": "A new situation",
+     "q": "What do you tell Sam?",
+     "claim": "The family wants a high number, so I dropped Ridgeway and Marlow. The median is now 13.6x.",
+     "choices": [
+      "Smart. The client decides.",
+      "Then drop Biscuit & Co too, for its own reason. Exclude each deal for what happened in it, and write the reason down.",
+      "Put them all back and use the average.",
+      "Keep only Bramble."
+     ],
+     "answer": 1,
+     "why": "Ridgeway was a forced sale, so leaving it out is fair. But if every removal goes in one direction, it is not analysis. A buyer's bank will see it in a minute."
+    },
+    {
+     "t": "mcq",
+     "id": "valuation-n8-e6",
+     "stage": "A new situation",
+     "q": "Past deals give a lower value than listed peers. When could that be right?",
+     "choices": [
+      "Never. Deals always include a premium.",
+      "When shares have risen a lot since the deals were done.",
+      "When peers are larger than the target.",
+      "When the deals were paid in cash."
+     ],
+     "answer": 1,
+     "why": "Peers are priced today. Deals are priced on old days. After a strong market, listed companies can pass the prices that buyers paid two years ago."
+    },
+    {
+     "t": "explain",
+     "id": "valuation-n8-e7",
+     "stage": "In your own words",
+     "q": "The family asks: \"Someone got 16.8 times. Why not us?\" Answer them.",
+     "answer": "That company was sold in 2021, when debt was almost free. The fund that bought it could borrow far more, at a low rate, so it could pay more. No buyer can finance that today. The deals that look like yours were done in the last two years, between 11.5 and 14.4 times. I think 12 to 13.5 is realistic, or $1.44 to $1.62 billion before debt. If two rivals both want you, we could reach the top.",
+     "look": [
+      "Said what was different then",
+      "Named the deals that fit",
+      "Gave a range and what could lift it"
+     ]
+    },
+    {
+     "t": "teach",
+     "stage": "Back to the decision",
+     "title": "What you tell the family",
+     "body": "\"Your business is worth about **$1.4 to $1.6 billion**. After debt, you would receive around $1.2 to $1.4 billion. Listed companies like yours support the lower half. Buyers who can combine it with their own support the upper half.\"\n\nYou can explain every number in that sentence, back to a page in a filing. That is what comps are."
+    },
+    {
+     "t": "teach",
+     "stage": "Where interviewers use this",
+     "title": "Tell the story of one deal",
+     "body": "Asked about precedents, most people say \"they include a control premium\" and stop. Go further: \"I would look at when it happened, who bought it, why it was sold, and how it was paid for.\" Then give one example of a multiple you would ignore, and say why."
+    }
+   ]
+  },
+  {
    "id": "valuation-7",
    "title": "When the usual multiples fail",
    "goal": "Value banks, energy, property, retail and companies with no profit.",
@@ -6879,6 +8753,317 @@
      "a": "A stock can keep rising, so the loss has no limit, and an expensive stock can get more expensive for years."
     }
    ]
+  },
+  {
+   "id": "valuation-rn1",
+   "q": "Walk me through spreading one company for comps, starting from its filings.",
+   "level": "advanced",
+   "topic": "comps",
+   "points": [
+    {
+     "p": "LTM from the 10-K and 10-Q",
+     "k": [
+      "ltm",
+      "last twelve months"
+     ]
+    },
+    {
+     "p": "Clean one-time items",
+     "k": [
+      "one-time",
+      "non-recurring"
+     ]
+    },
+    {
+     "p": "Share count from the cover, plus options and convertibles",
+     "k": [
+      "cover"
+     ]
+    },
+    {
+     "p": "Add debt, subtract cash",
+     "k": [
+      "debt"
+     ]
+    },
+    {
+     "p": "Divide to get multiples",
+     "k": [
+      "divide",
+      "multiple"
+     ]
+    }
+   ],
+   "answer": "I build LTM figures: the last 10-K, plus the new part-year from the 10-Q, minus the same part of last year. I clean out one-time items. I take the share count from the cover of the newest filing, add options by the treasury stock method and any in-the-money convertibles, and multiply by today's price. I add debt, leaving out converted bonds, and subtract cash. Then I divide by EBITDA to get the multiple.",
+   "follow": [
+    {
+     "q": "Why the cover?",
+     "a": "It is the newest count. The number on the income statement is an average over the period."
+    }
+   ]
+  },
+  {
+   "id": "valuation-rn2",
+   "q": "How do you treat a convertible bond in enterprise value?",
+   "level": "advanced",
+   "topic": "comps",
+   "points": [
+    {
+     "p": "Compare the share price with the conversion price",
+     "k": [
+      "conversion price"
+     ]
+    },
+    {
+     "p": "Above: add shares",
+     "k": [
+      "add the shares",
+      "new shares",
+      "add shares"
+     ]
+    },
+    {
+     "p": "And remove it from debt",
+     "k": [
+      "out of debt",
+      "remove it from debt"
+     ]
+    },
+    {
+     "p": "Below: leave it as debt",
+     "k": [
+      "stays debt",
+      "leave it in debt",
+      "stays in debt"
+     ]
+    }
+   ],
+   "answer": "I compare the share price with the conversion price. If the share price is higher, I add the new shares, which are the face value divided by the conversion price, and I take the bond out of debt. If it is lower, the bond stays debt and I add nothing. With net share settlement, the face value stays in debt and only the extra value becomes shares.",
+   "follow": [
+    {
+     "q": "Does EV differ between the two methods?",
+     "a": "No, if both sides are treated the same way."
+    }
+   ]
+  },
+  {
+   "id": "valuation-rn3",
+   "q": "A peer has a one-time charge. How do you adjust EBITDA, net income and EPS?",
+   "level": "basic",
+   "topic": "comps",
+   "points": [
+    {
+     "p": "Check whether it really is one-time",
+     "k": [
+      "past years",
+      "history",
+      "happened before"
+     ]
+    },
+    {
+     "p": "EBITDA: full pre-tax amount",
+     "k": [
+      "full"
+     ]
+    },
+    {
+     "p": "Net income: after tax",
+     "k": [
+      "after tax",
+      "after-tax"
+     ]
+    },
+    {
+     "p": "Take out gains too",
+     "k": [
+      "gains"
+     ]
+    }
+   ],
+   "answer": "First I check past years to see whether it keeps coming back. If it is truly unusual, I add the full pre-tax amount to EBITDA. For net income I add only the after-tax amount, because the charge also saved tax. EPS follows from that. I also take out one-time gains, which companies rarely point out.",
+   "follow": [
+    {
+     "q": "The note says \"net of tax\". Now what?",
+     "a": "Use it as it is for net income, and divide by 1 minus the tax rate for EBITDA."
+    }
+   ]
+  },
+  {
+   "id": "valuation-rn4",
+   "q": "Which SEC filings do you use for precedent transactions?",
+   "level": "advanced",
+   "topic": "precedents",
+   "points": [
+    {
+     "p": "8-K on announcement",
+     "k": [
+      "8-k"
+     ]
+    },
+    {
+     "p": "DEFM14A if there is a vote",
+     "k": [
+      "defm14a",
+      "proxy"
+     ]
+    },
+    {
+     "p": "Schedule TO and 14D-9 for a tender offer",
+     "k": [
+      "14d-9"
+     ]
+    },
+    {
+     "p": "S-4 if paid in shares",
+     "k": [
+      "s-4"
+     ]
+    },
+    {
+     "p": "Target 10-K and 10-Q for LTM",
+     "k": [
+      "10-k"
+     ]
+    }
+   ],
+   "answer": "I start with the 8-K and press release for the price and terms. If shareholders vote, the DEFM14A proxy has the background, the fairness opinion and the forecasts. In a tender offer, the same story is in the Schedule 14D-9, next to the buyer's Schedule TO. If the buyer pays in shares, there is an S-4. For the target's LTM numbers I use its last 10-K and 10-Q before the announcement.",
+   "follow": [
+    {
+     "q": "And for a private target?",
+     "a": "If the buyer is listed, its 8-K may help. Otherwise there may be no reliable number, and I leave it out."
+    }
+   ]
+  },
+  {
+   "id": "valuation-rn5",
+   "q": "How do you calculate the purchase price in a cash and stock deal?",
+   "level": "advanced",
+   "topic": "precedents",
+   "points": [
+    {
+     "p": "Cash per share plus exchange ratio times buyer price",
+     "k": [
+      "exchange ratio"
+     ]
+    },
+    {
+     "p": "Buyer price just before announcement",
+     "k": [
+      "before the announcement",
+      "before announcement"
+     ]
+    },
+    {
+     "p": "Diluted shares at the offer price",
+     "k": [
+      "offer price"
+     ]
+    },
+    {
+     "p": "Add net debt",
+     "k": [
+      "net debt"
+     ]
+    }
+   ],
+   "answer": "The offer price is the cash per share plus the exchange ratio times the buyer's share price just before the announcement. I multiply it by the target's diluted shares, with options calculated at the offer price and not at the old market price. That is the equity value. Then I add net debt to get enterprise value.",
+   "follow": [
+    {
+     "q": "Fixed or floating ratio?",
+     "a": "Fixed means the number of shares is set and the value moves. Floating means the value is set and the number of shares moves."
+    }
+   ]
+  },
+  {
+   "id": "valuation-rn6",
+   "q": "Two similar companies were sold at 8x and 14x. What could explain it?",
+   "level": "basic",
+   "topic": "precedents",
+   "points": [
+    {
+     "p": "Market conditions",
+     "k": [
+      "market",
+      "rates"
+     ]
+    },
+    {
+     "p": "Type of buyer and synergies",
+     "k": [
+      "synergies",
+      "rival",
+      "strategic"
+     ]
+    },
+    {
+     "p": "Seller's situation",
+     "k": [
+      "forced",
+      "distress",
+      "trouble"
+     ]
+    },
+    {
+     "p": "Process and form of payment",
+     "k": [
+      "auction",
+      "cash",
+      "bidders"
+     ]
+    }
+   ],
+   "answer": "I would ask four things. When was it, because cheap debt and strong markets lift prices. Who bought it, because a rival with synergies can pay more than a fund. Why was it sold, because a forced sale brings a low price. And how, because an auction with several bidders raises the price, and owners who take cash ask for more than owners who take shares.",
+   "follow": [
+    {
+     "q": "Which one would you use?",
+     "a": "The one closest to my situation today. I would explain why the other is different."
+    }
+   ]
+  },
+  {
+   "id": "valuation-rn7",
+   "q": "Your peers trade between 9x and 21x. How do you choose a range?",
+   "level": "advanced",
+   "topic": "comps",
+   "points": [
+    {
+     "p": "Benchmark growth, margins, returns and risk",
+     "k": [
+      "growth",
+      "margins"
+     ]
+    },
+    {
+     "p": "Focus on the closest two or three",
+     "k": [
+      "closest"
+     ]
+    },
+    {
+     "p": "Explain why above or below them",
+     "k": [
+      "above",
+      "below",
+      "lower",
+      "higher"
+     ]
+    },
+    {
+     "p": "Check with forward numbers or deals",
+     "k": [
+      "forward",
+      "next year",
+      "past deals"
+     ]
+    }
+   ],
+   "answer": "I compare the businesses first: size, growth, margins, returns and debt. Then I focus on the two or three closest peers and ask if my company is stronger or weaker than them, which puts it above or below their multiples. The others show the wider picture. Finally I check the result with next year's numbers and with past deals.",
+   "follow": [
+    {
+     "q": "Why not the median?",
+     "a": "It is a good start, but it says what is typical of the group and not where my company belongs."
+    }
+   ]
   }
  ],
  "glossary": [
@@ -6993,6 +9178,46 @@
   {
    "term": "Future share price analysis",
    "def": "Applying a P / E multiple to forecast EPS, then discounting the price back at the cost of equity."
+  },
+  {
+   "term": "Benchmarking",
+   "def": "Lining up companies on size, growth, margins, returns and debt to see where one belongs."
+  },
+  {
+   "term": "Spreading",
+   "def": "Turning a company's filings into one line of a comps table."
+  },
+  {
+   "term": "Treasury stock method, by tranche",
+   "def": "Test each group of options against the share price separately. Ignore groups that cost more than the share."
+  },
+  {
+   "term": "Net share settlement",
+   "def": "A convertible whose face value is repaid in cash. Only the value above it becomes new shares."
+  },
+  {
+   "term": "Pro forma",
+   "def": "As if a recent event, such as an acquisition, had been in place for the whole period."
+  },
+  {
+   "term": "Gross up",
+   "def": "To turn an after-tax amount into a pre-tax one: divide by (1 - tax rate)."
+  },
+  {
+   "term": "Exchange ratio",
+   "def": "Buyer shares given for each target share. Fixed: the count is set. Floating: the dollar value is set."
+  },
+  {
+   "term": "Synergy-adjusted multiple",
+   "def": "Purchase price divided by EBITDA plus expected yearly savings."
+  },
+  {
+   "term": "DEFM14A",
+   "def": "The proxy statement that asks a target's shareholders to approve a merger."
+  },
+  {
+   "term": "Schedule 14D-9",
+   "def": "The target board's answer to a tender offer, with its reasons."
   }
  ],
  "formulas": [
@@ -7070,6 +9295,21 @@
    "name": "Section 382 yearly limit",
    "formula": "Equity purchase price x Long-term tax-exempt rate",
    "note": "US rule. Limits the losses used, not the tax saved."
+  },
+  {
+   "name": "LTM",
+   "formula": "last full year + new part-year - same part of last year",
+   "note": "Compare it with the full year as a check"
+  },
+  {
+   "name": "Offer price, cash and stock",
+   "formula": "cash per share + exchange ratio x buyer's share price",
+   "note": "Buyer's price just before the announcement"
+  },
+  {
+   "name": "Synergy-adjusted multiple",
+   "formula": "EV / (EBITDA + yearly synergies)",
+   "note": "Explains a high price. Keep the plain one in the table"
   }
  ]
 }
