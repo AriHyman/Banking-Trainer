@@ -1,0 +1,413 @@
+{
+ "id": "job-levfin",
+ "kind": "job",
+ "title": "The promise",
+ "year": 2026,
+ "role": "Director, leveraged finance",
+ "intro": "A fund wants to buy **Corvid Packaging** for **$1,250M**, and Larch & Rowe will promise the loans **before** it has found anyone to buy them. If the market turns, the bank is stuck with them.\n\nDana is on a plane. You sign this one.",
+ "units": [
+  "levfin"
+ ],
+ "start": "n1",
+ "meters": [
+  {
+   "id": "trust",
+   "label": "The fund's trust",
+   "start": 50
+  },
+  {
+   "id": "team",
+   "label": "Lenders' trust",
+   "start": 50
+  },
+  {
+   "id": "care",
+   "label": "The bank's safety",
+   "start": 50
+  }
+ ],
+ "nodes": {
+  "n1": {
+   "title": "Monday, 8:00 a.m. How much?",
+   "from": [
+    "Imani Fenwick",
+    "partner, Fenwick Partners"
+   ],
+   "text": "Nice to see you on the other side again! Corvid has **$150M** of EBITDA. Another bank offers six times. What will you do?",
+   "tasks": [
+    {
+     "t": "num",
+     "id": "job-levfin-e1",
+     "q": "After capex of $30M and tax of $15M, Corvid has $105M a year before interest. Debt costs 9%. You want at least 5% of the debt left over each year. How much can it borrow, in $M?",
+     "answer": 750,
+     "tol": 3,
+     "unit": "$M",
+     "steps": [
+      "Interest 9% + cushion 5% = 14% of the debt",
+      "$105M / 14% = $750M"
+     ],
+     "why": "That is 5.0 times EBITDA. You began with cash and arrived at the multiple. Many people do it the other way around."
+    },
+    {
+     "t": "num",
+     "id": "job-levfin-e2",
+     "q": "In a bad year EBITDA falls by 20%, to $120M. Interest is $67.5M. How many times is it covered?",
+     "answer": 1.78,
+     "tol": 0.02,
+     "unit": "x",
+     "steps": [
+      "$120M / $67.5M = 1.78x"
+     ],
+     "why": "It still pays. At six times debt, it would be 1.5x, before a single machine is repaired."
+    }
+   ],
+   "choices": [
+    {
+     "label": "\"Six, if that is what it takes.\"",
+     "result": "You win the mandate at 8:20. At 8:21 you begin to feel cold.",
+     "effects": {
+      "trust": 12,
+      "team": -14,
+      "care": -20
+     },
+     "next": "n2"
+    },
+    {
+     "label": "\"Five times. At six, one bad year eats your equity, and you know it.\"",
+     "result": "She laughs. \"I do. I wanted to hear whether you would say it.\"",
+     "effects": {
+      "trust": 8,
+      "team": 12,
+      "care": 14
+     },
+     "next": "n2"
+    }
+   ]
+  },
+  "n2": {
+   "title": "Tuesday, 2:00 p.m. If it goes wrong",
+   "from": [
+    "Tomas Lind",
+    "head of the trading desk"
+   ],
+   "text": "My buyers will ask one thing: what do **I** get back if it fails? First lien is $450M, second lien $150M, unsecured notes $150M. Say the company is sold for **$520M** after costs.",
+   "tasks": [
+    {
+     "t": "spot",
+     "id": "job-levfin-e3",
+     "q": "The new analyst made this table. Tap the mistake.",
+     "table": {
+      "head": [
+       "$M",
+       "Owed",
+       "Gets"
+      ],
+      "rows": [
+       [
+        "First lien",
+        "450",
+        "450"
+       ],
+       [
+        "Second lien",
+        "150",
+        "35"
+       ],
+       [
+        "Unsecured notes",
+        "150",
+        "35"
+       ]
+      ]
+     },
+     "answer": [
+      1,
+      2
+     ],
+     "fix": "70, and the notes get 0",
+     "why": "The $70M that is left does not get shared. Second lien stands first in line for the same assets."
+    },
+    {
+     "t": "num",
+     "id": "job-levfin-e4",
+     "q": "What does second lien recover, in % of what it is owed?",
+     "answer": 46.7,
+     "tol": 0.4,
+     "unit": "%",
+     "steps": [
+      "$520M - $450M = $70M",
+      "$70M / $150M = 47%"
+     ],
+     "why": "100%, 47% and 0%. That is why they do not all pay the same interest."
+    },
+    {
+     "t": "spot",
+     "id": "job-levfin-e5",
+     "q": "Fenwick's lawyers sent the loan agreement. Tap the sentence that should worry lenders most.",
+     "sentences": [
+      "The company sends accounts every three months.",
+      "The company may move any asset, including its brands, to subsidiaries that do not guarantee the loan.",
+      "The company must keep its factories insured.",
+      "The company may repay early at a cost of 1%."
+     ],
+     "answer": 1,
+     "fix": "Put a limit on what can be moved, and keep the brands with the lenders.",
+     "why": "If the best assets can walk out of the door, first in line is first in line for an empty building."
+    }
+   ],
+   "choices": [
+    {
+     "label": "Ask Imani to close that gap, and explain that it will make the loan cheaper",
+     "result": "She agrees in an hour. She cared about the price and not about the hole.",
+     "effects": {
+      "trust": 4,
+      "team": 16,
+      "care": 14
+     },
+     "next": "n3"
+    },
+    {
+     "label": "Say nothing. Maybe no one will read page 212",
+     "result": "Somebody always reads page 212.",
+     "effects": {
+      "trust": 4,
+      "team": -20,
+      "care": -10
+     },
+     "next": "n3"
+    }
+   ]
+  },
+  "n3": {
+   "title": "Thursday, 10:00 a.m. The structure",
+   "from": [
+    "Maya Chen",
+    "vice president"
+   ],
+   "text": "Two layers will do. The loan costs **8%** and lenders stop at **3.8 times**. Notes cost **11%**. We need **$750M** in all, and Imani wants interest of **$66M** or less. Which split?",
+   "tasks": [
+    {
+     "t": "dial",
+     "id": "job-levfin-e6",
+     "q": "Build the structure. EBITDA is $150M.",
+     "inputs": [
+      {
+       "cell": "B1",
+       "label": "First lien loan at 8%",
+       "min": 300,
+       "max": 800,
+       "step": 10,
+       "start": 400,
+       "unit": "$M"
+      },
+      {
+       "cell": "B2",
+       "label": "Notes at 11%",
+       "min": 0,
+       "max": 500,
+       "step": 10,
+       "start": 300,
+       "unit": "$M"
+      }
+     ],
+     "cells": {
+      "B3": "=B1+B2",
+      "B4": "=B1/150",
+      "B5": "=0.08*B1+0.11*B2",
+      "B6": "=150/B5"
+     },
+     "out": [
+      {
+       "cell": "B3",
+       "label": "Total debt",
+       "unit": "$M"
+      },
+      {
+       "cell": "B4",
+       "label": "Loan / EBITDA",
+       "unit": "x"
+      },
+      {
+       "cell": "B5",
+       "label": "Interest per year",
+       "unit": "$M"
+      },
+      {
+       "cell": "B6",
+       "label": "EBITDA / interest",
+       "unit": "x"
+      }
+     ],
+     "checks": [
+      {
+       "label": "Total is exactly $750M",
+       "f": "=IF(B3=750,1,0)"
+      },
+      {
+       "label": "Loan is at most 3.8x EBITDA",
+       "f": "=IF(B4<=3.8,1,0)"
+      },
+      {
+       "label": "Interest is at most $66M",
+       "f": "=IF(B5<=66.0001,1,0)"
+      }
+     ],
+     "answer": [
+      560,
+      190
+     ],
+     "why": "Between $550M and $570M of loan, and notes for the rest. A few million on either side, and somebody says no."
+    },
+    {
+     "t": "chain",
+     "id": "job-levfin-e7",
+     "q": "The loan has a floating rate. The market rate goes up by 2 points. What happens?",
+     "links": [
+      {
+       "label": "Interest on the loan",
+       "choices": [
+        "up",
+        "down",
+        "no change"
+       ],
+       "answer": 0,
+       "note": "About $11M more a year."
+      },
+      {
+       "label": "Interest on the notes",
+       "choices": [
+        "up",
+        "down",
+        "no change"
+       ],
+       "answer": 2,
+       "note": "The coupon is fixed."
+      },
+      {
+       "label": "Cash left to repay debt",
+       "choices": [
+        "up",
+        "down",
+        "no change"
+       ],
+       "answer": 1,
+       "note": "It pays for the higher interest."
+      }
+     ],
+     "why": "So ask how much of the loan is hedged. Always."
+    }
+   ],
+   "choices": [
+    {
+     "label": "Sign without that right, to please Imani",
+     "result": "She is pleased. The sky is blue. Nobody talks about umbrellas.",
+     "effects": {
+      "trust": 10,
+      "team": 0,
+      "care": -18
+     },
+     "next": "n4"
+    },
+    {
+     "label": "Sign the promise, with the right to raise the rate by up to 1 point if buyers hesitate",
+     "result": "The lawyers call it **flex**. You call it an umbrella.",
+     "effects": {
+      "trust": -2,
+      "team": 4,
+      "care": 16
+     },
+     "next": "n4"
+    }
+   ]
+  },
+  "n4": {
+   "title": "Six weeks later. The sky is not blue",
+   "from": [
+    "Tomas Lind",
+    "head of the trading desk"
+   ],
+   "text": "A big borrower defaulted this morning. Buyers have stepped back. For our Corvid loan of **$550M** they offer **94 cents**. The deal closes in nine days, and we promised. What now?",
+   "tasks": [
+    {
+     "t": "num",
+     "id": "job-levfin-e8",
+     "q": "The bank must pay out $550M and can sell at 94. It earns a fee of 2.25%. How much does it lose, in $M?",
+     "answer": 20.6,
+     "tol": 0.2,
+     "unit": "$M",
+     "steps": [
+      "Discount: $550M x 6% = $33M",
+      "Fee: $550M x 2.25% = $12.4M",
+      "$33M - $12.4M = $20.6M"
+     ],
+     "why": "A promise is an option that you sold. This is the day when somebody uses it."
+    },
+    {
+     "t": "mcq",
+     "id": "job-levfin-e9",
+     "q": "Can the bank step back because the market is bad?",
+     "choices": [
+      "Yes, always.",
+      "No. The commitment holds unless the narrow conditions in the letter fail, and \"the market fell\" is not one of them.",
+      "Yes, if it returns the fee.",
+      "Only on a Friday."
+     ],
+     "answer": 1,
+     "why": "Sellers insist on that. Otherwise no one could sign a deal that depends on loans."
+    },
+    {
+     "t": "order",
+     "id": "job-levfin-e10",
+     "q": "Put your plan in order.",
+     "items": [
+      "Call Imani and the head of risk today",
+      "Use the right to raise the rate, and see who comes back at that price",
+      "Sell what you can at a small loss",
+      "Hold the rest, and sell it when the market has calmed down"
+     ],
+     "why": "Tell people first. Then price. Then patience."
+    }
+   ],
+   "choices": [
+    {
+     "label": "Sell everything today at 94",
+     "result": "A clean loss of $20.6M, and you sleep. In spring the loan trades at 99.",
+     "effects": {
+      "trust": 6,
+      "team": 2,
+      "care": -4
+     },
+     "next": "end"
+    },
+    {
+     "label": "Honor the promise, raise the rate, sell half at 97 and hold the rest",
+     "result": "It costs the bank a few million. Four months later the rest goes at 99. Every seller in the city knows now that your letter is good.",
+     "effects": {
+      "trust": 16,
+      "team": 12,
+      "care": 12
+     },
+     "next": "end"
+    },
+    {
+     "label": "Look for a clause that lets the bank out",
+     "result": "You find one that is almost good enough. The seller's lawyers read it too. Imani never calls again.",
+     "effects": {
+      "trust": -25,
+      "team": -15,
+      "care": -8
+     },
+     "next": "end"
+    }
+   ]
+  }
+ },
+ "fee": 11,
+ "skill": "Size, structure and stand behind the debt for a buyout",
+ "toy": "Corvid Packaging, buyout financing",
+ "ending": {
+  "text": "Dana lands and reads the file from the first page to the last. Then she puts a small glass block on your desk, with Corvid's name on it and yours. \"You kept the promise, and you knew what it cost. That is the job. All of it.\"",
+  "lesson": "Start with cash, know who is paid first, read page 212, and never promise what you could not afford to keep.",
+  "history": "In 2022 banks promised about $13 billion of loans for the purchase of Twitter. Then rates rose, and they had to hold the loans for more than two years. In 2016 the clothing chain J.Crew moved much of its brand out of its lenders' reach. Loan agreements have included \"J.Crew blockers\" ever since."
+ }
+}

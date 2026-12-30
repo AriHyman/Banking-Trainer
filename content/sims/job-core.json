@@ -1,0 +1,393 @@
+{
+ "id": "job-core",
+ "kind": "job",
+ "title": "The ferry decision",
+ "year": 2026,
+ "role": "Summer intern, first week",
+ "intro": "It is 8:40 on your first Monday at **Larch & Rowe**. Your badge does not work yet. Your screen does.\n\nA client runs ferries between islands and must choose how to spend its money. The board meets at 5 p.m. Priya, the associate, has nobody else free.",
+ "units": [
+  "core"
+ ],
+ "start": "n1",
+ "meters": [
+  {
+   "id": "trust",
+   "label": "Client trust",
+   "start": 50
+  },
+  {
+   "id": "team",
+   "label": "Your team's trust",
+   "start": 50
+  },
+  {
+   "id": "care",
+   "label": "Accuracy",
+   "start": 50
+  }
+ ],
+ "nodes": {
+  "n1": {
+   "title": "8:40 a.m. Two boats",
+   "from": [
+    "Priya Nair",
+    "associate"
+   ],
+   "text": "Welcome! The client can buy a **used** ferry or a **new** one, not both. I need to know what each is worth to them.\n\nThey could earn 10% a year elsewhere at the same risk. Cash flows are below.",
+   "tasks": [
+    {
+     "t": "num",
+     "id": "job-core-e1",
+     "q": "The used ferry brings in $3M at the end of each of the next three years. At 10%, what is that worth today, in $M?",
+     "answer": 7.46,
+     "tol": 0.03,
+     "unit": "$M",
+     "steps": [
+      "$3M / 1.10 = $2.73M",
+      "$3M / 1.10^2 = $2.48M",
+      "$3M / 1.10^3 = $2.25M",
+      "Total = $7.46M"
+     ],
+     "why": "It costs $6M, so the net present value is about $1.46M."
+    },
+    {
+     "t": "spot",
+     "id": "job-core-e2",
+     "q": "Sam valued the new ferry too. Tap the wrong number. The rate is 10%.",
+     "table": {
+      "head": [
+       "Year",
+       "Cash, $M",
+       "Value today, $M"
+      ],
+      "rows": [
+       [
+        "1",
+        "6.0",
+        "5.45"
+       ],
+       [
+        "2",
+        "6.0",
+        "4.96"
+       ],
+       [
+        "3",
+        "6.0",
+        "5.40"
+       ]
+      ]
+     },
+     "answer": [
+      2,
+      2
+     ],
+     "fix": "6.0 / 1.10^3 = 4.51",
+     "why": "Later cash is always worth less. When year 3 is worth more than year 2, something broke. The right total is $14.92M."
+    },
+    {
+     "t": "num",
+     "id": "job-core-e3",
+     "q": "The new ferry is worth $14.92M today and costs $13M. What is its net present value, in $M?",
+     "answer": 1.92,
+     "tol": 0.02,
+     "unit": "$M",
+     "steps": [
+      "$14.92M - $13M = $1.92M"
+     ],
+     "why": "The new ferry creates more value in dollars, even though the used one is cheaper."
+    }
+   ],
+   "choices": [
+    {
+     "label": "Send it quickly and say nothing about the mistake",
+     "result": "Sam finds out at lunch that you changed his number. It is awkward. The table is right, though.",
+     "effects": {
+      "trust": 0,
+      "team": -8,
+      "care": 6
+     },
+     "next": "n2"
+    },
+    {
+     "label": "Send Priya the table, with Sam's mistake fixed and mentioned",
+     "result": "She opens it on her phone in the elevator. \"Good. You told me what changed. Do that every time.\"",
+     "effects": {
+      "trust": 0,
+      "team": 12,
+      "care": 12
+     },
+     "next": "n2"
+    }
+   ],
+   "exhibit": {
+    "type": "table",
+    "head": [
+     "$M",
+     "Cost today",
+     "Cash each year, 3 years"
+    ],
+    "rows": [
+     [
+      "Used ferry",
+      "6",
+      "3"
+     ],
+     [
+      "New ferry",
+      "13",
+      "6"
+     ]
+    ]
+   }
+  },
+  "n2": {
+   "title": "11:15 a.m. The owner has a favorite",
+   "from": [
+    "Ingrid Solheim",
+    "owner of the ferry company"
+   ],
+   "text": "I hear you are doing the numbers. The used boat returns **23%** a year and the new one **18%**. So the used boat wins, yes? Bigger is bigger.",
+   "tasks": [
+    {
+     "t": "mcq",
+     "id": "job-core-e4",
+     "q": "Why can the project with the lower IRR still be the better one?",
+     "choices": [
+      "IRR is always wrong.",
+      "IRR is a percentage. It ignores how much money is earning it.",
+      "The new ferry has less risk.",
+      "A lower IRR means the money comes back sooner."
+     ],
+     "answer": 1,
+     "why": "23% on $6M or 18% on $13M. If the money is there, and nothing better is waiting, the second adds more dollars."
+    },
+    {
+     "t": "dial",
+     "id": "job-core-e5",
+     "q": "Show the owner when the answer flips. Move the discount rate until the used ferry is the better choice, while both are still worth doing.",
+     "inputs": [
+      {
+       "cell": "B1",
+       "label": "Rate the owner could earn elsewhere",
+       "min": 5,
+       "max": 25,
+       "step": 0.5,
+       "start": 10,
+       "unit": "%"
+      }
+     ],
+     "cells": {
+      "B2": "=3/(1+B1/100)+3/(1+B1/100)^2+3/(1+B1/100)^3-6",
+      "B3": "=6/(1+B1/100)+6/(1+B1/100)^2+6/(1+B1/100)^3-13"
+     },
+     "out": [
+      {
+       "cell": "B2",
+       "label": "Used ferry, NPV",
+       "unit": "$M"
+      },
+      {
+       "cell": "B3",
+       "label": "New ferry, NPV",
+       "unit": "$M"
+      }
+     ],
+     "checks": [
+      {
+       "label": "The used ferry has the higher NPV",
+       "f": "=IF(B2>B3,1,0)"
+      },
+      {
+       "label": "Both NPVs are above zero",
+       "f": "=IF(B2>0,IF(B3>0,1,0),0)"
+      }
+     ],
+     "answer": [
+      14
+     ],
+     "why": "Just under 14% the two are equal. Below it the new boat wins, above it the used one. So the question for the owner is not \"which boat\" but \"what else could you do with $7M?\""
+    }
+   ],
+   "choices": [
+    {
+     "label": "\"What would you do with the other $7M if you bought the used boat?\"",
+     "result": "She laughs. \"Leave it in the bank at 4%.\" She has just answered her own question.",
+     "effects": {
+      "trust": 14,
+      "team": 4,
+      "care": 4
+     },
+     "next": "n3"
+    },
+    {
+     "label": "\"IRR is a flawed measure, technically speaking.\"",
+     "result": "She thanks you politely and calls Priya to ask who you are.",
+     "effects": {
+      "trust": -10,
+      "team": -6,
+      "care": 2
+     },
+     "next": "n3"
+    }
+   ],
+   "asks": "What do you say to her?"
+  },
+  "n3": {
+   "title": "2:30 p.m. The bank calls",
+   "from": [
+    "Marcus Webb",
+    "vice president"
+   ],
+   "text": "A bank will lend them the **$13M**. They repay in five equal yearly payments, at 8%. Is the company able to pay it? And check what the interest really is. Owners always ask.",
+   "tasks": [
+    {
+     "t": "num",
+     "id": "job-core-e6",
+     "q": "A $13M loan at 8% is repaid in five equal payments at the end of each year. What is each payment, in $M? Use the TVM calculator if you like.",
+     "answer": 3.256,
+     "tol": 0.02,
+     "unit": "$M",
+     "steps": [
+      "N = 5, I = 8, PV = 13, FV = 0",
+      "Solve for PMT: $3.26M"
+     ],
+     "why": "The new ferry brings in $6M a year for three years, so it covers the payment while it runs. After year 3 the cash stops, and two payments are still due."
+    },
+    {
+     "t": "num",
+     "id": "job-core-e7",
+     "q": "Five payments of $3.26M are made on a $13M loan. How much interest is paid in total, in $M?",
+     "answer": 3.3,
+     "tol": 0.05,
+     "unit": "$M",
+     "steps": [
+      "5 x $3.26M = $16.3M",
+      "$16.3M - $13M = $3.3M"
+     ],
+     "why": "Interest falls each year, because part of the loan has been repaid."
+    },
+    {
+     "t": "order",
+     "id": "job-core-e8",
+     "q": "Put your check of the loan in a sensible order.",
+     "items": [
+      "Find the yearly payment",
+      "Compare it with the cash the ferry brings in each year",
+      "Look for years when the ferry earns nothing and a payment is due",
+      "Suggest a loan that ends when the cash ends"
+     ],
+     "why": "Year 4 is the problem. Nobody asked you about it. That is why you are useful."
+    }
+   ],
+   "choices": [
+    {
+     "label": "Say the payment is $3.26M, as asked",
+     "result": "He uses it. At 3 p.m. the client's own accountant finds the gap. Marcus is not angry. He is disappointed.",
+     "effects": {
+      "trust": -8,
+      "team": -10,
+      "care": 0
+     },
+     "next": "n4"
+    },
+    {
+     "label": "Tell Marcus that years 4 and 5 have payments but no ferry income",
+     "result": "He goes quiet, then forwards your note to the client. \"Ask the bank for three years,\" he adds. \"Good catch.\"",
+     "effects": {
+      "trust": 12,
+      "team": 14,
+      "care": 12
+     },
+     "next": "n4"
+    }
+   ]
+  },
+  "n4": {
+   "title": "4:50 p.m. Ten minutes to the board",
+   "from": [
+    "Dana Reyes",
+    "managing director"
+   ],
+   "text": "You are the one who did the work, so you are coming in. One slide. They are ferry people, not bankers. What goes on it?",
+   "tasks": [
+    {
+     "t": "bucket",
+     "id": "job-core-e9",
+     "q": "Sort these for the slide.",
+     "buckets": [
+      "On the slide",
+      "Leave it out"
+     ],
+     "items": [
+      [
+       "The new ferry is worth $1.9M more than it costs",
+       0
+      ],
+      [
+       "A three-year loan matches the money the ferry brings in",
+       0
+      ],
+      [
+       "The formula for present value",
+       1
+      ],
+      [
+       "What would make us wrong: fewer passengers in year 2",
+       0
+      ],
+      [
+       "A list of everyone who helped",
+       1
+      ]
+     ],
+     "why": "An answer, a reason, a risk. If they want the formula, they will ask."
+    },
+    {
+     "t": "num",
+     "id": "job-core-e10",
+     "q": "A board member asks: \"What if passengers fall, and it brings in only $5M a year?\" At 10%, three payments of $1M are worth $2.487M. What is the new NPV, in $M?",
+     "answer": -0.57,
+     "tol": 0.03,
+     "unit": "$M",
+     "steps": [
+      "$5M x 2.487 = $12.43M",
+      "$12.43M - $13M = -$0.57M"
+     ],
+     "why": "One million less a year turns a good project into a bad one. Now the board knows which number to watch."
+    }
+   ],
+   "choices": [
+    {
+     "label": "\"It is worth doing if you believe in $6M a year. At $5M it is not. How sure are you of the passengers?\"",
+     "result": "The room starts to argue about tourists, winters and a new bridge. It is the right argument. Dana smiles at the table.",
+     "effects": {
+      "trust": 16,
+      "team": 10,
+      "care": 8
+     },
+     "next": "end"
+    },
+    {
+     "label": "\"The model says buy, so you should buy.\"",
+     "result": "\"Whose model?\" asks a man at the back. Dana steps in.",
+     "effects": {
+      "trust": -12,
+      "team": -6,
+      "care": 0
+     },
+     "next": "end"
+    }
+   ],
+   "asks": "The chair looks at you. What do you say?"
+  }
+ },
+ "fee": 0.4,
+ "skill": "Decide if a project is worth its cost, and explain it to a board",
+ "toy": "Island Ferries, advice to the board",
+ "ending": {
+  "text": "The board votes to buy the new ferry with a three-year loan, and to watch the summer bookings before it signs. On the way out, Dana says: \"You found the thing nobody asked about. Come back tomorrow.\" Your badge still does not work.",
+  "lesson": "The number is only half the job. The other half is knowing what would change it.",
+  "history": "Interns really do get work like this in week one, and small errors in a table are normal. What people remember is whether you told them. Boards nearly always ask \"what if you are wrong?\", so good teams bring that answer with them."
+ }
+}

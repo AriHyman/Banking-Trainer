@@ -1,0 +1,427 @@
+{
+ "id": "job-markets",
+ "kind": "job",
+ "title": "Four hundred million by Friday",
+ "year": 2026,
+ "role": "Senior associate, capital markets",
+ "intro": "**Solva Grid** makes batteries for power stations. It needs **$400M** for a second factory. It has never sold a share to the public.\n\nYou run the raise: how much debt, how much equity, at what price. Then the market opens, and it does not care about your plan.",
+ "units": [
+  "markets"
+ ],
+ "start": "n1",
+ "meters": [
+  {
+   "id": "trust",
+   "label": "Client trust",
+   "start": 50
+  },
+  {
+   "id": "team",
+   "label": "Investors' trust",
+   "start": 50
+  },
+  {
+   "id": "care",
+   "label": "Judgment",
+   "start": 50
+  }
+ ],
+ "nodes": {
+  "n1": {
+   "title": "8:00 a.m. Debt or shares?",
+   "from": [
+    "Ana Duarte",
+    "finance chief, Solva Grid"
+   ],
+   "text": "Debt is cheaper, so why not borrow all of it? I would rather not give away any of the company.",
+   "tasks": [
+    {
+     "t": "num",
+     "id": "job-markets-e1",
+     "q": "Solva has EBITDA of $100M and debt of $250M. Lenders stop at 4.0x. How much more can it borrow, in $M?",
+     "answer": 150,
+     "tol": 0.5,
+     "unit": "$M",
+     "steps": [
+      "4.0 x $100M = $400M",
+      "$400M - $250M = $150M"
+     ],
+     "why": "So $250M must come from new shares. Debt first, as far as it is safe. Equity for the rest."
+    },
+    {
+     "t": "order",
+     "id": "job-markets-e2",
+     "q": "Order these from cheapest to most expensive for the company.",
+     "items": [
+      "Loan with security",
+      "Bond without security",
+      "Convertible bond",
+      "New shares"
+     ],
+     "why": "The more risk the investor takes, the more they expect. A convertible has a low coupon, but its holders also get part of the upside."
+    },
+    {
+     "t": "num",
+     "id": "job-markets-e3",
+     "q": "The five-year bond pays 8% once a year. If investors want 9% on the day it is sold, what is it worth per $100? Use the TVM calculator.",
+     "answer": 96.11,
+     "tol": 0.1,
+     "unit": "$",
+     "steps": [
+      "N = 5, I = 9, PMT = 8, FV = 100",
+      "PV = 96.11"
+     ],
+     "why": "A coupon below what the market wants means a price below 100."
+    }
+   ],
+   "choices": [
+    {
+     "label": "\"Lenders might stretch to 5 times if we push.\"",
+     "result": "They might. In a year with a new factory and no sales from it yet.",
+     "effects": {
+      "trust": 4,
+      "team": -10,
+      "care": -14
+     },
+     "next": "n2"
+    },
+    {
+     "label": "\"You can borrow 150. More than that, and one bad year hands the factory to the bank.\"",
+     "result": "She writes 150 on the whiteboard and circles it.",
+     "effects": {
+      "trust": 12,
+      "team": 4,
+      "care": 12
+     },
+     "next": "n2"
+    }
+   ]
+  },
+  "n2": {
+   "title": "11:30 a.m. What is it worth?",
+   "from": [
+    "Maya Chen",
+    "associate"
+   ],
+   "text": "We value Solva at **20 times** next year's net income of **$60M**, and that is after the new money comes in. The desk wants the usual **15% discount** for a first listing. The owners hold 50M shares. Can we do the price together?",
+   "tasks": [
+    {
+     "t": "num",
+     "id": "job-markets-e4",
+     "q": "Post-money equity value: 20 x $60M, less 15%. How much, in $M?",
+     "answer": 1020,
+     "tol": 2,
+     "unit": "$M",
+     "steps": [
+      "20 x $60M = $1,200M",
+      "$1,200M x 0.85 = $1,020M"
+     ],
+     "why": "New investors want a reason to buy something without a price history."
+    },
+    {
+     "t": "num",
+     "id": "job-markets-e5",
+     "q": "Of the $1,020M, $250M is the new money. The 50M old shares are worth the rest. What is the price per share?",
+     "answer": 15.4,
+     "tol": 0.03,
+     "unit": "$",
+     "steps": [
+      "$1,020M - $250M = $770M",
+      "$770M / 50M = $15.40"
+     ],
+     "why": "Pre-money value divided by old shares."
+    },
+    {
+     "t": "spot",
+     "id": "job-markets-e6",
+     "q": "Maya's summary has one mistake. Tap it.",
+     "table": {
+      "head": [
+       "",
+       ""
+      ],
+      "rows": [
+       [
+        "Old shares",
+        "50.0M"
+       ],
+       [
+        "New shares: $250M / $15.40",
+        "16.2M"
+       ],
+       [
+        "All shares",
+        "66.2M"
+       ],
+       [
+        "Old owners keep: 50 / 66.2",
+        "75.5%"
+       ],
+       [
+        "Company receives, before fees",
+        "$1,020M"
+       ]
+      ]
+     },
+     "answer": [
+      4,
+      1
+     ],
+     "fix": "$250M",
+     "why": "The company gets money only for new shares. $1,020M is what the whole company is worth."
+    }
+   ],
+   "choices": [
+    {
+     "label": "Put a range of $14 to $17 on the cover, and explain each end",
+     "result": "Investors know what would move them. Ana knows it too.",
+     "effects": {
+      "trust": 8,
+      "team": 12,
+      "care": 8
+     },
+     "next": "n3"
+    },
+    {
+     "label": "Put $18 on the cover to excite the owners",
+     "result": "They are excited for nine days. Then the price has to come down in public.",
+     "effects": {
+      "trust": -6,
+      "team": -16,
+      "care": -10
+     },
+     "next": "n3"
+    }
+   ]
+  },
+  "n3": {
+   "title": "Thursday, 5:00 p.m. The book",
+   "from": [
+    "Tomas Lind",
+    "head of the trading desk"
+   ],
+   "text": "Orders are in. At $14 they want 48M shares, at $15 it is 37M, at $16 it is 26M, at $17 only 15M. The owners want to keep three quarters. I want the book covered **twice**, or tomorrow will be ugly. Pick.",
+   "tasks": [
+    {
+     "t": "dial",
+     "id": "job-markets-e7",
+     "q": "Set the price and the number of new shares.",
+     "inputs": [
+      {
+       "cell": "B1",
+       "label": "Price per share",
+       "min": 13,
+       "max": 18,
+       "step": 0.25,
+       "start": 17,
+       "unit": "$"
+      },
+      {
+       "cell": "B2",
+       "label": "New shares sold",
+       "min": 10,
+       "max": 30,
+       "step": 0.5,
+       "start": 12,
+       "unit": "M shares"
+      }
+     ],
+     "cells": {
+      "B3": "=B1*B2",
+      "B4": "=(202-11*B1)/B2",
+      "B5": "=50/(50+B2)*100"
+     },
+     "out": [
+      {
+       "cell": "B3",
+       "label": "Money raised",
+       "unit": "$M"
+      },
+      {
+       "cell": "B4",
+       "label": "Book covered",
+       "unit": "x"
+      },
+      {
+       "cell": "B5",
+       "label": "Kept by the old owners",
+       "unit": "%"
+      }
+     ],
+     "checks": [
+      {
+       "label": "Raises at least $250M",
+       "f": "=IF(B3>=250,1,0)"
+      },
+      {
+       "label": "Covered at least 2 times",
+       "f": "=IF(B4>=2,1,0)"
+      },
+      {
+       "label": "Old owners keep at least 75%",
+       "f": "=IF(B5>=75,1,0)"
+      }
+     ],
+     "answer": [
+      15.25,
+      16.5
+     ],
+     "why": "$15.25 and 16.5M shares. Not the highest price anyone would pay. The highest price at which enough people still want more tomorrow."
+    },
+    {
+     "t": "bucket",
+     "id": "job-markets-e8",
+     "q": "Who should get the shares?",
+     "buckets": [
+      "Give them more",
+      "Give them less"
+     ],
+     "items": [
+      [
+       "A pension fund that met the company twice",
+       0
+      ],
+      [
+       "A fund that sells on day one, every time",
+       1
+      ],
+      [
+       "An investor who asked hard questions and ordered at $15",
+       0
+      ],
+      [
+       "An account that ordered ten times its usual size",
+       1
+      ]
+     ],
+     "why": "Very large orders are often a guess at how much will be cut. You want holders."
+    }
+   ],
+   "choices": [
+    {
+     "label": "Price at $16. There are orders for 26M shares",
+     "result": "Covered 1.6 times, and half of it is fast money. Tomas says nothing, which is worse.",
+     "effects": {
+      "trust": 6,
+      "team": -14,
+      "care": -12
+     },
+     "next": "n4"
+    },
+    {
+     "label": "Price at $15.25 and explain to Ana why not $16",
+     "result": "She asks what the 75 cents cost her. \"About $12 million, and it buys you a second chance to raise money.\" She nods slowly.",
+     "effects": {
+      "trust": 10,
+      "team": 14,
+      "care": 12
+     },
+     "next": "n4"
+    }
+   ]
+  },
+  "n4": {
+   "title": "Friday, 9:47 a.m. It opens down",
+   "from": [
+    "Tomas Lind",
+    "head of the trading desk"
+   ],
+   "text": "Markets fell overnight. Solva opened at **$14.10**. Ana is standing next to me and she looks pale. We sold the extra 15% yesterday, so we are short 2.5M shares. What do we do?",
+   "tasks": [
+    {
+     "t": "mcq",
+     "id": "job-markets-e9",
+     "q": "The bank sold 15% more shares than the company issued. The stock is now below the offer price. What does the bank do?",
+     "choices": [
+      "Buys the extra shares in the market, which supports the price",
+      "Asks the company to issue more shares",
+      "Sells more to push it down",
+      "Nothing, because the option has expired"
+     ],
+     "answer": 0,
+     "why": "If the stock had risen, it would have used the greenshoe and bought them from the company at the offer price. Down, it buys in the market."
+    },
+    {
+     "t": "num",
+     "id": "job-markets-e10",
+     "q": "The bank sold 2.5M extra shares at $15.25 and buys them back at $14.25 on average. How much does it gain, in $M, before fees?",
+     "answer": 2.5,
+     "tol": 0.05,
+     "unit": "$M",
+     "steps": [
+      "($15.25 - $14.25) x 2.5M = $2.5M"
+     ],
+     "why": "Strange but true: it earns something while it supports the price. That is also why the rules say how it must be done."
+    },
+    {
+     "t": "chain",
+     "id": "job-markets-e11",
+     "q": "The stock falls on day one. What happens to each?",
+     "links": [
+      {
+       "label": "Cash that Solva receives from the sale",
+       "choices": [
+        "up",
+        "down",
+        "no change"
+       ],
+       "answer": 2,
+       "note": "It sold at $15.25. That money is agreed."
+      },
+      {
+       "label": "Value of the founders' shares",
+       "choices": [
+        "up",
+        "down",
+        "no change"
+       ],
+       "answer": 1,
+       "note": "They still own 75%."
+      },
+      {
+       "label": "Price of its next share sale, if nothing changes",
+       "choices": [
+        "up",
+        "down",
+        "no change"
+       ],
+       "answer": 1,
+       "note": "Investors remember."
+      }
+     ],
+     "why": "The factory is paid for. The pride hurts."
+    }
+   ],
+   "choices": [
+    {
+     "label": "\"Buy steadily, not all at once. And let me talk to Ana\"",
+     "result": "You tell her that the factory is funded, and that the price in two years depends on batteries. It closes at $14.90.",
+     "effects": {
+      "trust": 14,
+      "team": 8,
+      "care": 12
+     },
+     "next": "end"
+    },
+    {
+     "label": "\"Buy everything now!\"",
+     "result": "The price jumps for ten minutes. Then you have nothing left to buy with, and it slides all afternoon.",
+     "effects": {
+      "trust": -6,
+      "team": -8,
+      "care": -12
+     },
+     "next": "end"
+    }
+   ]
+  }
+ },
+ "fee": 4.0,
+ "skill": "Split a raise between debt and equity, price it, and handle the first day",
+ "toy": "Solva Grid, stock market listing",
+ "ending": {
+  "text": "Solva's stock is back above $15.25 in seven weeks. The factory opens on time. Ana sends you a very small battery with a very large card.",
+  "lesson": "A good price leaves somebody wanting more. The first day is one day, and you will need these investors again.",
+  "history": "The extra 15% is called a **greenshoe**, after the Green Shoe Manufacturing Company, which first used it. On average, new listings in the US have closed their first day well above the offer price, and critics say this is money that companies leave on the table."
+ }
+}

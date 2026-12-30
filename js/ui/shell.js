@@ -1,7 +1,7 @@
 import { html, useEffect, useRef, useState } from '../vendor/preact.js';
 import { AHLogo } from './icons.js';
 
-const NAV = [['', 'Trail'], ['build', 'Build'], ['recite', 'Recite'], ['interview', 'Interview'], ['drill', 'Drills'], ['deals', 'Deals'], ['sims', 'Simulations'], ['labs', 'Labs'], ['games', 'Games'], ['tools', 'Tools'], ['reference', 'Reference'], ['progress', 'Progress']];
+const NAV = [['', 'Trail'], ['career', 'Career'], ['build', 'Build'], ['recite', 'Recite'], ['interview', 'Interview'], ['drill', 'Drills'], ['deals', 'Deals'], ['sims', 'Simulations'], ['labs', 'Labs'], ['games', 'Games'], ['tools', 'Tools'], ['reference', 'Reference'], ['progress', 'Progress']];
 const OWNER = { lesson: '', unit: '', checkpoint: '', review: '' };
 
 export function Header({ route }) {

@@ -280,7 +280,7 @@
   "title": "WorldCom moves costs to the wrong statement",
   "text": "WorldCom paid other phone companies for access to their networks. Those **line costs** were everyday operating expenses. In 2001 and early 2002 it moved about $3.8 billion of them out of expenses and into capital assets on the balance sheet. It reported 2001 pre-tax income of $2.393 billion. The SEC said the honest figure was a loss of about $662 million.",
   "point": "The cash left either way. Where you record it decides whether you look profitable. Capitalizing a cost makes net income and operating cash flow both look better, because the spending slides into investing.",
-  "lesson": "accounting-1",
+  "lesson": "accounting-s1",
   "lessonTitle": "Profit is not cash",
   "units": [
    "accounting"
@@ -1049,7 +1049,7 @@
   "title": "Boeing's equity turns negative",
   "text": "Boeing ended 2018 with total equity of just $339 million. It ended 2019 at **negative $8.6 billion**. It still showed $50.6 billion of retained earnings from past profits. But it also carried $54.9 billion of treasury stock, the running cost of shares bought back, and it lost $636 million in 2019 as the 737 MAX was grounded.",
   "point": "Negative equity does not always mean a history of losses. Large buybacks and dividends can get you there too. It is a prompt to ask why, and it leaves less cushion when trouble comes.",
-  "lesson": "accounting-3",
+  "lesson": "accounting-s3",
   "lessonTitle": "The balance sheet",
   "units": [
    "accounting"
@@ -1096,6 +1096,23 @@
    {
     "title": "IFRS Foundation: IASB shines light on leases",
     "url": "https://www.ifrs.org/news-and-events/news/2016/01/iasb-shines-light-on-leases-by-bringing-them-onto-the-balance-sheet/"
+   }
+  ]
+ },
+ {
+  "year": 2019,
+  "title": "A tech company, or an office landlord?",
+  "text": "WeWork planned to go public after investors had valued it at about $47 billion. It called itself a technology company. The business was renting offices, dividing them up and renting them out again.\n\nA listed company, IWG, did almost the same thing. The two had about the same number of desks: around 604,000 and 603,000. IWG had more revenue and made a profit. The market valued it at **$3.7 billion**.\n\nWeWork cancelled its offering within weeks, and went bankrupt in 2023.",
+  "point": "Choosing the peers is choosing the answer. Compared with software companies, WeWork looked reasonable. Compared with its real twin, it looked more than ten times too expensive.",
+  "lesson": "valuation-n1",
+  "lessonTitle": "Study the company first",
+  "units": [
+   "valuation"
+  ],
+  "sources": [
+   {
+    "title": "Renaissance Capital",
+    "url": "https://renaissancecapital.com/IPO-Center/News/64653/Sharing-Spaces-How-WeWork-Compares-to-the-Largest-Player-in-Coworking"
    }
   ]
  },
@@ -1225,6 +1242,23 @@
  },
  {
   "year": 2022,
+  "title": "The regulator's own rule",
+  "text": "Companies may publish \"adjusted\" profits, but there are limits. In its guidance on such measures, last updated in December 2022, the staff of the SEC says that leaving out **normal, recurring, cash operating expenses** can make a measure misleading.\n\nIt also explains \"recurring\": an expense counts as recurring when it happens **repeatedly or occasionally, even at irregular intervals**.",
+  "point": "That is a good test for you as well. The word the company chooses does not decide it. The history does.",
+  "lesson": "valuation-n4",
+  "lessonTitle": "Clean the numbers",
+  "units": [
+   "valuation"
+  ],
+  "sources": [
+   {
+    "title": "SEC, Non-GAAP Financial Measures",
+    "url": "https://www.sec.gov/corpfin/non-gaap-financial-measures"
+   }
+  ]
+ },
+ {
+  "year": 2022,
   "title": "The year rates hit growth stocks",
   "text": "The 10-year Treasury yield started 2022 near 1.5% and was close to 3.5% by late September. The Fed lifted its policy rate from near zero to a range of 4.25% to 4.5% by December.\n\nThe Nasdaq Composite, heavy with companies whose profits were years away, fell 33%. That was its worst year since 2008. Rates were the main driver, though not the only one: the crypto bust and the collapse of SPACs also hurt.",
   "point": "A higher discount rate hurts distant cash flows most. You can see it in a DCF, and you could see it in the market.",
@@ -1313,6 +1347,23 @@
    {
     "title": "Wikipedia: Acquisition of Twitter by Elon Musk",
     "url": "https://en.wikipedia.org/wiki/Acquisition_of_Twitter_by_Elon_Musk"
+   }
+  ]
+ },
+ {
+  "year": 2023,
+  "title": "A jam maker buys Twinkies",
+  "text": "J. M. Smucker agreed to buy Hostess Brands for **$34.25** a share: $30.00 in cash and 0.03002 of a Smucker share, worth $4.25. The whole deal was about $5.6 billion, including debt.\n\nThe press release gave the premium as about **54%**. It did not use the last close. It used $22.18, the price on August 24, the last day before reports that Hostess might be sold.\n\nThe structure was an exchange offer straight to shareholders. No meeting was needed.",
+  "point": "Everything from this lesson is in one press release: an exchange ratio, a leak and an unaffected date. Check it: $34.25 / $22.18 - 1 = 54%.",
+  "lesson": "valuation-n7",
+  "lessonTitle": "Take one deal apart",
+  "units": [
+   "valuation"
+  ],
+  "sources": [
+   {
+    "title": "J. M. Smucker press release",
+    "url": "https://www.businesswire.com/news/home/20230910114263/en"
    }
   ]
  },

@@ -1,0 +1,367 @@
+{
+ "id": "job-sellside",
+ "kind": "job",
+ "title": "Selling the toy factory",
+ "year": 2026,
+ "role": "Vice president, second year",
+ "intro": "**Bellwether Toys** has made wooden trains for sixty years. The founder's daughter, **Nora Bell**, wants to sell it. Dana gives you the whole thing: \"Your sale. I will carry the bags.\"\n\nFour months, five buyers, and one problem that nobody has told you about yet.",
+ "units": [
+  "sellside"
+ ],
+ "start": "n1",
+ "meters": [
+  {
+   "id": "trust",
+   "label": "Nora's trust",
+   "start": 50
+  },
+  {
+   "id": "team",
+   "label": "Buyers' trust",
+   "start": 50
+  },
+  {
+   "id": "care",
+   "label": "Judgment",
+   "start": 50
+  }
+ ],
+ "nodes": {
+  "n1": {
+   "title": "Week 1. What does Nora want?",
+   "from": [
+    "Nora Bell",
+    "owner, Bellwether Toys"
+   ],
+   "text": "I want a good price. Of course. But my father's people still work here. And if our big store customers hear that we are for sale, they will panic. Christmas orders come in **August**.",
+   "tasks": [
+    {
+     "t": "match",
+     "id": "job-sellside-e1",
+     "q": "Turn her wishes into choices about the sale.",
+     "pairs": [
+      [
+       "Nobody may hear about it",
+       "Call five chosen buyers, not fifty"
+      ],
+      [
+       "Finished before August",
+       "A clear calendar with two rounds"
+      ],
+      [
+       "People keep their jobs",
+       "Ask each bidder for its plan in writing"
+      ],
+      [
+       "A good price",
+       "At least three serious bidders until the end"
+      ]
+     ],
+     "why": "More buyers can mean more money, and more people who talk. She chooses what matters. You show what it costs."
+    },
+    {
+     "t": "order",
+     "id": "job-sellside-e2",
+     "q": "Put the papers in the order that a buyer receives them.",
+     "items": [
+      "Teaser, without the company's name",
+      "Confidentiality agreement",
+      "The long information book (CIM)",
+      "Letter that explains how to bid",
+      "Draft contract"
+     ],
+     "why": "No name until they have signed. No contract until they have bid."
+    }
+   ],
+   "choices": [
+    {
+     "label": "Five buyers, chosen with her, name by name",
+     "result": "She crosses one out: \"He laughed at my father in 1994.\" You would never have known.",
+     "effects": {
+      "trust": 14,
+      "team": 6,
+      "care": 10
+     },
+     "next": "n2"
+    },
+    {
+     "label": "Forty buyers, for the highest price",
+     "result": "By week 3 a store chain calls her: \"Is it true?\"",
+     "effects": {
+      "trust": -18,
+      "team": -4,
+      "care": -10
+     },
+     "next": "n2"
+    }
+   ]
+  },
+  "n2": {
+   "title": "Week 5. The first bids",
+   "from": [
+    "Maya Chen",
+    "associate"
+   ],
+   "text": "Three letters! But they all count differently. **A** says $620M for the business, without cash or debt. **B** says $540M for the shares, and takes over net debt of $70M. **C** says $640M, but **$100M** of it only if sales grow 10% a year. Who is first?",
+   "tasks": [
+    {
+     "t": "num",
+     "id": "job-sellside-e3",
+     "q": "What is B's offer as enterprise value, in $M?",
+     "answer": 610,
+     "tol": 1,
+     "unit": "$M",
+     "steps": [
+      "$540M + $70M = $610M"
+     ],
+     "why": "It looked like the lowest by far. It is $10M behind A."
+    },
+    {
+     "t": "num",
+     "id": "job-sellside-e4",
+     "q": "Sales have grown by 4% a year. You think the extra $100M has a 20% chance. What is C's offer worth, in $M?",
+     "answer": 560,
+     "tol": 1,
+     "unit": "$M",
+     "steps": [
+      "$540M sure + 20% x $100M = $560M"
+     ],
+     "why": "It looked like the highest. It is the lowest."
+    },
+    {
+     "t": "bucket",
+     "id": "job-sellside-e5",
+     "q": "What else do you compare?",
+     "buckets": [
+      "Matters now",
+      "Can wait"
+     ],
+     "items": [
+      [
+       "Has the bidder shown where the money comes from?",
+       0
+      ],
+      [
+       "Could the regulator object?",
+       0
+      ],
+      [
+       "What the new logo looks like",
+       1
+      ],
+      [
+       "What it plans for the workers",
+       0
+      ],
+      [
+       "Seats at the closing dinner",
+       1
+      ]
+     ],
+     "why": "The first round is there to choose who gets your time."
+    }
+   ],
+   "choices": [
+    {
+     "label": "Tell Nora that C is highest at $640M",
+     "result": "She tells her family. You have to take it back a week later.",
+     "effects": {
+      "trust": -16,
+      "team": 0,
+      "care": -14
+     },
+     "next": "n3"
+    },
+    {
+     "label": "Show Nora one table with the three bids on the same basis",
+     "result": "She looks at C for a long time. \"They hoped that I would not notice.\"",
+     "effects": {
+      "trust": 12,
+      "team": 6,
+      "care": 12
+     },
+     "next": "n3"
+    }
+   ]
+  },
+  "n3": {
+   "title": "Week 9. The paint",
+   "from": [
+    "Nora Bell",
+    "owner, Bellwether Toys"
+   ],
+   "text": "I must tell you something. Three years ago one batch of red paint failed a test. We took back 4,000 trains. Nobody was hurt, and it cost **$2M**. It is not in the information book. Do we have to say it?",
+   "tasks": [
+    {
+     "t": "multi",
+     "id": "job-sellside-e6",
+     "q": "What are good reasons to tell all bidders now?",
+     "choices": [
+      "They will find it, and then they will wonder what else is hidden.",
+      "The contract will ask her to confirm that nothing like this happened.",
+      "It will raise the price.",
+      "Told early with the facts, it costs little. Found late, it reopens the price."
+     ],
+     "answers": [
+      0,
+      1,
+      3
+     ],
+     "why": "It is also simply right. People buy these for their children."
+    },
+    {
+     "t": "num",
+     "id": "job-sellside-e7",
+     "q": "One bidder first wanted a $20M cut because of it. The recall cost $2M, once. EBITDA is $62M and the price is 10 times. If the $2M happened every year, how much would it take off the price, in $M?",
+     "answer": 20,
+     "tol": 0.2,
+     "unit": "$M",
+     "steps": [
+      "$2M x 10 = $20M"
+     ],
+     "why": "So that is where the $20M came from. It treats a one-time cost as a yearly one. Now you can answer it."
+    }
+   ],
+   "choices": [
+    {
+     "label": "Tell every bidder on the same day: what happened, what it cost, what changed",
+     "result": "Two ask for the test reports. All three stay. A says it is the first seller this year that told them something bad.",
+     "effects": {
+      "trust": 10,
+      "team": 18,
+      "care": 14
+     },
+     "next": "n4"
+    },
+    {
+     "label": "Mention it only if somebody asks",
+     "result": "On the last night, somebody asks.",
+     "effects": {
+      "trust": -8,
+      "team": -20,
+      "care": -18
+     },
+     "next": "n4"
+    }
+   ],
+   "asks": "What do you do?"
+  },
+  "n4": {
+   "title": "Week 14. Two envelopes",
+   "from": [
+    "Dana Reyes",
+    "managing director"
+   ],
+   "text": "**A**: $620M, but it already owns two toy makers, and lawyers give it a **75%** chance of being approved. **B**: now $590M, all cash, **95%** sure. If a sale fails, Bellwether is worth about **$450M** after a year of gossip. I am only carrying the bags. What do you tell Nora?",
+   "tasks": [
+    {
+     "t": "num",
+     "id": "job-sellside-e8",
+     "q": "What is A's offer worth, allowing for the risk, in $M?",
+     "answer": 577.5,
+     "tol": 1,
+     "unit": "$M",
+     "steps": [
+      "75% x $620M = $465M",
+      "25% x $450M = $112.5M",
+      "Total $577.5M"
+     ],
+     "why": "B comes to 95% x $590M + 5% x $450M = $583M. The lower price is worth more."
+    },
+    {
+     "t": "dial",
+     "id": "job-sellside-e9",
+     "q": "A still wants it. What is the smallest payment, if the regulator says no, that makes A as good as B?",
+     "inputs": [
+      {
+       "cell": "B1",
+       "label": "Payment from A if the deal is blocked",
+       "min": 0,
+       "max": 80,
+       "step": 2,
+       "start": 0,
+       "unit": "$M"
+      }
+     ],
+     "cells": {
+      "B2": "=0.75*620+0.25*(450+B1)",
+      "B3": "=0.95*590+0.05*450",
+      "B4": "=B2-B3"
+     },
+     "out": [
+      {
+       "cell": "B2",
+       "label": "A, after risk",
+       "unit": "$M"
+      },
+      {
+       "cell": "B3",
+       "label": "B, after risk",
+       "unit": "$M"
+      },
+      {
+       "cell": "B4",
+       "label": "Difference",
+       "unit": "$M"
+      }
+     ],
+     "checks": [
+      {
+       "label": "A is at least as good as B",
+       "f": "=IF(B4>=0,1,0)"
+      },
+      {
+       "label": "The payment is no larger than needed",
+       "f": "=IF(B1<=22,1,0)"
+      }
+     ],
+     "answer": [
+      22
+     ],
+     "why": "$22M. It is called a reverse termination fee. If A refuses, it has told you how sure it really is."
+    },
+    {
+     "t": "order",
+     "id": "job-sellside-e10",
+     "q": "Put your advice to Nora in order.",
+     "items": [
+      "B is the better offer once we count the risk",
+      "Ask A for a payment if it is blocked, and give both until Friday",
+      "Then choose, and read B's promise to the workers once more before you sign"
+     ],
+     "why": "Recommendation, last push, and what she told you in week 1."
+    }
+   ],
+   "choices": [
+    {
+     "label": "Tell Nora: \"A. It is $30M more.\"",
+     "result": "She signs. In month eight the regulator says no. The stores have already ordered elsewhere.",
+     "effects": {
+      "trust": -14,
+      "team": 0,
+      "care": -18
+     },
+     "next": "end"
+    },
+    {
+     "label": "Tell Nora: \"B, unless A pays for its risk by Friday\"",
+     "result": "A offers $10M. That says enough. B adds $5M and a written promise for the plant. Nora signs with her father's pen.",
+     "effects": {
+      "trust": 18,
+      "team": 10,
+      "care": 14
+     },
+     "next": "end"
+    }
+   ]
+  }
+ },
+ "fee": 7.5,
+ "skill": "Run a sale from the first call to the last signature",
+ "toy": "Bellwether Toys, sale of the company",
+ "ending": {
+  "text": "The trains are still made in the same town. Nora keeps one from each year. On your desk there is now a red one, with a certificate for the paint.",
+  "lesson": "The best offer is the one that pays, on the day, what it promised. Find your own bad news before the buyers do.",
+  "history": "Deals blocked or dropped after a long regulatory review can hurt the seller for years, because staff and customers leave while everyone waits. That is why sellers ask for reverse termination fees, which in large deals can reach billions of dollars."
+ }
+}

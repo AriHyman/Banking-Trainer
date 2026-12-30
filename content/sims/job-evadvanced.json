@@ -1,0 +1,330 @@
+{
+ "id": "job-evadvanced",
+ "kind": "job",
+ "title": "The awkward footnotes",
+ "year": 2026,
+ "role": "Analyst, third month",
+ "intro": "**Castor Rail** may be sold. Your bridge from last month was easy. This one has a pension, leases, a convertible bond and a stake in another company.\n\nThe seller's bank says the business is worth 10 times EBITDA. You check what that includes.",
+ "units": [
+  "evadvanced"
+ ],
+ "start": "n1",
+ "meters": [
+  {
+   "id": "trust",
+   "label": "Client trust",
+   "start": 50
+  },
+  {
+   "id": "team",
+   "label": "Your team's trust",
+   "start": 50
+  },
+  {
+   "id": "care",
+   "label": "Accuracy",
+   "start": 50
+  }
+ ],
+ "nodes": {
+  "n1": {
+   "title": "7:50 a.m. The convertible",
+   "from": [
+    "Priya Nair",
+    "associate"
+   ],
+   "text": "Castor's share price is **$50**. It has 80M shares and a **$200M convertible bond** that can become shares at **$40**. The other bank left it in debt **and** counted the shares. Fix it.",
+   "tasks": [
+    {
+     "t": "num",
+     "id": "job-evadvanced-e1",
+     "q": "How many new shares does the $200M bond create at $40 a share, in millions?",
+     "answer": 5,
+     "tol": 0.02,
+     "unit": "M shares",
+     "steps": [
+      "$50 is above $40, so holders convert",
+      "$200M / $40 = 5M"
+     ],
+     "why": "They are worth $250M at today's price, more than the $200M bond. That is why holders switch."
+    },
+    {
+     "t": "dial",
+     "id": "job-evadvanced-e2",
+     "q": "Find the share price at which the bond stops being shares and becomes debt again. Get to just below it.",
+     "inputs": [
+      {
+       "cell": "B1",
+       "label": "Share price",
+       "min": 30,
+       "max": 60,
+       "step": 1,
+       "start": 50,
+       "unit": "$"
+      }
+     ],
+     "cells": {
+      "B2": "=IF(B1>40,5,0)",
+      "B3": "=IF(B1>40,0,200)",
+      "B4": "=B1*(80+B2)",
+      "B5": "=B4+B3"
+     },
+     "out": [
+      {
+       "cell": "B2",
+       "label": "New shares",
+       "unit": "M shares"
+      },
+      {
+       "cell": "B3",
+       "label": "Bond left in debt",
+       "unit": "$M"
+      },
+      {
+       "cell": "B4",
+       "label": "Equity value",
+       "unit": "$M"
+      },
+      {
+       "cell": "B5",
+       "label": "Equity + bond",
+       "unit": "$M"
+      }
+     ],
+     "checks": [
+      {
+       "label": "The bond is debt",
+       "f": "=IF(B3=200,1,0)"
+      },
+      {
+       "label": "The price is as high as it can be",
+       "f": "=IF(B1>=40,1,0)"
+      }
+     ],
+     "answer": [
+      40
+     ],
+     "why": "At $40 it makes no difference to holders. Above, equity. Below, debt. Never both."
+    }
+   ],
+   "choices": [
+    {
+     "label": "Fix it, and tell the other bank's analyst privately",
+     "result": "She thanks you. Next week she warns you about something in your own file. It is a small world.",
+     "effects": {
+      "trust": 4,
+      "team": 8,
+      "care": 12
+     },
+     "next": "n2"
+    },
+    {
+     "label": "Fix it, and point it out on a call with twelve people",
+     "result": "You are right, and the room is cold. Priya has a word with you afterward.",
+     "effects": {
+      "trust": -10,
+      "team": -6,
+      "care": 10
+     },
+     "next": "n2"
+    }
+   ]
+  },
+  "n2": {
+   "title": "10:20 a.m. The pension",
+   "from": [
+    "Ruth Adeyemi",
+    "pension trustee, Castor Rail"
+   ],
+   "text": "We have promised our retired workers **$700M**. The fund holds **$540M**. I would like to know whether the buyer understands that this is owed.",
+   "tasks": [
+    {
+     "t": "num",
+     "id": "job-evadvanced-e3",
+     "q": "The pension owes $700M and holds $540M. Payments into it lower taxable profit, and the tax rate is 25%. What after-tax amount do you add to enterprise value, in $M?",
+     "answer": 120,
+     "tol": 0.5,
+     "unit": "$M",
+     "steps": [
+      "Gap = $700M - $540M = $160M",
+      "$160M x (1 - 0.25) = $120M"
+     ],
+     "why": "It works like a loan from the workers. A buyer that ignores it will pay twice."
+    },
+    {
+     "t": "multi",
+     "id": "job-evadvanced-e4",
+     "q": "Which of these belong in enterprise value, next to normal debt?",
+     "choices": [
+      "The gap in the pension",
+      "Yearly wages",
+      "Preferred stock",
+      "A lawsuit that will almost surely cost $60M",
+      "Money owed to suppliers next month"
+     ],
+     "answers": [
+      0,
+      2,
+      3
+     ],
+     "why": "Ask: would a buyer have to pay it, on top of running the business? Wages and suppliers are part of running it."
+    }
+   ],
+   "choices": [
+    {
+     "label": "Tell her it is a matter for the buyer",
+     "result": "She writes to the board. The board writes to Dana.",
+     "effects": {
+      "trust": -14,
+      "team": -8,
+      "care": 0
+     },
+     "next": "n3"
+    },
+    {
+     "label": "Tell her: \"We count it as debt, and I will show that line to every bidder\"",
+     "result": "She did not expect a straight answer. She helps you with the forecasts later.",
+     "effects": {
+      "trust": 14,
+      "team": 8,
+      "care": 6
+     },
+     "next": "n3"
+    }
+   ]
+  },
+  "n3": {
+   "title": "1:45 p.m. Someone else's trains",
+   "from": [
+    "Sam",
+    "fellow analyst"
+   ],
+   "text": "I did two of these and got strange results. Castor owns **30%** of a freight company, and **70%** of a ferry line. I added 30% of the freight company's EBITDA and 70% of the ferry line's. OK?",
+   "tasks": [
+    {
+     "t": "match",
+     "id": "job-evadvanced-e5",
+     "q": "How is each one treated?",
+     "pairs": [
+      [
+       "Owns 30% of the freight company",
+       "Its EBITDA is not included, so subtract the value of the stake"
+      ],
+      [
+       "Owns 70% of the ferry line",
+       "All of its EBITDA is included, so add the value of the 30% it does not own"
+      ],
+      [
+       "Owns 100% of a repair shop",
+       "Nothing to adjust"
+      ]
+     ],
+     "why": "The value on top must match the EBITDA below. That one sentence solves every case."
+    },
+    {
+     "t": "num",
+     "id": "job-evadvanced-e6",
+     "q": "Equity is $4,250M, debt $900M, after-tax pension gap $120M, others' share of the ferry line $90M, the freight stake $260M and cash $100M. What is enterprise value, in $M?",
+     "answer": 5000,
+     "tol": 2,
+     "unit": "$M",
+     "steps": [
+      "Add: $4,250M + $900M + $120M + $90M = $5,360M",
+      "Subtract: $5,360M - $260M - $100M = $5,000M"
+     ],
+     "why": "Six lines, and each has a reason. Write the reasons next to them."
+    }
+   ],
+   "choices": [
+    {
+     "label": "Show Sam the rule and let him redo it",
+     "result": "It takes fifteen minutes. He never asks again, and he starts to help others.",
+     "effects": {
+      "trust": 0,
+      "team": 14,
+      "care": 8
+     },
+     "next": "n4"
+    },
+    {
+     "label": "Redo it yourself, since it is faster",
+     "result": "It is faster today.",
+     "effects": {
+      "trust": 0,
+      "team": -4,
+      "care": 8
+     },
+     "next": "n4"
+    }
+   ]
+  },
+  "n4": {
+   "title": "4:30 p.m. \"Ten times\"",
+   "from": [
+    "Marcus Webb",
+    "vice president"
+   ],
+   "text": "Castor leases its trains. Rent is **$80M** a year, and the lease liability is **$600M**. EBITDA after rent is $500M. The other bank shows 10.0x and says a rival at 9.6x is cheaper. But the rival reports under IFRS. Is that fair?",
+   "tasks": [
+    {
+     "t": "num",
+     "id": "job-evadvanced-e7",
+     "q": "Without the leases, Castor is worth $5,000M on EBITDA of $500M. Now treat leases as debt: add $600M on top, and add the $80M of rent back below. What is the multiple?",
+     "answer": 9.66,
+     "tol": 0.03,
+     "unit": "x",
+     "steps": [
+      "Top: $5,000M + $600M = $5,600M",
+      "Bottom: $500M + $80M = $580M",
+      "$5,600M / $580M = 9.66x"
+     ],
+     "why": "Under IFRS most rent is not in EBITDA, so that is how the rival is measured. On the same basis they are equal."
+    },
+    {
+     "t": "spot",
+     "id": "job-evadvanced-e8",
+     "q": "Tap the calculation that mixes two methods.",
+     "sentences": [
+      "EV without leases / EBITDA after rent",
+      "EV with leases / EBITDA before rent",
+      "EV with leases / EBITDA after rent",
+      "EV without leases for all companies, rent deducted for all"
+     ],
+     "answer": 2,
+     "fix": "EV with leases / EBITDA before rent",
+     "why": "Leases on top and rent still deducted below counts them twice. The company looks expensive for no reason."
+    }
+   ],
+   "choices": [
+    {
+     "label": "Remove the rival from the table, since it uses other rules",
+     "result": "Somebody asks why it is gone. It looks as if you hid it.",
+     "effects": {
+      "trust": -6,
+      "team": -8,
+      "care": -6
+     },
+     "next": "end"
+    },
+    {
+     "label": "Show both companies on both bases, side by side",
+     "result": "The \"cheaper\" rival disappears as an argument. The other bank's MD says: \"Fair point.\"",
+     "effects": {
+      "trust": 12,
+      "team": 12,
+      "care": 12
+     },
+     "next": "end"
+    }
+   ]
+  }
+ },
+ "fee": 1.0,
+ "skill": "Handle converts, pensions, leases and stakes without counting anything twice",
+ "toy": "Castor Rail, valuation review",
+ "ending": {
+  "text": "The sale goes ahead on a page with ten clean lines. The pension is on it. A bidder tries to raise it as a \"surprise\" in the last round, and Dana simply points to line six.",
+  "lesson": "Whatever is in the profit must be in the price, and whatever is left out must be taken out of both.",
+  "history": "In real sales, the list of \"debt-like items\" is argued over line by line, because each one moves the money that sellers receive. Pension gaps are among the largest. Lawyers and accountants spend weeks on what you just did in a day."
+ }
+}

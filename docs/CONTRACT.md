@@ -78,12 +78,18 @@ Keywords are lower-case, matched on word starts after punctuation is stripped, s
 "numbers":[{"label","value"}],"lesson","tell":{"points":[{"p","k":[]}],"answer"},"questions":[Step 2 to 4 exercises],"sources":[{"title","url"}]}`
 `content/timeline.json`: `[{"year":number,"date"?,"title","text","units":[],"deal"?:dealId,"sources":[...]}]`
 
+### Dial step
+`{"t":"dial","id","q","inputs":[{"cell":"B1","label","min","max","step","start","unit"}],"cells":{"B2":"=formula"},"out":[{"cell","label","unit"}],"checks":[{"label","f":"=IF(...,1,0)"}],"answer":[one value per input],"why"}`. A live model with goals: the player moves the inputs until every check is true. The start must fail and `answer` must pass; the validator checks both.
+
+### Days on the desk (career game)
+A simulation with `"kind":"job"` and id `job-<unit>`, one for each unit. Every node has `"from":[name, role]` and 2 to 5 `"tasks"` (any graded step) before its choices; optional `"asks"` is the heading over the choices. The file also has `skill` (what the player can now do), `toy` (text on the deal shelf) and `fee` (in $M), and all three are repeated in `index.json`. The review is half meters, half tasks right first time. Do not always put the best choice first. `js/core/path.js` orders each unit's path (lessons, lab, models, game, history simulation, project, day on the desk) and works out points and rank for `#/career`.
+
 ### Simulations `content/sims/<id>.json` and `content/sims/index.json` (array of {id,title,year,role,blurb,units,minutes})
 ```
 {"id","title","year","role":"who you play","intro","units":[],"start":"n1",
  "meters":[{"id","label","start":50}],        // 2 to 3 meters 0..100
  "nodes":{"n1":{"title","text","exhibit"?:Visual,
-     "ask"?:Step(num|mcq|spot...),                     // must be answered before choices show
+     "tasks"?:[Step, ...],                             // each is answered in turn before choices show ("ask" with one Step still works)
      "choices":[{"label","result","effects":{"meterId":+10},"next":"n2"}],"history"?:"what really happened"}},
  "ending":{"text","lesson","history","sources":[]} }      // `next":"end"` finishes
 ```
@@ -110,7 +116,7 @@ time-value three-statement ev-bridge dcf accretion lbo bond football-field
 - `js/games/index.js`: `GAMES = {id:{title, blurb, unit, load()}}`: `bidding-war`, `bookbuild`.
 - `js/ui/*`: router (hash routes), shell, screens, exercise components. `js/ui/visual.js` exports `Visual`, `js/ui/text.js` exports `Text` (mini-markdown).
 - Exercise component signature: `<Exercise step onDone=${({correct, confidence}) => ...} />` from `js/ui/exercise.js`.
-Routes: `#/` path, `#/lesson/:id`, `#/unit/:id`, `#/checkpoint/:unit`, `#/review`, `#/drill/:gen?`, `#/recite/:unit?`, `#/interview`, `#/deals/:id?`, `#/sims/:id?`, `#/labs/:id?`, `#/games/:id?`, `#/reference`, `#/progress`.
+Routes: `#/` path, `#/lesson/:id`, `#/unit/:id`, `#/checkpoint/:unit`, `#/review`, `#/drill/:gen?`, `#/recite/:unit?`, `#/interview`, `#/deals/:id?`, `#/sims/:id?`, `#/career`, `#/labs/:id?`, `#/games/:id?`, `#/reference`, `#/progress`.
 `package.json` has `"type":"module"`; tests run with `node --test tests/`; `node tests/validate-content.mjs [file]` checks content.
 
 ## Builds (`content/builds/*.json`)

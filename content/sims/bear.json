@@ -31,29 +31,79 @@
   "n1": {
    "title": "Friday night: how bad is it?",
    "text": "You get a room, a stack of files and forty tired people. Bear owes money to almost everyone on Wall Street. Its cash was $18 billion on Monday. By Thursday it was $2 billion.\n\nWhere do you look first?",
-   "ask": {
-    "t": "num",
-    "id": "sim-bear-e1",
-    "q": "Bear has $395B of assets and $11.1B of equity. What percent fall in assets wipes out the equity?",
-    "answer": 2.8,
-    "tol": 0.05,
-    "unit": "%",
-    "steps": [
-     "11.1 / 395 = 2.8%"
-    ],
-    "why": "With doubt about tens of billions of mortgages, 2.8% is nothing."
-   },
-   "choices": [
+   "tasks": [
     {
-     "label": "The mortgage assets that nobody can price",
-     "result": "You find tens of billions of hard-to-sell mortgages. You do not know what they are worth. Nobody does. That is the finding.",
-     "effects": {
-      "value": 5,
-      "risk": 12,
-      "system": 0
-     },
-     "next": "n2"
+     "t": "num",
+     "id": "sim-bear-e1",
+     "q": "Bear has $395B of assets and $11.1B of equity. What percent fall in assets wipes out the equity?",
+     "answer": 2.8,
+     "tol": 0.05,
+     "unit": "%",
+     "steps": [
+      "11.1 / 395 = 2.8%"
+     ],
+     "why": "With doubt about tens of billions of mortgages, 2.8% is nothing."
     },
+    {
+     "t": "dial",
+     "id": "sim-bear-e21",
+     "q": "See how thin it is. Bear has $395B of assets and $383.9B of debt. Find the smallest fall in assets that leaves nothing for the owners.",
+     "why": "Less than 3%. At a normal company that is a bad quarter.",
+     "inputs": [
+      {
+       "cell": "B1",
+       "label": "Assets lose",
+       "min": 0,
+       "max": 10,
+       "step": 0.1,
+       "start": 1,
+       "unit": "%"
+      }
+     ],
+     "cells": {
+      "B2": "=395*(1-B1/100)",
+      "B3": "=B2-383.9"
+     },
+     "out": [
+      {
+       "cell": "B2",
+       "label": "Assets, $B",
+       "unit": ""
+      },
+      {
+       "cell": "B3",
+       "label": "Equity, $B",
+       "unit": ""
+      }
+     ],
+     "checks": [
+      {
+       "label": "Equity is gone",
+       "f": "=IF(B3<=0,1,0)"
+      },
+      {
+       "label": "It is the smallest fall that does it",
+       "f": "=IF(B1<=2.95,1,0)"
+      }
+     ],
+     "answer": [
+      2.9
+     ]
+    },
+    {
+     "t": "order",
+     "id": "sim-bear-e22",
+     "q": "You have one night. In which order do you look?",
+     "why": "Cash first. A firm like this dies of Monday, not of its balance sheet.",
+     "items": [
+      "What must be paid on Monday morning",
+      "Which assets cannot be sold or valued",
+      "What lawsuits and promises come with the company",
+      "What the staff and the building are worth"
+     ]
+    }
+   ],
+   "choices": [
     {
      "label": "The good businesses: clearing and the head office",
      "result": "They are real, and worth billions. But they are attached to the mortgages, and you have run out of night.",
@@ -73,6 +123,16 @@
       "system": 0
      },
      "next": "n2"
+    },
+    {
+     "label": "The mortgage assets that nobody can price",
+     "result": "You find tens of billions of hard-to-sell mortgages. You do not know what they are worth. Nobody does. That is the finding.",
+     "effects": {
+      "value": 5,
+      "risk": 12,
+      "system": 0
+     },
+     "next": "n2"
     }
    ],
    "history": "JPMorgan sent hundreds of people to Bear's offices that weekend."
@@ -80,19 +140,49 @@
   "n2": {
    "title": "Saturday: price it",
    "text": "The stock closed at $30 on Friday. Your first page says $8 to $12 a share. Then the mortgage team comes back. Their bad case is a loss several times larger than the whole price.",
-   "ask": {
-    "t": "mcq",
-    "id": "sim-bear-e2",
-    "q": "Which method is most use this weekend?",
-    "choices": [
-     "A ten-year DCF of Bear's profits.",
-     "The multiples of other investment banks from last year.",
-     "Asset by asset: what would each piece fetch, and what do we lose if we are wrong?",
-     "The price Bear paid for its own shares."
-    ],
-    "answer": 2,
-    "why": "When a business may not exist on Monday, forecasts are useless. You are valuing assets and debts."
-   },
+   "tasks": [
+    {
+     "t": "mcq",
+     "id": "sim-bear-e2",
+     "q": "Which method is most use this weekend?",
+     "choices": [
+      "A ten-year DCF of Bear's profits.",
+      "The multiples of other investment banks from last year.",
+      "Asset by asset: what would each piece fetch, and what do we lose if we are wrong?",
+      "The price Bear paid for its own shares."
+     ],
+     "answer": 2,
+     "why": "When a business may not exist on Monday, forecasts are useless. You are valuing assets and debts."
+    },
+    {
+     "t": "bucket",
+     "id": "sim-bear-e23",
+     "q": "What supports a price above zero, and what pulls it down?",
+     "why": "JPMorgan wanted the first two and was afraid of the others.",
+     "buckets": [
+      "Supports",
+      "Pulls down"
+     ],
+     "items": [
+      [
+       "A business that clears trades for hedge funds",
+       0
+      ],
+      [
+       "A headquarters building worth over $1 billion",
+       0
+      ],
+      [
+       "Mortgage bonds that nobody will price",
+       1
+      ],
+      [
+       "Lawsuits that come with the firm",
+       1
+      ]
+     ]
+    }
+   ],
    "choices": [
     {
      "label": "Tell your boss we cannot do this alone",
@@ -120,19 +210,69 @@
   "n3": {
    "title": "Sunday morning: the Fed at the table",
    "text": "The New York Fed will finance **$30 billion** of the worst assets, so that losses there fall on it and not on you.\n\nOne official says the price should be low. Rescues should not reward shareholders.",
-   "ask": {
-    "t": "num",
-    "id": "sim-bear-e3",
-    "q": "Suppose your bank agrees to take the first $1B of losses on the $30B pool, as JPMorgan later did. The pool falls 8%. How much does the Fed lose, in $M?",
-    "answer": 1400,
-    "tol": 5,
-    "unit": "$M",
-    "steps": [
-     "30,000 × 8% = 2,400",
-     "2,400 - 1,000 = 1,400"
-    ],
-    "why": "Whoever loses first protects whoever lends above them. It is the same idea as equity and debt."
-   },
+   "tasks": [
+    {
+     "t": "num",
+     "id": "sim-bear-e3",
+     "q": "Suppose your bank agrees to take the first $1B of losses on the $30B pool, as JPMorgan later did. The pool falls 8%. How much does the Fed lose, in $M?",
+     "answer": 1400,
+     "tol": 5,
+     "unit": "$M",
+     "steps": [
+      "30,000 × 8% = 2,400",
+      "2,400 - 1,000 = 1,400"
+     ],
+     "why": "Whoever loses first protects whoever lends above them. It is the same idea as equity and debt."
+    },
+    {
+     "t": "dial",
+     "id": "sim-bear-e24",
+     "q": "You take the first $1B of losses and the Fed takes the rest of the $30B pool. How far must the pool fall before the Fed loses $2B?",
+     "why": "10%. You stop losing at 3.3%. After that every dollar is theirs.",
+     "inputs": [
+      {
+       "cell": "B1",
+       "label": "The pool falls by",
+       "min": 0,
+       "max": 20,
+       "step": 0.5,
+       "start": 2,
+       "unit": "%"
+      }
+     ],
+     "cells": {
+      "B2": "=30*B1/100",
+      "B3": "=IF(B2>1,1,B2)",
+      "B4": "=IF(B2>1,B2-1,0)"
+     },
+     "out": [
+      {
+       "cell": "B2",
+       "label": "Total loss, $B",
+       "unit": ""
+      },
+      {
+       "cell": "B3",
+       "label": "Your loss, $B",
+       "unit": ""
+      },
+      {
+       "cell": "B4",
+       "label": "The Fed's loss, $B",
+       "unit": ""
+      }
+     ],
+     "checks": [
+      {
+       "label": "The Fed loses $2B",
+       "f": "=IF(ABS(B4-2)<0.01,1,0)"
+      }
+     ],
+     "answer": [
+      10
+     ]
+    }
+   ],
    "choices": [
     {
      "label": "Take it, and offer $2 a share",
@@ -170,30 +310,35 @@
   "n4": {
    "title": "The week after: angry holders",
    "text": "Bear's staff owned about a third of the company, and they have lost nearly everything. Someone tapes a $2 bill to the front door. The stock trades **above** $2. That means people expect you to pay more.\n\nWorse, your lawyers found that you must back Bear's debts for a year, even if holders vote no.",
-   "ask": {
-    "t": "mcq",
-    "id": "sim-bear-e4",
-    "q": "Bear trades at $5 while your signed price is $2. What is the market saying?",
-    "choices": [
-     "The market has made an error that will fix itself.",
-     "Investors expect a higher price or a better bidder.",
-     "Bear's assets are now worth more than its debts.",
-     "The deal has been cancelled."
-    ],
-    "answer": 1,
-    "why": "A stock above the offer price is a bet that the offer will rise."
-   },
-   "choices": [
+   "tasks": [
     {
-     "label": "Raise to $10 and lock in the votes now",
-     "result": "It costs about $1 billion more. You get enough new shares to be nearly sure of the vote. The deal is safe.",
-     "effects": {
-      "value": -3,
-      "risk": 18,
-      "system": 12
-     },
-     "next": "n5"
+     "t": "mcq",
+     "id": "sim-bear-e4",
+     "q": "Bear trades at $5 while your signed price is $2. What is the market saying?",
+     "choices": [
+      "The market has made an error that will fix itself.",
+      "Investors expect a higher price or a better bidder.",
+      "Bear's assets are now worth more than its debts.",
+      "The deal has been cancelled."
+     ],
+     "answer": 1,
+     "why": "A stock above the offer price is a bet that the offer will rise."
     },
+    {
+     "t": "num",
+     "id": "sim-bear-e25",
+     "q": "The price goes from $2 to $10. JPMorgan pays about $1.2B in total at $10. About how much would it have paid at $2, in $M?",
+     "why": "About a billion dollars to make sure that the vote passes. Compared with a failed deal, it was cheap.",
+     "answer": 240,
+     "tol": 8,
+     "unit": "$M",
+     "steps": [
+      "$1,200M / $10 = 120M shares",
+      "120M x $2 = $240M"
+     ]
+    }
+   ],
+   "choices": [
     {
      "label": "Hold at $2. They have no choice",
      "result": "The vote slips by weeks. All that time you back the debts of a company you do not own. Under pressure you raise the price anyway.",
@@ -203,6 +348,16 @@
       "system": -10
      },
      "next": "n5"
+    },
+    {
+     "label": "Raise to $10 and lock in the votes now",
+     "result": "It costs about $1 billion more. You get enough new shares to be nearly sure of the vote. The deal is safe.",
+     "effects": {
+      "value": -3,
+      "risk": 18,
+      "system": 12
+     },
+     "next": "n5"
     }
    ],
    "history": "On March 24 the price was raised to $10 a share, about $1.2 billion in total, and JPMorgan bought new shares to help win the vote."
@@ -210,21 +365,40 @@
   "n5": {
    "title": "What did you learn?",
    "text": "Months later a student asks what you would tell someone who runs a bank like Bear's. You have one sentence.",
+   "tasks": [
+    {
+     "t": "multi",
+     "id": "sim-bear-e26",
+     "q": "Which warning signs did Bear show?",
+     "why": "Each one alone can be survived. Together they need just one bad week.",
+     "choices": [
+      "It borrowed overnight to hold assets that take months to sell",
+      "It had very little equity for its size",
+      "It held many bonds of one kind",
+      "It paid too little tax"
+     ],
+     "answers": [
+      0,
+      1,
+      2
+     ]
+    }
+   ],
    "choices": [
+    {
+     "label": "Make sure you have good friends in government",
+     "result": "She laughs, and then sees that you did not.",
+     "effects": {
+      "system": -5
+     },
+     "next": "end"
+    },
     {
      "label": "Do not borrow overnight to own things you cannot sell in a day",
      "result": "She writes it down. In September you see the same mistake again, at a bigger bank.",
      "effects": {
       "system": 8,
       "risk": 5
-     },
-     "next": "end"
-    },
-    {
-     "label": "Make sure you have good friends in government",
-     "result": "She laughs, and then sees that you did not.",
-     "effects": {
-      "system": -5
      },
      "next": "end"
     }

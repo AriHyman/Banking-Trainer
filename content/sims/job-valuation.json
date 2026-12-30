@@ -1,0 +1,387 @@
+{
+ "id": "job-valuation",
+ "kind": "job",
+ "title": "What is a family worth?",
+ "year": 2026,
+ "role": "Analyst, second year",
+ "intro": "**Alder Foods** makes crackers. Three sisters own all of it, and one wants to leave. They need a price that all three can accept, and there is no stock market to ask.\n\nYou build the range, and then you have to defend it in a kitchen.",
+ "units": [
+  "valuation"
+ ],
+ "start": "n1",
+ "meters": [
+  {
+   "id": "trust",
+   "label": "Client trust",
+   "start": 50
+  },
+  {
+   "id": "team",
+   "label": "Your team's trust",
+   "start": 50
+  },
+  {
+   "id": "care",
+   "label": "Accuracy",
+   "start": 50
+  }
+ ],
+ "nodes": {
+  "n1": {
+   "title": "8:30 a.m. Clean the numbers",
+   "from": [
+    "Priya Nair",
+    "associate"
+   ],
+   "text": "You know how this goes by now, so I will be brief. Alder's year ends in December. We have the first half of this year. I want **LTM EBITDA**, and I want it clean.",
+   "tasks": [
+    {
+     "t": "num",
+     "id": "job-valuation-e1",
+     "q": "EBITDA was $80M last year. The first half of last year was $38M and the first half of this year $45M. What is LTM EBITDA, in $M?",
+     "answer": 87,
+     "tol": 0.1,
+     "unit": "$M",
+     "steps": [
+      "Last full year + this half - the same half last year",
+      "$80M + $45M - $38M = $87M"
+     ],
+     "why": "It covers the latest twelve months. Buyers pay for the company as it is now."
+    },
+    {
+     "t": "bucket",
+     "id": "job-valuation-e2",
+     "q": "The sisters want to add these back to EBITDA. Which can you defend?",
+     "buckets": [
+      "Add back",
+      "Do not add back"
+     ],
+     "items": [
+      [
+       "$3M to settle a one-time flood claim",
+       0
+      ],
+      [
+       "$2M of advertising that \"did not work\"",
+       1
+      ],
+      [
+       "$1M for a sister's boat, paid by the company",
+       0
+      ],
+      [
+       "$4M of bonuses paid every year",
+       1
+      ]
+     ],
+     "why": "Ask one question: will the next owner have to pay it? If yes, it stays in."
+    }
+   ],
+   "choices": [
+    {
+     "label": "Accept $4M of add-backs and write down why you refused the rest",
+     "result": "The eldest sister reads the reasons twice. She does not like them, and she does not argue.",
+     "effects": {
+      "trust": 4,
+      "team": 10,
+      "care": 14
+     },
+     "next": "n2"
+    },
+    {
+     "label": "Accept all $10M. It is their company",
+     "result": "Every later number is now 11% too high, and a buyer will see it in an hour.",
+     "effects": {
+      "trust": 6,
+      "team": -10,
+      "care": -16
+     },
+     "next": "n2"
+    }
+   ]
+  },
+  "n2": {
+   "title": "11:00 a.m. The peer table",
+   "from": [
+    "Leo Park",
+    "new analyst"
+   ],
+   "text": "Hi! It is my second week. I did the peers. The average multiple is **12.9x**, so I used that. Is that OK?",
+   "tasks": [
+    {
+     "t": "spot",
+     "id": "job-valuation-e3",
+     "q": "Tap the multiple that you should look into before using it.",
+     "table": {
+      "head": [
+       "Peer",
+       "EV, $M",
+       "EBITDA, $M",
+       "Multiple"
+      ],
+      "rows": [
+       [
+        "Crisp & Co",
+        "1,800",
+        "200",
+        "9.0x"
+       ],
+       [
+        "Baker Row",
+        "1,500",
+        "150",
+        "10.0x"
+       ],
+       [
+        "Hearth Snacks",
+        "2,100",
+        "200",
+        "10.5x"
+       ],
+       [
+        "Millstone",
+        "3,300",
+        "300",
+        "11.0x"
+       ],
+       [
+        "Tasty Union",
+        "2,400",
+        "100",
+        "24.0x"
+       ]
+      ]
+     },
+     "answer": [
+      4,
+      3
+     ],
+     "fix": "Tasty Union: find out why",
+     "why": "24x for crackers? A factory burned down and EBITDA fell for one year."
+    },
+    {
+     "t": "num",
+     "id": "job-valuation-e4",
+     "q": "Tasty Union has an EV of $2,400M. EBITDA was $100M after a one-time fire loss of $120M. What is the clean multiple?",
+     "answer": 10.9,
+     "tol": 0.03,
+     "unit": "x",
+     "steps": [
+      "$100M + $120M = $220M",
+      "$2,400M / $220M = 10.9x"
+     ],
+     "why": "It belongs with the others after all. Do not delete a strange number until you know why it is strange."
+    },
+    {
+     "t": "num",
+     "id": "job-valuation-e5",
+     "q": "With 10.9x in place of 24.0x, the peers are 9.0x, 10.0x, 10.5x, 11.0x and 10.9x. What is the median?",
+     "answer": 10.5,
+     "tol": 0.02,
+     "unit": "x",
+     "steps": [
+      "In order: 9.0, 10.0, 10.5, 10.9, 11.0",
+      "The middle one is 10.5x"
+     ],
+     "why": "The median was 10.5x before, too. That is why bankers like it: one odd peer cannot push it around."
+    }
+   ],
+   "choices": [
+    {
+     "label": "Fix it yourself and send him the corrected file",
+     "result": "The file is right. Leo makes the same mistake in March.",
+     "effects": {
+      "trust": 0,
+      "team": -4,
+      "care": 8
+     },
+     "next": "n3"
+    },
+    {
+     "label": "Sit with Leo and let him find the fire in the annual report",
+     "result": "He finds it on page 12 and is very proud. He checks everything now.",
+     "effects": {
+      "trust": 0,
+      "team": 16,
+      "care": 10
+     },
+     "next": "n3"
+    }
+   ]
+  },
+  "n3": {
+   "title": "3:00 p.m. The eldest sister",
+   "from": [
+    "Margit Alder",
+    "owner of one third"
+   ],
+   "text": "I read that Millstone bought a cracker company for **13 times**. You tell me 10 or 11. Are you trying to help my sister buy me out cheaply?",
+   "tasks": [
+    {
+     "t": "mcq",
+     "id": "job-valuation-e6",
+     "q": "Why can past deals show higher multiples than trading peers?",
+     "choices": [
+      "Because deals are always recent.",
+      "A buyer paid a premium for control, and often for savings only it could make.",
+      "Because EBITDA is counted twice.",
+      "Because private companies are safer."
+     ],
+     "answer": 1,
+     "why": "Nobody is buying Alder for its synergies here. One sister is buying a third from another."
+    },
+    {
+     "t": "dial",
+     "id": "job-valuation-e7",
+     "q": "Margit wants the equity to be worth $800M. Net debt is $150M. Find a combination that gets there, and that you could defend.",
+     "inputs": [
+      {
+       "cell": "B1",
+       "label": "EV / EBITDA multiple",
+       "min": 8,
+       "max": 14,
+       "step": 0.1,
+       "start": 9,
+       "unit": "x"
+      },
+      {
+       "cell": "B2",
+       "label": "Add-backs to EBITDA",
+       "min": 0,
+       "max": 10,
+       "step": 1,
+       "start": 0,
+       "unit": "$M"
+      }
+     ],
+     "cells": {
+      "B3": "=B1*(87+B2)",
+      "B4": "=B3-150"
+     },
+     "out": [
+      {
+       "cell": "B3",
+       "label": "Enterprise value",
+       "unit": "$M"
+      },
+      {
+       "cell": "B4",
+       "label": "Equity value",
+       "unit": "$M"
+      }
+     ],
+     "checks": [
+      {
+       "label": "Equity is at least $800M",
+       "f": "=IF(B4>=800,1,0)"
+      },
+      {
+       "label": "The multiple is no higher than the top peer, 11.0x",
+       "f": "=IF(B1<=11,1,0)"
+      },
+      {
+       "label": "Add-backs are no more than the $4M you can prove",
+       "f": "=IF(B2<=4,1,0)"
+      }
+     ],
+     "answer": [
+      10.5,
+      4
+     ],
+     "why": "10.5x is the median and $4M is proven, so $805M can be defended. She was not being greedy. She was near the middle."
+    }
+   ],
+   "choices": [
+    {
+     "label": "\"You asked the right question. Here is why 13 does not fit, and here is why your 800 does\"",
+     "result": "She puts her glasses on. \"Show me the second part again.\"",
+     "effects": {
+      "trust": 16,
+      "team": 8,
+      "care": 8
+     },
+     "next": "n4"
+    },
+    {
+     "label": "\"That deal is not comparable.\"",
+     "result": "True, and useless. She calls her own adviser.",
+     "effects": {
+      "trust": -14,
+      "team": -4,
+      "care": 2
+     },
+     "next": "n4"
+    }
+   ],
+   "asks": "How do you answer her?"
+  },
+  "n4": {
+   "title": "6:30 p.m. The kitchen",
+   "from": [
+    "Dana Reyes",
+    "managing director"
+   ],
+   "text": "All three are at the table, and there is soup. They will ask you for **one** number. Decide what you will say.",
+   "tasks": [
+    {
+     "t": "order",
+     "id": "job-valuation-e8",
+     "q": "Three methods gave you these ranges for the equity. Put them in order, lowest middle value first.",
+     "items": [
+      "Trading peers: $680M to $850M",
+      "DCF: $700M to $900M",
+      "Past deals: $900M to $1,030M"
+     ],
+     "why": "Past deals include a price for control. That is why they sit on the right of the football field."
+    },
+    {
+     "t": "multi",
+     "id": "job-valuation-e9",
+     "q": "One sister asks how sure you are. Which are honest answers?",
+     "choices": [
+      "The range moves by about $90M for each turn of the multiple.",
+      "The number is exact, because we used three methods.",
+      "If this year's second half is weak, the value falls.",
+      "Two of our three methods overlap between $700M and $850M."
+     ],
+     "answers": [
+      0,
+      2,
+      3
+     ],
+     "why": "Each turn is 1 x $91M of EBITDA. Three methods give more confidence, not certainty."
+    }
+   ],
+   "choices": [
+    {
+     "label": "\"$803.4 million.\"",
+     "result": "\"And forty cents?\" asks Margit. Nobody believes the number after that.",
+     "effects": {
+      "trust": -12,
+      "team": -6,
+      "care": -8
+     },
+     "next": "end"
+    },
+    {
+     "label": "\"Between $700M and $850M. I would shake hands anywhere near $800M, and here is why.\"",
+     "result": "The middle sister says: \"So we were all right.\" They argue for ten minutes about the soup, and none about the price.",
+     "effects": {
+      "trust": 16,
+      "team": 10,
+      "care": 10
+     },
+     "next": "end"
+    }
+   ]
+  }
+ },
+ "fee": 1.3,
+ "skill": "Pick peers, clean the numbers, and defend a range",
+ "toy": "Alder Foods, fairness of a family buyout",
+ "ending": {
+  "text": "Two sisters buy out the third at $800M. She stays on the board. The fee is small. Two years later all three call Dana first when a big food group makes an offer.",
+  "lesson": "A valuation is a range with reasons. People accept a price when they can follow how you got there.",
+  "history": "Family buyouts often end in court because nobody explained the price. Independent valuations exist for that reason. Courts in Delaware, where many US companies are registered, regularly go through a banker's peers and assumptions one at a time."
+ }
+}

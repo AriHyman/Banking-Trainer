@@ -31,19 +31,59 @@
   "n1": {
    "title": "The CEO makes an offer",
    "text": "The shares traded in the mid $50s last week. The CEO offers **$75**. He knows this company better than anyone in the room, and he is on the other side of the table.\n\nA director whispers that $75 is a wonderful premium and we should sign tonight.",
-   "ask": {
-    "t": "num",
-    "id": "sim-rjr-e1",
-    "q": "The shares were at $56 before the news. What premium is $75?",
-    "answer": 33.9,
-    "tol": 0.4,
-    "unit": "%",
-    "steps": [
-     "75 / 56 - 1 = 33.9%"
-    ],
-    "why": "A good premium says nothing about value. The buyer knows the company best, so ask why this price works for him."
-   },
+   "tasks": [
+    {
+     "t": "num",
+     "id": "sim-rjr-e1",
+     "q": "The shares were at $56 before the news. What premium is $75?",
+     "answer": 33.9,
+     "tol": 0.4,
+     "unit": "%",
+     "steps": [
+      "75 / 56 - 1 = 33.9%"
+     ],
+     "why": "A good premium says nothing about value. The buyer knows the company best, so ask why this price works for him."
+    },
+    {
+     "t": "bucket",
+     "id": "sim-rjr-e21",
+     "q": "The CEO sits on both sides. What helps the shareholders and what hurts them?",
+     "why": "He may be honest and still be the wrong person to decide.",
+     "buckets": [
+      "Helps",
+      "Hurts"
+     ],
+     "items": [
+      [
+       "A committee of outside directors",
+       0
+      ],
+      [
+       "Letting other bidders see the numbers",
+       0
+      ],
+      [
+       "A deadline of tonight",
+       1
+      ],
+      [
+       "The CEO chooses the board's bankers",
+       1
+      ]
+     ]
+    }
+   ],
    "choices": [
+    {
+     "label": "Refuse to sell at any price",
+     "result": "A few large holders ask why they were not told about a $75 offer. You are advised that a board may say no, but it must have reasons. The auction starts anyway.",
+     "effects": {
+      "price": 5,
+      "fair": -8,
+      "sure": -8
+     },
+     "next": "n2"
+    },
     {
      "label": "Announce it, form a committee and invite other bidders",
      "result": "The news is out by morning. The CEO is furious. Two other groups call before lunch.",
@@ -63,16 +103,6 @@
       "sure": 5
      },
      "next": "n2"
-    },
-    {
-     "label": "Refuse to sell at any price",
-     "result": "A few large holders ask why they were not told about a $75 offer. You are advised that a board may say no, but it must have reasons. The auction starts anyway.",
-     "effects": {
-      "price": 5,
-      "fair": -8,
-      "sure": -8
-     },
-     "next": "n2"
     }
    ],
    "history": "The board announced the $75 proposal and formed a special committee of outside directors. That opened the door to rivals."
@@ -80,30 +110,34 @@
   "n2": {
    "title": "KKR arrives",
    "text": "Four days later the buyout firm KKR offers **$90** straight to shareholders. It has not seen the inside numbers. The CEO's group wants you to refuse KKR access to them.",
-   "ask": {
-    "t": "mcq",
-    "id": "sim-rjr-e2",
-    "q": "Which fact should worry shareholders most when a CEO bids for the company?",
-    "choices": [
-     "The CEO may have to borrow most of the money.",
-     "The CEO knows things about its value that they do not.",
-     "The CEO will stop receiving a salary.",
-     "The CEO must pay tax on any shares sold."
-    ],
-    "answer": 1,
-    "why": "That is why outside directors run the sale and every bidder gets the same facts."
-   },
-   "choices": [
+   "tasks": [
     {
-     "label": "Give every serious bidder the same information",
-     "result": "KKR's team moves into the data room. The CEO's side complains that you are arming the enemy. You say: that is what an auction is.",
-     "effects": {
-      "price": 12,
-      "fair": 15,
-      "sure": 5
-     },
-     "next": "n3"
+     "t": "mcq",
+     "id": "sim-rjr-e2",
+     "q": "Which fact should worry shareholders most when a CEO bids for the company?",
+     "choices": [
+      "The CEO may have to borrow most of the money.",
+      "The CEO knows things about its value that they do not.",
+      "The CEO will stop receiving a salary.",
+      "The CEO must pay tax on any shares sold."
+     ],
+     "answer": 1,
+     "why": "That is why outside directors run the sale and every bidder gets the same facts."
     },
+    {
+     "t": "num",
+     "id": "sim-rjr-e22",
+     "q": "The shares were at $56. What premium is $90, in %?",
+     "why": "Four days ago 34% was \"a wonderful premium\".",
+     "answer": 60.7,
+     "tol": 0.4,
+     "unit": "%",
+     "steps": [
+      "$90 / $56 - 1 = 60.7%"
+     ]
+    }
+   ],
+   "choices": [
     {
      "label": "Give KKR a short summary only",
      "result": "KKR says openly that management is hiding things. It stays in the race but bids with a bigger cushion.",
@@ -123,6 +157,16 @@
       "sure": 0
      },
      "next": "n3"
+    },
+    {
+     "label": "Give every serious bidder the same information",
+     "result": "KKR's team moves into the data room. The CEO's side complains that you are arming the enemy. You say: that is what an auction is.",
+     "effects": {
+      "price": 12,
+      "fair": 15,
+      "sure": 5
+     },
+     "next": "n3"
     }
    ],
    "history": "KKR made a tender offer at $90. The two sides did hold talks on a joint bid, and they failed."
@@ -130,19 +174,93 @@
   "n3": {
    "title": "What can it carry?",
    "text": "Bids are climbing past $100. A banker shows you how. Most of the price is debt, and some is paid in new securities that pay interest in more paper, not cash.\n\nIf the debt breaks the company a year after closing, holders who took paper lose.",
-   "ask": {
-    "t": "num",
-    "id": "sim-rjr-e3",
-    "q": "A buyout has $25B of value and 90% debt at an average 12%. What is the yearly interest, in $M?",
-    "answer": 2700,
-    "tol": 10,
-    "unit": "$M",
-    "steps": [
-     "25,000 × 90% = 22,500",
-     "22,500 × 12% = 2,700"
-    ],
-    "why": "Interest that large forces asset sales, or paper that pays with more paper."
-   },
+   "tasks": [
+    {
+     "t": "num",
+     "id": "sim-rjr-e3",
+     "q": "A buyout has $25B of value and 90% debt at an average 12%. What is the yearly interest, in $M?",
+     "answer": 2700,
+     "tol": 10,
+     "unit": "$M",
+     "steps": [
+      "25,000 × 90% = 22,500",
+      "22,500 × 12% = 2,700"
+     ],
+     "why": "Interest that large forces asset sales, or paper that pays with more paper."
+    },
+    {
+     "t": "dial",
+     "id": "sim-rjr-e23",
+     "q": "Suppose the company makes $3,000M a year before interest (example). The price is $25,000M and debt costs 12%. How much debt can you use and still cover interest 1.3 times?",
+     "why": "76%. At 90% it is covered 1.1 times, and one weak year breaks it.",
+     "inputs": [
+      {
+       "cell": "B1",
+       "label": "Debt, share of the price",
+       "min": 40,
+       "max": 95,
+       "step": 1,
+       "start": 90,
+       "unit": "%"
+      }
+     ],
+     "cells": {
+      "B2": "=25000*B1/100",
+      "B3": "=B2*0.12",
+      "B4": "=3000/B3"
+     },
+     "out": [
+      {
+       "cell": "B2",
+       "label": "Debt",
+       "unit": "$M"
+      },
+      {
+       "cell": "B3",
+       "label": "Interest",
+       "unit": "$M"
+      },
+      {
+       "cell": "B4",
+       "label": "Coverage",
+       "unit": "x"
+      }
+     ],
+     "checks": [
+      {
+       "label": "Covered at least 1.3 times",
+       "f": "=IF(B4>=1.3,1,0)"
+      },
+      {
+       "label": "As much debt as that allows",
+       "f": "=IF(B1>=76,1,0)"
+      }
+     ],
+     "answer": [
+      76
+     ]
+    },
+    {
+     "t": "match",
+     "id": "sim-rjr-e24",
+     "q": "Match each kind of payment with its risk.",
+     "why": "A headline price adds these up as if they were the same.",
+     "pairs": [
+      [
+       "Cash at closing",
+       "None"
+      ],
+      [
+       "Bonds that pay interest in more bonds",
+       "You are paid only if the company survives"
+      ],
+      [
+       "Shares in the new company",
+       "You are paid last"
+      ]
+     ]
+    }
+   ],
    "choices": [
     {
      "label": "Ask each bidder to prove the company can carry the debt",
@@ -190,30 +308,62 @@
      ]
     ]
    },
-   "ask": {
-    "t": "num",
-    "id": "sim-rjr-e4",
-    "q": "A $112 bid has $84 in cash and $28 in paper. You believe the paper will trade at 85% of its stated value. What is the bid worth?",
-    "answer": 107.8,
-    "tol": 0.1,
-    "unit": "$",
-    "steps": [
-     "28 × 85% = 23.80",
-     "84 + 23.80 = 107.80"
-    ],
-    "why": "Now $109 with a guarantee is the higher bid. The split is invented to show the method."
-   },
-   "choices": [
+   "tasks": [
     {
-     "label": "Recommend KKR at $109",
-     "result": "The CEO's bankers shout that you turned down $3 a share. You show the board what their paper would fetch. The board votes for KKR.",
-     "effects": {
-      "price": 8,
-      "fair": 12,
-      "sure": 18
-     },
-     "next": "n5"
+     "t": "num",
+     "id": "sim-rjr-e4",
+     "q": "A $112 bid has $84 in cash and $28 in paper. You believe the paper will trade at 85% of its stated value. What is the bid worth?",
+     "answer": 107.8,
+     "tol": 0.1,
+     "unit": "$",
+     "steps": [
+      "28 × 85% = 23.80",
+      "84 + 23.80 = 107.80"
+     ],
+     "why": "Now $109 with a guarantee is the higher bid. The split is invented to show the method."
     },
+    {
+     "t": "dial",
+     "id": "sim-rjr-e25",
+     "q": "The CEO's bid is $84 in cash and $28 in paper. At what value must the paper trade for the bid to match a sure $109?",
+     "why": "90%. And the CEO's group had just told you it would not promise that.",
+     "inputs": [
+      {
+       "cell": "B1",
+       "label": "Paper trades at, % of stated value",
+       "min": 50,
+       "max": 100,
+       "step": 1,
+       "start": 70,
+       "unit": "%"
+      }
+     ],
+     "cells": {
+      "B2": "=84+28*B1/100"
+     },
+     "out": [
+      {
+       "cell": "B2",
+       "label": "What the bid is worth",
+       "unit": "$"
+      }
+     ],
+     "checks": [
+      {
+       "label": "Worth at least $109",
+       "f": "=IF(B2>=109,1,0)"
+      },
+      {
+       "label": "It is the lowest value that works",
+       "f": "=IF(B1<=90,1,0)"
+      }
+     ],
+     "answer": [
+      90
+     ]
+    }
+   ],
+   "choices": [
     {
      "label": "Recommend the CEO at $112",
      "result": "The headline is higher. So are the questions. The buyer was an insider, the paper has no guarantee, and lawyers start calling.",
@@ -233,6 +383,16 @@
       "sure": -3
      },
      "next": "n5"
+    },
+    {
+     "label": "Recommend KKR at $109",
+     "result": "The CEO's bankers shout that you turned down $3 a share. You show the board what their paper would fetch. The board votes for KKR.",
+     "effects": {
+      "price": 8,
+      "fair": 12,
+      "sure": 18
+     },
+     "next": "n5"
     }
    ],
    "history": "The board chose KKR at $109. Its terms guaranteed the value of its securities, and it had won more trust with the directors."
@@ -240,34 +400,74 @@
   "n5": {
    "title": "Two years later",
    "text": "It is 1990. The market for risky bonds has collapsed. A promise KKR made is now due: some of the paper you took must have its rate raised until it trades at full value. That could cost the company dearly.\n\nKKR asks what you would do in its place.",
-   "ask": {
-    "t": "mcq",
-    "id": "sim-rjr-e5",
-    "q": "Extra equity goes in during year two and nothing comes out sooner. What happens to KKR's IRR?",
-    "choices": [
-     "It rises, because the debt is smaller.",
-     "It falls, because more money went in for much the same exit.",
-     "It does not change, because equity is not a cost.",
-     "It becomes the same as the interest rate."
-    ],
-    "answer": 1,
-    "why": "Less debt helps the exit a bit, but the added check drags the return down. It may still beat losing everything."
-   },
+   "tasks": [
+    {
+     "t": "mcq",
+     "id": "sim-rjr-e5",
+     "q": "Extra equity goes in during year two and nothing comes out sooner. What happens to KKR's IRR?",
+     "choices": [
+      "It rises, because the debt is smaller.",
+      "It falls, because more money went in for much the same exit.",
+      "It does not change, because equity is not a cost.",
+      "It becomes the same as the interest rate."
+     ],
+     "answer": 1,
+     "why": "Less debt helps the exit a bit, but the added check drags the return down. It may still beat losing everything."
+    },
+    {
+     "t": "chain",
+     "id": "sim-rjr-e26",
+     "q": "KKR puts new equity in and repays debt. What happens?",
+     "why": "More money in, a lower return, and a company that lives.",
+     "links": [
+      {
+       "label": "Yearly interest",
+       "choices": [
+        "up",
+        "down",
+        "no change"
+       ],
+       "answer": 1,
+       "note": "Less debt."
+      },
+      {
+       "label": "Chance that the company survives",
+       "choices": [
+        "up",
+        "down",
+        "no change"
+       ],
+       "answer": 0,
+       "note": "The point of doing it."
+      },
+      {
+       "label": "KKR's total money at risk",
+       "choices": [
+        "up",
+        "down",
+        "no change"
+       ],
+       "answer": 0,
+       "note": "And no new upside is promised."
+      }
+     ]
+    }
+   ],
    "choices": [
+    {
+     "label": "Let the rate rise and hope markets recover",
+     "result": "Interest climbs, the cushion shrinks and the ratings fall. In the end new equity goes in anyway, on worse terms.",
+     "effects": {
+      "sure": -8
+     },
+     "next": "end"
+    },
     {
      "label": "Put in more equity and refinance",
      "result": "It hurts the return and saves the company. The guarantee is honored and the holders you advised are paid.",
      "effects": {
       "sure": 15,
       "price": 3
-     },
-     "next": "end"
-    },
-    {
-     "label": "Let the rate rise and hope markets recover",
-     "result": "Interest climbs, the cushion shrinks and the ratings fall. In the end new equity goes in anyway, on worse terms.",
-     "effects": {
-      "sure": -8
      },
      "next": "end"
     }

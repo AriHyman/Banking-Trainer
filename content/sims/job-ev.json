@@ -1,0 +1,434 @@
+{
+ "id": "job-ev",
+ "kind": "job",
+ "title": "What does it really cost?",
+ "year": 2026,
+ "role": "Analyst, first month",
+ "intro": "You are full time now. **Orrin Marine**, a boat maker, is thinking of buying **Pell Yachts**. Its chief executive keeps saying \"we can get it for $900M\". Your team has a day to find out what he means.",
+ "units": [
+  "ev"
+ ],
+ "start": "n1",
+ "meters": [
+  {
+   "id": "trust",
+   "label": "Client trust",
+   "start": 50
+  },
+  {
+   "id": "team",
+   "label": "Your team's trust",
+   "start": 50
+  },
+  {
+   "id": "care",
+   "label": "Accuracy",
+   "start": 50
+  }
+ ],
+ "nodes": {
+  "n1": {
+   "title": "8:15 a.m. \"Nine hundred million\"",
+   "from": [
+    "Priya Nair",
+    "associate"
+   ],
+   "text": "He took the share price, $30, times the 30M shares on a website. That is where $900M comes from. Please do it properly. The papers are below.",
+   "tasks": [
+    {
+     "t": "num",
+     "id": "job-ev-e1",
+     "q": "Pell has 30M shares at $30, and 3M options that can be used at $20. By the treasury stock method, how many diluted shares are there, in millions?",
+     "answer": 31,
+     "tol": 0.02,
+     "unit": "M shares",
+     "steps": [
+      "3M x $20 = $60M of cash",
+      "$60M / $30 = 2M shares bought back",
+      "30M + 3M - 2M = 31M"
+     ],
+     "why": "So equity value is $930M and not $900M. Small, but it is the first of several."
+    },
+    {
+     "t": "bucket",
+     "id": "job-ev-e2",
+     "q": "A buyer takes over all of Pell. Which items do you add to equity value, and which do you subtract?",
+     "buckets": [
+      "Add",
+      "Subtract",
+      "Leave alone"
+     ],
+     "items": [
+      [
+       "Bank loan of $260M",
+       0
+      ],
+      [
+       "Cash of $70M",
+       1
+      ],
+      [
+       "Preferred stock of $40M",
+       0
+      ],
+      [
+       "20% of a subsidiary owned by others, $15M",
+       0
+      ],
+      [
+       "Inventory of $120M",
+       2
+      ],
+      [
+       "Yearly rent on an office",
+       2
+      ]
+     ],
+     "why": "Add what others can claim. Subtract what helps you pay. Inventory is part of the business you are already valuing."
+    }
+   ],
+   "choices": [
+    {
+     "label": "Send Priya the bridge with each line and its page number",
+     "result": "She checks two lines, finds both, and does not check the rest. That is what trust looks like.",
+     "effects": {
+      "trust": 2,
+      "team": 12,
+      "care": 12
+     },
+     "next": "n2"
+    },
+    {
+     "label": "Send only the final number to save her time",
+     "result": "\"Where is the preferred stock from?\" You both spend twenty minutes finding it again.",
+     "effects": {
+      "trust": 0,
+      "team": -8,
+      "care": -4
+     },
+     "next": "n2"
+    }
+   ],
+   "exhibit": {
+    "type": "table",
+    "head": [
+     "Pell Yachts",
+     ""
+    ],
+    "rows": [
+     [
+      "Share price",
+      "$30.00"
+     ],
+     [
+      "Shares",
+      "30M"
+     ],
+     [
+      "Options",
+      "3M at $20"
+     ],
+     [
+      "Bank loan",
+      "$260M"
+     ],
+     [
+      "Preferred stock",
+      "$40M"
+     ],
+     [
+      "Owned by others",
+      "$15M"
+     ],
+     [
+      "Cash",
+      "$70M"
+     ]
+    ]
+   }
+  },
+  "n2": {
+   "title": "10:30 a.m. The call",
+   "from": [
+    "Lars Orrin",
+    "chief executive, Orrin Marine"
+   ],
+   "text": "So? Nine hundred, as I said?",
+   "tasks": [
+    {
+     "t": "num",
+     "id": "job-ev-e3",
+     "q": "Diluted equity is $930M, the loan $260M, preferred stock $40M, others' share $15M and cash $70M. What is enterprise value, in $M?",
+     "answer": 1175,
+     "tol": 1,
+     "unit": "$M",
+     "steps": [
+      "$930M + $260M + $40M + $15M = $1,245M",
+      "$1,245M - $70M = $1,175M"
+     ],
+     "why": "$275M more than he thinks, before paying one dollar of premium."
+    },
+    {
+     "t": "mcq",
+     "id": "job-ev-e4",
+     "q": "Lars says: \"I am not buying their loan. That is their problem.\" What is the best reply?",
+     "choices": [
+      "He is right. Debt stays with the old owners.",
+      "The loan stays with the company, and he will own the company. Most loans must even be repaid when the owner changes.",
+      "Debt does not matter if interest is low.",
+      "He can cancel the debt after closing."
+     ],
+     "answer": 1,
+     "why": "It is like buying a house with a mortgage that you must take over. The sticker price is not what you pay."
+    }
+   ],
+   "choices": [
+    {
+     "label": "\"No. The number on that website is wrong.\"",
+     "result": "It is not wrong. It answers another question. He becomes defensive, and Priya has to repair the call.",
+     "effects": {
+      "trust": -12,
+      "team": -6,
+      "care": -4
+     },
+     "next": "n3"
+    },
+    {
+     "label": "\"To own it free and clear you would need about $1.2 billion, before a premium. Can I show you the four lines?\"",
+     "result": "He is silent, then says: \"Show me.\" By the end he is explaining it to his finance chief.",
+     "effects": {
+      "trust": 14,
+      "team": 6,
+      "care": 6
+     },
+     "next": "n3"
+    }
+   ],
+   "asks": "What do you say?"
+  },
+  "n3": {
+   "title": "2:00 p.m. A strange idea",
+   "from": [
+    "Lars Orrin",
+    "chief executive, Orrin Marine"
+   ],
+   "text": "I have been thinking. Pell should borrow $100M and pay it out to its shareholders first. Then its shares are worth less, and I get it cheaper!",
+   "tasks": [
+    {
+     "t": "chain",
+     "id": "job-ev-e5",
+     "q": "Pell borrows $100M and pays it all out as a dividend. What happens?",
+     "links": [
+      {
+       "label": "Debt",
+       "choices": [
+        "up",
+        "down",
+        "no change"
+       ],
+       "answer": 0,
+       "note": "$100M more."
+      },
+      {
+       "label": "Equity value",
+       "choices": [
+        "up",
+        "down",
+        "no change"
+       ],
+       "answer": 1,
+       "note": "The owners took $100M out."
+      },
+      {
+       "label": "Enterprise value",
+       "choices": [
+        "up",
+        "down",
+        "no change"
+       ],
+       "answer": 2,
+       "note": "The boats, brands and orders did not change."
+      }
+     ],
+     "why": "The pizza is the same size. He only cut it differently."
+    },
+    {
+     "t": "dial",
+     "id": "job-ev-e6",
+     "q": "Show him. Change how Pell is financed until its equity is worth exactly half as much as now, and see what he would pay in total.",
+     "inputs": [
+      {
+       "cell": "B1",
+       "label": "New debt, paid out to shareholders",
+       "min": 0,
+       "max": 900,
+       "step": 15,
+       "start": 0,
+       "unit": "$M"
+      }
+     ],
+     "cells": {
+      "B2": "=930-B1",
+      "B3": "=260+B1",
+      "B4": "=B2+B3+40+15-70"
+     },
+     "out": [
+      {
+       "cell": "B2",
+       "label": "Equity value",
+       "unit": "$M"
+      },
+      {
+       "cell": "B3",
+       "label": "Debt",
+       "unit": "$M"
+      },
+      {
+       "cell": "B4",
+       "label": "Enterprise value",
+       "unit": "$M"
+      }
+     ],
+     "checks": [
+      {
+       "label": "Equity value is $465M",
+       "f": "=IF(ABS(B2-465)<1,1,0)"
+      }
+     ],
+     "answer": [
+      465
+     ],
+     "why": "Equity halved and the total did not move by a dollar. A real company with this much debt would worry its customers and suppliers, so in life the total would fall."
+    }
+   ],
+   "choices": [
+    {
+     "label": "Send him one picture: two bars of the same height",
+     "result": "He prints it and hangs it up. A year later it is still there.",
+     "effects": {
+      "trust": 14,
+      "team": 6,
+      "care": 4
+     },
+     "next": "n4"
+    },
+    {
+     "label": "Explain the theory of capital structure",
+     "result": "It takes nine minutes. You hear him typing.",
+     "effects": {
+      "trust": -6,
+      "team": 0,
+      "care": 4
+     },
+     "next": "n4"
+    }
+   ]
+  },
+  "n4": {
+   "title": "5:20 p.m. What to offer",
+   "from": [
+    "Marcus Webb",
+    "vice president"
+   ],
+   "text": "He wants to know what he could pay per share if he is willing to spend **$1,400M** in all. Careful, the options change with the price.",
+   "tasks": [
+    {
+     "t": "num",
+     "id": "job-ev-e7",
+     "q": "He will pay $1,400M for the whole business. Take off the loan of $260M, preferred stock of $40M and others' share of $15M, and add cash of $70M. How much is left for shareholders, in $M?",
+     "answer": 1155,
+     "tol": 1,
+     "unit": "$M",
+     "steps": [
+      "$1,400M - $260M - $40M - $15M + $70M = $1,155M"
+     ],
+     "why": "You walked the bridge backward. Lenders first, then owners."
+    },
+    {
+     "t": "dial",
+     "id": "job-ev-e8",
+     "q": "Find the offer price that uses it all. The options are counted at the offer price.",
+     "inputs": [
+      {
+       "cell": "B1",
+       "label": "Offer price per share",
+       "min": 28,
+       "max": 45,
+       "step": 0.05,
+       "start": 30,
+       "unit": "$"
+      }
+     ],
+     "cells": {
+      "B2": "=30+3-3*20/B1",
+      "B3": "=B1*B2",
+      "B4": "=B3+260+40+15-70",
+      "B5": "=(B1/30-1)*100"
+     },
+     "out": [
+      {
+       "cell": "B2",
+       "label": "Diluted shares",
+       "unit": "M shares"
+      },
+      {
+       "cell": "B3",
+       "label": "Equity value",
+       "unit": "$M"
+      },
+      {
+       "cell": "B4",
+       "label": "Enterprise value",
+       "unit": "$M"
+      },
+      {
+       "cell": "B5",
+       "label": "Premium to $30",
+       "unit": "%"
+      }
+     ],
+     "checks": [
+      {
+       "label": "Total cost is within $2M of $1,400M",
+       "f": "=IF(ABS(B4-1400)<=2,1,0)"
+      }
+     ],
+     "answer": [
+      36.8
+     ],
+     "why": "About $36.80 a share, or 23% above today. More options turned into shares as the price rose, so you could not simply divide."
+    }
+   ],
+   "choices": [
+    {
+     "label": "Give him $38.50, because $1,155M / 30M shares is easier to explain",
+     "result": "It ignores the options. At $38.50 he would spend about $56M more than he has. Marcus catches it at 9 p.m.",
+     "effects": {
+      "trust": -10,
+      "team": -14,
+      "care": -16
+     },
+     "next": "end"
+    },
+    {
+     "label": "Give him $36.80, the premium, and what each extra dollar per share costs (about $33M)",
+     "result": "\"Finally somebody tells me what a dollar costs,\" says Lars. He uses the number all week.",
+     "effects": {
+      "trust": 16,
+      "team": 10,
+      "care": 8
+     },
+     "next": "end"
+    }
+   ]
+  }
+ },
+ "fee": 0.8,
+ "skill": "Go from a share price to the full cost of a company, and back",
+ "toy": "Orrin Marine and Pell Yachts, first look",
+ "ending": {
+  "text": "Orrin makes a friendly call to Pell with a real number in hand. They agree to talk after the summer. Lars never says \"nine hundred\" again, but he does say \"enterprise value\" at every dinner.",
+  "lesson": "The share price tells you what one owner's slice costs. Enterprise value tells you what the business costs.",
+  "history": "Mixing up equity value and enterprise value is the most common mistake people make about takeovers. Newspapers do it too: one headline gives a deal \"worth $5 billion\" and another \"$6 billion including debt\". They are usually both right."
+ }
+}

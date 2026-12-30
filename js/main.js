@@ -13,6 +13,7 @@ import { SimsScreen } from './ui/sims.js';
 import { PlayScreen } from './ui/labs.js';
 import { ReferenceScreen } from './ui/reference.js';
 import { BuildScreen } from './ui/build.js';
+import { CareerScreen } from './ui/career.js';
 import { ToolsScreen } from './ui/tools.js';
 import { ProgressScreen } from './ui/progress.js';
 
@@ -31,6 +32,7 @@ const ROUTES = {
   games: ['Games', (r) => html`<${PlayScreen} kind="games" id=${r.arg} />`],
   reference: ['Reference', (r) => html`<${ReferenceScreen} query=${r.query} />`],
   build: ['Build', (r) => html`<${BuildScreen} id=${r.arg} />`],
+  career: ['Career', () => html`<${CareerScreen} />`],
   tools: ['Tools', () => html`<${ToolsScreen} />`],
   progress: ['Progress', () => html`<${ProgressScreen} />`],
 };

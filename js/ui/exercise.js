@@ -12,6 +12,7 @@ import { STEP, isReady, toResponse, NEED } from './steps.js';
 import { ToolSheet } from './tools.js';
 import { TvmScreen } from './tvm.js';
 import { Loading, ErrorCard, useLoad } from './bits.js';
+import { Dial } from './dial.js';
 
 const BETS = [['sure', 'Sure'], ['think', 'Think so'], ['guess', 'Guessing']];
 
@@ -20,6 +21,7 @@ export function Exercise({ step: raw, seed, ...rest }) {
     if (raw.t !== 'gen') return raw;
     try { return { ...makeGen(raw.gen, seed ?? Math.floor(Math.random() * 1e9)), t: 'num' }; } catch { return null; }
   }, [raw, seed]);
+  if (raw.t === 'dial') return html`<${Dial} step=${raw} ...${rest} />`;
   if (raw.t === 'lab') return html`<${LabStep} step=${raw} ...${rest} />`;
   if (!step || !STEP[step.t]) return html`<${Unavailable} ...${rest} />`;
   return html`<${Graded} step=${step} ...${rest} />`;

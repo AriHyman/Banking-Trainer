@@ -1,0 +1,382 @@
+{
+ "id": "job-dcf",
+ "kind": "job",
+ "title": "The number everybody wants to be higher",
+ "year": 2026,
+ "role": "Senior analyst",
+ "intro": "**Halden Water** cleans water for cities. A big fund has offered **$1,500M** for the whole company. The board wants to know whether that is fair. The chairman already knows what he would like you to say.",
+ "units": [
+  "dcf"
+ ],
+ "start": "n1",
+ "meters": [
+  {
+   "id": "trust",
+   "label": "Client trust",
+   "start": 50
+  },
+  {
+   "id": "team",
+   "label": "Your team's trust",
+   "start": 50
+  },
+  {
+   "id": "care",
+   "label": "Accuracy",
+   "start": 50
+  }
+ ],
+ "nodes": {
+  "n1": {
+   "title": "8:00 a.m. Build it",
+   "from": [
+    "Marcus Webb",
+    "vice president"
+   ],
+   "text": "Take the forecast to free cash flow. Unlevered, please. Then we will talk about the discount rate, because the board will.",
+   "tasks": [
+    {
+     "t": "num",
+     "id": "job-dcf-e1",
+     "q": "EBIT is $120M, tax 25%, depreciation $40M, capex $55M, and working capital needs $5M more. What is unlevered free cash flow, in $M?",
+     "answer": 70,
+     "tol": 0.2,
+     "unit": "$M",
+     "steps": [
+      "$120M x 0.75 = $90M",
+      "$90M + $40M - $55M - $5M = $70M"
+     ],
+     "why": "No interest anywhere. This cash belongs to lenders and owners together."
+    },
+    {
+     "t": "num",
+     "id": "job-dcf-e2",
+     "q": "Risk-free rate 4.2%, beta 1.1, equity risk premium 5.0%. What is the cost of equity, in %?",
+     "answer": 9.7,
+     "tol": 0.05,
+     "unit": "%",
+     "steps": [
+      "4.2% + 1.1 x 5.0% = 9.7%"
+     ],
+     "why": "What shareholders could expect elsewhere for this much risk."
+    },
+    {
+     "t": "num",
+     "id": "job-dcf-e3",
+     "q": "Equity is 70% of the capital at 9.7%. Debt is 30% at 6%, and the tax rate is 25%. What is WACC, in %?",
+     "answer": 8.14,
+     "tol": 0.05,
+     "unit": "%",
+     "steps": [
+      "0.70 x 9.7% = 6.79%",
+      "0.30 x 6% x 0.75 = 1.35%",
+      "6.79% + 1.35% = 8.14%"
+     ],
+     "why": "You will use 8%, and show what happens at 7.5% and 8.5%."
+    }
+   ],
+   "choices": [
+    {
+     "label": "Send the answer first, sources \"to follow\"",
+     "result": "He sends it back unopened.",
+     "effects": {
+      "trust": 0,
+      "team": -10,
+      "care": -6
+     },
+     "next": "n2"
+    },
+    {
+     "label": "Send the build with every source next to its input",
+     "result": "Marcus finds one old risk-free rate and nothing else. Good day.",
+     "effects": {
+      "trust": 2,
+      "team": 10,
+      "care": 14
+     },
+     "next": "n2"
+    }
+   ]
+  },
+  "n2": {
+   "title": "11:45 a.m. Where is the value?",
+   "from": [
+    "Leo Park",
+    "analyst"
+   ],
+   "text": "I put it together: cash flows of $70M, $75M, $80M, $85M and $90M, 8%, and 2.5% growth after that. But something in my table looks strange.",
+   "tasks": [
+    {
+     "t": "spot",
+     "id": "job-dcf-e4",
+     "q": "Tap Leo's mistake.",
+     "table": {
+      "head": [
+       "$M",
+       "Amount"
+      ],
+      "rows": [
+       [
+        "Value today of years 1 to 5",
+        "316"
+       ],
+       [
+        "Terminal value in year 5: 90 x 1.025 / (0.08 - 0.025)",
+        "1,677"
+       ],
+       [
+        "Terminal value today",
+        "1,677"
+       ],
+       [
+        "Enterprise value",
+        "1,993"
+       ]
+      ]
+     },
+     "answer": [
+      2,
+      1
+     ],
+     "fix": "1,677 / 1.08^5 = 1,141",
+     "why": "He forgot to bring the terminal value back to today. That one line was worth $536M."
+    },
+    {
+     "t": "num",
+     "id": "job-dcf-e5",
+     "q": "With the fix, enterprise value is $316M + $1,141M = $1,457M. What share of it is terminal value, in %?",
+     "answer": 78.3,
+     "tol": 0.6,
+     "unit": "%",
+     "steps": [
+      "$1,141M / $1,457M = 78%"
+     ],
+     "why": "Most of the value lies beyond the years you forecast. That is normal for a DCF, and it is why the next caller will talk about growth."
+    },
+    {
+     "t": "num",
+     "id": "job-dcf-e6",
+     "q": "EBITDA in year 5 is $190M. What multiple does the terminal value of $1,677M imply?",
+     "answer": 8.83,
+     "tol": 0.05,
+     "unit": "x",
+     "steps": [
+      "$1,677M / $190M = 8.8x"
+     ],
+     "why": "Water companies trade at about 8x to 10x, so the growth rate and the market agree. Always do this check."
+    }
+   ],
+   "choices": [
+    {
+     "label": "Tell Leo: \"Terminal value was the right place to feel uneasy. What made you look?\"",
+     "result": "He says the total seemed too good. You tell him to keep that feeling.",
+     "effects": {
+      "trust": 0,
+      "team": 14,
+      "care": 8
+     },
+     "next": "n3"
+    },
+    {
+     "label": "Tell Leo to check his work before he sends it",
+     "result": "He did. That is why he wrote to you.",
+     "effects": {
+      "trust": 0,
+      "team": -12,
+      "care": 4
+     },
+     "next": "n3"
+    }
+   ]
+  },
+  "n3": {
+   "title": "2:20 p.m. The chairman calls",
+   "from": [
+    "Harald Brekke",
+    "chairman, Halden Water"
+   ],
+   "text": "I hear you have us at **$1,460M**. I would be much happier with **$1,700M**. It would help me to say no to these people. Growth of 2.5% is so timid. Water is forever!",
+   "tasks": [
+    {
+     "t": "dial",
+     "id": "job-dcf-e7",
+     "q": "See what he is asking for. Keep the rate at 8%, and find the lowest growth rate that gives at least $1,700M.",
+     "inputs": [
+      {
+       "cell": "B1",
+       "label": "Growth after year 5, forever",
+       "min": 1,
+       "max": 6,
+       "step": 0.1,
+       "start": 2.5,
+       "unit": "%"
+      }
+     ],
+     "cells": {
+      "B2": "=90*(1+B1/100)/(0.08-B1/100)",
+      "B3": "=B2/1.08^5",
+      "B4": "=316.35+B3",
+      "B5": "=B3/B4*100"
+     },
+     "out": [
+      {
+       "cell": "B3",
+       "label": "Terminal value today",
+       "unit": "$M"
+      },
+      {
+       "cell": "B4",
+       "label": "Enterprise value",
+       "unit": "$M"
+      },
+      {
+       "cell": "B5",
+       "label": "Share from terminal value",
+       "unit": "%"
+      }
+     ],
+     "checks": [
+      {
+       "label": "Enterprise value is at least $1,700M",
+       "f": "=IF(B4>=1700,1,0)"
+      },
+      {
+       "label": "Growth is no higher than it needs to be",
+       "f": "=IF(B1<3.55,1,0)"
+      }
+     ],
+     "answer": [
+      3.5
+     ],
+     "why": "3.5% a year, forever. Halden's towns grow by less than 1% and prices are set by a regulator. Try 6% and see how silly it becomes."
+    },
+    {
+     "t": "chain",
+     "id": "job-dcf-e8",
+     "q": "What does each change do to the DCF value?",
+     "links": [
+      {
+       "label": "Long-run growth goes from 2.5% to 3.5%",
+       "choices": [
+        "up",
+        "down",
+        "no change"
+       ],
+       "answer": 0,
+       "note": "It feels small, and adds about $270M."
+      },
+      {
+       "label": "WACC goes from 8% to 8.5%",
+       "choices": [
+        "up",
+        "down",
+        "no change"
+       ],
+       "answer": 1,
+       "note": "Every cash flow is worth less, the far ones most."
+      },
+      {
+       "label": "The company repays part of its debt with cash it holds",
+       "choices": [
+        "up",
+        "down",
+        "no change"
+       ],
+       "answer": 2,
+       "note": "Enterprise value does not depend on who financed it."
+      }
+     ],
+     "why": "Two small inputs move everything. People who want another answer always go there."
+    }
+   ],
+   "choices": [
+    {
+     "label": "\"We could stretch it to 3.5%.\"",
+     "result": "Marcus sees the change at 5 p.m. and comes to your desk. \"Who asked for this?\"",
+     "effects": {
+      "trust": 8,
+      "team": -18,
+      "care": -18
+     },
+     "next": "n4"
+    },
+    {
+     "label": "\"I can show the board what they would have to believe to reach 1,700. I cannot tell them I believe it.\"",
+     "result": "A long silence. \"Hm. Send me that page.\" It becomes the most useful page in the book.",
+     "effects": {
+      "trust": 8,
+      "team": 14,
+      "care": 14
+     },
+     "next": "n4"
+    }
+   ],
+   "asks": "What do you tell him?"
+  },
+  "n4": {
+   "title": "7:00 p.m. The boardroom",
+   "from": [
+    "Dana Reyes",
+    "managing director"
+   ],
+   "text": "The offer is $1,500M. Our value is $1,380M to $1,560M, with $1,460M in the middle. A director has just asked: \"So should we take it?\" I would like to hear your answer.",
+   "tasks": [
+    {
+     "t": "mcq",
+     "id": "job-dcf-e9",
+     "q": "What does the DCF tell the board?",
+     "choices": [
+      "They must accept, since $1,500M is above $1,460M.",
+      "They must refuse, since $1,500M is below $1,560M.",
+      "The offer is inside the fair range. Whether to sell also depends on who else might pay more.",
+      "Nothing, because it depends on assumptions."
+     ],
+     "answer": 2,
+     "why": "Fair is a range. A fair offer is not automatically the best one."
+    },
+    {
+     "t": "order",
+     "id": "job-dcf-e10",
+     "q": "Put your answer in order.",
+     "items": [
+      "The offer is fair by our numbers",
+      "It would look low if growth were 3% or more, and here is why we doubt that",
+      "Before accepting, ask two other funds, because one bidder has no reason to pay more"
+     ],
+     "why": "Answer, doubt, next step."
+    }
+   ],
+   "choices": [
+    {
+     "label": "\"It is fair. I would still ask two others before saying yes.\"",
+     "result": "They do. A pension fund comes in at $1,590M. The chairman shakes your hand, somewhat stiffly.",
+     "effects": {
+      "trust": 16,
+      "team": 8,
+      "care": 10
+     },
+     "next": "end"
+    },
+    {
+     "label": "\"It is above the middle of our range, so yes.\"",
+     "result": "They accept that evening. A month later they read that another fund would have paid more.",
+     "effects": {
+      "trust": -12,
+      "team": -8,
+      "care": -4
+     },
+     "next": "end"
+    }
+   ],
+   "asks": "What do you say?"
+  }
+ },
+ "fee": 1.8,
+ "skill": "Build a DCF, find what drives it, and defend it when someone leans on it",
+ "toy": "Halden Water, defense of a fair price",
+ "ending": {
+  "text": "Halden is sold for $1,590M. The page called \"What you would have to believe\" is copied by half of the bank.",
+  "lesson": "A DCF does not tell you the answer. It tells you what you must believe for a price to be right.",
+  "history": "Boards of public companies normally ask a bank for a written **fairness opinion** before they sell. Courts have criticized bankers whose long-run growth rates or discount rates moved, late in the process, toward the answer that somebody wanted."
+ }
+}

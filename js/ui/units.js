@@ -12,10 +12,6 @@ export const seedOf = (id) => UNIT_ORDER.indexOf(id) * 1.7 + 0.6;
 export const mainLessons = (u) => u.lessons.filter((l) => !l.optional);
 export const lessonsDone = (state, u) => mainLessons(u).filter((l) => state.lessons[l.id]?.done).length;
 export const recitedCount = (state, u) => u.recite.filter((r) => (state.recite[r.id]?.level || 0) >= 4).length;
-export const nextLesson = (state, units) => {
-  for (const unit of units) for (const lesson of mainLessons(unit)) if (!state.lessons[lesson.id]?.done) return { unit, lesson };
-  return null;
-};
 export const findLesson = (units, id) => {
   for (const unit of units) { const i = unit.lessons.findIndex((l) => l.id === id); if (i >= 0) return { unit, lesson: unit.lessons[i], next: unit.lessons.slice(i + 1).find((l) => !l.optional) || null }; }
   return null;
@@ -31,6 +27,6 @@ export const reciteDue = (state, units, now = Date.now()) => units.flatMap((u) =
 /** Questions due. Pass units to skip ones whose lesson has since been rewritten. */
 export const dueCount = (state, units = []) => {
   const known = new Set(units.flatMap((u) => u.lessons.flatMap((l) => l.steps.map((s) => s.id))));
-  const own = units.map((u) => new RegExp(`^${u.id}-n?\\d+-`));
+  const own = units.map((u) => new RegExp(`^${u.id}-[ns]?\\d+-`));
   return dueIds(state).filter((id) => known.has(id) || !own.some((r) => r.test(id))).length;
 };

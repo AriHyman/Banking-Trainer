@@ -52,19 +52,33 @@
      ]
     ]
    },
-   "ask": {
-    "t": "num",
-    "q": "Debt of $20,500M was reported as 12.5 times EBITDA. The purchase price is $26,000M. What entry EV/EBITDA multiple are you paying?",
-    "answer": 15.8537,
-    "tol": 0.2,
-    "unit": "x",
-    "steps": [
-     "EBITDA = 20,500 / 12.5 = $1,640M",
-     "26,000 / 1,640 = 15.9x"
-    ],
-    "why": "Back out EBITDA from the leverage multiple, then put enterprise value over it. A lender's 12.5x and a buyer's 15.9x describe the same EBITDA from two seats.",
-    "id": "sim-hilton-e1"
-   },
+   "tasks": [
+    {
+     "t": "num",
+     "q": "Debt of $20,500M was reported as 12.5 times EBITDA. The purchase price is $26,000M. What entry EV/EBITDA multiple are you paying?",
+     "answer": 15.8537,
+     "tol": 0.2,
+     "unit": "x",
+     "steps": [
+      "EBITDA = 20,500 / 12.5 = $1,640M",
+      "26,000 / 1,640 = 15.9x"
+     ],
+     "why": "Back out EBITDA from the leverage multiple, then put enterprise value over it. A lender's 12.5x and a buyer's 15.9x describe the same EBITDA from two seats.",
+     "id": "sim-hilton-e1"
+    },
+    {
+     "t": "num",
+     "id": "sim-hilton-e21",
+     "q": "Equity is $5.6B and debt $20.5B. What share of the money comes from equity, in %?",
+     "why": "If the business loses about a fifth of its value, the equity is gone on paper.",
+     "answer": 21.5,
+     "tol": 0.3,
+     "unit": "%",
+     "steps": [
+      "$5.6B / ($5.6B + $20.5B) = 21.5%"
+     ]
+    }
+   ],
    "choices": [
     {
      "label": "Sign at $47.50 with about $20.5 billion of debt and long maturities",
@@ -102,29 +116,42 @@
   "n2": {
    "title": "2008: the growth plan",
    "text": "The deal is closed and the credit market has shut behind you. Rooms are still filling, but forward bookings have gone soft. Hilton can grow in two ways. It can build and own hotels, or it can sign franchise and management contracts and let other people pay for the concrete.\n\nThe operating team wants a decision before the budget is locked.",
-   "ask": {
-    "t": "mcq",
-    "q": "Two plans each add $100M of EBITDA. The owned-hotel plan needs $1,000M of capital spending, the franchise plan needs $50M. Why does the franchise plan suit an LBO better?",
-    "choices": [
-     "It leaves far more free cash flow to pay down debt",
-     "Its EBITDA is taxed at a lower rate",
-     "EBITDA from franchises is worth less, so tax falls",
-     "Franchise fees do not appear in EBITDA"
-    ],
-    "answer": 0,
-    "why": "Both plans raise EBITDA equally, so EBITDA alone cannot separate them. Debt is paid from cash after capital spending, and that is where they differ by $950M.",
-    "id": "sim-hilton-e2"
-   },
-   "choices": [
+   "tasks": [
     {
-     "label": "Shift growth to franchise and management contracts",
-     "result": "Fees arrive with almost no capital spending behind them. The pipeline keeps growing while your own cash stays home. Owners in new markets start asking for the flag.",
-     "effects": {
-      "equity": 8,
-      "cash": 8
-     },
-     "next": "n3"
+     "t": "mcq",
+     "q": "Two plans each add $100M of EBITDA. The owned-hotel plan needs $1,000M of capital spending, the franchise plan needs $50M. Why does the franchise plan suit an LBO better?",
+     "choices": [
+      "It leaves far more free cash flow to pay down debt",
+      "Its EBITDA is taxed at a lower rate",
+      "EBITDA from franchises is worth less, so tax falls",
+      "Franchise fees do not appear in EBITDA"
+     ],
+     "answer": 0,
+     "why": "Both plans raise EBITDA equally, so EBITDA alone cannot separate them. Debt is paid from cash after capital spending, and that is where they differ by $950M.",
+     "id": "sim-hilton-e2"
     },
+    {
+     "t": "match",
+     "id": "sim-hilton-e22",
+     "q": "Match each way to grow with what it costs.",
+     "why": "Fees fall less than profits do when rooms are empty.",
+     "pairs": [
+      [
+       "Own the hotel",
+       "Pay for the building, keep all of the profit and all of the risk"
+      ],
+      [
+       "Manage the hotel",
+       "Run it for the owner, for a fee"
+      ],
+      [
+       "Franchise the hotel",
+       "Lend the name and the booking system, for a fee"
+      ]
+     ]
+    }
+   ],
+   "choices": [
     {
      "label": "Buy distressed hotels while they are cheap",
      "result": "The prices are good. The timing is not. Each hotel swallows cash for renovation just as revenue starts to fall.",
@@ -142,6 +169,15 @@
       "cash": 5
      },
      "next": "n3"
+    },
+    {
+     "label": "Shift growth to franchise and management contracts",
+     "result": "Fees arrive with almost no capital spending behind them. The pipeline keeps growing while your own cash stays home. Owners in new markets start asking for the flag.",
+     "effects": {
+      "equity": 8,
+      "cash": 8
+     },
+     "next": "n3"
     }
    ],
    "history": "Hilton added 1,180 hotels between 2007 and 2013, and by 2013 about 92 percent of its hotels were under franchise or management contracts."
@@ -149,30 +185,60 @@
   "n2b": {
    "title": "2008: the covenant call",
    "text": "The cheaper loan has a price after all. Business travel is falling and the first earnings test is one quarter away. Your model shows Hilton missing it. A miss lets the lenders demand new terms or their money.\n\nYou can go to them now, while you still have a clean record, or wait for the number.",
-   "ask": {
-    "t": "num",
-    "q": "The test caps debt at 14.0 times EBITDA. Debt is $20,500M. What is the lowest EBITDA that still passes, in $M?",
-    "answer": 1464.2857,
-    "tol": 8,
-    "unit": "$M",
-    "steps": [
-     "20,500 / 14.0 = $1,464M",
-     "That is only about 11% below the opening $1,640M"
-    ],
-    "why": "Turn the ratio around: minimum EBITDA is debt over the limit. The gap between that and actual EBITDA is the cushion, and here it is thin.",
-    "id": "sim-hilton-e3"
-   },
-   "choices": [
+   "tasks": [
     {
-     "label": "Go early, bring the bad forecast, and offer cash for relief",
-     "result": "The meeting is unpleasant and useful. The lenders loosen the test and extend the maturity. You pay a fee and a higher rate, which hands back the saving you were proud of in 2007.",
-     "effects": {
-      "cash": -12,
-      "trust": 12,
-      "equity": -5
-     },
-     "next": "n3"
+     "t": "num",
+     "q": "The test caps debt at 14.0 times EBITDA. Debt is $20,500M. What is the lowest EBITDA that still passes, in $M?",
+     "answer": 1464.2857,
+     "tol": 8,
+     "unit": "$M",
+     "steps": [
+      "20,500 / 14.0 = $1,464M",
+      "That is only about 11% below the opening $1,640M"
+     ],
+     "why": "Turn the ratio around: minimum EBITDA is debt over the limit. The gap between that and actual EBITDA is the cushion, and here it is thin.",
+     "id": "sim-hilton-e3"
     },
+    {
+     "t": "chain",
+     "id": "sim-hilton-e23",
+     "q": "You go to the lenders early and pay a fee for a looser test. What happens?",
+     "why": "You pay for time while it is still cheap.",
+     "links": [
+      {
+       "label": "Cash this year",
+       "choices": [
+        "up",
+        "down",
+        "no change"
+       ],
+       "answer": 1,
+       "note": "The fee."
+      },
+      {
+       "label": "Risk of losing control next year",
+       "choices": [
+        "up",
+        "down",
+        "no change"
+       ],
+       "answer": 1,
+       "note": "That is what you bought."
+      },
+      {
+       "label": "Amount of debt",
+       "choices": [
+        "up",
+        "down",
+        "no change"
+       ],
+       "answer": 2,
+       "note": "Nothing was repaid."
+      }
+     ]
+    }
+   ],
+   "choices": [
     {
      "label": "Stay quiet and hope the quarter improves",
      "result": "It does not. The lenders learn about the miss from the compliance certificate. They reset the terms on a Friday night, and this time they write them.",
@@ -190,6 +256,16 @@
       "cash": 8,
       "trust": 2,
       "equity": -15
+     },
+     "next": "n3"
+    },
+    {
+     "label": "Go early, bring the bad forecast, and offer cash for relief",
+     "result": "The meeting is unpleasant and useful. The lenders loosen the test and extend the maturity. You pay a fee and a higher rate, which hands back the saving you were proud of in 2007.",
+     "effects": {
+      "cash": -12,
+      "trust": 12,
+      "equity": -5
      },
      "next": "n3"
     }
@@ -213,20 +289,77 @@
      }
     ]
    },
-   "ask": {
-    "t": "num",
-    "q": "Working figures for this exercise: 2009 EBITDA $950M, average interest rate 4% on $20,500M of debt. What is EBITDA interest coverage?",
-    "answer": 1.1585,
-    "tol": 0.03,
-    "unit": "x",
-    "steps": [
-     "Interest = 20,500 x 4% = $820M",
-     "950 / 820 = 1.16x"
-    ],
-    "why": "Above 1.0x the company can pay. It is a tight margin, but leverage by itself does not kill a company. Missing a payment or a maturity does.",
-    "id": "sim-hilton-e4"
-   },
+   "tasks": [
+    {
+     "t": "num",
+     "q": "Working figures for this exercise: 2009 EBITDA $950M, average interest rate 4% on $20,500M of debt. What is EBITDA interest coverage?",
+     "answer": 1.1585,
+     "tol": 0.03,
+     "unit": "x",
+     "steps": [
+      "Interest = 20,500 x 4% = $820M",
+      "950 / 820 = 1.16x"
+     ],
+     "why": "Above 1.0x the company can pay. It is a tight margin, but leverage by itself does not kill a company. Missing a payment or a maturity does.",
+     "id": "sim-hilton-e4"
+    },
+    {
+     "t": "dial",
+     "id": "sim-hilton-e24",
+     "q": "EBITDA is $950M in this exercise. How high can the average interest rate go before EBITDA no longer covers it?",
+     "why": "About 4.6%. Rates fell sharply in 2008 and 2009. For a buyer with floating debt, that was luck, and it mattered.",
+     "inputs": [
+      {
+       "cell": "B1",
+       "label": "Average interest rate",
+       "min": 2,
+       "max": 9,
+       "step": 0.1,
+       "start": 3,
+       "unit": "%"
+      }
+     ],
+     "cells": {
+      "B2": "=20500*B1/100",
+      "B3": "=950/B2"
+     },
+     "out": [
+      {
+       "cell": "B2",
+       "label": "Interest",
+       "unit": "$M"
+      },
+      {
+       "cell": "B3",
+       "label": "EBITDA / interest",
+       "unit": "x"
+      }
+     ],
+     "checks": [
+      {
+       "label": "Interest is still covered",
+       "f": "=IF(B3>=1,1,0)"
+      },
+      {
+       "label": "The rate is as high as it can be",
+       "f": "=IF(B1>=4.6,1,0)"
+      }
+     ],
+     "answer": [
+      4.6
+     ]
+    }
+   ],
    "choices": [
+    {
+     "label": "Hand over the keys and move on",
+     "result": "You explain option value to yourself on the train home. The partner does not accept the memo. There is no large maturity due and the interest is being paid, so there is nothing to surrender to.",
+     "effects": {
+      "equity": -20,
+      "trust": -15
+     },
+     "next": "n4b"
+    },
     {
      "label": "Cut costs, protect the brand, and keep paying interest",
      "result": "Head office shrinks and moves faster. Marketing and guest standards survive. It is grim work, but coverage stays above one, and time is the thing you bought in 2007.",
@@ -244,15 +377,6 @@
       "equity": -15,
       "trust": -12,
       "cash": 4
-     },
-     "next": "n4b"
-    },
-    {
-     "label": "Hand over the keys and move on",
-     "result": "You explain option value to yourself on the train home. The partner does not accept the memo. There is no large maturity due and the interest is being paid, so there is nothing to surrender to.",
-     "effects": {
-      "equity": -20,
-      "trust": -15
      },
      "next": "n4b"
     }
@@ -282,31 +406,35 @@
      }
     ]
    },
-   "ask": {
-    "t": "num",
-    "q": "Par value is $1,800M and the discount is 54 percent. How much cash does the repurchase take, in $M?",
-    "answer": 828,
-    "tol": 10,
-    "unit": "$M",
-    "steps": [
-     "Price paid = 100% - 54% = 46% of face",
-     "1,800 x 0.46 = $828M",
-     "Debt erased beyond the cash paid = $972M"
-    ],
-    "why": "The discount is what you save, so you pay the other 46 percent. Buying a senior claim below face shifts value to the equity underneath it.",
-    "id": "sim-hilton-e5"
-   },
-   "choices": [
+   "tasks": [
     {
-     "label": "Put in new equity and buy the debt at the discount",
-     "result": "You pay cents on the dollar to erase a claim that ranks ahead of you. Interest falls, leverage falls, and the lenders who sold are relieved. In a year, everyone will say it was obvious.",
-     "effects": {
-      "equity": 18,
-      "cash": 4,
-      "trust": 8
-     },
-     "next": "n5"
+     "t": "num",
+     "q": "Par value is $1,800M and the discount is 54 percent. How much cash does the repurchase take, in $M?",
+     "answer": 828,
+     "tol": 10,
+     "unit": "$M",
+     "steps": [
+      "Price paid = 100% - 54% = 46% of face",
+      "1,800 x 0.46 = $828M",
+      "Debt erased beyond the cash paid = $972M"
+     ],
+     "why": "The discount is what you save, so you pay the other 46 percent. Buying a senior claim below face shifts value to the equity underneath it.",
+     "id": "sim-hilton-e5"
     },
+    {
+     "t": "num",
+     "id": "sim-hilton-e25",
+     "q": "You pay $828M and cancel $1,800M of debt. How much value moves to the owners if the company survives, in $M?",
+     "why": "Every dollar spent removes $2.17 of debt that stands ahead of you.",
+     "answer": 972,
+     "tol": 2,
+     "unit": "$M",
+     "steps": [
+      "$1,800M - $828M = $972M"
+     ]
+    }
+   ],
+   "choices": [
     {
      "label": "Ask the lenders to convert to equity instead",
      "result": "Some agree. Debt falls without new cash, but you give away a slice of the recovery just before it arrives.",
@@ -323,6 +451,16 @@
      "effects": {
       "equity": -10,
       "cash": 6
+     },
+     "next": "n5"
+    },
+    {
+     "label": "Put in new equity and buy the debt at the discount",
+     "result": "You pay cents on the dollar to erase a claim that ranks ahead of you. Interest falls, leverage falls, and the lenders who sold are relieved. In a year, everyone will say it was obvious.",
+     "effects": {
+      "equity": 18,
+      "cash": 4,
+      "trust": 8
      },
      "next": "n5"
     }
@@ -348,21 +486,21 @@
    },
    "choices": [
     {
-     "label": "Stop the talks and buy the junior debt at the discount",
-     "result": "You turn a negotiation about control into a trade about price. It costs you cash and an apology. The equity is still mostly yours.",
-     "effects": {
-      "equity": 14,
-      "cash": -6,
-      "trust": 6
-     },
-     "next": "n5"
-    },
-    {
      "label": "Trade a third of the equity for debt forgiveness",
      "result": "The balance sheet is clean and the deal is safe. The upside now has new owners.",
      "effects": {
       "equity": -15,
       "cash": 12,
+      "trust": 6
+     },
+     "next": "n5"
+    },
+    {
+     "label": "Stop the talks and buy the junior debt at the discount",
+     "result": "You turn a negotiation about control into a trade about price. It costs you cash and an apology. The equity is still mostly yours.",
+     "effects": {
+      "equity": 14,
+      "cash": -6,
       "trust": 6
      },
      "next": "n5"
@@ -393,29 +531,59 @@
      }
     ]
    },
-   "ask": {
-    "t": "num",
-    "q": "Equity is worth $19,700M at the IPO price and your firm keeps 76.2 percent. What is your remaining stake worth, in $M?",
-    "answer": 15011.4,
-    "tol": 60,
-    "unit": "$M",
-    "steps": [
-     "19,700 x 76.2% = $15,011M"
-    ],
-    "why": "Use equity value, not the $33.6 billion enterprise value. You own shares, and lenders are paid first.",
-    "id": "sim-hilton-e7"
-   },
-   "choices": [
+   "tasks": [
     {
-     "label": "Float a small piece and keep most of the shares",
-     "result": "The IPO goes well and you still own about three quarters of the company. Now the market sets a price on your stake every day, and you can sell down in steps.",
-     "effects": {
-      "equity": 12,
-      "cash": 8,
-      "trust": 6
-     },
-     "next": "n6"
+     "t": "num",
+     "q": "Equity is worth $19,700M at the IPO price and your firm keeps 76.2 percent. What is your remaining stake worth, in $M?",
+     "answer": 15011.4,
+     "tol": 60,
+     "unit": "$M",
+     "steps": [
+      "19,700 x 76.2% = $15,011M"
+     ],
+     "why": "Use equity value, not the $33.6 billion enterprise value. You own shares, and lenders are paid first.",
+     "id": "sim-hilton-e7"
     },
+    {
+     "t": "chain",
+     "id": "sim-hilton-e26",
+     "q": "In the IPO, Hilton sells new shares and repays debt with the money. What happens?",
+     "why": "You own a smaller slice of a safer company.",
+     "links": [
+      {
+       "label": "Your share of the company",
+       "choices": [
+        "up",
+        "down",
+        "no change"
+       ],
+       "answer": 1,
+       "note": "There are more shares."
+      },
+      {
+       "label": "Net debt",
+       "choices": [
+        "up",
+        "down",
+        "no change"
+       ],
+       "answer": 1,
+       "note": "That is where the money goes."
+      },
+      {
+       "label": "Enterprise value",
+       "choices": [
+        "up",
+        "down",
+        "no change"
+       ],
+       "answer": 2,
+       "note": "The same hotels."
+      }
+     ]
+    }
+   ],
+   "choices": [
     {
      "label": "Sell the whole company to a rival in one go",
      "result": "The bid is full and clean, and the antitrust lawyers are thrilled for years. You get cash now and give up what comes next.",
@@ -435,6 +603,16 @@
       "trust": -8
      },
      "next": "n6"
+    },
+    {
+     "label": "Float a small piece and keep most of the shares",
+     "result": "The IPO goes well and you still own about three quarters of the company. Now the market sets a price on your stake every day, and you can sell down in steps.",
+     "effects": {
+      "equity": 12,
+      "cash": 8,
+      "trust": 6
+     },
+     "next": "n6"
     }
    ],
    "history": "Hilton went public on December 11, 2013 at $20 a share, selling about 117.6 million shares. Equity value was $19.7 billion and enterprise value $33.6 billion. Blackstone kept 76.2 percent."
@@ -442,20 +620,62 @@
   "n6": {
    "title": "2014 to 2018: how to sell",
    "text": "You hold a mountain of stock. If you sell it all at once, you move the price against yourself. If you hold it all, one bad year of travel could undo a decade of work.\n\nThe desk calls with a bid for 90 million shares at $22.50.",
-   "ask": {
-    "t": "num",
-    "q": "Total profit was about $14 billion. Say the firm put in $5.6 billion at the start and about $0.8 billion for the debt repurchase. What is the multiple of money?",
-    "answer": 3.1875,
-    "tol": 0.06,
-    "unit": "x",
-    "steps": [
-     "Total invested = 5.6 + 0.8 = $6.4 billion",
-     "Total returned = 6.4 + 14 = $20.4 billion",
-     "20.4 / 6.4 = 3.2x"
-    ],
-    "why": "Profit is not proceeds. Add the capital back before dividing, or you will report 2.2x and undersell a famous deal by a full turn.",
-    "id": "sim-hilton-e8"
-   },
+   "tasks": [
+    {
+     "t": "num",
+     "q": "Total profit was about $14 billion. Say the firm put in $5.6 billion at the start and about $0.8 billion for the debt repurchase. What is the multiple of money?",
+     "answer": 3.1875,
+     "tol": 0.06,
+     "unit": "x",
+     "steps": [
+      "Total invested = 5.6 + 0.8 = $6.4 billion",
+      "Total returned = 6.4 + 14 = $20.4 billion",
+      "20.4 / 6.4 = 3.2x"
+     ],
+     "why": "Profit is not proceeds. Add the capital back before dividing, or you will report 2.2x and undersell a famous deal by a full turn.",
+     "id": "sim-hilton-e8"
+    },
+    {
+     "t": "dial",
+     "id": "sim-hilton-e27",
+     "q": "The profit works out at about 3.2 times the money. For how many years can you hold it and still earn at least 15% a year?",
+     "why": "Eight years. Blackstone was fully out after almost eleven, but it had sold large pieces along the way.",
+     "inputs": [
+      {
+       "cell": "B1",
+       "label": "Years held",
+       "min": 3,
+       "max": 14,
+       "step": 1,
+       "start": 12,
+       "unit": "years"
+      }
+     ],
+     "cells": {
+      "B2": "=(3.2^(1/B1)-1)*100"
+     },
+     "out": [
+      {
+       "cell": "B2",
+       "label": "IRR",
+       "unit": "%"
+      }
+     ],
+     "checks": [
+      {
+       "label": "IRR is at least 15%",
+       "f": "=IF(B2>=15,1,0)"
+      },
+      {
+       "label": "You hold as long as possible",
+       "f": "=IF(B1>=8,1,0)"
+      }
+     ],
+     "answer": [
+      8
+     ]
+    }
+   ],
    "choices": [
     {
      "label": "Sell in blocks over several years",
@@ -483,6 +703,20 @@
   "n6b": {
    "title": "2014: the clean exit",
    "text": "The sale has closed. The money is in the bank and your investors are happy. A year later you read that hotel stocks have risen again, and the buyer is having a very good time with your company.\n\nThe partner asks what you would write in the case study.",
+   "tasks": [
+    {
+     "t": "order",
+     "id": "sim-hilton-e28",
+     "q": "Rank what made this deal work, in the order it happened.",
+     "why": "No single clever trick. They were able to stay in the game.",
+     "items": [
+      "Agreed loans with few tests before the crisis",
+      "Kept paying interest when hotels were empty",
+      "Bought back debt at a deep discount",
+      "Grew with other people's buildings and went public"
+     ]
+    }
+   ],
    "choices": [
     {
      "label": "A sure price now was worth more to us than an uncertain one later",

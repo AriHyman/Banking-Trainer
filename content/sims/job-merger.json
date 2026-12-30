@@ -1,0 +1,446 @@
+{
+ "id": "job-merger",
+ "kind": "job",
+ "title": "Pay with what?",
+ "year": 2026,
+ "role": "Associate",
+ "intro": "You have been promoted. There is a new analyst who now waits for **your** comments.\n\n**Kestrel Tools** wants to buy **Dunmore Pumps**. The price is nearly agreed. How to pay for it is not.",
+ "units": [
+  "merger"
+ ],
+ "start": "n1",
+ "meters": [
+  {
+   "id": "trust",
+   "label": "Client trust",
+   "start": 50
+  },
+  {
+   "id": "team",
+   "label": "Your team's trust",
+   "start": 50
+  },
+  {
+   "id": "care",
+   "label": "Accuracy",
+   "start": 50
+  }
+ ],
+ "nodes": {
+  "n1": {
+   "title": "8:20 a.m. All cash, all stock",
+   "from": [
+    "Marcus Webb",
+    "vice president"
+   ],
+   "text": "Kestrel earns **$400M** on 200M shares at $40. Dunmore earns **$90M**. We pay **$1,750M**. Give me EPS both ways, before synergies.",
+   "tasks": [
+    {
+     "t": "num",
+     "id": "job-merger-e1",
+     "q": "All cash, borrowed at 7%, with tax at 25%. What is the new EPS? Before the deal it is $2.00.",
+     "answer": 1.99,
+     "tol": 0.006,
+     "unit": "$",
+     "steps": [
+      "Interest: $1,750M x 7% = $122.5M",
+      "After tax: $91.9M",
+      "($400M + $90M - $91.9M) / 200M = $1.99"
+     ],
+     "why": "Almost flat, a cent lower. The debt costs 5.25% after tax and Dunmore yields $90M / $1,750M = 5.14%."
+    },
+    {
+     "t": "num",
+     "id": "job-merger-e2",
+     "q": "All stock, issued at $40. How many new shares, in millions?",
+     "answer": 43.75,
+     "tol": 0.05,
+     "unit": "M shares",
+     "steps": [
+      "$1,750M / $40 = 43.75M"
+     ],
+     "why": "EPS becomes $490M / 243.75M = $2.01. A cent higher."
+    },
+    {
+     "t": "mcq",
+     "id": "job-merger-e3",
+     "q": "Why does stock look slightly better than debt here?",
+     "choices": [
+      "Stock is free.",
+      "Kestrel trades at 20 times earnings and pays 19.4 times for Dunmore.",
+      "Issuing shares lowers tax.",
+      "Dunmore's debt is lower."
+     ],
+     "answer": 1,
+     "why": "Its P/E is higher than the one it pays, so the shares buy more earnings than they give away. That says nothing about whether the price is wise."
+    }
+   ],
+   "choices": [
+    {
+     "label": "Show both, and add: \"One cent is noise. We should decide on other grounds\"",
+     "result": "Marcus reads the last sentence aloud to somebody on the phone.",
+     "effects": {
+      "trust": 4,
+      "team": 10,
+      "care": 12
+     },
+     "next": "n2"
+    },
+    {
+     "label": "Recommend stock, since EPS goes up",
+     "result": "\"By a cent,\" says Marcus. \"And who will own the company?\" You had not looked.",
+     "effects": {
+      "trust": 0,
+      "team": -10,
+      "care": -6
+     },
+     "next": "n2"
+    }
+   ],
+   "exhibit": {
+    "type": "table",
+    "head": [
+     "",
+     "Kestrel",
+     "Dunmore"
+    ],
+    "rows": [
+     [
+      "Net income",
+      "$400M",
+      "$90M"
+     ],
+     [
+      "Shares",
+      "200M",
+      ""
+     ],
+     [
+      "Share price",
+      "$40",
+      ""
+     ],
+     [
+      "EBITDA",
+      "$900M",
+      "$200M"
+     ],
+     [
+      "Debt",
+      "$1,500M",
+      "$0"
+     ]
+    ]
+   }
+  },
+  "n2": {
+   "title": "12:10 p.m. Your analyst's model",
+   "from": [
+    "Maya Chen",
+    "analyst"
+   ],
+   "text": "Here is the version with purchase accounting. **$300M** of the price is for patents, written off over 10 years. I was told that it does not matter because it is not cash.",
+   "tasks": [
+    {
+     "t": "num",
+     "id": "job-merger-e4",
+     "q": "What does the patent write-off do to net income each year, in $M? Tax is 25%. Use a minus sign.",
+     "answer": -22.5,
+     "tol": 0.1,
+     "unit": "$M",
+     "steps": [
+      "$300M / 10 = $30M",
+      "$30M x 0.75 = $22.5M lower"
+     ],
+     "why": "In the all-stock case EPS falls to $467.5M / 243.75M = $1.92. Now the deal is dilutive."
+    },
+    {
+     "t": "num",
+     "id": "job-merger-e5",
+     "q": "How much pre-tax synergy would bring the all-stock deal back to $2.00, in $M?",
+     "answer": 26.7,
+     "tol": 0.3,
+     "unit": "$M",
+     "steps": [
+      "Needed: 243.75M x $2.00 = $487.5M",
+      "Missing: $487.5M - $467.5M = $20M",
+      "$20M / 0.75 = $26.7M"
+     ],
+     "why": "Now you have the question for the client: can you save $27M a year?"
+    },
+    {
+     "t": "spot",
+     "id": "job-merger-e6",
+     "q": "Maya's goodwill table has one mistake. Tap it. Dunmore's net assets are $800M on its books.",
+     "table": {
+      "head": [
+       "$M",
+       ""
+      ],
+      "rows": [
+       [
+        "Price paid",
+        "1,750"
+       ],
+       [
+        "Less: net assets on the books",
+        "(800)"
+       ],
+       [
+        "Less: patents, written up",
+        "(300)"
+       ],
+       [
+        "Plus: deferred tax liability, 25% of 300",
+        "(75)"
+       ],
+       [
+        "Goodwill",
+        "575"
+       ]
+      ]
+     },
+     "answer": [
+      3,
+      1
+     ],
+     "fix": "+75, so goodwill is 725",
+     "why": "The write-up creates a future tax bill. A liability lowers what you bought, so goodwill rises."
+    }
+   ],
+   "choices": [
+    {
+     "label": "Fix it silently. It is quicker",
+     "result": "She finds out from the file history.",
+     "effects": {
+      "trust": 0,
+      "team": -10,
+      "care": 6
+     },
+     "next": "n3"
+    },
+    {
+     "label": "Return it with two comments and one thing she did well",
+     "result": "She fixes both in ten minutes and asks why the tax line has that sign. You draw it for her.",
+     "effects": {
+      "trust": 0,
+      "team": 16,
+      "care": 10
+     },
+     "next": "n3"
+    }
+   ]
+  },
+  "n3": {
+   "title": "3:30 p.m. Three people, three limits",
+   "from": [
+    "Alma Reyes-Dunn",
+    "finance chief, Kestrel"
+   ],
+   "text": "Our lenders do not want debt above **2.5 times** EBITDA. The founding family does not want new shareholders to own more than **10%**. And our chief executive promised that EPS would not fall below **$2.00**. The plants say they can save **$30M**, not a dollar more. Can it be done?",
+   "tasks": [
+    {
+     "t": "dial",
+     "id": "job-merger-e7",
+     "q": "Find a deal that all of them can live with. Patent write-offs are included.",
+     "inputs": [
+      {
+       "cell": "B1",
+       "label": "Share of the price paid in stock",
+       "min": 0,
+       "max": 100,
+       "step": 5,
+       "start": 0,
+       "unit": "%"
+      },
+      {
+       "cell": "B2",
+       "label": "Synergies per year, before tax",
+       "min": 0,
+       "max": 80,
+       "step": 5,
+       "start": 0,
+       "unit": "$M"
+      }
+     ],
+     "cells": {
+      "B3": "=1750*(1-B1/100)",
+      "B4": "=1750*B1/100/40",
+      "B5": "=(490+0.75*(B2-30-B3*0.07))/(200+B4)",
+      "B6": "=(1500+B3)/1100",
+      "B7": "=B4/(200+B4)*100"
+     },
+     "out": [
+      {
+       "cell": "B5",
+       "label": "EPS",
+       "unit": "$"
+      },
+      {
+       "cell": "B6",
+       "label": "Debt / EBITDA",
+       "unit": "x"
+      },
+      {
+       "cell": "B7",
+       "label": "Owned by Dunmore holders",
+       "unit": "%"
+      }
+     ],
+     "checks": [
+      {
+       "label": "EPS is at least $2.00",
+       "f": "=IF(B5>=2,1,0)"
+      },
+      {
+       "label": "Debt is at most 2.5x EBITDA",
+       "f": "=IF(B6<=2.5,1,0)"
+      },
+      {
+       "label": "New holders own at most 10%",
+       "f": "=IF(B7<=10,1,0)"
+      },
+      {
+       "label": "Synergies are at most $30M",
+       "f": "=IF(B2<=30,1,0)"
+      }
+     ],
+     "answer": [
+      50,
+      30
+     ],
+     "why": "About half cash and half stock, with every dollar of synergy. It works, and it has no room for error. Say both."
+    },
+    {
+     "t": "bucket",
+     "id": "job-merger-e8",
+     "q": "Which synergies would you believe first?",
+     "buckets": [
+      "Likely",
+      "Doubtful"
+     ],
+     "items": [
+      [
+       "Close one of two head offices",
+       0
+      ],
+      [
+       "Buy steel together",
+       0
+      ],
+      [
+       "Sell pumps to every tool customer in year one",
+       1
+      ],
+      [
+       "One set of software licenses",
+       0
+      ],
+      [
+       "Dunmore's engineers become 20% faster",
+       1
+      ]
+     ],
+     "why": "Costs you control come first. New sales need customers to agree."
+    }
+   ],
+   "choices": [
+    {
+     "label": "\"Yes, at half and half. But it needs all $30M, on time. What if you get 20?\"",
+     "result": "She calls the plant manager while you are on the line. The honest number is 25. They cut the price a little.",
+     "effects": {
+      "trust": 14,
+      "team": 8,
+      "care": 12
+     },
+     "next": "n4"
+    },
+    {
+     "label": "\"Yes, it works at half and half.\"",
+     "result": "She is relieved and tells the board. In March the savings are late, and she remembers who said yes.",
+     "effects": {
+      "trust": 4,
+      "team": -6,
+      "care": -10
+     },
+     "next": "n4"
+    }
+   ],
+   "asks": "What do you tell her?"
+  },
+  "n4": {
+   "title": "8:15 p.m. The board of the other side",
+   "from": [
+    "Colm Dunmore",
+    "chief executive, Dunmore"
+   ],
+   "text": "My shareholders will get half of their money in **your client's** stock. What if it falls before closing? We signed for $1,750M, not for \"maybe\".",
+   "tasks": [
+    {
+     "t": "num",
+     "id": "job-merger-e9",
+     "q": "Half of $1,750M is paid in stock with a fixed number of shares, set at $40. Kestrel falls to $36 by closing. How much is the whole deal worth to Dunmore's holders, in $M?",
+     "answer": 1662.5,
+     "tol": 1,
+     "unit": "$M",
+     "steps": [
+      "Shares: $875M / $40 = 21.875M",
+      "21.875M x $36 = $787.5M",
+      "$787.5M + $875M = $1,662.5M"
+     ],
+     "why": "He is right to ask. $87.5M would vanish without anybody doing anything wrong."
+    },
+    {
+     "t": "match",
+     "id": "job-merger-e10",
+     "q": "What could you offer him, and who carries the risk?",
+     "pairs": [
+      [
+       "Fixed number of shares",
+       "Dunmore's holders carry the price risk"
+      ],
+      [
+       "Fixed dollar value",
+       "Kestrel must issue more shares if its price falls"
+      ],
+      [
+       "A collar",
+       "Shared: fixed within a band, adjusted outside it"
+      ]
+     ],
+     "why": "There is no version without risk. You only decide who holds it."
+    }
+   ],
+   "choices": [
+    {
+     "label": "Say that the market has been calm lately",
+     "result": "He asks if you would put that in writing.",
+     "effects": {
+      "trust": -14,
+      "team": -6,
+      "care": -6
+     },
+     "next": "end"
+    },
+    {
+     "label": "Offer a collar: no change between $36 and $44, adjusted outside",
+     "result": "Both sides dislike it equally. That is usually a sign of a fair term.",
+     "effects": {
+      "trust": 12,
+      "team": 10,
+      "care": 8
+     },
+     "next": "end"
+    }
+   ]
+  }
+ },
+ "fee": 2.5,
+ "skill": "Choose between cash and stock, and tell a board what the deal does to them",
+ "toy": "Kestrel Tools buys Dunmore Pumps",
+ "ending": {
+  "text": "The deal is signed: half cash, half stock, with a collar and $25M of synergies in the plan. The stock is $37 at closing. Nobody has to renegotiate. Maya builds the next model alone.",
+  "lesson": "EPS tells you what a deal does to one number. The payment decides who owns the company, who carries the risk and who sleeps at night.",
+  "history": "Buyers that pay with stock often see their share price drop on the day of the news, partly because investors ask why the company is selling its own shares. Collars and fixed ratios exist because months pass between signing and closing."
+ }
+}

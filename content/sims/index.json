@@ -1,5 +1,185 @@
 [
  {
+  "id": "job-core",
+  "kind": "job",
+  "title": "The ferry decision",
+  "year": 2026,
+  "role": "Summer intern, first week",
+  "units": [
+   "core"
+  ],
+  "minutes": 15,
+  "blurb": "Your first week. A ferry company has one budget, two boats and a board meeting at five.",
+  "fee": 0.4,
+  "skill": "Decide if a project is worth its cost, and explain it to a board",
+  "toy": "Island Ferries, advice to the board"
+ },
+ {
+  "id": "job-accounting",
+  "kind": "job",
+  "title": "The profit that was not there",
+  "year": 2026,
+  "role": "Summer analyst, week five",
+  "units": [
+   "accounting"
+  ],
+  "minutes": 15,
+  "blurb": "Record profit, falling cash. Find out why before the bank puts its name on it.",
+  "fee": 0.6,
+  "skill": "Read three statements, find what does not fit, and ask about it",
+  "toy": "Brightwater Home, due diligence"
+ },
+ {
+  "id": "job-ev",
+  "kind": "job",
+  "title": "What does it really cost?",
+  "year": 2026,
+  "role": "Analyst, first month",
+  "units": [
+   "ev"
+  ],
+  "minutes": 15,
+  "blurb": "A chief executive says he can buy a rival for $900M. Find out what it really costs.",
+  "fee": 0.8,
+  "skill": "Go from a share price to the full cost of a company, and back",
+  "toy": "Orrin Marine and Pell Yachts, first look"
+ },
+ {
+  "id": "job-evadvanced",
+  "kind": "job",
+  "title": "The awkward footnotes",
+  "year": 2026,
+  "role": "Analyst, third month",
+  "units": [
+   "evadvanced"
+  ],
+  "minutes": 15,
+  "blurb": "A convertible, a pension hole, leases and half a joint venture. Count everything once.",
+  "fee": 1.0,
+  "skill": "Handle converts, pensions, leases and stakes without counting anything twice",
+  "toy": "Castor Rail, valuation review"
+ },
+ {
+  "id": "job-valuation",
+  "kind": "job",
+  "title": "What is a family worth?",
+  "year": 2026,
+  "role": "Analyst, second year",
+  "units": [
+   "valuation"
+  ],
+  "minutes": 15,
+  "blurb": "No share price, three sisters and one kitchen table. Work out what a private company is worth.",
+  "fee": 1.3,
+  "skill": "Pick peers, clean the numbers, and defend a range",
+  "toy": "Alder Foods, fairness of a family buyout"
+ },
+ {
+  "id": "job-dcf",
+  "kind": "job",
+  "title": "The number everybody wants to be higher",
+  "year": 2026,
+  "role": "Senior analyst",
+  "units": [
+   "dcf"
+  ],
+  "minutes": 15,
+  "blurb": "A board needs a fair value. The chairman has a number in mind. Yours is different.",
+  "fee": 1.8,
+  "skill": "Build a DCF, find what drives it, and defend it when someone leans on it",
+  "toy": "Halden Water, defense of a fair price"
+ },
+ {
+  "id": "job-merger",
+  "kind": "job",
+  "title": "Pay with what?",
+  "year": 2026,
+  "role": "Associate",
+  "units": [
+   "merger"
+  ],
+  "minutes": 15,
+  "blurb": "The price is agreed, and nobody agrees how to pay. Every choice breaks something.",
+  "fee": 2.5,
+  "skill": "Choose between cash and stock, and tell a board what the deal does to them",
+  "toy": "Kestrel Tools buys Dunmore Pumps"
+ },
+ {
+  "id": "job-lbo",
+  "kind": "job",
+  "title": "The fund's side of the table",
+  "year": 2026,
+  "role": "Associate, second year",
+  "units": [
+   "lbo"
+  ],
+  "minutes": 15,
+  "blurb": "You sit with the fund now. It needs 20% a year, and the seller wants more than that allows.",
+  "fee": 3.2,
+  "skill": "Price a buyout, size the debt, and know when to stop bidding",
+  "toy": "Fenwick Partners, purchase of Rowan Linen"
+ },
+ {
+  "id": "job-markets",
+  "kind": "job",
+  "title": "Four hundred million by Friday",
+  "year": 2026,
+  "role": "Senior associate, capital markets",
+  "units": [
+   "markets"
+  ],
+  "minutes": 15,
+  "blurb": "Raise $400M, set a price, and stand on the trading floor when it opens.",
+  "fee": 4.0,
+  "skill": "Split a raise between debt and equity, price it, and handle the first day",
+  "toy": "Solva Grid, stock market listing"
+ },
+ {
+  "id": "job-pitch",
+  "kind": "job",
+  "title": "Two minutes with the committee",
+  "year": 2026,
+  "role": "Vice president",
+  "units": [
+   "pitch"
+  ],
+  "minutes": 15,
+  "blurb": "One boring company, one real idea, five people who have heard it all before.",
+  "fee": 5.0,
+  "skill": "Find an idea, test it, and defend it to people who doubt it",
+  "toy": "Lantern Lifts, stock idea of the year"
+ },
+ {
+  "id": "job-sellside",
+  "kind": "job",
+  "title": "Selling the toy factory",
+  "year": 2026,
+  "role": "Vice president, second year",
+  "units": [
+   "sellside"
+  ],
+  "minutes": 15,
+  "blurb": "Your first sale. Five buyers, a secret in the paint, and two very different offers.",
+  "fee": 7.5,
+  "skill": "Run a sale from the first call to the last signature",
+  "toy": "Bellwether Toys, sale of the company"
+ },
+ {
+  "id": "job-levfin",
+  "kind": "job",
+  "title": "The promise",
+  "year": 2026,
+  "role": "Director, leveraged finance",
+  "units": [
+   "levfin"
+  ],
+  "minutes": 15,
+  "blurb": "You promise $750M of loans on behalf of the bank. Then the market moves.",
+  "fee": 11,
+  "skill": "Size, structure and stand behind the debt for a buyout",
+  "toy": "Corvid Packaging, buyout financing"
+ },
+ {
   "id": "hilton",
   "title": "Hilton: the best buyout, eventually",
   "year": 2007,

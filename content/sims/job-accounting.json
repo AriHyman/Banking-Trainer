@@ -1,0 +1,426 @@
+{
+ "id": "job-accounting",
+ "kind": "job",
+ "title": "The profit that was not there",
+ "year": 2026,
+ "role": "Summer analyst, week five",
+ "intro": "**Brightwater Home** sells furniture online. It wants Larch & Rowe to help it raise money. Before the bank puts its name on anything, somebody has to read the accounts properly.\n\nThat is you. You have until tomorrow morning.",
+ "units": [
+  "accounting"
+ ],
+ "start": "n1",
+ "meters": [
+  {
+   "id": "trust",
+   "label": "Client trust",
+   "start": 50
+  },
+  {
+   "id": "team",
+   "label": "Your team's trust",
+   "start": 50
+  },
+  {
+   "id": "care",
+   "label": "Accuracy",
+   "start": 50
+  }
+ ],
+ "nodes": {
+  "n1": {
+   "title": "9:05 a.m. Something is odd",
+   "from": [
+    "Marcus Webb",
+    "vice president"
+   ],
+   "text": "Profit went from $40M to **$60M**. Everybody is excited. I would like you to be less excited than everybody. Here is the year. Where did the cash go?",
+   "tasks": [
+    {
+     "t": "num",
+     "id": "job-accounting-e1",
+     "q": "Net income is $60M, depreciation $18M, receivables rose by $46M, inventory rose by $30M and payables rose by $8M. What is cash flow from operations, in $M?",
+     "answer": 10,
+     "tol": 0.1,
+     "unit": "$M",
+     "steps": [
+      "$60M + $18M = $78M",
+      "$78M - $46M - $30M + $8M = $10M"
+     ],
+     "why": "$60M of profit became $10M of cash. That is not proof of anything. It is a reason to look."
+    },
+    {
+     "t": "spot",
+     "id": "job-accounting-e2",
+     "q": "You put two years side by side. Tap the number that worries you most.",
+     "table": {
+      "head": [
+       "$M",
+       "Last year",
+       "This year"
+      ],
+      "rows": [
+       [
+        "Revenue",
+        "500",
+        "560"
+       ],
+       [
+        "Receivables",
+        "41",
+        "87"
+       ],
+       [
+        "Payables",
+        "60",
+        "68"
+       ],
+       [
+        "Marketing",
+        "50",
+        "55"
+       ]
+      ]
+     },
+     "answer": [
+      1,
+      2
+     ],
+     "fix": "Receivables doubled while sales rose 12%",
+     "why": "If you sell 12% more, customers should owe you about 12% more. They owe 112% more."
+    }
+   ],
+   "choices": [
+    {
+     "label": "Ask for the receivables list by customer and date",
+     "result": "The company is slow to answer. That tells you something too.",
+     "effects": {
+      "trust": -2,
+      "team": 8,
+      "care": 14
+     },
+     "next": "n2"
+    },
+    {
+     "label": "Write \"strong growth, cash timing effects\" and move on",
+     "result": "Marcus writes back one word: \"Which?\"",
+     "effects": {
+      "trust": 4,
+      "team": -12,
+      "care": -10
+     },
+     "next": "n2"
+    }
+   ]
+  },
+  "n2": {
+   "title": "1:30 p.m. The list arrives",
+   "from": [
+    "Theo Brandt",
+    "finance chief, Brightwater"
+   ],
+   "text": "Here is what you asked for. As you can see, everything is normal. We signed a big hotel chain in December. They take delivery in **March**, but the contract is signed, so of course we booked it.",
+   "tasks": [
+    {
+     "t": "mcq",
+     "id": "job-accounting-e3",
+     "q": "Brightwater booked $40M of revenue in December for furniture that will be delivered in March. What is right?",
+     "choices": [
+      "Fine. The contract is signed.",
+      "Fine, if the customer is reliable.",
+      "Not yet. Revenue counts when the goods are delivered.",
+      "Fine, if tax was paid."
+     ],
+     "answer": 2,
+     "why": "A signature is a promise. Nothing was delivered, so nothing was earned."
+    },
+    {
+     "t": "stmt",
+     "id": "job-accounting-e4",
+     "q": "Undo the early sale: revenue falls by $40, and the $24 of cost that went with it goes back to inventory. The customer has paid nothing. Tax is 25%, and the tax already paid is refunded at once.",
+     "lines": [
+      {
+       "s": "IS",
+       "label": "Pre-tax income",
+       "answer": -16
+      },
+      {
+       "s": "IS",
+       "label": "Net income",
+       "answer": -12
+      },
+      {
+       "s": "CFS",
+       "label": "Change in receivables",
+       "answer": 40
+      },
+      {
+       "s": "CFS",
+       "label": "Change in inventory",
+       "answer": -24
+      },
+      {
+       "s": "CFS",
+       "label": "Change in cash",
+       "answer": 4
+      },
+      {
+       "s": "BS",
+       "label": "Cash",
+       "answer": 4,
+       "side": "A"
+      },
+      {
+       "s": "BS",
+       "label": "Accounts receivable",
+       "answer": -40,
+       "side": "A"
+      },
+      {
+       "s": "BS",
+       "label": "Inventory",
+       "answer": 24,
+       "side": "A"
+      },
+      {
+       "s": "BS",
+       "label": "Retained earnings",
+       "answer": -12,
+       "side": "LE"
+      }
+     ],
+     "why": "Pre-tax profit falls by $16. Inventory comes back, the receivable goes away, and cash rises by the tax. The hole in profit is $12."
+    }
+   ],
+   "choices": [
+    {
+     "label": "Tell Theo that he has committed fraud",
+     "result": "He ends the call and phones Dana. It may be a mistake. You do not know yet, and now it is harder to find out.",
+     "effects": {
+      "trust": -18,
+      "team": -12,
+      "care": 2
+     },
+     "next": "n3"
+    },
+    {
+     "label": "Ask Theo calmly to walk you through the delivery papers",
+     "result": "There are none. He says he will \"look into it\". You write down the time and what was said.",
+     "effects": {
+      "trust": -4,
+      "team": 10,
+      "care": 14
+     },
+     "next": "n3"
+    }
+   ]
+  },
+  "n3": {
+   "title": "4:10 p.m. The depreciation line",
+   "from": [
+    "Priya Nair",
+    "associate"
+   ],
+   "text": "While you were on that: their vans. They used to write them off over **5 years**. This year they changed it to **8**. The note is on page 61. Is that worth anything?",
+   "tasks": [
+    {
+     "t": "num",
+     "id": "job-accounting-e5",
+     "q": "The vans cost $80M with no value at the end. How much lower is the yearly depreciation at 8 years than at 5 years, in $M?",
+     "answer": 6,
+     "tol": 0.05,
+     "unit": "$M",
+     "steps": [
+      "$80M / 5 = $16M",
+      "$80M / 8 = $10M",
+      "Difference = $6M"
+     ],
+     "why": "$6M more profit, and not one more sofa sold."
+    },
+    {
+     "t": "chain",
+     "id": "job-accounting-e6",
+     "q": "Vans are now written off over 8 years, not 5. Books and tax use the same method. What happens this year?",
+     "links": [
+      {
+       "label": "Net income",
+       "choices": [
+        "up",
+        "down",
+        "no change"
+       ],
+       "answer": 0,
+       "note": "A smaller expense."
+      },
+      {
+       "label": "Tax paid",
+       "choices": [
+        "up",
+        "down",
+        "no change"
+       ],
+       "answer": 0,
+       "note": "More taxable profit."
+      },
+      {
+       "label": "Cash",
+       "choices": [
+        "up",
+        "down",
+        "no change"
+       ],
+       "answer": 1,
+       "note": "Only the tax changed, and it went up."
+      }
+     ],
+     "why": "Higher profit, less cash. This is why bankers read the notes."
+    },
+    {
+     "t": "num",
+     "id": "job-accounting-e7",
+     "q": "Reported net income is $60M. Take away $12M for the early sale and $4.5M after tax for the vans. What was profit really, in $M?",
+     "answer": 43.5,
+     "tol": 0.2,
+     "unit": "$M",
+     "steps": [
+      "$60M - $12M - $4.5M = $43.5M"
+     ],
+     "why": "Up 9% from $40M, not up 50%. Still a decent company. Just not the one in the presentation."
+    }
+   ],
+   "choices": [
+    {
+     "label": "Put both items on one page: what, how much, where you found it",
+     "result": "Marcus reads it standing up. \"Page 61. You read page 61.\" He sits down.",
+     "effects": {
+      "trust": 0,
+      "team": 16,
+      "care": 14
+     },
+     "next": "n4"
+    },
+    {
+     "label": "Mention the sale but skip the vans, since the rule allows it",
+     "result": "It is allowed. It also explains part of the growth, and Marcus finds it himself that evening.",
+     "effects": {
+      "trust": 0,
+      "team": -8,
+      "care": -8
+     },
+     "next": "n4"
+    }
+   ]
+  },
+  "n4": {
+   "title": "6:45 p.m. Dana's office",
+   "from": [
+    "Dana Reyes",
+    "managing director"
+   ],
+   "text": "I have known this client for eleven years. I also know what happens to banks that sell a story like that. Give me your view. Short.",
+   "tasks": [
+    {
+     "t": "dial",
+     "id": "job-accounting-e8",
+     "q": "First, show her what the company could honestly say. Set the growth and margin for next year so that profit reaches at least $48M with no tricks, and without promising more than the company has ever done.",
+     "inputs": [
+      {
+       "cell": "B1",
+       "label": "Sales growth",
+       "min": 0,
+       "max": 30,
+       "step": 1,
+       "start": 25,
+       "unit": "%"
+      },
+      {
+       "cell": "B2",
+       "label": "Net margin on sales",
+       "min": 5,
+       "max": 12,
+       "step": 0.1,
+       "start": 11,
+       "unit": "%"
+      }
+     ],
+     "cells": {
+      "B3": "=520*(1+B1/100)",
+      "B4": "=B3*B2/100"
+     },
+     "out": [
+      {
+       "cell": "B3",
+       "label": "Sales next year",
+       "unit": "$M"
+      },
+      {
+       "cell": "B4",
+       "label": "Net income",
+       "unit": "$M"
+      }
+     ],
+     "checks": [
+      {
+       "label": "Net income is at least $48M",
+       "f": "=IF(B4>=48,1,0)"
+      },
+      {
+       "label": "Growth is no higher than this year's true 4%",
+       "f": "=IF(B1<=4,1,0)"
+      },
+      {
+       "label": "Margin is no higher than 9%",
+       "f": "=IF(B2<=9,1,0)"
+      }
+     ],
+     "answer": [
+      4,
+      8.9
+     ],
+     "why": "True sales were $520M, up 4%. Within those limits $48M is just possible. It is a duller story, and it will still be true next year."
+    },
+    {
+     "t": "order",
+     "id": "job-accounting-e9",
+     "q": "Put your three sentences to Dana in the best order.",
+     "items": [
+      "Real profit is about $43M, not $60M",
+      "$40M of sales was booked before delivery, and van lives were stretched",
+      "They should fix the accounts before we show them to any investor"
+     ],
+     "why": "What, why, what to do. A busy person can stop listening after any sentence and still have the most important part."
+    }
+   ],
+   "choices": [
+    {
+     "label": "\"It is mostly fine. We could put it in a footnote.\"",
+     "result": "\"A forty million dollar footnote,\" she says. She calls Marcus in.",
+     "effects": {
+      "trust": -6,
+      "team": -16,
+      "care": -16
+     },
+     "next": "end"
+    },
+    {
+     "label": "\"We should not go out with these numbers. They restate first, or we step back.\"",
+     "result": "She looks at you for a while. \"Agreed. I will call him myself.\" It costs the bank a fee this year.",
+     "effects": {
+      "trust": 6,
+      "team": 16,
+      "care": 14
+     },
+     "next": "end"
+    }
+   ],
+   "asks": "What do you recommend?"
+  }
+ },
+ "fee": 0.6,
+ "skill": "Read three statements, find what does not fit, and ask about it",
+ "toy": "Brightwater Home, due diligence",
+ "ending": {
+  "text": "Brightwater corrects its accounts. The finance chief leaves. Four months later the company comes back with smaller numbers that everyone believes, and raises the money. Dana introduces you to a client as \"the one who reads page 61\".",
+  "lesson": "When profit rises and cash does not, ask what is waiting on the balance sheet, and why.",
+  "history": "Checking a client's numbers is called **due diligence**, and banks can be sued if they sell securities on accounts they should have questioned. Booking sales too early is one of the most common problems that regulators find. Most cases start as pressure to hit a target, and not as a plan to steal."
+ }
+}

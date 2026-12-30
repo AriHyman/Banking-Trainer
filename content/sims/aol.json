@@ -51,19 +51,49 @@
      ]
     ]
    },
-   "ask": {
-    "t": "num",
-    "id": "sim-aol-e1",
-    "q": "In this example Time Warner brings $8B of the combined $10B of EBITDA. AOL holders get 55%. How many points above its EBITDA contribution is AOL?",
-    "answer": 35,
-    "tol": 0.1,
-    "unit": "",
-    "steps": [
-     "AOL brings 2 / 10 = 20%",
-     "55 - 20 = 35 points"
-    ],
-    "why": "The gap has to be paid for by growth. The EBITDA figures are rounded for the exercise."
-   },
+   "tasks": [
+    {
+     "t": "num",
+     "id": "sim-aol-e1",
+     "q": "In this example Time Warner brings $8B of the combined $10B of EBITDA. AOL holders get 55%. How many points above its EBITDA contribution is AOL?",
+     "answer": 35,
+     "tol": 0.1,
+     "unit": "",
+     "steps": [
+      "AOL brings 2 / 10 = 20%",
+      "55 - 20 = 35 points"
+     ],
+     "why": "The gap has to be paid for by growth. The EBITDA figures are rounded for the exercise."
+    },
+    {
+     "t": "bucket",
+     "id": "sim-aol-e21",
+     "q": "What does each side really bring? Sort it.",
+     "why": "One side brings cash today. The other brings hope, and hope gets 55%.",
+     "buckets": [
+      "Mostly AOL",
+      "Mostly Time Warner"
+     ],
+     "items": [
+      [
+       "A very high share price",
+       0
+      ],
+      [
+       "Cable systems, films and magazines",
+       1
+      ],
+      [
+       "Most of the cash flow",
+       1
+      ],
+      [
+       "A promise of fast growth",
+       0
+      ]
+     ]
+    }
+   ],
    "choices": [
     {
      "label": "Show the board the contribution page first",
@@ -91,19 +121,68 @@
   "n2": {
    "title": "What is AOL worth?",
    "text": "Your holders will be paid in AOL shares, so they are buying AOL. At today's price it trades on well over 100 times earnings. A senior director says the market has decided, and the market is always right.",
-   "ask": {
-    "t": "mcq",
-    "id": "sim-aol-e2",
-    "q": "Why does a very high P/E help AOL do this deal?",
-    "choices": [
-     "It lets AOL borrow more cheaply from banks.",
-     "Each AOL share buys more of Time Warner's earnings, so the deal can lift AOL's EPS.",
-     "It lowers the goodwill that AOL must record.",
-     "It means AOL will pay less tax after closing."
-    ],
-    "answer": 1,
-    "why": "Stock is a currency. An expensive one buys a lot."
-   },
+   "tasks": [
+    {
+     "t": "mcq",
+     "id": "sim-aol-e2",
+     "q": "Why does a very high P/E help AOL do this deal?",
+     "choices": [
+      "It lets AOL borrow more cheaply from banks.",
+      "Each AOL share buys more of Time Warner's earnings, so the deal can lift AOL's EPS.",
+      "It lowers the goodwill that AOL must record.",
+      "It means AOL will pay less tax after closing."
+     ],
+     "answer": 1,
+     "why": "Stock is a currency. An expensive one buys a lot."
+    },
+    {
+     "t": "dial",
+     "id": "sim-aol-e22",
+     "q": "AOL has a P/E of 100 at $73 (example). Suppose its earnings double. How low can the P/E go before your holders lose more than 20% of the price?",
+     "why": "Even if earnings double, the market must still pay 40 times. Your holders carry that bet.",
+     "inputs": [
+      {
+       "cell": "B1",
+       "label": "New P/E",
+       "min": 10,
+       "max": 100,
+       "step": 1,
+       "start": 20,
+       "unit": "x"
+      }
+     ],
+     "cells": {
+      "B2": "=73/100*2",
+      "B3": "=B1*B2",
+      "B4": "=(B3/73-1)*100"
+     },
+     "out": [
+      {
+       "cell": "B3",
+       "label": "AOL share price",
+       "unit": "$"
+      },
+      {
+       "cell": "B4",
+       "label": "Change",
+       "unit": "%"
+      }
+     ],
+     "checks": [
+      {
+       "label": "The price falls by 20% at most",
+       "f": "=IF(B4>=-20.01,1,0)"
+      },
+      {
+       "label": "The P/E is the lowest that works",
+       "f": "=IF(B1<=40,1,0)"
+      }
+     ],
+     "answer": [
+      40
+     ]
+    }
+   ],
    "choices": [
     {
      "label": "Run a DCF on AOL and show what growth the price needs",
@@ -131,20 +210,55 @@
   "n3": {
    "title": "How will you be paid?",
    "text": "The deal could take a year to clear regulators. AOL wants a fixed number of shares: 1.5 for each of yours.\n\nWhat protection do you ask for?",
-   "ask": {
-    "t": "num",
-    "id": "sim-aol-e3",
-    "q": "You get 1.5 AOL shares for each of yours. AOL falls from $73 to $47 before closing. How much value per Time Warner share is lost?",
-    "answer": 39,
-    "tol": 0.1,
-    "unit": "$",
-    "steps": [
-     "1.5 × 73 = 109.50",
-     "1.5 × 47 = 70.50",
-     "109.50 - 70.50 = 39.00"
-    ],
-    "why": "A fixed ratio passes every fall straight to your holders. Prices here are close to the real ones but rounded."
-   },
+   "tasks": [
+    {
+     "t": "num",
+     "id": "sim-aol-e3",
+     "q": "You get 1.5 AOL shares for each of yours. AOL falls from $73 to $47 before closing. How much value per Time Warner share is lost?",
+     "answer": 39,
+     "tol": 0.1,
+     "unit": "$",
+     "steps": [
+      "1.5 × 73 = 109.50",
+      "1.5 × 47 = 70.50",
+      "109.50 - 70.50 = 39.00"
+     ],
+     "why": "A fixed ratio passes every fall straight to your holders. Prices here are close to the real ones but rounded."
+    },
+    {
+     "t": "num",
+     "id": "sim-aol-e23",
+     "q": "AOL falls to $47. How many AOL shares per Time Warner share would keep the original value of 1.5 x $73?",
+     "why": "That is what a fixed-value deal would have required. AOL's own holders would have been diluted much more.",
+     "answer": 2.33,
+     "tol": 0.02,
+     "unit": "",
+     "steps": [
+      "1.5 x $73 = $109.50",
+      "$109.50 / $47 = 2.33"
+     ]
+    },
+    {
+     "t": "match",
+     "id": "sim-aol-e24",
+     "q": "Who carries the risk if AOL falls before closing?",
+     "why": "The protection exists. Somebody has to ask for it while the other side still wants to sign.",
+     "pairs": [
+      [
+       "Fixed number of shares",
+       "Time Warner holders"
+      ],
+      [
+       "Fixed dollar value",
+       "AOL holders"
+      ],
+      [
+       "Fixed number, with a lower limit on value",
+       "Shared"
+      ]
+     ]
+    }
+   ],
    "choices": [
     {
      "label": "A collar: a fixed value inside a band, and a way out below it",
@@ -182,30 +296,60 @@
   "n4": {
    "title": "December 2000: the bubble has burst",
    "text": "Regulators are nearly done. Internet shares have crashed, and AOL has lost much of its value. Advertising is slowing. You can still advise the board before the last papers are signed.",
-   "ask": {
-    "t": "mcq",
-    "id": "sim-aol-e4",
-    "q": "Time Warner's own business is doing fine. Why is the deal still so much worse for its holders?",
-    "choices": [
-     "The new company must pay more tax.",
-     "They are swapping steady assets for shares whose price depended on hopes that have gone.",
-     "Regulators took part of the company.",
-     "They have to pay AOL's debts personally."
-    ],
-    "answer": 1,
-    "why": "You were always buying AOL. Now everyone can see what it was worth."
-   },
-   "choices": [
+   "tasks": [
     {
-     "label": "Push to change the split, or walk",
-     "result": "AOL threatens to sue. In the end you win a few points of ownership and an extra board seat. Not enough, but something.",
-     "effects": {
-      "value": 12,
-      "safe": 8,
-      "trust": 8
-     },
-     "next": "n5"
+     "t": "mcq",
+     "id": "sim-aol-e4",
+     "q": "Time Warner's own business is doing fine. Why is the deal still so much worse for its holders?",
+     "choices": [
+      "The new company must pay more tax.",
+      "They are swapping steady assets for shares whose price depended on hopes that have gone.",
+      "Regulators took part of the company.",
+      "They have to pay AOL's debts personally."
+     ],
+     "answer": 1,
+     "why": "You were always buying AOL. Now everyone can see what it was worth."
     },
+    {
+     "t": "chain",
+     "id": "sim-aol-e25",
+     "q": "Advertising slows, and Internet stocks fall. What happens to each?",
+     "why": "Nothing in the contract moved. Everything outside it did.",
+     "links": [
+      {
+       "label": "Value of the shares your holders will get",
+       "choices": [
+        "up",
+        "down",
+        "no change"
+       ],
+       "answer": 1,
+       "note": "They are AOL shares."
+      },
+      {
+       "label": "Number of shares they will get",
+       "choices": [
+        "up",
+        "down",
+        "no change"
+       ],
+       "answer": 2,
+       "note": "It is fixed at 1.5."
+      },
+      {
+       "label": "Their share of the new company",
+       "choices": [
+        "up",
+        "down",
+        "no change"
+       ],
+       "answer": 2,
+       "note": "Still 45%."
+      }
+     ]
+    }
+   ],
+   "choices": [
     {
      "label": "Close as agreed. A deal is a deal",
      "result": "The deal closes in January 2001. Your holders now own 45% of a company worth far less than the one they were promised.",
@@ -215,6 +359,16 @@
       "trust": -5
      },
      "next": "n5"
+    },
+    {
+     "label": "Push to change the split, or walk",
+     "result": "AOL threatens to sue. In the end you win a few points of ownership and an extra board seat. Not enough, but something.",
+     "effects": {
+      "value": 12,
+      "safe": 8,
+      "trust": 8
+     },
+     "next": "n5"
     }
    ],
    "history": "The deal closed on January 11, 2001 on the original terms."
@@ -222,34 +376,48 @@
   "n5": {
    "title": "2002: the goodwill test",
    "text": "The merged company carries a mountain of goodwill from the deal. A new accounting rule says it must be tested against value. The answer is ugly. The finance chief asks how to present it.",
-   "ask": {
-    "t": "mcq",
-    "id": "sim-aol-e5",
-    "q": "How does a $45B goodwill write-down with no tax effect move through the statements?",
-    "choices": [
-     "Net income, cash flow and cash all fall by $45B.",
-     "Net income falls by $45B, it is added back in cash flow, and goodwill and equity fall by $45B.",
-     "Only the balance sheet changes.",
-     "Debt rises by $45B to replace the lost asset."
-    ],
-    "answer": 1,
-    "why": "The cash went out, as shares, on the day of the deal. The write-down only admits it."
-   },
+   "tasks": [
+    {
+     "t": "mcq",
+     "id": "sim-aol-e5",
+     "q": "How does a $45B goodwill write-down with no tax effect move through the statements?",
+     "choices": [
+      "Net income, cash flow and cash all fall by $45B.",
+      "Net income falls by $45B, it is added back in cash flow, and goodwill and equity fall by $45B.",
+      "Only the balance sheet changes.",
+      "Debt rises by $45B to replace the lost asset."
+     ],
+     "answer": 1,
+     "why": "The cash went out, as shares, on the day of the deal. The write-down only admits it."
+    },
+    {
+     "t": "order",
+     "id": "sim-aol-e26",
+     "q": "Put the goodwill test in order.",
+     "why": "It is not a cash loss. It is an admission that the price was too high.",
+     "items": [
+      "Work out what the business is worth today",
+      "Compare that with its value on the books",
+      "Write goodwill down by the difference",
+      "Show the loss on the income statement"
+     ]
+    }
+   ],
    "choices": [
+    {
+     "label": "Spread it over a few years",
+     "result": "Auditors refuse. If the value is gone, the rules say take it now. The full write-down is announced two weeks later, with less trust.",
+     "effects": {
+      "trust": -15
+     },
+     "next": "end"
+    },
     {
      "label": "Write it down in full and explain it",
      "result": "The loss is the largest ever reported. It is also the end of the bad news from that decision. No cash leaves.",
      "effects": {
       "trust": 12,
       "safe": 3
-     },
-     "next": "end"
-    },
-    {
-     "label": "Spread it over a few years",
-     "result": "Auditors refuse. If the value is gone, the rules say take it now. The full write-down is announced two weeks later, with less trust.",
-     "effects": {
-      "trust": -15
      },
      "next": "end"
     }

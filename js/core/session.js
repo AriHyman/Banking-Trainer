@@ -109,7 +109,7 @@ export function reviewSession(state, units, n = 15, { deals = [], now = Date.now
 }
 
 /** A test across all of a unit's lessons. */
-export function checkpointSession(unit, n = 12, seed = freshSeed()) {
+export function checkpointSession(unit, n = 16, seed = freshSeed()) {
   const rng = makeRng(seed);
   const pools = shuffle(unit.lessons.filter((l) => !l.optional), rng).map((l) => shuffle(l.steps.filter(isGraded).map((s) => ({ ...s, unitId: unit.id, lessonId: l.id })), rng));
   return build('checkpoint', `${unit.title}: checkpoint`, interleave(pools).slice(0, n).map((s, i) => resolveStep(s, `${seed}:${i}`)), { unitId: unit.id, seed });

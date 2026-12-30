@@ -30,19 +30,67 @@
   "n1": {
    "title": "Late 2022: the note nobody reads",
    "text": "You hold **$91 billion** of bonds marked \"hold to maturity\". They are worth about **$15 billion** less than you paid. The accounts do not show it, except in a note. The bank has about $16 billion of equity.\n\nDeposits are shrinking, because start-ups are spending and not raising.",
-   "ask": {
-    "t": "num",
-    "id": "sim-svb-e1",
-    "q": "A $91B book has a duration of 6.2 years. Rates rise by 2.8 points more. About how much value is lost, in $B?",
-    "answer": 15.8,
-    "tol": 0.4,
-    "unit": "",
-    "steps": [
-     "6.2 × 2.8% = 17.4%",
-     "17.4% × 91 = 15.8"
-    ],
-    "why": "Duration times the change in rates gives the percentage. No borrower failed to pay."
-   },
+   "tasks": [
+    {
+     "t": "num",
+     "id": "sim-svb-e1",
+     "q": "A $91B book has a duration of 6.2 years. Rates rise by 2.8 points more. About how much value is lost, in $B?",
+     "answer": 15.8,
+     "tol": 0.4,
+     "unit": "",
+     "steps": [
+      "6.2 × 2.8% = 17.4%",
+      "17.4% × 91 = 15.8"
+     ],
+     "why": "Duration times the change in rates gives the percentage. No borrower failed to pay."
+    },
+    {
+     "t": "dial",
+     "id": "sim-svb-e21",
+     "q": "The bank has $16B of equity. With a duration of 6.2 years on $91B, how far can rates rise before the loss is as large as the equity?",
+     "why": "2.9 points. In 2022 the Fed raised rates by more than four.",
+     "inputs": [
+      {
+       "cell": "B1",
+       "label": "Rates rise by, in points",
+       "min": 0,
+       "max": 5,
+       "step": 0.1,
+       "start": 0.5,
+       "unit": "%"
+      }
+     ],
+     "cells": {
+      "B2": "=91*6.2*B1/100",
+      "B3": "=16-B2"
+     },
+     "out": [
+      {
+       "cell": "B2",
+       "label": "Loss on the bonds, $B",
+       "unit": ""
+      },
+      {
+       "cell": "B3",
+       "label": "Equity left, $B",
+       "unit": ""
+      }
+     ],
+     "checks": [
+      {
+       "label": "Nothing is left",
+       "f": "=IF(B3<=0,1,0)"
+      },
+      {
+       "label": "It is the smallest rise that does it",
+       "f": "=IF(B1<=2.95,1,0)"
+      }
+     ],
+     "answer": [
+      2.9
+     ]
+    }
+   ],
    "choices": [
     {
      "label": "Sell some bonds now, take the loss, and raise equity quietly",
@@ -80,19 +128,59 @@
   "n2": {
    "title": "Early March: a call from the ratings agency",
    "text": "Moody's is about to cut your rating, perhaps by more than one step. You have a few days. You can sell the bonds you **are** free to sell, worth $21 billion, but that would show a **$1.8 billion** loss.",
-   "ask": {
-    "t": "mcq",
-    "id": "sim-svb-e2",
-    "q": "Why not sell the \"hold to maturity\" bonds instead?",
-    "choices": [
-     "The law bans selling them.",
-     "Selling some would force the bank to mark all of them down, and show the full $15B loss.",
-     "They pay a lower rate than the others.",
-     "They belong to the depositors."
-    ],
-    "answer": 1,
-    "why": "The label holds only while you keep the promise. Break it once and the whole book goes to market value."
-   },
+   "tasks": [
+    {
+     "t": "mcq",
+     "id": "sim-svb-e2",
+     "q": "Why not sell the \"hold to maturity\" bonds instead?",
+     "choices": [
+      "The law bans selling them.",
+      "Selling some would force the bank to mark all of them down, and show the full $15B loss.",
+      "They pay a lower rate than the others.",
+      "They belong to the depositors."
+     ],
+     "answer": 1,
+     "why": "The label holds only while you keep the promise. Break it once and the whole book goes to market value."
+    },
+    {
+     "t": "chain",
+     "id": "sim-svb-e22",
+     "q": "You sell $21B of bonds at a $1.8B loss. What happens?",
+     "why": "The first line saves the bank. The third one can kill it.",
+     "links": [
+      {
+       "label": "Cash",
+       "choices": [
+        "up",
+        "down",
+        "no change"
+       ],
+       "answer": 0,
+       "note": "That is why you do it."
+      },
+      {
+       "label": "Equity",
+       "choices": [
+        "up",
+        "down",
+        "no change"
+       ],
+       "answer": 1,
+       "note": "The loss is now official."
+      },
+      {
+       "label": "Fear among customers",
+       "choices": [
+        "up",
+        "down",
+        "no change"
+       ],
+       "answer": 0,
+       "note": "They can read."
+      }
+     ]
+    }
+   ],
    "choices": [
     {
      "label": "Find the new investors first, then announce the loss and the money together",
@@ -130,36 +218,66 @@
   "n3": {
    "title": "Thursday morning: the group chat",
    "text": "A well-known investor tells his companies to pull their money. Your customers all know each other. By 11 a.m. the requests are in the billions. About 90% of deposits are above the insured limit.\n\nThe chief executive has a call with the biggest investors.",
-   "ask": {
-    "t": "mcq",
-    "id": "sim-svb-e3",
-    "q": "You are a customer with $8M at SVB. The insured limit is $250,000. Leaving costs you nothing. What do you do?",
-    "choices": [
-     "Stay, because the bonds are safe in the long run.",
-     "Leave, because if others leave first you could lose access to your money.",
-     "Stay, because the bank has more assets than debts.",
-     "Wait for the quarterly report."
-    ],
-    "answer": 1,
-    "why": "A run can be sensible for each person and a disaster for everyone. That is why insurance exists."
-   },
-   "choices": [
+   "tasks": [
     {
-     "label": "Show real numbers: cash, credit lines, new equity",
-     "result": "Some stay. It is not enough, but it slows the line. You use the hours to call the Federal Reserve.",
-     "effects": {
-      "cash": -12,
-      "faith": 10,
-      "capital": 0
-     },
-     "next": "n4"
+     "t": "mcq",
+     "id": "sim-svb-e3",
+     "q": "You are a customer with $8M at SVB. The insured limit is $250,000. Leaving costs you nothing. What do you do?",
+     "choices": [
+      "Stay, because the bonds are safe in the long run.",
+      "Leave, because if others leave first you could lose access to your money.",
+      "Stay, because the bank has more assets than debts.",
+      "Wait for the quarterly report."
+     ],
+     "answer": 1,
+     "why": "A run can be sensible for each person and a disaster for everyone. That is why insurance exists."
     },
+    {
+     "t": "bucket",
+     "id": "sim-svb-e23",
+     "q": "Which customers stay in a panic, and which leave?",
+     "why": "About 90% of SVB's deposits belonged to the second group.",
+     "buckets": [
+      "Likely to stay",
+      "Likely to leave"
+     ],
+     "items": [
+      [
+       "A family with $40,000, fully insured",
+       0
+      ],
+      [
+       "A start-up with $12M and a worried investor",
+       1
+      ],
+      [
+       "A bakery with a loan and $90,000",
+       0
+      ],
+      [
+       "A fund that can move money on its phone",
+       1
+      ]
+     ]
+    }
+   ],
+   "choices": [
     {
      "label": "Ask everyone to stay calm",
      "result": "Nothing makes people less calm. The next hour is the worst one yet.",
      "effects": {
       "cash": -25,
       "faith": -20,
+      "capital": 0
+     },
+     "next": "n4"
+    },
+    {
+     "label": "Show real numbers: cash, credit lines, new equity",
+     "result": "Some stay. It is not enough, but it slows the line. You use the hours to call the Federal Reserve.",
+     "effects": {
+      "cash": -12,
+      "faith": 10,
       "capital": 0
      },
      "next": "n4"
@@ -170,19 +288,33 @@
   "n4": {
    "title": "Thursday, 5 p.m.: the wire",
    "text": "You are almost $1 billion below zero at the central bank. The Fed will lend against good bonds, and you have plenty. But the paperwork to move them was never tested, and the transfer window closes tonight.",
-   "ask": {
-    "t": "num",
-    "id": "sim-svb-e4",
-    "q": "Deposits were $173B. $42B left on Thursday and $100B is requested for Friday. What percent would be gone in two days?",
-    "answer": 82.1,
-    "tol": 0.4,
-    "unit": "%",
-    "steps": [
-     "42 + 100 = 142",
-     "142 / 173 = 82.1%"
-    ],
-    "why": "No bank in the world keeps that much in cash."
-   },
+   "tasks": [
+    {
+     "t": "num",
+     "id": "sim-svb-e4",
+     "q": "Deposits were $173B. $42B left on Thursday and $100B is requested for Friday. What percent would be gone in two days?",
+     "answer": 82.1,
+     "tol": 0.4,
+     "unit": "%",
+     "steps": [
+      "42 + 100 = 142",
+      "142 / 173 = 82.1%"
+     ],
+     "why": "No bank in the world keeps that much in cash."
+    },
+    {
+     "t": "order",
+     "id": "sim-svb-e24",
+     "q": "To borrow from the central bank tonight, what has to happen, and in which order?",
+     "why": "The bonds were good. They were in the wrong place, and it was past the hour.",
+     "items": [
+      "Move the bonds to where the Fed can hold them",
+      "The Fed checks and values them",
+      "The Fed lends cash against them",
+      "You pay the customers who asked for money"
+     ]
+    }
+   ],
    "choices": [
     {
      "label": "Move every bond you can to the Fed",
@@ -210,6 +342,25 @@
   "n5": {
    "title": "Friday morning",
    "text": "The regulator is in the lobby. Before you hand over your badge, a young analyst asks what single rule would have saved the bank.",
+   "tasks": [
+    {
+     "t": "multi",
+     "id": "sim-svb-e25",
+     "q": "Which of these could have saved the bank a year earlier?",
+     "why": "Any one of them would have bought time. Time was all it needed.",
+     "choices": [
+      "Shorter bonds",
+      "Hedges against rising rates",
+      "Customers from more than one industry",
+      "A larger marketing team"
+     ],
+     "answers": [
+      0,
+      1,
+      2
+     ]
+    }
+   ],
    "choices": [
     {
      "label": "Match the life of what you own to the life of what you owe",

@@ -12,6 +12,7 @@ import { Icon, Rings } from './icons.js';
 import { Await, NotFound, Sources, useLoad } from './bits.js';
 import { findLesson, unitStyle, seedOf, lessonMinutes, mainLessons } from './units.js';
 import { fmt } from './numinput.js';
+import { jobId } from '../core/path.js';
 import { mastery } from '../core/progress.js';
 
 export const TopBar = ({ exit, value, label, right }) => html`<div class="topbar">${typeof exit === 'function' ? html`<button type="button" class="quit" onClick=${exit} aria-label="Leave"><${Icon} name="x" size=${22} /></button>` : html`<a class="quit" href=${exit} aria-label="Leave"><${Icon} name="x" size=${22} /></a>`}
@@ -141,7 +142,7 @@ function Lesson({ unit, lesson, next }) {
     result=${(p) => html`<${Score} ...${p} title="Lesson done" lead=${lesson.goal} ring=${html`<${Rings} value=${mastery(store, unit)} size=${112} seed=${seedOf(unit.id)} label=${`${unit.title}: ${Math.round(mastery(store, unit) * 100)}% learned`} />`}>
       ${!own && say.length > 0 && html`<section class="card"><h2>Now say it from memory</h2><p class="muted">Knowing it on a screen is not the same as saying it. Try one of these out loud.</p>
         <ul class="plain linklist">${say.map((r) => html`<li><a href=${`#/recite/${unit.id}?id=${r.id}`}><span>${r.q}</span><${Icon} name="right" /></a></li>`)}</ul></section>`}
-      <div class="row">${next ? html`<a class="btn primary big" href=${`#/lesson/${next.id}`}>Next: ${next.title}</a>` : html`<a class="btn primary big" href=${`#/checkpoint/${unit.id}`}>Take the checkpoint</a>`}<a class="btn big" href="#/">Back to the trail</a></div><//>`} />`;
+      <div class="row">${next ? html`<a class="btn primary big" href=${`#/lesson/${next.id}`}>Next: ${next.title}</a>` : html`<a class="btn primary big" href=${`#/sims/${jobId(unit.id)}`}>Take the desk</a><a class="btn big" href=${`#/checkpoint/${unit.id}`}>Take the checkpoint</a>`}<a class="btn big" href="#/">Back to the trail</a></div><//>`} />`;
 }
 
 export function CheckpointScreen({ id }) {
@@ -153,7 +154,7 @@ export function CheckpointScreen({ id }) {
   }}<//>`;
 }
 function Checkpoint({ unit, units, again }) {
-  const initial = useMemo(() => ({ ...checkpointSession(unit, 12), requeue: false }), [unit]);
+  const initial = useMemo(() => ({ ...checkpointSession(unit, 16), requeue: false }), [unit]);
   const after = units[units.indexOf(unit) + 1];
   const finish = (s) => { if (s.score >= 0.8) mainLessons(unit).forEach((l) => { if (!getState().lessons[l.id]?.done) completeLesson(l.id, s.score); }); };
   return html`<${Player} initial=${initial} unitId=${unit.id} exit=${`#/unit/${unit.id}`} onFinish=${finish} result=${({ ses, xp }) => {

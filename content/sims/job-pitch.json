@@ -1,0 +1,342 @@
+{
+ "id": "job-pitch",
+ "kind": "job",
+ "title": "Two minutes with the committee",
+ "year": 2026,
+ "role": "Vice president",
+ "intro": "A pension fund asks Larch & Rowe for **one** stock idea. You have a day, a company that nobody finds exciting, and two minutes in front of five skeptical people.\n\nThe company is **Lantern Lifts**. It makes elevators.",
+ "units": [
+  "pitch"
+ ],
+ "start": "n1",
+ "meters": [
+  {
+   "id": "trust",
+   "label": "The committee's trust",
+   "start": 50
+  },
+  {
+   "id": "team",
+   "label": "Your team's trust",
+   "start": 50
+  },
+  {
+   "id": "care",
+   "label": "Judgment",
+   "start": 50
+  }
+ ],
+ "nodes": {
+  "n1": {
+   "title": "9:00 a.m. Where is the money?",
+   "from": [
+    "Maya Chen",
+    "associate"
+   ],
+   "text": "I read everything. Lantern sells elevators for **$600M** a year at a **5%** margin, and it services them for **$400M** at **30%**. The press only writes about the new elevators.",
+   "tasks": [
+    {
+     "t": "num",
+     "id": "job-pitch-e1",
+     "q": "What share of the profit comes from service, in %?",
+     "answer": 80,
+     "tol": 0.5,
+     "unit": "%",
+     "steps": [
+      "New elevators: $600M x 5% = $30M",
+      "Service: $400M x 30% = $120M",
+      "$120M / $150M = 80%"
+     ],
+     "why": "It is a service company with a shop attached. The elevator is how it wins thirty years of repairs."
+    },
+    {
+     "t": "multi",
+     "id": "job-pitch-e2",
+     "q": "Which facts would you check to see if the service business is healthy?",
+     "choices": [
+      "How many elevators are under contract",
+      "How many customers leave each year",
+      "The design prize for the new model",
+      "Whether prices rise when contracts renew"
+     ],
+     "answers": [
+      0,
+      1,
+      3
+     ],
+     "why": "Number, loyalty, price. The prize is nice."
+    }
+   ],
+   "choices": [
+    {
+     "label": "Spend the morning on the slide design",
+     "result": "The slides are beautiful. You know nothing that the committee does not know.",
+     "effects": {
+      "trust": 0,
+      "team": -4,
+      "care": -14
+     },
+     "next": "n2"
+    },
+    {
+     "label": "Spend the morning calling six building managers",
+     "result": "Four say they have never changed the service company. One laughs: \"Change it? For what?\" You write that down.",
+     "effects": {
+      "trust": 4,
+      "team": 8,
+      "care": 16
+     },
+     "next": "n2"
+    }
+   ]
+  },
+  "n2": {
+   "title": "1:00 p.m. What does the price believe?",
+   "from": [
+    "Marcus Webb",
+    "vice president"
+   ],
+   "text": "The stock is **$48** and it earns **$4.00** a share. Its peers trade at **16 times**. So it is cheap. Everyone can see that. Why has nobody fixed it?",
+   "tasks": [
+    {
+     "t": "num",
+     "id": "job-pitch-e3",
+     "q": "What is Lantern's P/E?",
+     "answer": 12,
+     "tol": 0.05,
+     "unit": "x",
+     "steps": [
+      "$48 / $4.00 = 12x"
+     ],
+     "why": "A quarter below its peers. \"It is cheap\" is not an idea. Why it is cheap, and why that is wrong, is."
+    },
+    {
+     "t": "spot",
+     "id": "job-pitch-e4",
+     "q": "Tap the sentence that is a real thesis.",
+     "sentences": [
+      "Lantern is a great company with a strong brand.",
+      "Lantern is cheap at 12 times earnings.",
+      "The market fears that builders are slowing, but 80% of profit comes from elevators that are already in buildings, and those contracts grew 6% last year.",
+      "Elevators will always be needed."
+     ],
+     "answer": 2,
+     "fix": "It says what others believe, why they are wrong, and how you know.",
+     "why": "The others are true, and no reason to buy."
+    },
+    {
+     "t": "match",
+     "id": "job-pitch-e5",
+     "q": "Match each part of a pitch with Lantern.",
+     "pairs": [
+      [
+       "What the market believes",
+       "Fewer new buildings means falling profit"
+      ],
+      [
+       "What we believe",
+       "Service carries on and grows"
+      ],
+      [
+       "What would prove it",
+       "Contracts under service rise again in the next two reports"
+      ]
+     ],
+     "why": "If nothing could prove you wrong, you do not have a thesis."
+    }
+   ],
+   "choices": [
+    {
+     "label": "\"They read the headline number: new orders fell 9%. The service number is on page 40.\"",
+     "result": "Marcus grins. \"Of course it is on page 40.\"",
+     "effects": {
+      "trust": 6,
+      "team": 10,
+      "care": 12
+     },
+     "next": "n3"
+    },
+    {
+     "label": "\"The market is just inefficient.\"",
+     "result": "\"Then why has it not been inefficient in our favor yet?\" You have no reply.",
+     "effects": {
+      "trust": -4,
+      "team": -8,
+      "care": -8
+     },
+     "next": "n3"
+    }
+   ],
+   "asks": "Why is it cheap?"
+  },
+  "n3": {
+   "title": "4:00 p.m. What if you are wrong?",
+   "from": [
+    "Leo Park",
+    "analyst"
+   ],
+   "text": "I built two cases. Good: **$4.60** a share at **15x**. Bad: **$3.60** at **10x**. What do I do with them?",
+   "tasks": [
+    {
+     "t": "num",
+     "id": "job-pitch-e6",
+     "q": "What is the price in the good case?",
+     "answer": 69,
+     "tol": 0.1,
+     "unit": "$",
+     "steps": [
+      "$4.60 x 15 = $69"
+     ],
+     "why": "44% above $48. You do not need it to trade like its peers. 15x is still below them."
+    },
+    {
+     "t": "num",
+     "id": "job-pitch-e7",
+     "q": "What is the price in the bad case?",
+     "answer": 36,
+     "tol": 0.1,
+     "unit": "$",
+     "steps": [
+      "$3.60 x 10 = $36"
+     ],
+     "why": "25% below. $21 to win, $12 to lose."
+    },
+    {
+     "t": "dial",
+     "id": "job-pitch-e8",
+     "q": "The fund wants an expected return of at least 15%. What is the lowest chance of the good case that you must believe in?",
+     "inputs": [
+      {
+       "cell": "B1",
+       "label": "Chance of the good case",
+       "min": 0,
+       "max": 100,
+       "step": 1,
+       "start": 30,
+       "unit": "%"
+      }
+     ],
+     "cells": {
+      "B2": "=(B1*69+(100-B1)*36)/100",
+      "B3": "=(B2/48-1)*100"
+     },
+     "out": [
+      {
+       "cell": "B2",
+       "label": "Expected price",
+       "unit": "$"
+      },
+      {
+       "cell": "B3",
+       "label": "Expected return",
+       "unit": "%"
+      }
+     ],
+     "checks": [
+      {
+       "label": "Expected return is at least 15%",
+       "f": "=IF(B3>=15,1,0)"
+      },
+      {
+       "label": "The chance is no higher than needed",
+       "f": "=IF(B1<=59,1,0)"
+      }
+     ],
+     "answer": [
+      59
+     ],
+     "why": "59%. At 37% you already stop losing money on average. So you do not have to be certain. You have to be right a little more often than not, and to know it."
+    }
+   ],
+   "choices": [
+    {
+     "label": "Put the bad case in the appendix",
+     "result": "The oldest member of the committee starts to read from the back. They always do.",
+     "effects": {
+      "trust": -14,
+      "team": -6,
+      "care": -10
+     },
+     "next": "n4"
+    },
+    {
+     "label": "Put the bad case on the first page, in the same size as the good one",
+     "result": "Leo asks if that is wise. It is the reason they will listen to the rest.",
+     "effects": {
+      "trust": 12,
+      "team": 8,
+      "care": 14
+     },
+     "next": "n4"
+    }
+   ]
+  },
+  "n4": {
+   "title": "Next morning. Two minutes",
+   "from": [
+    "Edith Moreau",
+    "chair of the investment committee"
+   ],
+   "text": "Good morning. We have heard eleven ideas this month, and we bought none. You have two minutes. Then I will be unpleasant.",
+   "tasks": [
+    {
+     "t": "order",
+     "id": "job-pitch-e9",
+     "q": "Put your two minutes in order.",
+     "items": [
+      "Buy Lantern at $48. We think it is worth $69",
+      "It earns 80% of its profit from servicing elevators that are already installed",
+      "The market looks at new orders and misses that service contracts grew 6%",
+      "The next two reports will show it",
+      "If contracts shrink two quarters in a row, we are wrong, and we sell"
+     ],
+     "why": "Answer, business, difference, timing, exit."
+    },
+    {
+     "t": "mcq",
+     "id": "job-pitch-e10",
+     "q": "Edith: \"Interest rates rise, builders stop. You lose. No?\" What is the best reply?",
+     "choices": [
+      "\"Rates will not rise.\"",
+      "\"New orders would fall, and that is 20% of profit. If all of it disappeared, earnings would drop by about a fifth, and the stock is priced for worse.\"",
+      "\"Every stock has that risk.\"",
+      "\"We could look into that.\""
+     ],
+     "answer": 1,
+     "why": "Accept the point, size it, and show that the price already includes it."
+    }
+   ],
+   "choices": [
+    {
+     "label": "\"If contracts shrink twice, I will call you myself and say sell.\"",
+     "result": "She puts down her pen. \"In nineteen years nobody has offered me that call.\"",
+     "effects": {
+      "trust": 18,
+      "team": 8,
+      "care": 12
+     },
+     "next": "end"
+    },
+    {
+     "label": "\"I am very confident in this one.\"",
+     "result": "\"So were the other eleven,\" she says.",
+     "effects": {
+      "trust": -14,
+      "team": -4,
+      "care": -6
+     },
+     "next": "end"
+    }
+   ],
+   "asks": "Edith asks: \"And when do you admit that you were wrong?\""
+  }
+ },
+ "fee": 5.0,
+ "skill": "Find an idea, test it, and defend it to people who doubt it",
+ "toy": "Lantern Lifts, stock idea of the year",
+ "ending": {
+  "text": "They buy a small position. The service number is on page 38 of the next report, and it is up 7%. By autumn the stock is $61. Edith calls to ask what you do not like about it now. That is the right question.",
+  "lesson": "A pitch is a view that differs from the price, with a way to find out that you are wrong.",
+  "history": "Real elevator makers do earn much of their profit from service, and long contracts are the reason. Famous investors often say they learned more from writing down, in advance, when they would sell than from any model."
+ }
+}
