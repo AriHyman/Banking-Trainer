@@ -1,0 +1,304 @@
+{
+ "id": "project-markets",
+ "kind": "project",
+ "unit": "markets",
+ "title": "Raise $300 million by Friday",
+ "minutes": 20,
+ "blurb": "Stock, bonds or a convertible? Price all three, stress them, and advise the board.",
+ "intro": "Vela Robotics needs $300M for a factory that will add $50M a year of EBIT once it runs. Its bank agreement says debt may not go above 3.5 times EBITDA.\n\nThree bankers have pitched three answers. You have one sheet and one board meeting.",
+ "rows": 27,
+ "cols": 4,
+ "cells": {
+  "A1": "Net income, $M",
+  "B1": "120",
+  "A2": "Shares, M",
+  "B2": "60",
+  "A3": "Share price, $",
+  "B3": "$25.00",
+  "A4": "EBITDA, $M",
+  "B4": "250",
+  "A5": "Debt, $M",
+  "B5": "550",
+  "A6": "EBIT from factory, $M",
+  "B6": "50",
+  "A7": "D&A from factory, $M",
+  "B7": "15",
+  "A8": "Money needed, $M",
+  "B8": "300",
+  "A9": "Tax rate",
+  "B9": "25%",
+  "A10": "Discount on new shares",
+  "B10": "5%",
+  "A11": "Banker fee on shares",
+  "B11": "4%",
+  "A12": "Convertible premium",
+  "B12": "30%",
+  "A14": "",
+  "B14": "Stock",
+  "C14": "Bond",
+  "D14": "Convertible",
+  "A15": "Yearly rate",
+  "B15": "0%",
+  "C15": "8%",
+  "D15": "4%",
+  "A16": "Price a new share brings in, $",
+  "A17": "New shares, M",
+  "A18": "New net income",
+  "A19": "EPS, $",
+  "A20": "Change in EPS",
+  "A21": "Debt",
+  "A22": "Debt / EBITDA",
+  "A23": "Debt / EBITDA if profit falls 25%",
+  "A25": "Conversion price, $",
+  "A26": "Shares if it converts, M",
+  "A27": "EPS if it converts, $"
+ },
+ "fmt": {
+  "B3": "usd"
+ },
+ "steps": [
+  {
+   "at": "B16",
+   "f": "=B3*(1-B10)*(1-B11)",
+   "title": "What does one new share bring in?",
+   "teach": "New shares sell below the market price so that buyers show up. Then the bankers take a fee.",
+   "do": "net cash per new share.",
+   "hint": "Price, less the discount, less the fee on what is left.",
+   "why": "$22.80 from a $25 share. That gap is a real cost to today's owners.",
+   "fmt": "usd"
+  },
+  {
+   "at": "B17",
+   "f": "=B8/B16",
+   "title": "How many must you sell?",
+   "teach": "",
+   "do": "new shares needed.",
+   "hint": "Money needed over net cash per share.",
+   "why": "13.2M, about a fifth of the company.",
+   "fmt": "n2"
+  },
+  {
+   "at": "B18",
+   "f": "=$B$1+($B$6-$B$8*B15)*(1-$B$9)",
+   "title": "Net income under each plan",
+   "teach": "The factory adds EBIT. Interest at the rate in row 15 takes some back. Tax the difference. Use locks, because this row gets copied.",
+   "do": "new net income for the stock plan.",
+   "hint": "Old + (factory EBIT − money × rate) × (1 − tax).",
+   "why": "Stock keeps the most profit, because it has no interest.",
+   "fmt": "n1",
+   "fill": "C18:D18"
+  },
+  {
+   "at": "B19",
+   "f": "=B18/($B$2+B17)",
+   "title": "EPS",
+   "teach": "The bond and the convertible add no shares on day one, so their row 17 is empty.",
+   "do": "EPS for the stock plan.",
+   "hint": "New net income over old plus new shares.",
+   "why": "$2.15, $2.33 and $2.48.",
+   "fmt": "usd",
+   "fill": "C19:D19"
+  },
+  {
+   "at": "B20",
+   "f": "=B19/($B$1/$B$2)-1",
+   "title": "Against today",
+   "teach": "",
+   "do": "percentage change in EPS.",
+   "hint": "Today is $B$1/$B$2.",
+   "why": "All three help, because the factory earns more than the money costs.",
+   "fmt": "pct",
+   "fill": "C20:D20"
+  },
+  {
+   "at": "B21",
+   "f": "=$B$5",
+   "title": "Debt, with stock",
+   "teach": "",
+   "do": "debt if Vela sells shares.",
+   "hint": "It does not change.",
+   "why": "$550M.",
+   "fmt": "n0"
+  },
+  {
+   "at": "C21",
+   "f": "=$B$5+$B$8",
+   "title": "Debt, with the others",
+   "teach": "A convertible is debt until someone converts it.",
+   "do": "debt if Vela borrows.",
+   "hint": "Old debt plus the new money.",
+   "why": "$850M for both.",
+   "fmt": "n0",
+   "fill": "D21:D21"
+  },
+  {
+   "at": "B22",
+   "f": "=B21/($B$4+$B$6+$B$7)",
+   "title": "Against the bank limit",
+   "teach": "Use EBITDA with the factory running.",
+   "do": "debt over EBITDA.",
+   "hint": "EBITDA today plus factory EBIT and D&A.",
+   "why": "1.7 times with stock, 2.7 with debt. Everyone is under 3.5.",
+   "fmt": "x",
+   "fill": "C22:D22"
+  },
+  {
+   "at": "B23",
+   "f": "=B21/($B$4*(1-25%))",
+   "title": "Now a bad year",
+   "teach": "The factory is late **and** the old business falls 25%. That is exactly when limits get broken.",
+   "do": "debt over 75% of today's EBITDA.",
+   "hint": "Typing 25% is fine for a one-off stress test.",
+   "why": "2.9 times with stock. 4.5 with debt, far over the 3.5 limit.",
+   "fmt": "x",
+   "fill": "C23:D23"
+  },
+  {
+   "ex": {
+    "t": "mcq",
+    "id": "project-markets-q1",
+    "q": "What happens if Vela goes over the limit?",
+    "choices": [
+     "Nothing, as long as every interest payment is made on time.",
+     "Lenders can demand better terms, fees or their money back.",
+     "The bonds turn into shares and the debt disappears.",
+     "The stock exchange stops trading in the shares."
+    ],
+    "answer": 1,
+    "why": "Breaking a covenant is a default even when you have not missed a payment. Lenders usually agree to a waiver, for a price, at the worst possible time."
+   }
+  },
+  {
+   "at": "D25",
+   "f": "=B3*(1+B12)",
+   "title": "Look inside the convertible",
+   "teach": "Its low rate is not free. Holders can swap it for shares at a set price.",
+   "do": "find the conversion price.",
+   "hint": "Today's price plus the premium.",
+   "why": "$32.50.",
+   "fmt": "usd"
+  },
+  {
+   "at": "D26",
+   "f": "=B8/D25",
+   "title": "Shares it could become",
+   "teach": "",
+   "do": "money raised over the conversion price.",
+   "hint": "B8 / D25.",
+   "why": "9.2M, fewer than the stock plan, because the price is 30% higher.",
+   "fmt": "n2"
+  },
+  {
+   "at": "D27",
+   "f": "=(B1+B6*(1-B9))/(B2+D26)",
+   "title": "EPS if it converts",
+   "teach": "Interest stops. Shares go up.",
+   "do": "EPS after conversion.",
+   "hint": "Net income with no interest, over all shares.",
+   "why": "$2.28. Below the bond in good times. That is the true price of a 4% rate.",
+   "fmt": "usd"
+  },
+  {
+   "ex": {
+    "t": "mcq",
+    "id": "project-markets-q2",
+    "q": "Vela's sales swing a lot from year to year and it expects its share price to rise. What do you advise?",
+    "choices": [
+     "The bond, because it shows the best EPS with no new shares.",
+     "Stock or a convertible with a looser limit agreed first, since a bad year would break the current one.",
+     "Delay the factory until Vela can pay for it from its own profit.",
+     "Borrow all $300M from the bank on the existing agreement."
+    ],
+    "answer": 1,
+    "why": "Risky businesses should carry less debt. Stock is safest. A convertible suits a company that thinks its shares are cheap, but it counts as debt until it converts, so the limit must be fixed first."
+   }
+  },
+  {
+   "say": {
+    "id": "project-markets-say",
+    "q": "You have two minutes with the board. Which one, and why?",
+    "level": "advanced",
+    "topic": "Project",
+    "points": [
+     {
+      "p": "State the pick clearly",
+      "k": [
+       "recommend",
+       "stock",
+       "convertible",
+       "bond",
+       "equity"
+      ]
+     },
+     {
+      "p": "EPS rises under every plan",
+      "k": [
+       "eps",
+       "earnings per share"
+      ]
+     },
+     {
+      "p": "Debt would hit 4.5 times in a bad year",
+      "k": [
+       "4.5",
+       "bad year",
+       "downside",
+       "stress",
+       "profit falls"
+      ]
+     },
+     {
+      "p": "The limit is 3.5 times",
+      "k": [
+       "3.5",
+       "covenant",
+       "limit"
+      ]
+     },
+     {
+      "p": "Stock costs about 9% in discount and fees, and dilutes",
+      "k": [
+       "dilute",
+       "dilution",
+       "discount",
+       "fee",
+       "22.80",
+       "we net",
+       "costs us"
+      ]
+     },
+     {
+      "p": "Name the alternative and what it needs",
+      "k": [
+       "waiver",
+       "renegotiate",
+       "instead",
+       "alternative",
+       "if"
+      ]
+     }
+    ],
+    "answer": "I recommend selling stock. The factory pays for itself under all three plans, so EPS rises either way: about 8% with stock, 16% with a bond. But if the factory is late and profit falls 25%, borrowing takes us to 4.5 times EBITDA against a limit of 3.5, and lenders would control the conversation. Stock leaves us at 2.9. It costs us: we net $22.80 on a $25 share. If the board thinks our shares are cheap, the alternative is a convertible, but only after the bank loosens the limit.",
+    "follow": [
+     {
+      "q": "Why do shares often fall when a company sells stock?",
+      "a": "Investors wonder whether insiders think the price is high, and each old share now owns a smaller part."
+     },
+     {
+      "q": "Why would anyone accept 4% on the convertible?",
+      "a": "They also get the right to turn it into shares. If the stock doubles, they share in it."
+     }
+    ]
+   }
+  }
+ ],
+ "end": {
+  "start": "B3",
+  "text": "You compared three ways to raise money and gave the board a reason, not a formula.",
+  "say": "I check EPS, then debt in a bad year, then what each choice costs today's owners.",
+  "play": [
+   "Raise the share price to $40. Does stock look better?",
+   "Cut Vela's debt to 250. Would you change your advice?"
+  ]
+ }
+}

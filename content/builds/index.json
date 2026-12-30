@@ -9,6 +9,15 @@
   "steps": 7
  },
  {
+  "id": "project-core",
+  "kind": "project",
+  "title": "Two projects, one budget",
+  "unit": "core",
+  "minutes": 15,
+  "blurb": "A ferry company can fund only one of two plans. IRR and NPV disagree, and you have to choose.",
+  "steps": 10
+ },
+ {
   "id": "model-three-statement",
   "kind": "model",
   "title": "A three statement model that balances",
@@ -16,6 +25,15 @@
   "minutes": 25,
   "blurb": "Project the income statement, cash flow and balance sheet for two years, and make the check row hit zero.",
   "steps": 20
+ },
+ {
+  "id": "project-accounting",
+  "kind": "project",
+  "title": "Where did the cash go?",
+  "unit": "accounting",
+  "minutes": 20,
+  "blurb": "A company reports record profit and cannot make payroll. Rebuild its cash flow and find out why.",
+  "steps": 14
  },
  {
   "id": "model-ev-bridge",
@@ -27,12 +45,30 @@
   "steps": 11
  },
  {
+  "id": "project-ev",
+  "kind": "project",
+  "title": "What is the whole company worth?",
+  "unit": "ev",
+  "minutes": 15,
+  "blurb": "Five footnotes, one share price, and a colleague who got the wrong answer. Find enterprise value and find the mistake.",
+  "steps": 13
+ },
+ {
   "id": "model-metrics",
   "kind": "model",
   "title": "From raw statements to clean multiples",
   "unit": "evadvanced",
   "minutes": 14,
   "blurb": "Strip out a one-time cost, build EBITDA, two kinds of free cash flow, and the multiples that pair with each.",
+  "steps": 13
+ },
+ {
+  "id": "project-evadvanced",
+  "kind": "project",
+  "title": "Two bakeries, one cheap",
+  "unit": "evadvanced",
+  "minutes": 15,
+  "blurb": "Two companies with the same revenue trade at different multiples. Clean the numbers, then decide which is really cheap.",
   "steps": 13
  },
  {
@@ -45,6 +81,15 @@
   "steps": 8
  },
  {
+  "id": "project-valuation",
+  "kind": "project",
+  "title": "Draw the football field",
+  "unit": "valuation",
+  "minutes": 20,
+  "blurb": "A family wants to sell its company. Value it three ways, weigh the answers and name your price.",
+  "steps": 12
+ },
+ {
   "id": "model-dcf",
   "kind": "model",
   "title": "A full DCF, from WACC to share price",
@@ -52,6 +97,15 @@
   "minutes": 25,
   "blurb": "Build WACC with CAPM, project five years of free cash flow, find terminal value two ways, and land on a price per share.",
   "steps": 19
+ },
+ {
+  "id": "project-dcf",
+  "kind": "project",
+  "title": "Fix the broken DCF",
+  "unit": "dcf",
+  "minutes": 20,
+  "blurb": "A colleague's model says $44 a share. The stock trades at $18. Find six mistakes and repair them.",
+  "steps": 10
  },
  {
   "id": "model-merger",
@@ -63,6 +117,15 @@
   "steps": 21
  },
  {
+  "id": "project-merger",
+  "kind": "project",
+  "title": "Cash, debt or stock?",
+  "unit": "merger",
+  "minutes": 20,
+  "blurb": "One target, three ways to pay. Build all three side by side, then ask the question EPS cannot answer.",
+  "steps": 15
+ },
+ {
   "id": "model-lbo",
   "kind": "model",
   "title": "An LBO with a debt schedule",
@@ -72,6 +135,15 @@
   "steps": 24
  },
  {
+  "id": "project-lbo",
+  "kind": "project",
+  "title": "The most you can pay",
+  "unit": "lbo",
+  "minutes": 20,
+  "blurb": "The seller wants 10 times EBITDA. Work backwards from a 25% return to find your limit, then decide whether to walk.",
+  "steps": 19
+ },
+ {
   "id": "model-bond",
   "kind": "model",
   "title": "Price a bond, then decide whether to refinance it",
@@ -79,5 +151,23 @@
   "minutes": 15,
   "blurb": "Discount a bond by hand, check it with the functions, then see if paying a fee to replace it saves money.",
   "steps": 17
+ },
+ {
+  "id": "project-markets",
+  "kind": "project",
+  "title": "Raise $300 million by Friday",
+  "unit": "markets",
+  "minutes": 20,
+  "blurb": "Stock, bonds or a convertible? Price all three, stress them, and advise the board.",
+  "steps": 15
+ },
+ {
+  "id": "capstone",
+  "kind": "capstone",
+  "title": "Kestrel Coffee: the whole deal",
+  "unit": "markets",
+  "minutes": 60,
+  "blurb": "One company, one offer, every unit. Go from raw accounts to a recommendation the board can act on.",
+  "steps": 49
  }
 ]

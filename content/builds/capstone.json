@@ -1,0 +1,820 @@
+{
+ "id": "capstone",
+ "kind": "capstone",
+ "unit": "markets",
+ "title": "Kestrel Coffee: the whole deal",
+ "minutes": 60,
+ "blurb": "One company, one offer, every unit. Go from raw accounts to a recommendation the board can act on.",
+ "intro": "Kestrel Coffee Roasters trades at $24 a share. This morning Harrier Foods offered **$30**, half in cash it will borrow and half in its own stock. A private equity firm has called too.\n\nYou advise Kestrel's board. It meets tonight. By then you need clean numbers, a value from three methods, a view of what each buyer can afford, and an answer.\n\nEverything you have learned is on this one sheet. It saves after every step, so take breaks.",
+ "rows": 78,
+ "cols": 7,
+ "cells": {
+  "A1": "KESTREL, LAST YEAR ($M)",
+  "A2": "Revenue",
+  "B2": "800",
+  "A3": "Cost of goods sold",
+  "B3": "480",
+  "A4": "SG&A, all in",
+  "B4": "200",
+  "A5": "Lawsuit, one-time, in SG&A",
+  "B5": "12",
+  "A6": "D&A, in SG&A",
+  "B6": "32",
+  "A7": "Debt",
+  "B7": "350",
+  "A8": "Cash",
+  "B8": "50",
+  "A9": "Interest rate on debt",
+  "B9": "6.5%",
+  "A10": "Tax rate",
+  "B10": "25%",
+  "A11": "Share price, $",
+  "B11": "$24.00",
+  "A12": "Basic shares, M",
+  "B12": "50",
+  "A13": "Options, M",
+  "B13": "4",
+  "A14": "Strike, $",
+  "B14": "$16.00",
+  "A16": "1. CLEAN UP AND BRIDGE",
+  "A17": "Clean EBIT",
+  "A18": "Clean EBITDA",
+  "A19": "Diluted shares, M",
+  "A20": "Equity value",
+  "A21": "Enterprise value",
+  "A22": "EV / EBITDA",
+  "A24": "2. PEERS",
+  "A25": "EV / EBITDA of five peers",
+  "B25": "8.2",
+  "C25": "9.0",
+  "D25": "9.6",
+  "E25": "10.4",
+  "F25": "11.0",
+  "A26": "Median",
+  "A27": "Price from peers, $",
+  "A29": "3. DCF",
+  "A30": "Risk-free, premium, beta",
+  "B30": "4%",
+  "C30": "5%",
+  "D30": "1.1",
+  "A31": "Terminal growth",
+  "B31": "2.5%",
+  "A32": "Cost of equity",
+  "A33": "WACC",
+  "A34": "Year",
+  "B34": "0",
+  "C34": "1",
+  "D34": "2",
+  "E34": "3",
+  "F34": "4",
+  "G34": "5",
+  "A35": "Growth",
+  "C35": "7%",
+  "D35": "6%",
+  "E35": "5%",
+  "F35": "4%",
+  "G35": "3%",
+  "A36": "EBIT margin held, D&A, capex, WC",
+  "B36": "",
+  "C36": "4%",
+  "D36": "4.5%",
+  "E36": "10%",
+  "A37": "Revenue",
+  "A38": "EBIT",
+  "A39": "Unlevered free cash flow",
+  "A40": "Present value",
+  "A41": "Terminal value",
+  "A42": "Enterprise value",
+  "A43": "Price from DCF, $",
+  "A45": "4. HARRIER'S OFFER",
+  "A46": "Offer price, $",
+  "B46": "$30.00",
+  "A47": "Harrier price, shares, net income",
+  "B47": "$60.00",
+  "C47": "150",
+  "D47": "540",
+  "A48": "Part paid with debt, rate",
+  "B48": "50%",
+  "C48": "7%",
+  "A49": "Savings a year",
+  "B49": "40",
+  "A50": "Shares at the offer, M",
+  "A51": "Offer, equity value",
+  "A52": "Offer, EV / EBITDA",
+  "A53": "Kestrel net income, clean",
+  "A54": "Combined net income",
+  "A55": "Combined shares, M",
+  "A56": "Change in Harrier EPS",
+  "A57": "Value of savings at 10%",
+  "A58": "Premium paid",
+  "A59": "Most Harrier can add, $ a share",
+  "A61": "5. THE PRIVATE EQUITY FIRM",
+  "A62": "Debt x EBITDA, rate, exit multiple",
+  "B62": "6.0",
+  "C62": "8.5%",
+  "D62": "10.0",
+  "A63": "Return needed, fees",
+  "B63": "20%",
+  "C63": "30",
+  "A64": "Year",
+  "B64": "0",
+  "C64": "1",
+  "D64": "2",
+  "E64": "3",
+  "F64": "4",
+  "G64": "5",
+  "A65": "EBITDA",
+  "A66": "Cash to repay debt",
+  "A67": "Debt",
+  "A68": "Exit cash",
+  "A69": "Most equity",
+  "A70": "Most it can pay, $ a share",
+  "A72": "6. ON ONE PAGE ($ A SHARE)",
+  "A73": "Market",
+  "A74": "Peers",
+  "A75": "DCF",
+  "A76": "Private equity limit",
+  "A77": "Harrier's offer",
+  "A78": "Offer premium"
+ },
+ "fmt": {
+  "B11": "usd",
+  "B14": "usd",
+  "B25": "x",
+  "C25": "x",
+  "D25": "x",
+  "E25": "x",
+  "F25": "x",
+  "B46": "usd",
+  "B47": "usd",
+  "B62": "x",
+  "D62": "x"
+ },
+ "steps": [
+  {
+   "at": "B17",
+   "f": "=B2-B3-B4+B5",
+   "title": "Clean EBIT",
+   "teach": "Kestrel settled a lawsuit this year. It will not happen again.",
+   "do": "EBIT without the lawsuit.",
+   "hint": "Revenue less both costs, plus the one-time item.",
+   "why": "$132M, not the $120M in the accounts.",
+   "fmt": "n0"
+  },
+  {
+   "at": "B18",
+   "f": "=B17+B6",
+   "title": "Clean EBITDA",
+   "teach": "",
+   "do": "add D&A.",
+   "hint": "It was inside SG&A.",
+   "why": "$164M. Nearly everything below uses this number, which is why you fix it first.",
+   "fmt": "n0"
+  },
+  {
+   "at": "B19",
+   "f": "=B12+MAX(B13-B13*B14/B11,0)",
+   "title": "Diluted shares today",
+   "teach": "Treasury stock method, at $24.",
+   "do": "basic plus net new shares.",
+   "hint": "MAX(options − options × strike / price, 0).",
+   "why": "51.3M.",
+   "fmt": "n2"
+  },
+  {
+   "at": "B20",
+   "f": "=B19*B11",
+   "title": "Equity value",
+   "teach": "",
+   "do": "diluted shares times price.",
+   "hint": "",
+   "why": "$1,232M.",
+   "fmt": "n0"
+  },
+  {
+   "at": "B21",
+   "f": "=B20+B7-B8",
+   "title": "Enterprise value",
+   "teach": "",
+   "do": "cross the bridge.",
+   "hint": "Add debt, subtract cash.",
+   "why": "$1,532M.",
+   "fmt": "n0"
+  },
+  {
+   "at": "B22",
+   "f": "=B21/B18",
+   "title": "What the market pays today",
+   "teach": "",
+   "do": "EV over clean EBITDA.",
+   "hint": "",
+   "why": "9.3 times.",
+   "fmt": "x"
+  },
+  {
+   "ex": {
+    "t": "mcq",
+    "id": "capstone-q1",
+    "q": "Reported EBITDA is $152M. If a peer screen used it, Kestrel would look...",
+    "choices": [
+     "Cheaper than it is, at about 8.5 times EBITDA.",
+     "More expensive than it is, at about 10.1 times EBITDA.",
+     "The same, because the multiple uses enterprise value.",
+     "Unclear, because lawsuits never affect EBITDA."
+    ],
+    "answer": 1,
+    "why": "$1,532M over $152M is 10.1 times. A smaller bottom number makes the multiple bigger, and the company looks dearer than it is."
+   }
+  },
+  {
+   "at": "B26",
+   "f": "=MEDIAN(B25:F25)",
+   "title": "Peers",
+   "teach": "",
+   "do": "median peer multiple.",
+   "hint": "",
+   "why": "9.6 times, a little above Kestrel.",
+   "fmt": "x"
+  },
+  {
+   "at": "B27",
+   "f": "=(B26*B18-B7+B8)/B19",
+   "title": "Price from peers",
+   "teach": "All the way from a multiple to a share in one cell.",
+   "do": "implied share price.",
+   "hint": "(multiple × EBITDA − debt + cash) / diluted shares.",
+   "why": "About $24.83. The market has Kestrel about right as a stand-alone share.",
+   "fmt": "usd"
+  },
+  {
+   "at": "B32",
+   "f": "=B30+D30*C30",
+   "title": "Cost of equity",
+   "teach": "Row 30 holds the risk-free rate, the premium and beta, in that order.",
+   "do": "use CAPM.",
+   "hint": "Risk-free + beta × premium.",
+   "why": "9.5%.",
+   "fmt": "pct"
+  },
+  {
+   "at": "B33",
+   "f": "=B20/(B20+B7)*B32+B7/(B20+B7)*B9*(1-B10)",
+   "title": "WACC",
+   "teach": "Use market weights from the first section: equity value and debt.",
+   "do": "blend the two costs.",
+   "hint": "E/(E+D) × cost of equity + D/(E+D) × rate × (1 − tax).",
+   "why": "About 8.5%.",
+   "fmt": "pct"
+  },
+  {
+   "at": "B37",
+   "f": "=B2",
+   "title": "Set up the forecast",
+   "teach": "",
+   "do": "bring last year's revenue into year 0.",
+   "hint": "A link.",
+   "why": "Growth can now build on it.",
+   "fmt": "n0"
+  },
+  {
+   "at": "C37",
+   "f": "=B37*(1+C35)",
+   "title": "Revenue",
+   "teach": "",
+   "do": "grow it.",
+   "hint": "Each year has its own rate in row 35.",
+   "why": "Slowing from 7% to 3%.",
+   "fmt": "n0",
+   "fill": "D37:G37"
+  },
+  {
+   "at": "C38",
+   "f": "=C37*$B$17/$B$2",
+   "title": "EBIT",
+   "teach": "Hold the clean margin from last year.",
+   "do": "apply last year's clean margin.",
+   "hint": "Revenue × clean EBIT / last year's revenue. Lock both.",
+   "why": "The margin is 16.5%. Using the reported one would carry the lawsuit forward forever.",
+   "fmt": "n1",
+   "fill": "D38:G38"
+  },
+  {
+   "at": "C39",
+   "f": "=C38*(1-$B$10)+C37*($C$36-$D$36)-(C37-B37)*$E$36",
+   "title": "Unlevered free cash flow",
+   "teach": "In one cell. Row 36 gives D&A, capex and working capital as a share of revenue: C36, D36 and E36.",
+   "do": "after-tax EBIT, plus D&A less capex, less the rise in working capital.",
+   "hint": "EBIT × (1 − tax) + revenue × (D&A% − capex%) − change in revenue × WC%.",
+   "why": "From $96M to $118M.",
+   "fmt": "n1",
+   "fill": "D39:G39"
+  },
+  {
+   "at": "C40",
+   "f": "=C39/(1+$B$33)^C34",
+   "title": "Discount it",
+   "teach": "",
+   "do": "present value.",
+   "hint": "Lock WACC.",
+   "why": "Five years of cash, worth about $422M today.",
+   "fmt": "n1",
+   "fill": "D40:G40"
+  },
+  {
+   "at": "B41",
+   "f": "=G39*(1+B31)/(B33-B31)",
+   "title": "Terminal value",
+   "teach": "",
+   "do": "growth method.",
+   "hint": "Next year's cash flow.",
+   "why": "It implies about 9.7 times EBITDA, in line with the peers.",
+   "fmt": "n0"
+  },
+  {
+   "at": "B42",
+   "f": "=SUM(C40:G40)+B41/(1+B33)^G34",
+   "title": "Enterprise value",
+   "teach": "",
+   "do": "add it all up, in today's money.",
+   "hint": "Do not forget to discount the terminal value.",
+   "why": "About $1,772M.",
+   "fmt": "n0"
+  },
+  {
+   "at": "B43",
+   "f": "=(B42-B7+B8)/B19",
+   "title": "Price from the DCF",
+   "teach": "",
+   "do": "down to one share.",
+   "hint": "Bridge, then divide.",
+   "why": "About $28.67. The cash flows say the market is a bit low.",
+   "fmt": "usd"
+  },
+  {
+   "ex": {
+    "t": "mcq",
+    "id": "capstone-q2",
+    "q": "A director asks why the DCF is almost $4 above the peers. What is the best answer?",
+    "choices": [
+     "One of the two methods must contain an error.",
+     "It depends on forecasts of growth and margin that the market may not share.",
+     "A DCF includes a takeover premium and peers do not.",
+     "Peers are always too low, because the market dislikes coffee."
+    ],
+    "answer": 1,
+    "why": "The DCF believes your forecast. Peers reflect what investors pay today. About three quarters of the DCF sits in the terminal value, so small changes move it a lot."
+   }
+  },
+  {
+   "at": "B50",
+   "f": "=B12+MAX(B13-B13*B14/B46,0)",
+   "title": "Now the offer: shares",
+   "teach": "At $30 the options dilute more.",
+   "do": "diluted shares at the offer price.",
+   "hint": "Same method, with the price in B46.",
+   "why": "51.9M.",
+   "fmt": "n2"
+  },
+  {
+   "at": "B51",
+   "f": "=B50*B46",
+   "title": "What Harrier pays",
+   "teach": "",
+   "do": "offer equity value.",
+   "hint": "",
+   "why": "$1,556M.",
+   "fmt": "n0"
+  },
+  {
+   "at": "B52",
+   "f": "=(B51+B7-B8)/B18",
+   "title": "As a multiple",
+   "teach": "",
+   "do": "offer EV over EBITDA.",
+   "hint": "",
+   "why": "11.3 times. Higher than any of the five peers.",
+   "fmt": "x"
+  },
+  {
+   "at": "B53",
+   "f": "=(B17-B7*B9)*(1-B10)",
+   "title": "Kestrel's profit",
+   "teach": "Clean, after interest and tax.",
+   "do": "net income.",
+   "hint": "(EBIT − debt × rate) × (1 − tax).",
+   "why": "$82M.",
+   "fmt": "n1"
+  },
+  {
+   "at": "B54",
+   "f": "=D47+B53+(B49-B51*B48*C48)*(1-B10)",
+   "title": "Combined net income",
+   "teach": "Harrier's profit is in D47. The debt share is B48 and its rate is C48. Harrier keeps Kestrel's old debt in place.",
+   "do": "both profits, plus savings less new interest, after tax.",
+   "hint": "D47 + B53 + (savings − price × debt% × rate) × (1 − tax).",
+   "why": "To keep it short, new amortization is left out. In a full model it would lower this.",
+   "fmt": "n1"
+  },
+  {
+   "at": "B55",
+   "f": "=C47+B51*(1-B48)/B47",
+   "title": "Combined shares",
+   "teach": "",
+   "do": "Harrier's shares plus the new ones.",
+   "hint": "Stock part of the price over Harrier's share price.",
+   "why": "163M.",
+   "fmt": "n1"
+  },
+  {
+   "at": "B56",
+   "f": "=B54/B55/(D47/C47)-1",
+   "title": "Change in Harrier's EPS",
+   "teach": "",
+   "do": "accretion or dilution.",
+   "hint": "New EPS over old EPS, minus 1.",
+   "why": "About +4%. Harrier's shareholders will not object.",
+   "fmt": "pct"
+  },
+  {
+   "at": "B57",
+   "f": "=B49*(1-B10)/10%",
+   "title": "What the savings are worth",
+   "teach": "Treat them as lasting forever, at a 10% cost of capital.",
+   "do": "after-tax savings over 10%.",
+   "hint": "",
+   "why": "$300M.",
+   "fmt": "n0"
+  },
+  {
+   "at": "B58",
+   "f": "=B51-B20",
+   "title": "The premium",
+   "teach": "",
+   "do": "offer equity value less market equity value.",
+   "hint": "",
+   "why": "$324M.",
+   "fmt": "n0"
+  },
+  {
+   "at": "B59",
+   "f": "=(B57-B58)/B50",
+   "title": "How much more can Harrier pay?",
+   "teach": "If savings are the only gain, this is the room left per share.",
+   "do": "savings value less premium, per share.",
+   "hint": "",
+   "why": "About −$0.46. If you believe the market price, Harrier is already paying away all of the savings. If you believe the DCF, it still has room.",
+   "fmt": "usd"
+  },
+  {
+   "ex": {
+    "t": "mcq",
+    "id": "capstone-q3",
+    "q": "What does that tell Kestrel's board about its bargaining power?",
+    "choices": [
+     "Harrier can easily pay $40, since the deal lifts its EPS.",
+     "There is a little room at most, so push hard on certainty and small gains in price.",
+     "The offer is a trap, because the premium is higher than the savings.",
+     "None of it matters, since only the peers set the price."
+    ],
+    "answer": 1,
+    "why": "The offer gives Kestrel's owners about all of the savings. You can ask for a bit more, but a demand for $40 would end the talks."
+   }
+  },
+  {
+   "at": "B65",
+   "f": "=B18",
+   "title": "The other bidder: EBITDA",
+   "teach": "",
+   "do": "bring clean EBITDA into year 0.",
+   "hint": "A link.",
+   "why": "Same company, different buyer.",
+   "fmt": "n1"
+  },
+  {
+   "at": "C65",
+   "f": "=B65*C37/B37",
+   "title": "Grow it with your forecast",
+   "teach": "Use the revenue forecast you already made.",
+   "do": "EBITDA growing at the pace of revenue.",
+   "hint": "Last year × this year's revenue / last year's revenue.",
+   "why": "One forecast, used by both buyers.",
+   "fmt": "n1",
+   "fill": "D65:G65"
+  },
+  {
+   "at": "B67",
+   "f": "=B18*B62",
+   "title": "Its debt",
+   "teach": "",
+   "do": "opening debt.",
+   "hint": "EBITDA times turns.",
+   "why": "$984M. The old $350M gets repaid at closing.",
+   "fmt": "n1"
+  },
+  {
+   "at": "C66",
+   "f": "=C39-B67*$C$62*(1-$B$10)",
+   "title": "Cash to repay debt",
+   "teach": "A shortcut. You already have unlevered free cash flow. Take off interest **after tax**.",
+   "do": "unlevered free cash flow less after-tax interest on opening debt.",
+   "hint": "Row 39 − last year's debt × locked rate × (1 − tax).",
+   "why": "The link between a DCF and an LBO in one formula.",
+   "fmt": "n1",
+   "fill": "D66:G66"
+  },
+  {
+   "at": "C67",
+   "f": "=B67-C66",
+   "title": "Pay it down",
+   "teach": "",
+   "do": "closing debt.",
+   "hint": "",
+   "why": "Down to about $732M by year 5.",
+   "fmt": "n1",
+   "fill": "D67:G67"
+  },
+  {
+   "at": "B68",
+   "f": "=G65*D62-G67",
+   "title": "Cash at exit",
+   "teach": "",
+   "do": "exit value less debt.",
+   "hint": "Year 5 EBITDA × exit multiple.",
+   "why": "About $1,361M.",
+   "fmt": "n0"
+  },
+  {
+   "at": "B69",
+   "f": "=B68/(1+B63)^G64",
+   "title": "Most equity it can put in",
+   "teach": "",
+   "do": "discount at the return it needs.",
+   "hint": "Five years at 20%.",
+   "why": "About $547M.",
+   "fmt": "n0"
+  },
+  {
+   "at": "B70",
+   "f": "=(B69+B67-C63-B7+B8+B13*B14)/(B12+B13)",
+   "title": "Its limit per share",
+   "teach": "Equity plus debt, less fees, less Kestrel's net debt, gives what is left for shareholders. Then share it out. A neat trick: all options are in the money, so add the strike money and divide by **all** shares, options included.",
+   "do": "most the firm can pay per share.",
+   "hint": "(equity + debt − fees − old debt + cash + options × strike) / (basic + options).",
+   "why": "About $23.42, below today's price.",
+   "fmt": "usd"
+  },
+  {
+   "ex": {
+    "t": "mcq",
+    "id": "capstone-q4",
+    "q": "Why can Harrier pay so much more than the private equity firm?",
+    "choices": [
+     "Harrier has cheaper lawyers and lower fees.",
+     "Harrier gets savings and needs a lower return than 20%.",
+     "The private equity firm is not allowed to use debt above 6 times.",
+     "Harrier's share price is higher than Kestrel's."
+    ],
+    "answer": 1,
+    "why": "A company in the same industry can cut costs and has a lower cost of capital. A fund with a 20% target and no savings usually loses a contest like this."
+   }
+  },
+  {
+   "at": "B73",
+   "f": "=B11",
+   "title": "The one-page summary",
+   "teach": "Boards want one page. Bring each number down.",
+   "do": "today's price.",
+   "hint": "A link.",
+   "why": "",
+   "fmt": "usd"
+  },
+  {
+   "at": "B74",
+   "f": "=B27",
+   "title": "Peers",
+   "teach": "",
+   "do": "price from peers.",
+   "hint": "A link.",
+   "why": "A view of value as a small shareholder sees it.",
+   "fmt": "usd"
+  },
+  {
+   "at": "B75",
+   "f": "=B43",
+   "title": "DCF",
+   "teach": "",
+   "do": "price from the DCF.",
+   "hint": "A link.",
+   "why": "The value if your forecast comes true and you stay independent.",
+   "fmt": "usd"
+  },
+  {
+   "at": "B76",
+   "f": "=B70",
+   "title": "Private equity",
+   "teach": "",
+   "do": "the fund's limit.",
+   "hint": "A link.",
+   "why": "A floor that is below the market.",
+   "fmt": "usd"
+  },
+  {
+   "at": "B77",
+   "f": "=B46",
+   "title": "The offer",
+   "teach": "",
+   "do": "Harrier's price.",
+   "hint": "A link.",
+   "why": "Above every line on the page.",
+   "fmt": "usd"
+  },
+  {
+   "at": "B78",
+   "f": "=B77/B73-1",
+   "title": "Premium",
+   "teach": "",
+   "do": "offer over market, minus 1.",
+   "hint": "",
+   "why": "25%.",
+   "fmt": "pct"
+  },
+  {
+   "ex": {
+    "t": "mcq",
+    "id": "capstone-q5",
+    "q": "Half of the price is in Harrier stock. What should the board insist on?",
+    "choices": [
+     "Nothing. Stock and cash are worth the same on the day of signing.",
+     "Protection if Harrier's shares fall before closing, and a hard look at Harrier's own value.",
+     "That Harrier swap the stock for its own bonds.",
+     "That Kestrel's owners sell the shares on the first day."
+    ],
+    "answer": 1,
+    "why": "Closing can take months. A collar sets a floor and a ceiling on value. And taking stock means making an investment in Harrier, so value Harrier too."
+   }
+  },
+  {
+   "say": {
+    "id": "capstone-say1",
+    "q": "Open the board meeting. In two minutes: what is Kestrel worth, and how do you know?",
+    "level": "advanced",
+    "topic": "Project",
+    "points": [
+     {
+      "p": "Range from about $24 to $29 a share",
+      "k": [
+       "24",
+       "25",
+       "28",
+       "29",
+       "range"
+      ]
+     },
+     {
+      "p": "Peers at 9.6 times give about $25",
+      "k": [
+       "9.6",
+       "peers",
+       "comparable"
+      ]
+     },
+     {
+      "p": "DCF gives about $28 to $29, with WACC near 8.5%",
+      "k": [
+       "dcf",
+       "discounted cash",
+       "8.5",
+       "28"
+      ]
+     },
+     {
+      "p": "Clean EBITDA is $164M, without the lawsuit",
+      "k": [
+       "164",
+       "lawsuit",
+       "one time",
+       "clean"
+      ]
+     },
+     {
+      "p": "Say what the DCF depends on",
+      "k": [
+       "depends",
+       "terminal",
+       "growth",
+       "assum",
+       "sensitive"
+      ]
+     }
+    ],
+    "answer": "On its own, Kestrel is worth about $24 to $29 a share. I started with clean EBITDA of $164M, leaving out the lawsuit. Peers trade at a median of 9.6 times, which gives just under $25, close to the market at $24. A DCF at 8.5% gives almost $29. That one rests on growth slowing to 3% and margins holding, and three quarters of it is terminal value, so I treat it as the top of the range.",
+    "follow": [
+     {
+      "q": "Which would you defend hardest?",
+      "a": "The peers for today's value, and the DCF for what we give up by selling."
+     },
+     {
+      "q": "Your WACC uses today's market value of equity. Is that circular?",
+      "a": "A little. The weights come from the market, not from my answer, so it works. Many banks use a target mix from peers."
+     }
+    ]
+   }
+  },
+  {
+   "say": {
+    "id": "capstone-say2",
+    "q": "Now the decision. Should the board take $30? Give your recommendation and defend it.",
+    "level": "advanced",
+    "topic": "Project",
+    "points": [
+     {
+      "p": "Clear recommendation: accept, after pushing for a bit more",
+      "k": [
+       "accept",
+       "recommend",
+       "take",
+       "yes"
+      ]
+     },
+     {
+      "p": "25% premium and 11.3 times EBITDA",
+      "k": [
+       "25",
+       "11.3",
+       "premium"
+      ]
+     },
+     {
+      "p": "Above peers, above the DCF",
+      "k": [
+       "above",
+       "higher than",
+       "exceeds"
+      ]
+     },
+     {
+      "p": "The private equity firm can pay only about $23",
+      "k": [
+       "23",
+       "private equity",
+       "fund",
+       "sponsor"
+      ]
+     },
+     {
+      "p": "Harrier has little room left after its savings",
+      "k": [
+       "savings",
+       "synerg",
+       "room"
+      ]
+     },
+     {
+      "p": "Protect the stock half, with a collar or more cash",
+      "k": [
+       "collar",
+       "more cash",
+       "protect",
+       "stock"
+      ]
+     },
+     {
+      "p": "Name the main risk",
+      "k": [
+       "risk",
+       "regulat",
+       "fall through",
+       "closing",
+       "if"
+      ]
+     }
+    ],
+    "answer": "I recommend that you negotiate, and be ready to accept. $30 is a 25% premium and 11.3 times EBITDA, above the peers and above our own DCF. No better bidder is likely: a fund that needs 20% can pay only about $23. Harrier's savings are worth around $300M and the premium is already $324M, so there is not much more to take. I would ask for $31, more cash, and a collar on the stock half. The biggest risk is that the deal fails to close, so I also want a break fee.",
+    "follow": [
+     {
+      "q": "What would make you say no?",
+      "a": "Proof that we can beat our own forecast, a real bid from another company, or doubts about Harrier's shares."
+     },
+     {
+      "q": "Why does Harrier's EPS rise if it pays more than the savings are worth?",
+      "a": "Because EPS tests funding, not value. Its after-tax debt costs about 5.3% and its stock about 6%, and with savings Kestrel earns more than that on the price."
+     },
+     {
+      "q": "What does the private equity call do for you if it cannot win?",
+      "a": "It keeps Harrier honest. You never tell one bidder what the other can afford."
+     }
+    ]
+   }
+  }
+ ],
+ "end": {
+  "start": "B46",
+  "text": "You took one company from raw accounts to a board decision. That is what the job is.",
+  "say": "On its own it is worth $24 to $29. The offer is $30, no one else can match it, and the buyer has little left to give. Take it, with protection on the stock.",
+  "play": [
+   "Set the offer in B46 to $34. What happens to Harrier's EPS, and to the room left in B59?",
+   "Give the private equity firm a 15% return target in B63. Can it compete now?",
+   "Take out the lawsuit add-back by setting B5 to 0. How far does every price on the last page move?"
+  ]
+ }
+}

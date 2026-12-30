@@ -1,9 +1,9 @@
 # What is left
 
-Status 2026-12-30: first half shipped. Nine units, drills, labs, games, recite, interview and one simulation work.
+Status 2026-12-30: nine units, short lessons before practice, a calculator and spreadsheet, nine guided models, nine unit projects, the Kestrel capstone, drills, labs, games, recite, interview and one simulation work.
 
 ## To do, in order
-1. **Projects** (asked for by Ari). One project at the end of each unit, plus capstones that need every unit at once: take one company from raw statements to normalized EBITDA, EV bridge, comps, DCF, merger and LBO views, financing choice, then a recommendation defended out loud.
+1. ~~Projects and capstone~~ done, in `content/builds`.
 2. **Follow the guides' own order.** Units already run 1 to 9. Inside each unit, compare the lesson order with the source order and move lessons to match. Lesson ids are saved in learners' progress, so keep ids when moving.
 3. **Teach all of it.** Audit every heading and question in the guides against lessons, not only recite items. Known thin spots:
    - lbo: minimum cash, estimating interest rates, why EBITDA multiples, multiple expansion, cash at exit have no exercise.

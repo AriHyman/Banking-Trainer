@@ -1,0 +1,292 @@
+{
+ "id": "project-merger",
+ "kind": "project",
+ "unit": "merger",
+ "title": "Cash, debt or stock?",
+ "minutes": 20,
+ "blurb": "One target, three ways to pay. Build all three side by side, then ask the question EPS cannot answer.",
+ "intro": "Summit Outdoor will pay a 30% premium for Trailhead, a boot maker worth $1,000M on its own. The CFO wants the option with the best EPS.\n\nBuild a column for each way to pay: all debt, all stock, or half and half. Then find out whether Summit's owners gain anything at all.",
+ "rows": 31,
+ "cols": 4,
+ "cells": {
+  "A1": "Summit share price, $",
+  "B1": "$40.00",
+  "A2": "Summit shares, M",
+  "B2": "100",
+  "A3": "Summit net income, $M",
+  "B3": "250",
+  "A4": "Summit EBITDA, $M",
+  "B4": "500",
+  "A5": "Summit debt, $M",
+  "B5": "800",
+  "A6": "Trailhead value alone, $M",
+  "B6": "1000",
+  "A7": "Premium",
+  "B7": "30%",
+  "A8": "Trailhead net income, $M",
+  "B8": "70",
+  "A9": "Trailhead EBITDA, $M",
+  "B9": "150",
+  "A10": "Savings a year, $M",
+  "B10": "50",
+  "A11": "Interest on new debt",
+  "B11": "7%",
+  "A12": "Tax rate",
+  "B12": "25%",
+  "A13": "Cost of capital",
+  "B13": "10%",
+  "A15": "How they pay",
+  "B15": "All debt",
+  "C15": "All stock",
+  "D15": "Half",
+  "A16": "Paid with debt",
+  "B16": "100%",
+  "C16": "0%",
+  "D16": "50%",
+  "A17": "New debt",
+  "A18": "New shares, M",
+  "A19": "Combined net income",
+  "A20": "Combined EPS, $",
+  "A21": "Change in EPS",
+  "A22": "Debt / EBITDA",
+  "A23": "Trailhead owners hold",
+  "A25": "Premium paid, $M",
+  "A26": "Value of the savings, $M",
+  "A27": "Value created for Summit, $M",
+  "A28": "Kept by Summit owners, $M",
+  "A30": "Savings needed to cover premium"
+ },
+ "fmt": {},
+ "steps": [
+  {
+   "at": "B17",
+   "f": "=$B$6*(1+$B$7)*B16",
+   "title": "New debt",
+   "teach": "The price is Trailhead's value plus the premium. You will copy each row across the three plans, so lock everything in column B.",
+   "do": "price times the share paid with debt.",
+   "hint": "$B$6*(1+$B$7), times the percentage above.",
+   "why": "The price is $1,300M whichever way you pay.",
+   "fmt": "n0",
+   "fill": "C17:D17"
+  },
+  {
+   "at": "B18",
+   "f": "=($B$6*(1+$B$7)-B17)/$B$1",
+   "title": "New shares",
+   "teach": "Whatever debt does not cover, stock does.",
+   "do": "the rest of the price over Summit's share price.",
+   "hint": "(price − new debt) / $B$1.",
+   "why": "32.5M shares in the all-stock plan.",
+   "fmt": "n1",
+   "fill": "C18:D18"
+  },
+  {
+   "at": "B19",
+   "f": "=$B$3+$B$8+($B$10-B17*$B$11)*(1-$B$12)",
+   "title": "Combined net income",
+   "teach": "Both companies, plus savings, less new interest. Tax the last two together.",
+   "do": "combined net income.",
+   "hint": "Two net incomes + (savings − interest) × (1 − tax).",
+   "why": "The debt plan earns the least in total.",
+   "fmt": "n1",
+   "fill": "C19:D19"
+  },
+  {
+   "at": "B20",
+   "f": "=B19/($B$2+B18)",
+   "title": "EPS",
+   "teach": "",
+   "do": "divide by the new share count.",
+   "hint": "Summit shares plus new shares.",
+   "why": "But it has the fewest shares to spread it over.",
+   "fmt": "usd",
+   "fill": "C20:D20"
+  },
+  {
+   "at": "B21",
+   "f": "=B20/($B$3/$B$2)-1",
+   "title": "Accretion or dilution",
+   "teach": "",
+   "do": "compare with Summit's EPS today.",
+   "hint": "Today is net income over shares.",
+   "why": "Debt adds about 16%. Stock adds 8%. The CFO is smiling.",
+   "fmt": "pct",
+   "fill": "C21:D21"
+  },
+  {
+   "at": "B22",
+   "f": "=($B$5+B17)/($B$4+$B$9+$B$10)",
+   "title": "Now the price of that EPS",
+   "teach": "",
+   "do": "total debt over combined EBITDA, including savings.",
+   "hint": "(old debt + new debt) / (both EBITDAs + savings).",
+   "why": "3.0 times in the debt plan, up from 1.6. Lenders and rating agencies will notice.",
+   "fmt": "x",
+   "fill": "C22:D22"
+  },
+  {
+   "at": "B23",
+   "f": "=B18/($B$2+B18)",
+   "title": "Who owns the result?",
+   "teach": "",
+   "do": "new shares as a share of all shares.",
+   "hint": "New over total.",
+   "why": "In the all-stock plan, Trailhead's owners get about a quarter of the whole company.",
+   "fmt": "pct",
+   "fill": "C23:D23"
+  },
+  {
+   "ex": {
+    "t": "mcq",
+    "id": "project-merger-q1",
+    "q": "The debt plan has the best EPS. What does that tell you about value?",
+    "choices": [
+     "Debt creates the most value, since EPS and value always move together.",
+     "Very little. EPS rises whenever cheap funding buys earnings, even at a bad price.",
+     "The stock plan destroys value, because it shows the smallest rise in EPS.",
+     "The savings are bigger under the debt plan than under the stock plan."
+    ],
+    "answer": 1,
+    "why": "After-tax debt costs 5.25%, and Trailhead earns 5.4% on the price paid. EPS goes up almost however much you overpay. Value needs a different test."
+   }
+  },
+  {
+   "at": "B25",
+   "f": "=B6*B7",
+   "title": "The value test",
+   "teach": "Forget EPS. Summit hands over a premium. What does it get back?",
+   "do": "find the premium in dollars.",
+   "hint": "Trailhead's value times the premium.",
+   "why": "$300M goes to Trailhead's owners on day one.",
+   "fmt": "n0"
+  },
+  {
+   "at": "B26",
+   "f": "=B10*(1-B12)/B13",
+   "title": "What the savings are worth",
+   "teach": "Treat them as lasting forever with no growth. Tax them, then divide by the cost of capital.",
+   "do": "value the savings today.",
+   "hint": "After-tax savings over the cost of capital.",
+   "why": "$375M, if every dollar arrives and starts on day one.",
+   "fmt": "n0"
+  },
+  {
+   "at": "B27",
+   "f": "=B26-B25",
+   "title": "What is left",
+   "teach": "",
+   "do": "savings value less premium.",
+   "hint": "B26 − B25.",
+   "why": "Only $75M of value on a $1,300M bet. A one-year delay in the savings wipes out nearly half.",
+   "fmt": "n0"
+  },
+  {
+   "at": "B28",
+   "f": "=$B$27*(1-B23)",
+   "title": "Who keeps it?",
+   "teach": "If Trailhead's owners get Summit shares, they share in the gain. To keep it simple, multiply by the part Summit's old owners still hold.",
+   "do": "Summit owners' share of the value created.",
+   "hint": "Locked $B$27 times (1 − the row 23 share).",
+   "why": "With stock, Summit shares the gain and also the risk. With debt, it keeps both.",
+   "fmt": "n0",
+   "fill": "C28:D28"
+  },
+  {
+   "at": "B30",
+   "f": "=B25*B13/(1-B12)",
+   "title": "Break-even",
+   "teach": "",
+   "do": "yearly pre-tax savings that just cover the premium.",
+   "hint": "Turn the step for B26 around.",
+   "why": "$40M a year. The plan is $50M, so there is room for a 20% miss.",
+   "fmt": "n0"
+  },
+  {
+   "ex": {
+    "t": "mcq",
+    "id": "project-merger-q2",
+    "q": "Summit's management admits the savings are uncertain. Which plan fits that best?",
+    "choices": [
+     "All debt, because uncertainty makes a high EPS more important.",
+     "Some stock, so Trailhead's owners share the risk and debt stays reasonable.",
+     "All debt, because lenders will take the loss if savings fall short.",
+     "It makes no difference, since the price is the same in every plan."
+    ],
+    "answer": 1,
+    "why": "Stock shares the risk with the seller. All cash or debt leaves every dollar of risk with the buyer."
+   }
+  },
+  {
+   "say": {
+    "id": "project-merger-say",
+    "q": "The CFO says \"Go all debt. Sixteen percent accretion.\" Respond.",
+    "level": "advanced",
+    "topic": "Project",
+    "points": [
+     {
+      "p": "Accretion is not value creation",
+      "k": [
+       "not value",
+       "accretion",
+       "eps"
+      ]
+     },
+     {
+      "p": "Premium of $300M against savings worth $375M",
+      "k": [
+       "300",
+       "375",
+       "premium"
+      ]
+     },
+     {
+      "p": "Only $75M of value, thin margin",
+      "k": [
+       "75",
+       "thin",
+       "small"
+      ]
+     },
+     {
+      "p": "Debt would reach 3 times EBITDA",
+      "k": [
+       "three times",
+       "3 times",
+       "leverage",
+       "debt to ebitda"
+      ]
+     },
+     {
+      "p": "Recommend a mix and say why",
+      "k": [
+       "half",
+       "mix",
+       "some stock",
+       "share the risk"
+      ]
+     }
+    ],
+    "answer": "The accretion is real, but it comes from cheap debt, not from a good price. We pay a $300M premium for savings worth about $375M, so the deal creates only $75M, and only if every dollar shows up. All debt also takes us to 3 times EBITDA. I would do half and half: EPS still rises about 11%, debt is around 2 times, and Trailhead's owners share the risk. And I would push the price down before arguing about funding.",
+    "follow": [
+     {
+      "q": "When is all stock the smart choice?",
+      "a": "When the buyer thinks its own shares are expensive, or when the target is large and risky. Investors know this, so the buyer's share price often falls."
+     },
+     {
+      "q": "What if the savings take three years to arrive?",
+      "a": "Discount them. At 10%, a full three-year delay cuts $375M to about $282M, which is less than the premium."
+     }
+    ]
+   }
+  }
+ ],
+ "end": {
+  "start": "B7",
+  "text": "You showed that the best EPS and the best deal are different questions.",
+  "say": "Accretion tells me about funding. Savings less premium tells me about value.",
+  "play": [
+   "Set the premium to 60%. EPS still rises. What happens to value created?",
+   "Set the savings to zero. Which row warns you?"
+  ]
+ }
+}

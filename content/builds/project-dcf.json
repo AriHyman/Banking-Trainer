@@ -1,0 +1,291 @@
+{
+ "id": "project-dcf",
+ "kind": "project",
+ "unit": "dcf",
+ "title": "Fix the broken DCF",
+ "minutes": 20,
+ "blurb": "A colleague's model says $44 a share. The stock trades at $18. Find six mistakes and repair them.",
+ "intro": "It is 9 p.m. A colleague has gone home, and their DCF of Palisade Labs goes to a client in the morning. It says the shares are worth more than twice the market price.\n\nEvery formula runs. Six of them are wrong. The sheet is open in front of you, with their work still in it. You will go line by line, as a senior reviewer would.",
+ "rows": 23,
+ "cols": 6,
+ "cells": {
+  "A1": "WACC",
+  "B1": "10%",
+  "A2": "Terminal growth",
+  "B2": "3%",
+  "A3": "Tax rate",
+  "B3": "25%",
+  "A4": "Net debt, $M",
+  "B4": "300",
+  "A5": "Diluted shares, M",
+  "B5": "40",
+  "A7": "Year",
+  "B7": "1",
+  "C7": "2",
+  "D7": "3",
+  "E7": "4",
+  "F7": "5",
+  "A8": "EBIT",
+  "B8": "100",
+  "C8": "110",
+  "D8": "120",
+  "E8": "128",
+  "F8": "134",
+  "A9": "Interest",
+  "B9": "20",
+  "C9": "20",
+  "D9": "20",
+  "E9": "20",
+  "F9": "20",
+  "A10": "Tax",
+  "B10": "=(B8-B9)*$B$3",
+  "C10": "=(C8-C9)*$B$3",
+  "D10": "=(D8-D9)*$B$3",
+  "E10": "=(E8-E9)*$B$3",
+  "F10": "=(F8-F9)*$B$3",
+  "A11": "D&A",
+  "B11": "30",
+  "C11": "32",
+  "D11": "34",
+  "E11": "36",
+  "F11": "38",
+  "A12": "Capex",
+  "B12": "40",
+  "C12": "41",
+  "D12": "42",
+  "E12": "43",
+  "F12": "44",
+  "A13": "Increase in working capital",
+  "B13": "8",
+  "C13": "8",
+  "D13": "7",
+  "E13": "6",
+  "F13": "5",
+  "A14": "Unlevered free cash flow",
+  "B14": "=B8-B9-B10+B11-B12+B13",
+  "C14": "=C8-C9-C10+C11-C12+C13",
+  "D14": "=D8-D9-D10+D11-D12+D13",
+  "E14": "=E8-E9-E10+E11-E12+E13",
+  "F14": "=F8-F9-F10+F11-F12+F13",
+  "A15": "Present value",
+  "B15": "=B14/(1+$B$1)^B7",
+  "C15": "=C14/(1+$B$1)^C7",
+  "D15": "=D14/(1+$B$1)^D7",
+  "E15": "=E14/(1+$B$1)^E7",
+  "F15": "=F14/(1+$B$1)^F7",
+  "A17": "Terminal value",
+  "B17": "=F14/(B1-B2)",
+  "A18": "PV of terminal value",
+  "B18": "=B17",
+  "A19": "Enterprise value",
+  "B19": "=SUM(B15:F15)+B18",
+  "A20": "Equity value",
+  "B20": "=B19+B4",
+  "A21": "Price per share, $",
+  "B21": "=B20/B5",
+  "A22": "Exit multiple implied",
+  "A23": "Terminal value, % of EV"
+ },
+ "fmt": {
+  "B15": "n1",
+  "C15": "n1",
+  "D15": "n1",
+  "E15": "n1",
+  "F15": "n1",
+  "B10": "n1",
+  "C10": "n1",
+  "D10": "n1",
+  "E10": "n1",
+  "F10": "n1",
+  "B14": "n1",
+  "C14": "n1",
+  "D14": "n1",
+  "E14": "n1",
+  "F14": "n1",
+  "B17": "n0",
+  "B18": "n0",
+  "B19": "n0",
+  "B20": "n0",
+  "B21": "usd"
+ },
+ "steps": [
+  {
+   "ex": {
+    "t": "mcq",
+    "id": "project-dcf-q1",
+    "q": "Before touching a formula, what is the quickest sign that something is badly wrong?",
+    "choices": [
+     "The WACC of 10% is a round number.",
+     "The terminal value is the same before and after discounting.",
+     "EBIT grows every year for five years.",
+     "Capex is higher than D&A in each year."
+    ],
+    "answer": 1,
+    "why": "Rows 17 and 18 show the same number. Money five years away cannot be worth the same today. Round inputs and steady growth are normal."
+   }
+  },
+  {
+   "at": "B10",
+   "f": "=B8*$B$3",
+   "title": "Mistake one: tax",
+   "teach": "The cash flow is meant to be **unlevered**, as if there were no debt. Their tax line sneaks in the benefit of interest.",
+   "do": "replace their tax formula.",
+   "hint": "Tax the whole of EBIT.",
+   "why": "The tax saved by interest already sits inside WACC. Counting it here counts it twice.",
+   "fmt": "n1",
+   "fill": "C10:F10"
+  },
+  {
+   "at": "B14",
+   "f": "=B8-B10+B11-B12-B13",
+   "title": "Mistakes two and three: free cash flow",
+   "teach": "Two terms in their formula are wrong. One should not be there at all. One has the wrong sign.",
+   "do": "rewrite unlevered free cash flow.",
+   "hint": "No interest. A rise in working capital uses cash.",
+   "why": "Interest is a payment to lenders, and this cash belongs to them too. And growing working capital takes cash out.",
+   "fmt": "n1",
+   "fill": "C14:F14"
+  },
+  {
+   "at": "B17",
+   "f": "=F14*(1+B2)/(B1-B2)",
+   "title": "Mistake four: terminal value",
+   "teach": "They used year 5 cash flow. The formula values cash that starts **the year after**.",
+   "do": "fix the terminal value.",
+   "hint": "Grow the last cash flow by one year first.",
+   "why": "Small, only 3%, but interviewers ask about it all the time.",
+   "fmt": "n0"
+  },
+  {
+   "at": "B18",
+   "f": "=B17/(1+B1)^F7",
+   "title": "Mistake five: the expensive one",
+   "teach": "",
+   "do": "bring the terminal value back to today.",
+   "hint": "Five years at WACC.",
+   "why": "About 38% of the terminal value just disappeared. This one mistake caused most of the damage.",
+   "fmt": "n0"
+  },
+  {
+   "at": "B20",
+   "f": "=B19-B4",
+   "title": "Mistake six: the bridge",
+   "teach": "",
+   "do": "go from enterprise value to equity value.",
+   "hint": "Which way does net debt go?",
+   "why": "Lenders are paid before shareholders, so subtract.",
+   "fmt": "n0"
+  },
+  {
+   "at": "B22",
+   "f": "=B17/(F8+F11)",
+   "title": "Now test your own work",
+   "teach": "A reviewer checks the fix too. What exit multiple does your terminal value imply?",
+   "do": "terminal value over year 5 EBITDA.",
+   "hint": "EBITDA is EBIT plus D&A.",
+   "why": "7.7 times. Similar companies trade at 7.5 to 9, so it is believable.",
+   "fmt": "x"
+  },
+  {
+   "at": "B23",
+   "f": "=B18/B19",
+   "title": "And how much rests on the far future?",
+   "teach": "",
+   "do": "share of value from the terminal value.",
+   "hint": "PV of terminal value over enterprise value.",
+   "why": "About 75%. Normal for five years of forecast.",
+   "fmt": "pct"
+  },
+  {
+   "ex": {
+    "t": "mcq",
+    "id": "project-dcf-q2",
+    "q": "Your repaired model gives a price near $20 against a market price of $18. What do you write to the client?",
+    "choices": [
+     "The stock is worth exactly $20, so buy it at once.",
+     "The DCF does not work, so the client should ignore it.",
+     "It looks modestly cheap, with a range that depends on growth and WACC.",
+     "The market is always right, so the true value must be $18."
+    ],
+    "answer": 2,
+    "why": "A DCF gives a range. One point of WACC moves this answer by several dollars, so say how sure you are and what drives it."
+   }
+  },
+  {
+   "say": {
+    "id": "project-dcf-say",
+    "q": "In the morning your colleague asks what was wrong. Walk them through a DCF the right way, pointing out each fix.",
+    "level": "advanced",
+    "topic": "Project",
+    "points": [
+     {
+      "p": "Unlevered cash flow has no interest, and tax is on EBIT",
+      "k": [
+       "interest",
+       "unlevered",
+       "tax on ebit",
+       "ebit"
+      ]
+     },
+     {
+      "p": "A rise in working capital is subtracted",
+      "k": [
+       "working capital"
+      ]
+     },
+     {
+      "p": "Terminal value uses next year's cash flow",
+      "k": [
+       "next year",
+       "grow",
+       "following year"
+      ]
+     },
+     {
+      "p": "Discount the terminal value to today",
+      "k": [
+       "discount the terminal",
+       "terminal value",
+       "five years"
+      ]
+     },
+     {
+      "p": "Subtract net debt to get equity value",
+      "k": [
+       "net debt",
+       "subtract"
+      ]
+     },
+     {
+      "p": "Sanity check the exit multiple",
+      "k": [
+       "multiple",
+       "sanity",
+       "check"
+      ]
+     }
+    ],
+    "answer": "Start with EBIT and tax all of it, because the cash belongs to lenders and shareholders. Leave interest out. Add back D&A, subtract capex, and subtract the rise in working capital. Discount each year at WACC. For the terminal value, grow the last cash flow one more year, divide by WACC less growth, then discount it five years. Add it up for enterprise value, and subtract net debt before dividing by shares. Last, I checked the implied multiple, 7.7 times, against peers.",
+    "follow": [
+     {
+      "q": "Which mistake moved the price most?",
+      "a": "Not discounting the terminal value. It overstates that piece by about 61%."
+     },
+     {
+      "q": "How would you catch these faster next time?",
+      "a": "Check that discounted values shrink over time, that the implied multiple is sensible, and that more debt lowers the share price."
+     }
+    ]
+   }
+  }
+ ],
+ "end": {
+  "start": "B1",
+  "text": "You caught six errors before the client did.",
+  "say": "Unlevered cash, discounted at WACC, including the terminal value, less net debt.",
+  "play": [
+   "Add $100M to net debt. A correct model must show a lower price. Does it?",
+   "Move WACC to 11% and then 9%. That is the range you would show."
+  ]
+ }
+}

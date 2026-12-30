@@ -1,0 +1,256 @@
+{
+ "id": "project-ev",
+ "kind": "project",
+ "unit": "ev",
+ "title": "What is the whole company worth?",
+ "minutes": 15,
+ "blurb": "Five footnotes, one share price, and a colleague who got the wrong answer. Find enterprise value and find the mistake.",
+ "intro": "Your associate drops a page on your desk. \"Orchard Media, $18 a share. I get $2,520M of enterprise value. Check it.\"\n\nThe footnotes list two groups of options, a convertible bond, a stake in another company, and leases for ordinary offices. Some count. Some do not. You decide.",
+ "rows": 27,
+ "cols": 3,
+ "cells": {
+  "A1": "Share price, $",
+  "B1": "$18.00",
+  "A2": "Basic shares, M",
+  "B2": "100",
+  "A3": "Options A, M",
+  "B3": "8",
+  "A4": "Options A strike, $",
+  "B4": "$9.00",
+  "A5": "Options B, M",
+  "B5": "5",
+  "A6": "Options B strike, $",
+  "B6": "$24.00",
+  "A7": "Convertible bond, $M",
+  "B7": "120",
+  "A8": "Conversion price, $",
+  "B8": "$15.00",
+  "A9": "Bank debt, $M",
+  "B9": "600",
+  "A10": "Cash, $M",
+  "B10": "150",
+  "A11": "Stake in Finch Radio, $M",
+  "B11": "90",
+  "A12": "Noncontrolling interest, $M",
+  "B12": "60",
+  "A13": "EBITDA, $M",
+  "B13": "280",
+  "A15": "Net shares, options A",
+  "A16": "Net shares, options B",
+  "A17": "Shares from the convertible",
+  "A18": "Diluted shares, M",
+  "A19": "Equity value",
+  "A20": "Debt to include",
+  "A21": "Enterprise value",
+  "A22": "EV / EBITDA",
+  "A24": "Associate's EV",
+  "A25": "Gap to your answer"
+ },
+ "fmt": {
+  "B1": "usd",
+  "B4": "usd",
+  "B6": "usd",
+  "B8": "usd"
+ },
+ "steps": [
+  {
+   "at": "B15",
+   "f": "=MAX(B3-B3*B4/B1,0)",
+   "title": "The first options",
+   "teach": "Use the treasury stock method. Make it safe when the options are not worth using.",
+   "do": "find the net new shares.",
+   "hint": "MAX(options − options × strike / price, 0).",
+   "why": "4M. Half the shares are bought back, because the strike is half the price.",
+   "fmt": "n2"
+  },
+  {
+   "at": "B16",
+   "f": "=MAX(B5-B5*B6/B1,0)",
+   "title": "The second group",
+   "teach": "",
+   "do": "same method for options B.",
+   "hint": "Watch what happens when the strike is above the price.",
+   "why": "Zero. Nobody pays $24 for an $18 share.",
+   "fmt": "n2"
+  },
+  {
+   "at": "B17",
+   "f": "=IF(B1>B8,B7/B8,0)",
+   "title": "The convertible bond",
+   "teach": "If the share price is above the conversion price, holders would rather have shares. Shares created are face value over the conversion price.",
+   "do": "shares if it converts, otherwise zero.",
+   "hint": "IF(price > conversion price, face / conversion price, 0).",
+   "why": "8M shares. It now counts as stock.",
+   "fmt": "n2"
+  },
+  {
+   "at": "B18",
+   "f": "=B2+SUM(B15:B17)",
+   "title": "Diluted shares",
+   "teach": "",
+   "do": "add them up.",
+   "hint": "Basic plus the three rows.",
+   "why": "112M, not 100M.",
+   "fmt": "n1"
+  },
+  {
+   "at": "B19",
+   "f": "=B18*B1",
+   "title": "Equity value",
+   "teach": "",
+   "do": "diluted shares times price.",
+   "hint": "B18 × B1.",
+   "why": "$2,016M.",
+   "fmt": "n0"
+  },
+  {
+   "at": "B20",
+   "f": "=B9+IF(B1>B8,0,B7)",
+   "title": "How much debt?",
+   "teach": "The convertible is either stock or debt. Counting it as both is a double count.",
+   "do": "bank debt, plus the convertible only if it does not convert.",
+   "hint": "B9 + IF(it converts, 0, face value).",
+   "why": "Just the bank debt this time.",
+   "fmt": "n0"
+  },
+  {
+   "ex": {
+    "t": "mcq",
+    "id": "project-ev-q1",
+    "q": "Orchard owns 30% of Finch Radio, worth $90M. EBITDA includes none of Finch's profit. What do you do with the $90M?",
+    "choices": [
+     "Add it, because it is a claim on the company like debt.",
+     "Ignore it, because 30% is too small to matter.",
+     "Subtract it, because equity value includes it and EBITDA does not.",
+     "Add 100% of Finch, because minority stakes are always consolidated."
+    ],
+    "answer": 2,
+    "why": "The share price already reflects the stake, but EBITDA does not. Take it out so the top and bottom of the multiple describe the same business."
+   }
+  },
+  {
+   "at": "B21",
+   "f": "=B19+B20+B12-B10-B11",
+   "title": "Enterprise value",
+   "teach": "Cross the bridge with everything you decided.",
+   "do": "find enterprise value.",
+   "hint": "Add debt and noncontrolling interest. Subtract cash and the stake.",
+   "why": "$2,436M.",
+   "fmt": "n0"
+  },
+  {
+   "at": "B22",
+   "f": "=B21/B13",
+   "title": "The multiple",
+   "teach": "",
+   "do": "EV over EBITDA.",
+   "hint": "B21 / B13.",
+   "why": "8.7 times.",
+   "fmt": "x"
+  },
+  {
+   "at": "B24",
+   "f": "=B1*B2+B9+B7",
+   "title": "Recreate the associate's number",
+   "teach": "They used basic shares, then added the bank debt and the convertible, and stopped.",
+   "do": "rebuild their enterprise value.",
+   "hint": "Price × basic shares + both debts.",
+   "why": "$2,520M. Close to yours, for the wrong reasons.",
+   "fmt": "n0"
+  },
+  {
+   "at": "B25",
+   "f": "=B24-B21",
+   "title": "The gap",
+   "teach": "",
+   "do": "their number less yours.",
+   "hint": "B24 − B21.",
+   "why": "Only $84M apart. Five errors partly cancelled out, which is how bad models survive.",
+   "fmt": "n0"
+  },
+  {
+   "ex": {
+    "t": "mcq",
+    "id": "project-ev-q2",
+    "q": "Orchard borrows $300M tomorrow and leaves it in the bank. What happens to enterprise value?",
+    "choices": [
+     "It rises by $300M, because debt is added in the bridge.",
+     "It does not change, because debt and cash rise together.",
+     "It falls by $300M, because cash is subtracted in the bridge.",
+     "It rises a little, because interest makes the shares riskier."
+    ],
+    "answer": 1,
+    "why": "Net debt is unchanged and so is the business. How you fund a company is separate from what the business is worth."
+   }
+  },
+  {
+   "say": {
+    "id": "project-ev-say",
+    "q": "Tell the associate what was wrong with their enterprise value, kindly and clearly.",
+    "level": "advanced",
+    "topic": "Project",
+    "points": [
+     {
+      "p": "They used basic shares, not diluted",
+      "k": [
+       "diluted",
+       "basic"
+      ]
+     },
+     {
+      "p": "The convertible is in the money, so it is stock, not debt",
+      "k": [
+       "convert",
+       "in the money"
+      ]
+     },
+     {
+      "p": "Cash was not subtracted",
+      "k": [
+       "cash"
+      ]
+     },
+     {
+      "p": "Finch stake subtracted, noncontrolling interest added",
+      "k": [
+       "stake",
+       "finch",
+       "noncontrolling",
+       "minority"
+      ]
+     },
+     {
+      "p": "The errors partly cancelled",
+      "k": [
+       "cancel",
+       "offset",
+       "close",
+       "luck",
+       "within"
+      ]
+     }
+    ],
+    "answer": "You are within $84M, but by luck. First, use diluted shares: 112M, not 100M. Second, the convertible is in the money at $18 against $15, so treat it as shares and leave it out of debt. Third, subtract the $150M of cash and the $90M Finch stake, and add the $60M noncontrolling interest. That gives $2,436M, or 8.7 times EBITDA.",
+    "follow": [
+     {
+      "q": "Why add noncontrolling interest but subtract the Finch stake?",
+      "a": "A subsidiary you control is 100% in EBITDA, so add the part you do not own. A 30% stake is not in EBITDA at all, so take its value out."
+     },
+     {
+      "q": "What if the price fell to $14?",
+      "a": "The convertible would go back to being debt: 8M fewer shares and $120M more debt."
+     }
+    ]
+   }
+  }
+ ],
+ "end": {
+  "start": "B1",
+  "text": "You sorted seven claims into the right places and fixed someone else's model.",
+  "say": "For every item I ask two questions. Is it already in the share price? Is it in EBITDA?",
+  "play": [
+   "Set the share price to $14. Which rows switch?",
+   "Set it to $30. Now which options count?"
+  ]
+ }
+}

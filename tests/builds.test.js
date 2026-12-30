@@ -4,6 +4,7 @@ import assert from 'node:assert/strict';
 import { readFileSync, readdirSync } from 'node:fs';
 import { calc } from '../js/core/sheet.js';
 import { check, solved, span } from '../js/core/model.js';
+import { gradeRecite } from '../js/core/grade.js';
 import * as fin from '../js/core/finance.js';
 const dir = new URL('../content/builds/', import.meta.url), load = (id) => JSON.parse(readFileSync(new URL(id + '.json', dir)));
 const index = load('index'), all = index.map((b) => load(b.id));
@@ -15,8 +16,13 @@ test('the index matches the files', () => {
 for (const b of all) test(`${b.id}: every step's formula passes and gives a number`, () => {
   const cells = solved(b), get = calc(cells);
   b.steps.forEach((s, i) => {
-    if (!s.at) return assert.ok(s.ex || s.say || s.teach, `step ${i}`);
-    assert.ok(s.do && s.hint && s.why && s.teach && s.fmt, `${s.at} has its text`);
+    if (s.ex) return assert.ok(s.ex.id.startsWith(b.id) && s.ex.why && s.ex.choices[s.ex.answer] && new Set(s.ex.choices).size === 4, s.ex.id);
+    if (s.say) { // the model answer must earn every point it asks for
+      const missed = gradeRecite(s.say.answer, s.say.points).flatMap((ok, k) => (ok ? [] : [s.say.points[k].p]));
+      return assert.deepEqual(missed, [], s.say.id);
+    }
+    if (!s.at) return assert.ok(s.teach, `step ${i}`);
+    assert.ok(s.do && s.fmt && (b.kind !== 'model' || (s.hint && s.why && s.teach)), `${s.at} has its text`);
     assert.equal(check(b, i, s.f).ok, true, `${s.at} ${s.f}`);
     const v = calc(solved(b, i + 1))(s.at);
     if (typeof v === 'number' && !Number.isInteger(v)) assert.equal(check(b, i, String(v)).ok, false, `${s.at} accepts a typed number`);

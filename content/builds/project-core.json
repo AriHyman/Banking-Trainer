@@ -1,0 +1,219 @@
+{
+ "id": "project-core",
+ "kind": "project",
+ "unit": "core",
+ "title": "Two projects, one budget",
+ "minutes": 15,
+ "blurb": "A ferry company can fund only one of two plans. IRR and NPV disagree, and you have to choose.",
+ "intro": "Bluewater Ferries has $400M and two ideas.\n\n**Snack bars** on every boat: $100M now, $40M a year for four years. **A new route**: $400M now, $140M a year for four years.\n\nThe operations chief says snack bars win because the return is higher. The board wants your view by tonight. You get the numbers and an empty sheet.",
+ "rows": 13,
+ "cols": 6,
+ "cells": {
+  "A1": "Cost of capital",
+  "B1": "10%",
+  "A3": "$M",
+  "B3": "Now",
+  "C3": "Year 1",
+  "D3": "Year 2",
+  "E3": "Year 3",
+  "F3": "Year 4",
+  "A4": "Snack bars",
+  "B4": "-100",
+  "C4": "40",
+  "D4": "40",
+  "E4": "40",
+  "F4": "40",
+  "A5": "New route",
+  "B5": "-400",
+  "C5": "140",
+  "D5": "140",
+  "E5": "140",
+  "F5": "140",
+  "A7": "Snack bars NPV",
+  "A8": "New route NPV",
+  "A9": "Snack bars IRR",
+  "A10": "New route IRR",
+  "A11": "Extra cash flow, route less snacks",
+  "A12": "IRR on the extra money",
+  "A13": "Snack bar cash that ties on NPV"
+ },
+ "fmt": {},
+ "steps": [
+  {
+   "at": "B7",
+   "f": "=B4+NPV($B$1,C4:F4)",
+   "title": "Value the snack bars",
+   "teach": "Start with the smaller plan. Keep today's cost out of the NPV function.",
+   "do": "find the NPV of the snack bars.",
+   "hint": "Today's cash flow plus NPV(rate, years 1 to 4).",
+   "why": "About $27M of value.",
+   "fmt": "n1"
+  },
+  {
+   "at": "B8",
+   "f": "=B5+NPV($B$1,C5:F5)",
+   "title": "Value the new route",
+   "teach": "Same method.",
+   "do": "find the NPV of the new route.",
+   "hint": "Row 5 this time.",
+   "why": "About $44M. The route creates more value in dollars.",
+   "fmt": "n1"
+  },
+  {
+   "at": "B9",
+   "f": "=IRR(B4:F4)",
+   "title": "Now the measure the operations chief likes",
+   "teach": "IRR says how fast the money grows, not how much there is.",
+   "do": "find the snack bars IRR.",
+   "hint": "IRR over the whole row, today included.",
+   "why": "About 22%.",
+   "fmt": "pct"
+  },
+  {
+   "at": "B10",
+   "f": "=IRR(B5:F5)",
+   "title": "And the route",
+   "teach": "",
+   "do": "find the new route IRR.",
+   "hint": "Same function, row 5.",
+   "why": "About 15%. Lower than the snack bars. So the two measures disagree.",
+   "fmt": "pct"
+  },
+  {
+   "ex": {
+    "t": "mcq",
+    "id": "project-core-q1",
+    "q": "IRR prefers snack bars. NPV prefers the route. Why?",
+    "choices": [
+     "NPV is wrong when two projects run for the same number of years.",
+     "The route is four times bigger, and IRR ignores size.",
+     "IRR uses the 10% cost of capital and NPV does not.",
+     "The route pays its cash back later than the snack bars do."
+    ],
+    "answer": 1,
+    "why": "Both plans pay level cash over the same four years, so timing is not the reason. Scale is. A 22% return on $100M can be worth less than 15% on $400M."
+   }
+  },
+  {
+   "at": "B11",
+   "f": "=B5-B4",
+   "title": "Settle it with the extra money",
+   "teach": "Going big means spending $300M **more** than the small plan. Treat that extra spending as its own project.",
+   "do": "subtract the snack bar cash flow from the route cash flow.",
+   "hint": "Row 5 less row 4. It will be copied across.",
+   "why": "$300M more today for $100M more each year.",
+   "fmt": "n0",
+   "fill": "C11:F11"
+  },
+  {
+   "at": "B12",
+   "f": "=IRR(B11:F11)",
+   "title": "What does the extra money earn?",
+   "teach": "",
+   "do": "find the IRR of the extra cash flow.",
+   "hint": "IRR over row 11.",
+   "why": "About 12.6%, above the 10% cost of capital. So the extra $300M earns its keep.",
+   "fmt": "pct"
+  },
+  {
+   "at": "B13",
+   "f": "=-(B8-B4)/PV(B1,4,1)",
+   "title": "How wrong could you be?",
+   "teach": "How much would the snack bars have to bring in each year to tie? PV(rate, years, 1) gives the value of $1 a year, as a negative number.",
+   "do": "find the yearly snack bar cash that gives the route's NPV.",
+   "hint": "(route NPV + snack bar cost) divided by the value of $1 a year. Mind the two minus signs.",
+   "why": "About $45M a year against the $40M forecast. A gap of about 13%. Worth saying out loud, because forecasts miss by that much all the time.",
+   "fmt": "n1"
+  },
+  {
+   "ex": {
+    "t": "mcq",
+    "id": "project-core-q2",
+    "q": "The money left over from snack bars, $300M, can only go into the bank or back to investors at 10%. What do you recommend?",
+    "choices": [
+     "Snack bars, because the higher percentage return always wins.",
+     "Neither, because the two measures disagree and neither can be trusted.",
+     "The new route, because it adds the most value and its extra spending beats 10%.",
+     "Snack bars now and the route next year, because the budget allows both today."
+    ],
+    "answer": 2,
+    "why": "When you can only pick one, pick the higher NPV. If the leftover cash had a project earning well above 12.6%, the answer could flip."
+   }
+  },
+  {
+   "say": {
+    "id": "project-core-say",
+    "q": "The operations chief says \"22% beats 15%, end of story.\" Answer in under a minute.",
+    "level": "advanced",
+    "topic": "Project",
+    "points": [
+     {
+      "p": "Name your pick: the new route",
+      "k": [
+       "new route",
+       "the route",
+       "choose route"
+      ]
+     },
+     {
+      "p": "NPV measures dollars of value created",
+      "k": [
+       "npv",
+       "net present value",
+       "value created",
+       "adds about",
+       "of value"
+      ]
+     },
+     {
+      "p": "IRR ignores the size of the project",
+      "k": [
+       "size",
+       "scale",
+       "bigger",
+       "larger"
+      ]
+     },
+     {
+      "p": "The extra $300M earns about 12.6%, above 10%",
+      "k": [
+       "12",
+       "extra",
+       "incremental",
+       "additional"
+      ]
+     },
+     {
+      "p": "Say what would change your mind",
+      "k": [
+       "unless",
+       "change my mind",
+       "if the",
+       "risk"
+      ]
+     }
+    ],
+    "answer": "I would build the new route. It adds about $44M of value against $27M for the snack bars. The snack bars have a higher IRR, but IRR ignores size: 22% on $100M is less money than 15% on $400M. The clean test is the extra $300M, which earns about 12.6% against a 10% cost of capital. I would change my mind if the leftover money had a better use, or if the route forecast looked shaky.",
+    "follow": [
+     {
+      "q": "What if the route were riskier than the ferry business overall?",
+      "a": "I would discount it at a higher rate that matches its own risk. Above about 12.6%, the snack bars win."
+     },
+     {
+      "q": "When do IRR and NPV always agree?",
+      "a": "For a single project with money out first and money in after. Disagreements come from ranking projects with different size or timing."
+     }
+    ]
+   }
+  }
+ ],
+ "end": {
+  "start": "B1",
+  "text": "You overruled a bad argument with one extra row of math.",
+  "say": "For projects where I can only choose one, I pick the higher NPV and check the return on the extra money.",
+  "play": [
+   "Set the cost of capital to 12.6%. What happens to the two NPVs?",
+   "Set it to 14%. Which plan wins now?"
+  ]
+ }
+}

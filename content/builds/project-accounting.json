@@ -1,0 +1,275 @@
+{
+ "id": "project-accounting",
+ "kind": "project",
+ "unit": "accounting",
+ "title": "Where did the cash go?",
+ "minutes": 20,
+ "blurb": "A company reports record profit and cannot make payroll. Rebuild its cash flow and find out why.",
+ "intro": "Lumen Lighting just had its best year ever: profit up 30%. Its CEO has called you because the bank account is nearly empty.\n\nYou have two balance sheets and one income statement. Nobody has written the cash flow statement. That is your job, and the answer is hiding in it.",
+ "rows": 28,
+ "cols": 4,
+ "cells": {
+  "A1": "Balance sheet, $M",
+  "B1": "Last year",
+  "C1": "This year",
+  "D1": "Change",
+  "A2": "Cash",
+  "B2": "80",
+  "C2": "15",
+  "A3": "Accounts receivable",
+  "B3": "100",
+  "C3": "210",
+  "A4": "Inventory",
+  "B4": "90",
+  "C4": "160",
+  "A5": "Equipment, net",
+  "B5": "300",
+  "C5": "330",
+  "A6": "Accounts payable",
+  "B6": "70",
+  "C6": "85",
+  "A7": "Debt",
+  "B7": "200",
+  "C7": "240",
+  "A8": "Equity",
+  "B8": "300",
+  "C8": "390",
+  "A10": "Revenue",
+  "B10": "800",
+  "C10": "1000",
+  "A11": "Net income",
+  "B11": "100",
+  "C11": "130",
+  "A12": "Depreciation",
+  "C12": "40",
+  "A13": "Dividends",
+  "C13": "40",
+  "A15": "Cash from operations",
+  "A16": "Capex",
+  "A17": "Cash from investing",
+  "A18": "Cash from financing",
+  "A19": "Change in cash",
+  "A20": "Check against balance sheet",
+  "A22": "Days to collect",
+  "A23": "Free cash flow",
+  "A24": "Receivables at last year's days",
+  "A25": "Cash stuck in late payments"
+ },
+ "fmt": {},
+ "steps": [
+  {
+   "at": "D2",
+   "f": "=C2-B2",
+   "title": "Find every change",
+   "teach": "A cash flow statement is mostly the changes between two balance sheets.",
+   "do": "find the change in cash.",
+   "hint": "This year less last year.",
+   "why": "Cash fell by $65M in a record year. Now look down the column. Receivables jumped by $110M.",
+   "fmt": "n0",
+   "fill": "D3:D8"
+  },
+  {
+   "at": "C15",
+   "f": "=C11+C12-D3-D4+D6",
+   "title": "Cash from operations",
+   "teach": "Start with net income. Handle depreciation, receivables, inventory and payables with the right signs.",
+   "do": "build cash from operations.",
+   "hint": "More assets use cash. More liabilities bring cash.",
+   "why": "$130M of profit became only $5M of cash.",
+   "fmt": "n0"
+  },
+  {
+   "at": "C16",
+   "f": "=D5+C12",
+   "title": "Work out capex",
+   "teach": "Nobody told you capex. Net equipment rises with purchases and falls with depreciation, so you can back into it.",
+   "do": "find capex as a positive number.",
+   "hint": "Change in net equipment plus depreciation.",
+   "why": "$70M. You will do this often with real filings.",
+   "fmt": "n0"
+  },
+  {
+   "at": "C17",
+   "f": "=-C16",
+   "title": "Investing",
+   "teach": "",
+   "do": "show capex as a cash outflow.",
+   "hint": "A minus sign.",
+   "why": "No other deals this year, so that is the whole section.",
+   "fmt": "n0"
+  },
+  {
+   "at": "C18",
+   "f": "=D7-C13",
+   "title": "Financing",
+   "teach": "New borrowing comes in. Dividends go out.",
+   "do": "find cash from financing.",
+   "hint": "Change in debt less dividends.",
+   "why": "Lumen borrowed $40M and paid the same $40M straight out to shareholders.",
+   "fmt": "n0"
+  },
+  {
+   "at": "C19",
+   "f": "=C15+C17+C18",
+   "title": "Change in cash",
+   "teach": "",
+   "do": "add the three sections.",
+   "hint": "Rows 15, 17 and 18.",
+   "why": "Down $65M.",
+   "fmt": "n0"
+  },
+  {
+   "at": "C20",
+   "f": "=C19-D2",
+   "title": "Prove it",
+   "teach": "Your statement must explain the exact change on the balance sheet.",
+   "do": "subtract the real change in cash from yours.",
+   "hint": "This should be zero.",
+   "why": "Zero. The statement is right, so now you can trust what it says.",
+   "fmt": "n0"
+  },
+  {
+   "ex": {
+    "t": "mcq",
+    "id": "project-accounting-q1",
+    "q": "Which line explains most of the missing cash?",
+    "choices": [
+     "Dividends, because they came straight out of profit.",
+     "Receivables, because sales were booked and not collected.",
+     "Capex, because equipment is expensive and rose this year.",
+     "Depreciation, because it lowered profit by $40M."
+    ],
+    "answer": 1,
+    "why": "Receivables soaked up $110M, more than any other line. Dividends and capex mattered, but customers who have not paid are the main story."
+   }
+  },
+  {
+   "at": "B22",
+   "f": "=B3/B10*365",
+   "title": "How slowly do customers pay?",
+   "teach": "Turn receivables into days of sales, using 365 days and the closing balance.",
+   "do": "find days to collect for last year.",
+   "hint": "Receivables over revenue times 365.",
+   "why": "From about 46 days to about 77. Revenue grew 25%. Receivables more than doubled.",
+   "fmt": "n0",
+   "fill": "C22:C22"
+  },
+  {
+   "at": "C23",
+   "f": "=C15-C16",
+   "title": "Free cash flow",
+   "teach": "",
+   "do": "cash from operations less capex.",
+   "hint": "C15 less C16.",
+   "why": "−$65M. A record profit and negative free cash flow in the same year.",
+   "fmt": "n0"
+  },
+  {
+   "at": "C24",
+   "f": "=B22/365*C10",
+   "title": "What if customers paid as they used to?",
+   "teach": "",
+   "do": "find this year's receivables at last year's days.",
+   "hint": "Old days over 365, times new revenue.",
+   "why": "$125M. That much is normal for a company this size.",
+   "fmt": "n0"
+  },
+  {
+   "at": "C25",
+   "f": "=C3-C24",
+   "title": "Size the problem",
+   "teach": "",
+   "do": "find the receivables above normal.",
+   "hint": "Actual less normal.",
+   "why": "$85M. Collect that, and Lumen is fine without a new loan.",
+   "fmt": "n0"
+  },
+  {
+   "ex": {
+    "t": "mcq",
+    "id": "project-accounting-q2",
+    "q": "Which question do you ask the CEO first?",
+    "choices": [
+     "Why did you choose straight-line depreciation for the equipment?",
+     "Did you loosen payment terms, or ship early, to hit the sales target?",
+     "Could you raise prices to make net income higher next year?",
+     "Would a stock split help the share price recover?"
+    ],
+    "answer": 1,
+    "why": "Receivables growing much faster than sales is the classic warning. Customers may be unable to pay, or sales may have been pulled forward."
+   }
+  },
+  {
+   "say": {
+    "id": "project-accounting-say",
+    "q": "The CEO asks: \"How can we have record profit and no money?\" Explain it simply.",
+    "level": "advanced",
+    "topic": "Project",
+    "points": [
+     {
+      "p": "Profit is not cash",
+      "k": [
+       "not cash",
+       "profit is not",
+       "differ",
+       "different from cash",
+       "when you ship",
+       "when the customer pays"
+      ]
+     },
+     {
+      "p": "Receivables rose $110M, sales not collected",
+      "k": [
+       "receivable",
+       "not paid",
+       "collected",
+       "customers"
+      ]
+     },
+     {
+      "p": "Inventory rose too, tying up $70M",
+      "k": [
+       "inventory",
+       "stock"
+      ]
+     },
+     {
+      "p": "Borrowing was paid out as dividends",
+      "k": [
+       "dividend"
+      ]
+     },
+     {
+      "p": "Fix: collect faster, then pause dividends",
+      "k": [
+       "collect",
+       "terms",
+       "pause",
+       "fix"
+      ]
+     }
+    ],
+    "answer": "Profit counts a sale when you ship it. Cash counts it when the customer pays. This year receivables rose $110M and inventory rose $70M, so $130M of profit turned into only $5M of operating cash. Then you spent $70M on equipment, and the $40M you borrowed went out as dividends. About $85M is stuck in customers who used to pay in 46 days and now take 77. Collect that first, and hold the dividend until it arrives.",
+    "follow": [
+     {
+      "q": "Is this fraud?",
+      "a": "Not by itself. Loose terms or one slow customer can do it. But receivables growing much faster than sales is where I would look first."
+     },
+     {
+      "q": "How would you show this in a model?",
+      "a": "Drive receivables from days to collect, not from a fixed number, so the cash cost of slower payment shows up at once."
+     }
+    ]
+   }
+  }
+ ],
+ "end": {
+  "start": "C3",
+  "text": "You wrote a cash flow statement from scratch and used it to find a real problem.",
+  "say": "I back into cash flow from the changes in the balance sheet, then ask which change is out of line with sales.",
+  "play": [
+   "Set this year's receivables in C3 to 125. What does cash from operations become? Notice that the check now fails, because the cash balance did not follow.",
+   "Set dividends to zero. Which check breaks, and why?"
+  ]
+ }
+}

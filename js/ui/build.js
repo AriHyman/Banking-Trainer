@@ -69,13 +69,13 @@ function CellStep({ b, i, s, fmts, top, next }) {
   useEffect(() => { if (ok || msg) last.current?.scrollIntoView({ block: 'nearest' }); if (ok) last.current?.querySelector('button')?.focus({ preventScroll: true }); }, [ok, msg, filled]);
   const copy = () => { setCells(fillFrom(cells, s.at, s.fill)); setFilled(true); };
   const many = s.fill && span(s.fill).at(-1);
-  return html`<div class="ex"><h1 class="q" ref=${top} tabindex="-1">${inline(s.title)}</h1><${Text} class="body" text=${s.teach} />
+  return html`<div class="ex"><h1 class="q" ref=${top} tabindex="-1">${inline(s.title)}</h1>${s.teach && html`<${Text} class="body" text=${s.teach} />`}
     <p class="task"><b>In ${s.at}:</b> ${inline(s.do)}</p>
     <${Sheet} rows=${b.rows} cols=${b.cols} cells=${cells} onSet=${set} fmt=${(r) => fmts[r]} locked=${(r) => ok || r !== s.at} target=${new Set([s.at])} sel=${at} onSel=${setAt} after />
-    <div ref=${last} aria-live="polite">${ok ? html`<section class="feedback good"><h3>Right.</h3><${Text} text=${s.why} />
+    <div ref=${last} aria-live="polite">${ok ? html`<section class="feedback good"><h3>Right.</h3>${s.why && html`<${Text} text=${s.why} />`}
         ${s.fill && !filled ? html`<button type="button" class="btn primary big" onClick=${copy}>Copy it across to ${many}</button>` : html`<button type="button" class="btn primary big" onClick=${next}>${i === b.steps.length - 1 ? 'Finish' : 'Next step'}</button>`}</section>`
-      : html`${msg && html`<p class="note bad">${msg}</p>`}${help > 0 && html`<p class="note"><b>Hint:</b> ${inline(s.hint)}</p>`}${help > 1 && html`<p class="note"><b>One way to write it:</b> <code>${s.f}</code></p>`}
-        <div class="row">${help < 2 && html`<button type="button" class="linkbtn" onClick=${() => setHelp(help + 1)}>${help ? 'Show the formula' : 'Hint'}</button>`}${at !== s.at && html`<button type="button" class="linkbtn" onClick=${() => setAt(s.at)}>Back to ${s.at}</button>`}</div>`}</div></div>`;
+      : html`${msg && html`<p class="note bad">${msg}</p>`}${help > 0 && s.hint && html`<p class="note"><b>Hint:</b> ${inline(s.hint)}</p>`}${help > 1 && html`<p class="note"><b>One way to write it:</b> <code>${s.f}</code></p>`}
+        <div class="row">${help < 2 && html`<button type="button" class="linkbtn" onClick=${() => setHelp(s.hint ? help + 1 : 2)}>${help || !s.hint ? 'Show the formula' : 'Hint'}</button>`}${at !== s.at && html`<button type="button" class="linkbtn" onClick=${() => setAt(s.at)}>Back to ${s.at}</button>`}</div>`}</div></div>`;
 }
 function Say({ item, b, n, fmts, top, next }) {
   const [said, setSaid] = useState(null);

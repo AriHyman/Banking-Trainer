@@ -1,0 +1,276 @@
+{
+ "id": "project-evadvanced",
+ "kind": "project",
+ "unit": "evadvanced",
+ "title": "Two bakeries, one cheap",
+ "minutes": 15,
+ "blurb": "Two companies with the same revenue trade at different multiples. Clean the numbers, then decide which is really cheap.",
+ "intro": "Rye & Co trades at a lower P/E than Sourdough Inc, and a client wants to buy it because \"it is cheaper\".\n\nThey sell the same bread. But one has a lot of debt, one leases everything, and one had a legal settlement. Clean them up before you agree.",
+ "rows": 26,
+ "cols": 3,
+ "cells": {
+  "A1": "$M",
+  "B1": "Rye & Co",
+  "C1": "Sourdough",
+  "A2": "Revenue",
+  "B2": "900",
+  "C2": "900",
+  "A3": "EBIT, reported",
+  "B3": "81",
+  "C3": "99",
+  "A4": "Legal settlement, one-time",
+  "B4": "0",
+  "C4": "21",
+  "A5": "D&A",
+  "B5": "40",
+  "C5": "30",
+  "A6": "Rent expense",
+  "B6": "10",
+  "C6": "45",
+  "A7": "Interest",
+  "B7": "45",
+  "C7": "4",
+  "A8": "Equity value",
+  "B8": "243",
+  "C8": "1180",
+  "A9": "Net debt",
+  "B9": "700",
+  "C9": "60",
+  "A10": "Capex",
+  "B10": "60",
+  "C10": "30",
+  "A11": "Book equity",
+  "B11": "200",
+  "C11": "640",
+  "A12": "Tax rate",
+  "B12": "25%",
+  "A14": "Net income, reported",
+  "A15": "P / E",
+  "A16": "Clean EBITDA",
+  "A17": "Enterprise value",
+  "A18": "EV / EBITDA",
+  "A19": "EBITDAR",
+  "A20": "EV + 8x rent / EBITDAR",
+  "A21": "EBITDA less capex, margin",
+  "A22": "ROIC",
+  "A23": "Debt / EBITDA"
+ },
+ "fmt": {},
+ "steps": [
+  {
+   "at": "B14",
+   "f": "=(B3-B7)*(1-$B$12)",
+   "title": "Start where the client started",
+   "teach": "EBIT less interest, less tax.",
+   "do": "find reported net income for Rye.",
+   "hint": "Lock the tax rate, because you will copy across.",
+   "why": "$27M against about $71M.",
+   "fmt": "n1",
+   "fill": "C14:C14"
+  },
+  {
+   "at": "B15",
+   "f": "=B8/B14",
+   "title": "Their P/E",
+   "teach": "",
+   "do": "equity value over net income.",
+   "hint": "Row 8 over row 14.",
+   "why": "9.0 times against 16.6. On this view Rye is nearly half the price.",
+   "fmt": "x",
+   "fill": "C15:C15"
+  },
+  {
+   "at": "B16",
+   "f": "=B3+B4+B5",
+   "title": "Clean EBITDA",
+   "teach": "Reported EBIT is after the settlement and after D&A.",
+   "do": "add back both.",
+   "hint": "Rows 3, 4 and 5.",
+   "why": "$121M against $150M.",
+   "fmt": "n0",
+   "fill": "C16:C16"
+  },
+  {
+   "at": "B17",
+   "f": "=B8+B9",
+   "title": "Enterprise value",
+   "teach": "",
+   "do": "equity value plus net debt.",
+   "hint": "Rows 8 and 9.",
+   "why": "$943M against $1,240M. Rye is not a small company. It is a company with a lot of debt.",
+   "fmt": "n0",
+   "fill": "C17:C17"
+  },
+  {
+   "at": "B18",
+   "f": "=B17/B16",
+   "title": "Compare again",
+   "teach": "",
+   "do": "EV over clean EBITDA.",
+   "hint": "Row 17 over row 16.",
+   "why": "7.8 against 8.3 times. Most of the discount has gone.",
+   "fmt": "x",
+   "fill": "C18:C18"
+  },
+  {
+   "ex": {
+    "t": "mcq",
+    "id": "project-evadvanced-q1",
+    "q": "Why did the P/E gap shrink so much?",
+    "choices": [
+     "P/E is wrong for food companies and should not be used.",
+     "Rye's debt makes its shares riskier, which pushes its P/E down.",
+     "Sourdough's tax rate is higher than Rye's.",
+     "EBITDA always gives a smaller gap than net income."
+    ],
+    "answer": 1,
+    "why": "With 5.8 times debt to EBITDA, Rye's shareholders carry far more risk, so they pay less per dollar of earnings. P/E mixes the business with how it is funded."
+   }
+  },
+  {
+   "at": "B19",
+   "f": "=B16+B6",
+   "title": "Put rent aside",
+   "teach": "Sourdough rents its ovens and shops. Rye borrowed to buy its own. Rent sits above EBITDA, so EBITDA punishes Sourdough. Add rent back to compare.",
+   "do": "EBITDA plus rent.",
+   "hint": "Rows 16 and 6.",
+   "why": "EBITDAR: $131M against $195M.",
+   "fmt": "n0",
+   "fill": "C19:C19"
+  },
+  {
+   "at": "B20",
+   "f": "=(B17+8*B6)/B19",
+   "title": "Treat rent like debt",
+   "teach": "If you add rent back below, add the value of the leases above. A common shortcut is 8 times rent.",
+   "do": "EV plus 8 times rent, over EBITDAR.",
+   "hint": "Brackets round the top. The 8 is a rule of thumb, so typing it here is fine.",
+   "why": "About 7.8 against 8.2 times. Still close.",
+   "fmt": "x",
+   "fill": "C20:C20"
+  },
+  {
+   "at": "B21",
+   "f": "=(B16-B10)/B2",
+   "title": "What does each keep?",
+   "teach": "EBITDA ignores the cost of keeping the ovens running.",
+   "do": "EBITDA less capex, over revenue.",
+   "hint": "Rows 16, 10 and 2.",
+   "why": "6.8% against 13.3%. Rye keeps half as much.",
+   "fmt": "pct",
+   "fill": "C21:C21"
+  },
+  {
+   "at": "B22",
+   "f": "=(B3+B4)*(1-$B$12)/(B9+B11)",
+   "title": "Return on the money invested",
+   "teach": "Clean EBIT after tax, over net debt plus book equity.",
+   "do": "find ROIC.",
+   "hint": "(EBIT + settlement) × (1 − tax) / (net debt + book equity).",
+   "why": "6.8% against 12.9%. If money costs about 9%, Rye loses value as it grows.",
+   "fmt": "pct",
+   "fill": "C22:C22"
+  },
+  {
+   "at": "B23",
+   "f": "=B9/B16",
+   "title": "Debt load",
+   "teach": "",
+   "do": "net debt over EBITDA.",
+   "hint": "Row 9 over row 16.",
+   "why": "5.8 times against 0.4.",
+   "fmt": "x",
+   "fill": "C23:C23"
+  },
+  {
+   "ex": {
+    "t": "mcq",
+    "id": "project-evadvanced-q2",
+    "q": "What do you tell the client?",
+    "choices": [
+     "Buy Rye. The low P/E is a clear bargain that others have missed.",
+     "Rye is slightly cheaper for good reasons: more debt, more capex, lower returns.",
+     "The companies are identical, so take whichever has the higher dividend.",
+     "Avoid both, because multiples cannot compare companies with different debt."
+    ],
+    "answer": 1,
+    "why": "A lower multiple is only a bargain when growth, risk and returns are alike. Here every one of them favors Sourdough."
+   }
+  },
+  {
+   "say": {
+    "id": "project-evadvanced-say",
+    "q": "The client says \"nine times earnings is cheap.\" Talk them through it.",
+    "level": "advanced",
+    "topic": "Project",
+    "points": [
+     {
+      "p": "P/E is affected by debt",
+      "k": [
+       "debt",
+       "leverage",
+       "capital structure"
+      ]
+     },
+     {
+      "p": "On EV to EBITDA they are close: 7.8 and 8.3",
+      "k": [
+       "7.8",
+       "8.3",
+       "ev to ebitda",
+       "enterprise value",
+       "whole business"
+      ]
+     },
+     {
+      "p": "Rye needs far more capex",
+      "k": [
+       "capex",
+       "capital expenditure",
+       "equipment"
+      ]
+     },
+     {
+      "p": "Rye earns a lower return on capital",
+      "k": [
+       "roic",
+       "return on",
+       "earns under",
+       "on its capital",
+       "returns"
+      ]
+     },
+     {
+      "p": "A lower multiple can be deserved",
+      "k": [
+       "deserve",
+       "reason",
+       "not a bargain",
+       "not cheap"
+      ]
+     }
+    ],
+    "answer": "It looks cheap because of the debt. Rye owes 5.8 times its EBITDA, so its shares are riskier and get a lower P/E. Look at the whole business and the gap nearly closes: 7.8 times EBITDA against 8.3. Then Rye spends twice as much on equipment and earns under 7% on its capital, against almost 13% for Sourdough. The small discount is deserved. I would rather own Sourdough.",
+    "follow": [
+     {
+      "q": "Why use EBITDAR here?",
+      "a": "One company rents and the other owns. Adding rent back, and counting the leases in enterprise value, puts them on the same footing."
+     },
+     {
+      "q": "When would you trust P/E?",
+      "a": "When companies have similar debt and tax, or for banks, where interest is part of the business."
+     }
+    ]
+   }
+  }
+ ],
+ "end": {
+  "start": "B9",
+  "text": "You turned a \"cheap\" stock into a fair one with five lines of cleanup.",
+  "say": "Before I call something cheap, I line up debt, one-time items, leases, capex and returns.",
+  "play": [
+   "Cut Rye's net debt to 60 and its interest to 4. What happens to its P/E if the price does not move?",
+   "What would Rye's ROIC be with half the net debt?"
+  ]
+ }
+}

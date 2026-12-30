@@ -1,0 +1,262 @@
+{
+ "id": "project-valuation",
+ "kind": "project",
+ "unit": "valuation",
+ "title": "Draw the football field",
+ "minutes": 20,
+ "blurb": "A family wants to sell its company. Value it three ways, weigh the answers and name your price.",
+ "intro": "The Okafor family owns Northlight Kitchens and has a $700M offer in hand. They want one thing from you: is it fair?\n\nYou have peers, past deals, and a cash flow forecast someone else has discounted. Private companies need extra care. Work through all three methods and give them a number.",
+ "rows": 27,
+ "cols": 4,
+ "cells": {
+  "A1": "EBITDA, $M",
+  "B1": "80",
+  "A2": "Owner's personal costs in EBITDA, $M",
+  "B2": "5",
+  "A3": "Net debt, $M",
+  "B3": "120",
+  "A4": "Private company discount",
+  "B4": "20%",
+  "A5": "Offer, enterprise value, $M",
+  "B5": "700",
+  "A7": "Method",
+  "B7": "Low",
+  "C7": "Middle",
+  "D7": "High",
+  "A8": "Peer multiple",
+  "B8": "8.0",
+  "C8": "9.0",
+  "D8": "10.0",
+  "A9": "Past deal multiple",
+  "B9": "9.0",
+  "C9": "10.0",
+  "D9": "11.5",
+  "A10": "DCF value, $M",
+  "B10": "690",
+  "C10": "790",
+  "D10": "920",
+  "A12": "Clean EBITDA",
+  "A14": "Peers, EV",
+  "A15": "Peers after discount",
+  "A16": "Past deals, EV",
+  "A17": "DCF, EV",
+  "A19": "Average of three",
+  "A20": "Implied multiple",
+  "A21": "To the family, after debt",
+  "A22": "Offer against middle"
+ },
+ "fmt": {
+  "B8": "x",
+  "C8": "x",
+  "D8": "x",
+  "B9": "x",
+  "C9": "x",
+  "D9": "x"
+ },
+ "steps": [
+  {
+   "at": "B12",
+   "f": "=B1+B2",
+   "title": "Clean up first",
+   "teach": "The business pays for the family boat. A new owner would not.",
+   "do": "add back the personal costs.",
+   "hint": "Two cells.",
+   "why": "$85M. At 9 times, that one line is worth $45M to the family.",
+   "fmt": "n0"
+  },
+  {
+   "at": "B14",
+   "f": "=B8*$B$12",
+   "title": "Method one: peers",
+   "teach": "",
+   "do": "low peer multiple times clean EBITDA.",
+   "hint": "Lock EBITDA.",
+   "why": "Peers trade every day, so you know the price is current.",
+   "fmt": "n0",
+   "fill": "C14:D14"
+  },
+  {
+   "at": "B15",
+   "f": "=B14*(1-$B$4)",
+   "title": "Adjust for being private",
+   "teach": "You can sell a listed share in seconds. You cannot do that with Northlight, so its shares are worth less to a small investor.",
+   "do": "apply the discount.",
+   "hint": "Times (1 − locked discount).",
+   "why": "From $680M to $544M at the low end.",
+   "fmt": "n0",
+   "fill": "C15:D15"
+  },
+  {
+   "at": "B16",
+   "f": "=B9*$B$12",
+   "title": "Method two: past deals",
+   "teach": "These were whole companies being bought.",
+   "do": "low deal multiple times clean EBITDA.",
+   "hint": "Lock EBITDA.",
+   "why": "Higher, because buyers paid for control.",
+   "fmt": "n0",
+   "fill": "C16:D16"
+  },
+  {
+   "at": "B17",
+   "f": "=B10",
+   "title": "Method three: DCF",
+   "teach": "A colleague did this part.",
+   "do": "bring the DCF value down.",
+   "hint": "Just a link.",
+   "why": "You would test it against growth and WACC before trusting it.",
+   "fmt": "n0",
+   "fill": "C17:D17"
+  },
+  {
+   "ex": {
+    "t": "mcq",
+    "id": "project-valuation-q1",
+    "q": "The family is selling 100% of the company to one buyer. Which method matters most?",
+    "choices": [
+     "Peers after the private discount, because Northlight is not listed.",
+     "Past deals, because they show what buyers pay for control.",
+     "The DCF alone, because it is the only one using cash flow.",
+     "Book value, because the family knows what it spent."
+    ],
+    "answer": 1,
+    "why": "A buyer of the whole company gets control, and past deals include that. The private discount fits a small stake. In a sale of the whole company, much of it goes away."
+   }
+  },
+  {
+   "at": "B19",
+   "f": "=(B14+B16+B17)/3",
+   "title": "Weigh them",
+   "teach": "Use the peers **without** the private discount, since this is a sale of the whole company. Weight all three the same.",
+   "do": "average peers, deals and DCF.",
+   "hint": "Rows 14, 16 and 17.",
+   "why": "About $712M to $916M, with $802M in the middle.",
+   "fmt": "n0",
+   "fill": "C19:D19"
+  },
+  {
+   "at": "B20",
+   "f": "=B19/$B$12",
+   "title": "Sanity check",
+   "teach": "",
+   "do": "turn the average into a multiple.",
+   "hint": "Over locked EBITDA.",
+   "why": "8.4 to 10.8 times. Inside the range of real deals, so it is believable.",
+   "fmt": "x",
+   "fill": "C20:D20"
+  },
+  {
+   "at": "B21",
+   "f": "=B19-$B$3",
+   "title": "What the family gets",
+   "teach": "",
+   "do": "take off net debt.",
+   "hint": "Lock it.",
+   "why": "The family cares about this row. $592M to $796M.",
+   "fmt": "n0",
+   "fill": "C21:D21"
+  },
+  {
+   "at": "C22",
+   "f": "=B5/C19-1",
+   "title": "Judge the offer",
+   "teach": "",
+   "do": "compare $700M with the middle value.",
+   "hint": "Offer over middle, minus 1.",
+   "why": "About 13% below the middle, and under even the low end.",
+   "fmt": "pct"
+  },
+  {
+   "ex": {
+    "t": "mcq",
+    "id": "project-valuation-q2",
+    "q": "What is your advice on the $700M offer?",
+    "choices": [
+     "Take it. Any offer above the peers after the private discount is generous.",
+     "Reject it and never sell, since the DCF is higher.",
+     "Do not accept yet. It is below your range, so counter and bring in other buyers.",
+     "Accept, but ask for payment in the buyer's shares instead of cash."
+    ],
+    "answer": 2,
+    "why": "The offer sits under all three middle values. Competition between buyers is the best way to close the gap."
+   }
+  },
+  {
+   "say": {
+    "id": "project-valuation-say",
+    "q": "The family asks: \"Is $700M fair?\" Give your answer and your reasons.",
+    "level": "advanced",
+    "topic": "Project",
+    "points": [
+     {
+      "p": "No, it is below the range",
+      "k": [
+       "no",
+       "below",
+       "low",
+       "under"
+      ]
+     },
+     {
+      "p": "Give the range, about $710M to $920M",
+      "k": [
+       "710",
+       "712",
+       "916",
+       "920",
+       "800",
+       "range"
+      ]
+     },
+     {
+      "p": "Three methods: peers, past deals, DCF",
+      "k": [
+       "three",
+       "precedent",
+       "past deals",
+       "dcf",
+       "comparable"
+      ]
+     },
+     {
+      "p": "Past deals weigh most because they include control",
+      "k": [
+       "control",
+       "premium"
+      ]
+     },
+     {
+      "p": "Next step: counter and find other buyers",
+      "k": [
+       "counter",
+       "other buyers",
+       "auction",
+       "negotiate",
+       "compet"
+      ]
+     }
+    ],
+    "answer": "No, not yet. I valued Northlight three ways. Peers, past deals and a DCF together point to about $710M to $920M, with $800M in the middle, or a bit over 9 times clean EBITDA. I lean on past deals, because you are selling control. $700M is about 13% under the middle. I would counter near $850M and invite two or three other buyers, because competition is what moves a price.",
+    "follow": [
+     {
+      "q": "Why not use the 20% private discount?",
+      "a": "It is meant for a small stake you cannot sell easily. A buyer of the whole company has control, so past deals of whole companies already capture the right price."
+     },
+     {
+      "q": "Which method would you trust least here?",
+      "a": "The DCF, until I have tested its growth and terminal value. Someone else built it."
+     }
+    ]
+   }
+  }
+ ],
+ "end": {
+  "start": "B8",
+  "text": "You turned three disagreeing methods into one clear piece of advice.",
+  "say": "I show a range from three methods, say which one matters most for this deal, and then give a view.",
+  "play": [
+   "Set the owner's costs in B2 to zero. How much does the family lose?",
+   "Raise every past deal multiple by 1. Does your advice change?"
+  ]
+ }
+}
