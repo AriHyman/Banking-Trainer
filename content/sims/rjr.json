@@ -1,0 +1,293 @@
+{
+ "id": "rjr",
+ "title": "RJR Nabisco: the auction",
+ "year": 1988,
+ "role": "Adviser to the outside directors",
+ "intro": "It is October 1988. The chief executive of RJR Nabisco has told the board he wants to buy the company, with borrowed money, at $75 a share. Five outside directors have hired you. Your client is the shareholders, not the CEO.\n\nWhat really happened appears after each decision. Everything your choices cause is invented.",
+ "units": [
+  "lbo",
+  "merger",
+  "valuation"
+ ],
+ "start": "n1",
+ "meters": [
+  {
+   "id": "price",
+   "label": "Price for holders",
+   "start": 40
+  },
+  {
+   "id": "fair",
+   "label": "Fair process",
+   "start": 50
+  },
+  {
+   "id": "sure",
+   "label": "Certainty",
+   "start": 55
+  }
+ ],
+ "nodes": {
+  "n1": {
+   "title": "The CEO makes an offer",
+   "text": "The shares traded in the mid $50s last week. The CEO offers **$75**. He knows this company better than anyone in the room, and he is on the other side of the table.\n\nA director whispers that $75 is a wonderful premium and we should sign tonight.",
+   "ask": {
+    "t": "num",
+    "id": "sim-rjr-e1",
+    "q": "The shares were at $56 before the news. What premium is $75?",
+    "answer": 33.9,
+    "tol": 0.4,
+    "unit": "%",
+    "steps": [
+     "75 / 56 - 1 = 33.9%"
+    ],
+    "why": "A good premium says nothing about value. The buyer knows the company best, so ask why this price works for him."
+   },
+   "choices": [
+    {
+     "label": "Announce it, form a committee and invite other bidders",
+     "result": "The news is out by morning. The CEO is furious. Two other groups call before lunch.",
+     "effects": {
+      "price": 12,
+      "fair": 15,
+      "sure": -5
+     },
+     "next": "n2"
+    },
+    {
+     "label": "Negotiate quietly with the CEO for $80",
+     "result": "He agrees to $79 within an hour. That was fast. A director asks the obvious question: if he says yes that quickly, what is it worth? You open the auction after all, a week late.",
+     "effects": {
+      "price": 3,
+      "fair": -15,
+      "sure": 5
+     },
+     "next": "n2"
+    },
+    {
+     "label": "Refuse to sell at any price",
+     "result": "A few large holders ask why they were not told about a $75 offer. You are advised that a board may say no, but it must have reasons. The auction starts anyway.",
+     "effects": {
+      "price": 5,
+      "fair": -8,
+      "sure": -8
+     },
+     "next": "n2"
+    }
+   ],
+   "history": "The board announced the $75 proposal and formed a special committee of outside directors. That opened the door to rivals."
+  },
+  "n2": {
+   "title": "KKR arrives",
+   "text": "Four days later the buyout firm KKR offers **$90** straight to shareholders. It has not seen the inside numbers. The CEO's group wants you to refuse KKR access to them.",
+   "ask": {
+    "t": "mcq",
+    "id": "sim-rjr-e2",
+    "q": "Which fact should worry shareholders most when a CEO bids for the company?",
+    "choices": [
+     "The CEO may have to borrow most of the money.",
+     "The CEO knows things about its value that they do not.",
+     "The CEO will stop receiving a salary.",
+     "The CEO must pay tax on any shares sold."
+    ],
+    "answer": 1,
+    "why": "That is why outside directors run the sale and every bidder gets the same facts."
+   },
+   "choices": [
+    {
+     "label": "Give every serious bidder the same information",
+     "result": "KKR's team moves into the data room. The CEO's side complains that you are arming the enemy. You say: that is what an auction is.",
+     "effects": {
+      "price": 12,
+      "fair": 15,
+      "sure": 5
+     },
+     "next": "n3"
+    },
+    {
+     "label": "Give KKR a short summary only",
+     "result": "KKR says openly that management is hiding things. It stays in the race but bids with a bigger cushion.",
+     "effects": {
+      "price": -5,
+      "fair": -15,
+      "sure": -5
+     },
+     "next": "n3"
+    },
+    {
+     "label": "Tell both sides to merge their bids",
+     "result": "They talk for days and fight over who would be in charge. If it had worked, you would have had one bidder and no auction.",
+     "effects": {
+      "price": -10,
+      "fair": -8,
+      "sure": 0
+     },
+     "next": "n3"
+    }
+   ],
+   "history": "KKR made a tender offer at $90. The two sides did hold talks on a joint bid, and they failed."
+  },
+  "n3": {
+   "title": "What can it carry?",
+   "text": "Bids are climbing past $100. A banker shows you how. Most of the price is debt, and some is paid in new securities that pay interest in more paper, not cash.\n\nIf the debt breaks the company a year after closing, holders who took paper lose.",
+   "ask": {
+    "t": "num",
+    "id": "sim-rjr-e3",
+    "q": "A buyout has $25B of value and 90% debt at an average 12%. What is the yearly interest, in $M?",
+    "answer": 2700,
+    "tol": 10,
+    "unit": "$M",
+    "steps": [
+     "25,000 × 90% = 22,500",
+     "22,500 × 12% = 2,700"
+    ],
+    "why": "Interest that large forces asset sales, or paper that pays with more paper."
+   },
+   "choices": [
+    {
+     "label": "Ask each bidder to prove the company can carry the debt",
+     "result": "Both sides send projections. Each plans to sell large pieces of the business. KKR's plan holds up better in your bad case.",
+     "effects": {
+      "price": 0,
+      "fair": 8,
+      "sure": 15
+     },
+     "next": "n4"
+    },
+    {
+     "label": "Only the price matters to our holders",
+     "result": "A director points out that a quarter of the \"price\" is paper. If the company fails, so does the paper.",
+     "effects": {
+      "price": 8,
+      "fair": 0,
+      "sure": -15
+     },
+     "next": "n4"
+    }
+   ],
+   "history": "Both bids relied on heavy debt, asset sales and securities paying in kind."
+  },
+  "n4": {
+   "title": "The final bids",
+   "text": "It is the last day of November. The envelopes are open.\n\nThe CEO's group says **$112**. KKR says **$109**, and promises that its securities will trade at the value it claims, adjusting the terms if they do not. The CEO's group will not make that promise.",
+   "exhibit": {
+    "type": "table",
+    "head": [
+     "Bid",
+     "Headline",
+     "Paper guaranteed?"
+    ],
+    "rows": [
+     [
+      "CEO's group",
+      "$112",
+      "No"
+     ],
+     [
+      "KKR",
+      "$109",
+      "Yes"
+     ]
+    ]
+   },
+   "ask": {
+    "t": "num",
+    "id": "sim-rjr-e4",
+    "q": "A $112 bid has $84 in cash and $28 in paper. You believe the paper will trade at 85% of its stated value. What is the bid worth?",
+    "answer": 107.8,
+    "tol": 0.1,
+    "unit": "$",
+    "steps": [
+     "28 × 85% = 23.80",
+     "84 + 23.80 = 107.80"
+    ],
+    "why": "Now $109 with a guarantee is the higher bid. The split is invented to show the method."
+   },
+   "choices": [
+    {
+     "label": "Recommend KKR at $109",
+     "result": "The CEO's bankers shout that you turned down $3 a share. You show the board what their paper would fetch. The board votes for KKR.",
+     "effects": {
+      "price": 8,
+      "fair": 12,
+      "sure": 18
+     },
+     "next": "n5"
+    },
+    {
+     "label": "Recommend the CEO at $112",
+     "result": "The headline is higher. So are the questions. The buyer was an insider, the paper has no guarantee, and lawyers start calling.",
+     "effects": {
+      "price": 4,
+      "fair": -20,
+      "sure": -18
+     },
+     "next": "n5"
+    },
+    {
+     "label": "Ask for one more round",
+     "result": "KKR says its offer ends in an hour. The board has minutes to decide if it is bluffing. It takes the $109.",
+     "effects": {
+      "price": 5,
+      "fair": 3,
+      "sure": -3
+     },
+     "next": "n5"
+    }
+   ],
+   "history": "The board chose KKR at $109. Its terms guaranteed the value of its securities, and it had won more trust with the directors."
+  },
+  "n5": {
+   "title": "Two years later",
+   "text": "It is 1990. The market for risky bonds has collapsed. A promise KKR made is now due: some of the paper you took must have its rate raised until it trades at full value. That could cost the company dearly.\n\nKKR asks what you would do in its place.",
+   "ask": {
+    "t": "mcq",
+    "id": "sim-rjr-e5",
+    "q": "Extra equity goes in during year two and nothing comes out sooner. What happens to KKR's IRR?",
+    "choices": [
+     "It rises, because the debt is smaller.",
+     "It falls, because more money went in for much the same exit.",
+     "It does not change, because equity is not a cost.",
+     "It becomes the same as the interest rate."
+    ],
+    "answer": 1,
+    "why": "Less debt helps the exit a bit, but the added check drags the return down. It may still beat losing everything."
+   },
+   "choices": [
+    {
+     "label": "Put in more equity and refinance",
+     "result": "It hurts the return and saves the company. The guarantee is honored and the holders you advised are paid.",
+     "effects": {
+      "sure": 15,
+      "price": 3
+     },
+     "next": "end"
+    },
+    {
+     "label": "Let the rate rise and hope markets recover",
+     "result": "Interest climbs, the cushion shrinks and the ratings fall. In the end new equity goes in anyway, on worse terms.",
+     "effects": {
+      "sure": -8
+     },
+     "next": "end"
+    }
+   ],
+   "history": "KKR put about $1.7 billion of new equity into the company in 1990."
+  }
+ },
+ "ending": {
+  "text": "You ran a fair fight, and holders got far more than the first offer. You also learned to weigh a promise, not just a number.",
+  "lesson": "**A bid has three parts: price, form and certainty.** Value the paper, test the debt, and ask who carries the risk if the plan fails.",
+  "history": "The CEO opened at $75 a share in October 1988. KKR won at $109 against $112 from management, in a deal worth about $25 billion. It added $1.7 billion of equity in 1990.",
+  "sources": [
+   {
+    "title": "Wikipedia: RJR Nabisco",
+    "url": "https://en.wikipedia.org/wiki/RJR_Nabisco"
+   },
+   {
+    "title": "Wikipedia: Private equity in the 1980s",
+    "url": "https://en.wikipedia.org/wiki/Private_equity_in_the_1980s"
+   }
+  ]
+ }
+}

@@ -11,5 +11,68 @@
   ],
   "minutes": 12,
   "blurb": "Buy at the top of the credit boom, survive two years of looking wrong, and decide when to buy back debt and when to sell."
+ },
+ {
+  "id": "rjr",
+  "title": "RJR Nabisco: the auction",
+  "year": 1988,
+  "role": "Adviser to the outside directors",
+  "units": [
+   "lbo",
+   "merger",
+   "valuation"
+  ],
+  "minutes": 12,
+  "blurb": "The CEO wants to buy his own company. You run the auction and decide what a bid is really worth."
+ },
+ {
+  "id": "aol",
+  "title": "AOL and Time Warner: paid in stock",
+  "year": 2000,
+  "role": "Banker to Time Warner's board",
+  "units": [
+   "merger",
+   "valuation",
+   "accounting"
+  ],
+  "minutes": 12,
+  "blurb": "The hottest company on earth wants to pay you in its own shares. How much is a bubble worth?"
+ },
+ {
+  "id": "bear",
+  "title": "Bear Stearns: one weekend",
+  "year": 2008,
+  "role": "Banker on the JPMorgan team",
+  "units": [
+   "markets",
+   "ev",
+   "merger"
+  ],
+  "minutes": 12,
+  "blurb": "You have 48 hours to value a bank with $395 billion of assets. Nobody else is coming."
+ },
+ {
+  "id": "ipo",
+  "title": "Pricing night",
+  "year": 2025,
+  "role": "Capital markets banker on an IPO",
+  "units": [
+   "markets",
+   "valuation"
+  ],
+  "minutes": 10,
+  "blurb": "The book is thirty times covered and trading starts in the morning. You have to pick one number."
+ },
+ {
+  "id": "svb",
+  "title": "Silicon Valley Bank: three days in March",
+  "year": 2023,
+  "role": "Treasurer of the bank",
+  "units": [
+   "markets",
+   "accounting"
+  ],
+  "minutes": 12,
+  "blurb": "Every bond you own is safe. You have until Friday to find out why that does not matter."
  }
 ]

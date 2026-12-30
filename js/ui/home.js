@@ -13,7 +13,7 @@ const WAYS = [
   ['recite', 'Recite', 'Every technical question, faded pass by pass until you can say it cold.', 'var(--fern)', '10 min'],
   ['drill', 'Drills', 'New numbers every time, with the working shown. Or three minutes flat out.', 'var(--sun)', 'Endless'],
   ['deals', 'Deals', '33 real deals to learn and tell in 30 seconds, plus a timeline of market history.', 'var(--bay)', '1626 to now'],
-  ['sims', 'Simulations', 'Take a seat in the room, run the numbers and live with the choice.', 'var(--bloom)', '12 min'],
+  ['sims', 'Simulations', 'Six rooms you can sit in. Run the numbers, make the call and live with it.', 'var(--bloom)', '12 min each'],
   ['labs', 'Labs', 'Move one input and watch the whole model answer.', 'var(--moss)', 'Free play'],
   ['tools', 'Tools', 'A calculator, a time value solver and a spreadsheet that works like Excel.', 'var(--sun)', 'Any time'],
   ['games', 'Games', 'Outbid rival funds, or price an IPO without breaking it.', 'var(--ember)', '5 min each'],

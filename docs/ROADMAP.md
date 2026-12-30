@@ -7,7 +7,7 @@ Status 2026-12-30: nine units, short lessons before practice, a calculator and s
 2. ~~Follow the guides' order~~ done. A few lessons sit where their prerequisites need them (paper LBOs after IRR, IFRS after the statements).
 3. ~~Teach all of it~~ done. Every guide question maps to a lesson or recite item.
 4. ~~Deal library~~ done: 33 stories in `content/deals.json`, wider history in `content/events.json`. Several 2025 and 2026 deals were still moving (Union Pacific and Norfolk Southern was waiting on regulators), so recheck them.
-5. **Five more simulations**: RJR Nabisco, AOL/Time Warner, Bear Stearns weekend, an IPO pricing night, Silicon Valley Bank.
+5. ~~Five more simulations~~ done: six in all, in `content/sims`.
 6. **Independent review**: second pair of eyes on every unit's finance, and on facts the writers marked as from general knowledge (tax-loss limits, 338(h)(10), rules of thumb for premiums and discounts).
 7. Check headlines with the real web fonts, dictation on a real phone, and a screen reader.
 

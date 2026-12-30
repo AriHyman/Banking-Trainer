@@ -1,0 +1,250 @@
+{
+ "id": "bear",
+ "title": "Bear Stearns: one weekend",
+ "year": 2008,
+ "role": "Banker on the JPMorgan team",
+ "intro": "It is Friday, March 14, 2008. Bear Stearns has run out of cash and is alive only because of an emergency loan. Your bank, JPMorgan, is asked to look at buying it. Markets in Asia open on Sunday evening, New York time.\n\nWhat really happened appears after each decision. Everything your choices cause is invented.",
+ "units": [
+  "markets",
+  "ev",
+  "merger"
+ ],
+ "start": "n1",
+ "meters": [
+  {
+   "id": "value",
+   "label": "Value of the deal",
+   "start": 50
+  },
+  {
+   "id": "risk",
+   "label": "Safety of your bank",
+   "start": 55
+  },
+  {
+   "id": "system",
+   "label": "Calm in the markets",
+   "start": 35
+  }
+ ],
+ "nodes": {
+  "n1": {
+   "title": "Friday night: how bad is it?",
+   "text": "You get a room, a stack of files and forty tired people. Bear owes money to almost everyone on Wall Street. Its cash was $18 billion on Monday. By Thursday it was $2 billion.\n\nWhere do you look first?",
+   "ask": {
+    "t": "num",
+    "id": "sim-bear-e1",
+    "q": "Bear has $395B of assets and $11.1B of equity. What percent fall in assets wipes out the equity?",
+    "answer": 2.8,
+    "tol": 0.05,
+    "unit": "%",
+    "steps": [
+     "11.1 / 395 = 2.8%"
+    ],
+    "why": "With doubt about tens of billions of mortgages, 2.8% is nothing."
+   },
+   "choices": [
+    {
+     "label": "The mortgage assets that nobody can price",
+     "result": "You find tens of billions of hard-to-sell mortgages. You do not know what they are worth. Nobody does. That is the finding.",
+     "effects": {
+      "value": 5,
+      "risk": 12,
+      "system": 0
+     },
+     "next": "n2"
+    },
+    {
+     "label": "The good businesses: clearing and the head office",
+     "result": "They are real, and worth billions. But they are attached to the mortgages, and you have run out of night.",
+     "effects": {
+      "value": 10,
+      "risk": -8,
+      "system": 0
+     },
+     "next": "n2"
+    },
+    {
+     "label": "The legal claims",
+     "result": "A long list. It will matter for years. It does not answer this weekend's question, which is how much could we lose.",
+     "effects": {
+      "value": 0,
+      "risk": 4,
+      "system": 0
+     },
+     "next": "n2"
+    }
+   ],
+   "history": "JPMorgan sent hundreds of people to Bear's offices that weekend."
+  },
+  "n2": {
+   "title": "Saturday: price it",
+   "text": "The stock closed at $30 on Friday. Your first page says $8 to $12 a share. Then the mortgage team comes back. Their bad case is a loss several times larger than the whole price.",
+   "ask": {
+    "t": "mcq",
+    "id": "sim-bear-e2",
+    "q": "Which method is most use this weekend?",
+    "choices": [
+     "A ten-year DCF of Bear's profits.",
+     "The multiples of other investment banks from last year.",
+     "Asset by asset: what would each piece fetch, and what do we lose if we are wrong?",
+     "The price Bear paid for its own shares."
+    ],
+    "answer": 2,
+    "why": "When a business may not exist on Monday, forecasts are useless. You are valuing assets and debts."
+   },
+   "choices": [
+    {
+     "label": "Tell your boss we cannot do this alone",
+     "result": "You recommend walking away unless the government shares the mortgage risk. He makes the call.",
+     "effects": {
+      "value": 3,
+      "risk": 18,
+      "system": -5
+     },
+     "next": "n3"
+    },
+    {
+     "label": "Bid $10 and hope the bad case is wrong",
+     "result": "Your risk officer asks one question: if you are wrong, do we survive it? You take the bid back.",
+     "effects": {
+      "value": -3,
+      "risk": -10,
+      "system": 3
+     },
+     "next": "n3"
+    }
+   ],
+   "history": "JPMorgan told officials on Sunday morning that it would not do the deal without help."
+  },
+  "n3": {
+   "title": "Sunday morning: the Fed at the table",
+   "text": "The New York Fed will finance **$30 billion** of the worst assets, so that losses there fall on it and not on you.\n\nOne official says the price should be low. Rescues should not reward shareholders.",
+   "ask": {
+    "t": "num",
+    "id": "sim-bear-e3",
+    "q": "Suppose your bank agrees to take the first $1B of losses on the $30B pool, as JPMorgan later did. The pool falls 8%. How much does the Fed lose, in $M?",
+    "answer": 1400,
+    "tol": 5,
+    "unit": "$M",
+    "steps": [
+     "30,000 × 8% = 2,400",
+     "2,400 - 1,000 = 1,400"
+    ],
+    "why": "Whoever loses first protects whoever lends above them. It is the same idea as equity and debt."
+   },
+   "choices": [
+    {
+     "label": "Take it, and offer $2 a share",
+     "result": "$2 for a stock that was $172 last year. Bear's board asks if you left out a digit. They have no other call on hold. They sign.",
+     "effects": {
+      "value": 12,
+      "risk": 14,
+      "system": 15
+     },
+     "next": "n4"
+    },
+    {
+     "label": "Take it, and offer $10 a share",
+     "result": "Bear's board is relieved. Officials are not, because it looks as if they saved the shareholders. They ask you to lower it. The first public price is $2.",
+     "effects": {
+      "value": -2,
+      "risk": 10,
+      "system": 8
+     },
+     "next": "n4"
+    },
+    {
+     "label": "Ask the Fed to cover far more than $30 billion",
+     "result": "They refuse. You must have something to lose. With Asia about to open, you take the $30 billion and settle on $2 a share.",
+     "effects": {
+      "value": 3,
+      "risk": 8,
+      "system": 2
+     },
+     "next": "n4"
+    }
+   ],
+   "history": "The first price was $2 a share, with the Fed financing up to $30 billion of assets. When the deal was reworked a week later, JPMorgan agreed to take the first $1 billion of any loss."
+  },
+  "n4": {
+   "title": "The week after: angry holders",
+   "text": "Bear's staff owned about a third of the company, and they have lost nearly everything. Someone tapes a $2 bill to the front door. The stock trades **above** $2. That means people expect you to pay more.\n\nWorse, your lawyers found that you must back Bear's debts for a year, even if holders vote no.",
+   "ask": {
+    "t": "mcq",
+    "id": "sim-bear-e4",
+    "q": "Bear trades at $5 while your signed price is $2. What is the market saying?",
+    "choices": [
+     "The market has made an error that will fix itself.",
+     "Investors expect a higher price or a better bidder.",
+     "Bear's assets are now worth more than its debts.",
+     "The deal has been cancelled."
+    ],
+    "answer": 1,
+    "why": "A stock above the offer price is a bet that the offer will rise."
+   },
+   "choices": [
+    {
+     "label": "Raise to $10 and lock in the votes now",
+     "result": "It costs about $1 billion more. You get enough new shares to be nearly sure of the vote. The deal is safe.",
+     "effects": {
+      "value": -3,
+      "risk": 18,
+      "system": 12
+     },
+     "next": "n5"
+    },
+    {
+     "label": "Hold at $2. They have no choice",
+     "result": "The vote slips by weeks. All that time you back the debts of a company you do not own. Under pressure you raise the price anyway.",
+     "effects": {
+      "value": -6,
+      "risk": -18,
+      "system": -10
+     },
+     "next": "n5"
+    }
+   ],
+   "history": "On March 24 the price was raised to $10 a share, about $1.2 billion in total, and JPMorgan bought new shares to help win the vote."
+  },
+  "n5": {
+   "title": "What did you learn?",
+   "text": "Months later a student asks what you would tell someone who runs a bank like Bear's. You have one sentence.",
+   "choices": [
+    {
+     "label": "Do not borrow overnight to own things you cannot sell in a day",
+     "result": "She writes it down. In September you see the same mistake again, at a bigger bank.",
+     "effects": {
+      "system": 8,
+      "risk": 5
+     },
+     "next": "end"
+    },
+    {
+     "label": "Make sure you have good friends in government",
+     "result": "She laughs, and then sees that you did not.",
+     "effects": {
+      "system": -5
+     },
+     "next": "end"
+    }
+   ],
+   "history": "Lehman Brothers failed six months later, on September 15, 2008. It had been just as reliant on short-term money."
+  }
+ },
+ "ending": {
+  "text": "You bought a bank in two days. The price was not a valuation. It was what remained after you asked how much you could lose.",
+  "lesson": "**Leverage sets how small a loss can kill you. Short-term funding sets how fast.** In a rescue, the price matters less than who takes the first loss.",
+  "history": "JPMorgan agreed on $2 a share on March 16, 2008, raised it to $10 on March 24, and the Fed lent $29 billion against $30 billion of assets.",
+  "sources": [
+   {
+    "title": "Wikipedia: Bear Stearns",
+    "url": "https://en.wikipedia.org/wiki/Bear_Stearns"
+   },
+   {
+    "title": "Wikipedia: Bankruptcy of Lehman Brothers",
+    "url": "https://en.wikipedia.org/wiki/Bankruptcy_of_Lehman_Brothers"
+   }
+  ]
+ }
+}

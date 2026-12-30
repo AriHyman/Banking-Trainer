@@ -1,0 +1,290 @@
+{
+ "id": "ipo",
+ "title": "Pricing night",
+ "year": 2025,
+ "role": "Capital markets banker on an IPO",
+ "intro": "You run the IPO of **Lattice**, an invented design software company. The roadshow ended today. Tonight you, the chief executive and a room of early investors must agree on a price. Trading opens in the morning.\n\nLattice is made up, but every problem tonight is one that real deals had. The real cases appear after each decision.",
+ "units": [
+  "markets",
+  "valuation"
+ ],
+ "start": "n1",
+ "meters": [
+  {
+   "id": "company",
+   "label": "Trust of the company",
+   "start": 50
+  },
+  {
+   "id": "buyers",
+   "label": "Trust of investors",
+   "start": 50
+  },
+  {
+   "id": "money",
+   "label": "Money raised",
+   "start": 45
+  }
+ ],
+ "nodes": {
+  "n1": {
+   "title": "Monday: set the range",
+   "text": "Peers trade at 12 times next year's sales. Lattice will have **$1,000M** of sales next year, no debt and 400M shares. It grows faster than its peers. You have to print a price range.",
+   "ask": {
+    "t": "num",
+    "id": "sim-ipo-e1",
+    "q": "At 12 times $1,000M of sales, with no debt and 400M shares, what is Lattice worth per share?",
+    "answer": 30,
+    "tol": 0.05,
+    "unit": "$",
+    "steps": [
+     "12 × 1,000 = 12,000",
+     "12,000 / 400 = 30"
+    ],
+    "why": "New companies are usually offered 10% to 15% below this, to pay investors for the unknown."
+   },
+   "choices": [
+    {
+     "label": "Print $22 to $25, a little under the peers",
+     "result": "Phones light up. Funds that never take meetings are asking for meetings. Low prices bring crowds.",
+     "effects": {
+      "company": 3,
+      "buyers": 12,
+      "money": -3
+     },
+     "next": "n2"
+    },
+    {
+     "label": "Print $30 to $34, right at the peers",
+     "result": "The chief executive is proud. Several big funds say they will wait and buy it in the market instead. You cut the range two days later, in public.",
+     "effects": {
+      "company": -6,
+      "buyers": -14,
+      "money": 2
+     },
+     "next": "n2"
+    }
+   ],
+   "history": "In 2004 Google first aimed for $108 to $135 and had to cut to $85 to $95. In 2025 Figma started at $25 to $28 and raised it to $30 to $32."
+  },
+  "n2": {
+   "title": "Wednesday: who is really buying?",
+   "text": "You have orders for 30 times the shares. But you know the game: funds ask for ten times what they want because they expect to be cut. A third of the book is from fast traders who sell on day one.",
+   "ask": {
+    "t": "mcq",
+    "id": "sim-ipo-e2",
+    "q": "Which order would you rather fill?",
+    "choices": [
+     "A trading fund that wants 5M shares at any price.",
+     "A long-term fund that wants 2M shares up to $33 and met management twice.",
+     "A new account that wants 10M shares and will not say why.",
+     "A friend of the chief executive who wants a quick gain."
+    ],
+    "answer": 1,
+    "why": "You want owners who will still be there next year, and who told you their limit."
+   },
+   "choices": [
+    {
+     "label": "Clean the book: call the top fifty and ask at what price they would still buy",
+     "result": "It takes all night. The real demand is about 8 times, with 5 of it still there at $33. Now you know something.",
+     "effects": {
+      "company": 6,
+      "buyers": 8,
+      "money": 8
+     },
+     "next": "n3"
+    },
+    {
+     "label": "Trust the headline: 30 times covered",
+     "result": "You tell the chief executive that demand is unlimited. You have just made tomorrow night harder.",
+     "effects": {
+      "company": 3,
+      "buyers": -5,
+      "money": 0
+     },
+     "next": "n3"
+    }
+   ],
+   "history": "A heavily covered book says buyers are keen. It does not say what they would pay."
+  },
+  "n3": {
+   "title": "Thursday, 6 p.m.: the number",
+   "text": "The chief executive has read about IPOs that doubled on day one, and does not want to be the fool who sold too cheap. The biggest fund in your book says it will leave above $33.\n\nPick.",
+   "ask": {
+    "t": "num",
+    "id": "sim-ipo-e3",
+    "q": "Lattice sells 40M shares, 30M new and 10M from early investors, at $33. How much goes to the company, before fees, in $M?",
+    "answer": 990,
+    "tol": 1,
+    "unit": "$M",
+    "steps": [
+     "30 × 33 = 990"
+    ],
+    "why": "Only new shares bring the company money."
+   },
+   "choices": [
+    {
+     "label": "$33: the top of what real buyers told you",
+     "result": "The chief executive swallows hard and signs. The big fund stays in.",
+     "effects": {
+      "company": 4,
+      "buyers": 10,
+      "money": 10
+     },
+     "next": "n4"
+    },
+    {
+     "label": "$38: take what the hype will bear",
+     "result": "The fund leaves. Fast traders fill the gap. You feel clever until about 9:45 tomorrow.",
+     "effects": {
+      "company": 8,
+      "buyers": -15,
+      "money": 18
+     },
+     "next": "n4b"
+    },
+    {
+     "label": "$27: guarantee a happy first day",
+     "result": "The early owners do the math out loud and refuse to sign. After an hour of shouting you settle at $33, and nobody in the room trusts you as much as before.",
+     "effects": {
+      "company": -15,
+      "buyers": 6,
+      "money": 5
+     },
+     "next": "n4"
+    }
+   ],
+   "history": "Figma priced at $33, and the first trade was $85. Facebook priced at $38, at the top of a raised range, and closed its first day at $38.23."
+  },
+  "n4": {
+   "title": "Friday morning: it opens at $52",
+   "text": "The room cheers. The chief executive does not. He is on his phone, multiplying.",
+   "ask": {
+    "t": "num",
+    "id": "sim-ipo-e4",
+    "q": "40M shares sold at $33, and the first day closes at $48. How much was left on the table, in $M?",
+    "answer": 600,
+    "tol": 1,
+    "unit": "$M",
+    "steps": [
+     "48 - 33 = 15",
+     "15 × 40 = 600"
+    ],
+    "why": "That money went from the sellers to whoever got shares."
+   },
+   "choices": [
+    {
+     "label": "Tell him the truth: we priced on real orders and today is a small number of shares trading fast",
+     "result": "He is still angry, but he remembers that you showed him the fifty calls. He has a point too. You use the greenshoe to sell more shares at $33.",
+     "effects": {
+      "company": 8,
+      "buyers": 5,
+      "money": 5
+     },
+     "next": "n5"
+    },
+    {
+     "label": "Say that a big jump is free advertising",
+     "result": "He replies that it is the most expensive advertising in history.",
+     "effects": {
+      "company": -14,
+      "buyers": 0,
+      "money": 0
+     },
+     "next": "n5"
+    }
+   ],
+   "history": "SpaceX rose about 19% on its first day in 2026. On a deal of about $75 billion that left roughly $14 billion on the table."
+  },
+  "n4b": {
+   "title": "Friday morning: it opens at $36",
+   "text": "There is nobody to buy. The traders who filled your book are all selling. By 10 a.m. it is $34 and falling. You sold 115% of the deal last night, so you are short the extra 15%.",
+   "ask": {
+    "t": "mcq",
+    "id": "sim-ipo-e5",
+    "q": "Why can the bank buy without losing money here?",
+    "choices": [
+     "The stock exchange pays for price support.",
+     "It sold extra shares at $38 and can buy them back cheaper to close that position.",
+     "The company promised to refund the bank.",
+     "Banks are not allowed to lose money on an IPO."
+    ],
+    "answer": 1,
+    "why": "If the price rises instead, it takes the extra shares from the company at the offer price. That option is the greenshoe."
+   },
+   "choices": [
+    {
+     "label": "Buy shares in the market to cover the extra 15%",
+     "result": "Your buying steadies the price at $35 for the day. You cannot do it forever. The extra shares are gone.",
+     "effects": {
+      "company": -3,
+      "buyers": 6,
+      "money": -5
+     },
+     "next": "n5"
+    },
+    {
+     "label": "Let the market find its level",
+     "result": "It closes at $31. The front page has a photo of the chief executive ringing the bell.",
+     "effects": {
+      "company": -15,
+      "buyers": -10,
+      "money": 0
+     },
+     "next": "n5"
+    }
+   ],
+   "history": "Facebook's banks bought shares on the first day to defend $38. By September 2012 the stock was under $18."
+  },
+  "n5": {
+   "title": "Six months later",
+   "text": "Early investors and staff may sell for the first time today. That is five times more shares than trade now. The chief executive asks how to stop a crash.",
+   "choices": [
+    {
+     "label": "Arrange one organized sale to long-term funds",
+     "result": "You sell a large block overnight at a small discount. The price dips 4% and recovers. That is a follow-on offering.",
+     "effects": {
+      "company": 10,
+      "buyers": 8,
+      "money": 5
+     },
+     "next": "end"
+    },
+    {
+     "label": "Do nothing. Everyone has known the date for months",
+     "result": "The stock drifts down all week as traders sell ahead of it. It ends 12% lower.",
+     "effects": {
+      "company": -6,
+      "buyers": -3,
+      "money": 0
+     },
+     "next": "end"
+    }
+   ],
+   "history": "Lock-ups usually last about 180 days, and prices often soften around the end of them."
+  }
+ },
+ "ending": {
+  "text": "You will never know the right price. You can only know that you asked the right people the right question before you chose.",
+  "lesson": "**An IPO price is a judgment about who will own the company tomorrow.** Read the real orders, leave a little on the table, and explain it honestly.",
+  "history": "Lattice is invented. The real cases you met were Google (2004), Facebook (2012), Figma (2025) and SpaceX (2026).",
+  "sources": [
+   {
+    "title": "Renaissance Capital: Figma pricing",
+    "url": "https://www.renaissancecapital.com/IPO-Center/News/112450/by-design-figma-prices-ipo-at-33-above-the-upwardly-revised-range"
+   },
+   {
+    "title": "CNNMoney: Google's first day",
+    "url": "https://money.cnn.com/2004/08/19/technology/goog/index.htm"
+   },
+   {
+    "title": "Wikipedia: Initial public offering of Facebook",
+    "url": "https://en.wikipedia.org/wiki/Facebook_IPO"
+   },
+   {
+    "title": "Wikipedia: Initial public offering of SpaceX",
+    "url": "https://en.wikipedia.org/wiki/Initial_public_offering_of_SpaceX"
+   }
+  ]
+ }
+}
