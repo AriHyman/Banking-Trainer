@@ -7,7 +7,7 @@ import { KEYS, read, solveSetting } from '../js/core/tvm.js';
 const C = join(dirname(fileURLToPath(import.meta.url)), '..', 'content');
 export const GENS = 'pv fv npv moic-irr perpetuity dep-flow nwc-cash ufcf lfcf tsm ev-bridge implied-price ev-multiple if-converted capm wacc relever-beta tv-growth tv-multiple implied-growth mini-dcf comps-median premium pe-accretion mixed-accretion synergies-breakeven goodwill exchange-ratio sources-uses paper-lbo lbo-irr credit-stats max-price ipo-proceeds ipo-dilution bond-price approx-ytm duration-move conversion-premium follow-on'.split(' ');
 export const LABS = 'time-value three-statement ev-bridge dcf accretion lbo bond football-field'.split(' ');
-export const UNITS = 'core accounting ev evadvanced valuation dcf merger lbo markets'.split(' ');
+export const UNITS = 'core accounting ev evadvanced valuation dcf merger lbo markets pitch'.split(' ');
 const UNIT_SYMBOLS = ['$', '$M', '%', 'x', 'shares', 'M shares', 'years', 'bps', ''];
 const errs = [], ids = new Map();
 let where = '';

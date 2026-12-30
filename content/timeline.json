@@ -1,22 +1,5 @@
 [
  {
-  "year": 1626,
-  "title": "Sixty guilders for Manhattan",
-  "text": "A letter from 1626 says the Dutch bought Manhattan for 60 guilders. A history book from 1846 turned that into $24, and the number stuck. Historians doubt the famous figure and question whether both sides understood it as a sale at all.\n\nIt is still a famous compounding puzzle: what if someone had invested $24 instead?",
-  "point": "Over long periods the rate matters far more than the starting amount.",
-  "lesson": "core-1",
-  "lessonTitle": "Money has a clock",
-  "units": [
-   "core"
-  ],
-  "sources": [
-   {
-    "title": "Live Science: Was Manhattan really sold for $24?",
-    "url": "https://www.livescience.com/was-manhattan-sold-for-24-dollars.html"
-   }
-  ]
- },
- {
   "year": 1929,
   "title": "The crash of 1929",
   "text": "By August 1929 small investors were buying shares with borrowed money, often putting down less than a third. When prices slipped, lenders asked for cash and buyers had to sell. The Dow fell 12.8% on October 28 and 11.7% the next day. By July 1932 it was down 89% from its peak.",
@@ -69,8 +52,8 @@
   "title": "Rates near 20%",
   "text": "To break high inflation, the Federal Reserve under Paul Volcker let short-term rates climb. The federal funds rate approached 20% in late 1980 and early 1981. Ten-year Treasury yields went from about 11% in October 1980 to more than 15% a year later. Inflation, 11% in June 1979, was down to 5% by October 1982.",
   "point": "When safe bonds yield 15%, every other investment must offer more, so the price of the same future cash falls.",
-  "lesson": "core-3",
-  "lessonTitle": "What a company's money costs",
+  "lesson": "core-n3",
+  "lessonTitle": "Is 10% the right bar?",
   "units": [
    "core"
   ],
@@ -141,8 +124,8 @@
   "title": "The tunnel that missed its forecast",
   "text": "The Channel Tunnel between Britain and France opened in 1994. A later study found that forecasts had overestimated the size and growth of the cross-Channel market. Price competition with ferries pushed fares down, revenue fell well short, and construction costs doubled. By 1998 more than £3 billion of debt had been swapped into equity and similar notes.",
   "point": "The arithmetic can be perfect and the answer still wrong. A valuation is only as good as its forecast.",
-  "lesson": "core-6",
-  "lessonTitle": "When the shortcut breaks",
+  "lesson": "core-n6",
+  "lessonTitle": "The building next door",
   "units": [
    "core"
   ],
@@ -368,7 +351,7 @@
  {
   "year": 2007,
   "title": "TXU: a giant bet on one price",
-  "text": "KKR, TPG and Goldman Sachs led the $45 billion buyout of Texas power company TXU, the largest LBO ever at the time. Power prices in Texas tended to follow natural gas, and the sponsors needed gas to stay high. New drilling techniques created a glut, gas fell, and the renamed Energy Future Holdings was left with about $41.6 billion of debt. It filed for bankruptcy in April 2014.",
+  "text": "KKR, TPG and Goldman Sachs led the $45 billion buyout of Texas power company TXU, the largest LBO ever at the time. Power prices in Texas tended to follow natural gas, and the PE firms needed gas to stay high. New drilling techniques created a glut, gas fell, and the renamed Energy Future Holdings was left with about $41.6 billion of debt. It filed for bankruptcy in April 2014.",
   "point": "A company can look like a safe utility and still have cash flow tied to a commodity. Ask what single variable could break the debt.",
   "lesson": "lbo-2",
   "lessonTitle": "Hunting for the right target",
@@ -501,7 +484,7 @@
  {
   "year": 2010,
   "title": "HCA: paid before the exit",
-  "text": "Bain, KKR, Merrill Lynch and the Frist family put about $5.3 billion of equity into the 2006 buyout of hospital operator HCA. In 2010 HCA borrowed to pay three dividends that returned around $4.35 billion to its owners. It then went public in March 2011, with the sponsors still holding much of their stake.",
+  "text": "Bain, KKR, Merrill Lynch and the Frist family put about $5.3 billion of equity into the 2006 buyout of hospital operator HCA. In 2010 HCA borrowed to pay three dividends that returned around $4.35 billion to its owners. It then went public in March 2011, with the PE firms still holding much of their stake.",
   "point": "Recaps can return most of a check before any exit. The price is more debt: HCA's rose from about $10.5 billion before the buyout to $28.2 billion in 2010.",
   "lesson": "lbo-12",
   "lessonTitle": "Exits and where returns come from",
@@ -544,7 +527,7 @@
  {
   "year": 2012,
   "title": "A real WACC range, in a public filing",
-  "text": "Bristol-Myers Squibb offered $31.00 a share for diabetes drug maker Amylin. Amylin's SEC filing shows how its banker, Credit Suisse, ran the DCF: cash flows out to 2024, discount rates of **10.5% to 13.0%** based on a WACC calculation using peers, and terminal growth of **-1.0% to 1.0%**. Tax losses were valued as well.\n\nThe answer was a range of $22.50 to $34.70 a share.",
+  "text": "Bristol-Myers Squibb offered $31.00 a share for diabetes drug maker Amylin. Amylin's SEC filing shows how its banker, Credit Suisse, ran the DCF: cash flows out to 2024, discount rates of **10.5% to 13.0%** based on a WACC calculation using peers, and terminal FCF growth of **-1.0% to 1.0%**. Tax losses were valued as well.\n\nThe answer was a range of $22.50 to $34.70 a share.",
   "point": "Real banks disclose a range, not a point. The low growth rates fit drug cash flows, which tend to fade once patents end.",
   "lesson": "dcf-7",
   "lessonTitle": "WACC",
@@ -579,6 +562,27 @@
    }
   ],
   "deal": "facebookipo"
+ },
+ {
+  "year": 2012,
+  "title": "Betting $1 billion on a collapse",
+  "text": "In 2012 the investor Bill Ackman revealed a $1 billion short position in **Herbalife**, a nutrition company. He argued that it was a pyramid scheme and that regulators would shut it down.\n\nIn 2016 Herbalife agreed to pay $200 million and restructure its US business. But regulators did not call it a pyramid scheme or close it, and the shares **rose** that day. Ackman confirmed in early 2018 that he had given up the bet, with the stock near a record high.",
+  "point": "He had a detailed thesis and a clear catalyst. The catalyst came, and the outcome was not the one he needed. Always ask what happens if your event arrives and nothing breaks.",
+  "lesson": "pitch-5",
+  "lessonTitle": "Why now, and what if you are wrong?",
+  "units": [
+   "pitch"
+  ],
+  "sources": [
+   {
+    "title": "CBS News: Bill Ackman surrenders in long fight with Herbalife",
+    "url": "https://www.cbsnews.com/news/bill-ackman-surrenders-in-long-fight-with-herbalife"
+   },
+   {
+    "title": "Fortune: Herbalife settles with the FTC",
+    "url": "https://fortune.com/2016/07/15/herbalife-bill-ackman-settlement-ftc/"
+   }
+  ]
  },
  {
   "year": 2013,
@@ -706,7 +710,7 @@
   "year": 2014,
   "title": "Two suit sellers try to buy each other",
   "text": "In late 2013 Jos. A. Bank offered to buy its larger rival, Men's Wearhouse. Men's Wearhouse refused, then turned around and bid for Jos. A. Bank instead, a reply bankers call a **Pac-Man defense**. After months of public letters and tender offers, the two signed in March 2014 at **$65 per share in cash, about $1.8 billion**.",
-  "point": "The original bidder can end up as the target. Public deals are fights over price, control and patience.",
+  "point": "The original bidder can end up as the seller. Public deals are fights over price, control and patience.",
   "lesson": "merger-2",
   "lessonTitle": "How a deal runs, and how it dies",
   "units": [
@@ -729,8 +733,8 @@
   "title": "Bonds that never came due",
   "text": "Britain long funded itself with undated bonds. Some of the debt traced back to the 18th century, including debts first issued in 1752, and later helped pay for the Napoleonic and Crimean Wars. Holders simply collected interest. In 2015 the Treasury redeemed the last of these undated gilts, saying low interest rates made it a good time to do so.",
   "point": "A perpetuity is not just a classroom toy. Its price is the yearly payment divided by the market rate.",
-  "lesson": "core-5",
-  "lessonTitle": "The formula behind everything",
+  "lesson": "core-n5",
+  "lessonTitle": "What if you never sell?",
   "units": [
    "core"
   ],

@@ -1,8 +1,8 @@
 // Loads the JSON content. Every path is relative to this module, so the site works under any sub-path.
 // Each loader is cached; a failed load is not, so a retry can succeed.
 
-export const UNIT_ORDER = ['core', 'accounting', 'ev', 'evadvanced', 'valuation', 'dcf', 'merger', 'lbo', 'markets'];
-export const UNIT_COLORS = { core: '#4f7cac', accounting: '#3d8b6e', ev: '#c0793a', evadvanced: '#a9574f', valuation: '#8264a8', dcf: '#2f8f9d', merger: '#b5527a', lbo: '#7a7f35', markets: '#5661b3' };
+export const UNIT_ORDER = ['core', 'accounting', 'ev', 'evadvanced', 'valuation', 'dcf', 'merger', 'lbo', 'markets', 'pitch'];
+export const UNIT_COLORS = { core: '#4f7cac', accounting: '#3d8b6e', ev: '#c0793a', evadvanced: '#a9574f', valuation: '#8264a8', dcf: '#2f8f9d', merger: '#b5527a', lbo: '#7a7f35', markets: '#5661b3', pitch: '#b06a2c' };
 
 const cache = new Map();
 async function readJson(path) {

@@ -1,0 +1,311 @@
+{
+ "id": "project-pitch",
+ "kind": "project",
+ "unit": "pitch",
+ "title": "Price your pitch",
+ "minutes": 20,
+ "blurb": "Turn the Corwin Filters thesis into a bear, base and bull price, then deliver the pitch out loud.",
+ "intro": "**Corwin Filters** sells air cleaning machines, then replacement filters for years. The shares are $40 and investors see 2% growth.\n\nYour thesis: filters earn nearly all the profit and keep growing. Put a price on that, and on being wrong. Then pitch it.\n\nThe layout works for any company. Change the inputs when you have your own idea.",
+ "rows": 27,
+ "cols": 4,
+ "cells": {
+  "A1": "Share price",
+  "B1": "40",
+  "A2": "Shares, M",
+  "B2": "50",
+  "A3": "Net debt today, $M",
+  "B3": "250",
+  "A5": "$M",
+  "B5": "This year",
+  "C5": "Year 1",
+  "D5": "Year 2",
+  "A6": "Machine sales",
+  "B6": "300",
+  "A7": "Filter sales",
+  "B7": "600",
+  "A8": "Machine growth",
+  "B8": "-10%",
+  "A9": "Filter growth",
+  "B9": "8%",
+  "A10": "Machine EBITDA margin",
+  "B10": "5%",
+  "A11": "Filter EBITDA margin",
+  "B11": "35%",
+  "A12": "EBITDA",
+  "A13": "Enterprise value today",
+  "A14": "EV / EBITDA today",
+  "A16": "In two years",
+  "B16": "Bear",
+  "C16": "Base",
+  "D16": "Bull",
+  "A17": "Filter growth a year",
+  "B17": "0%",
+  "C17": "8%",
+  "D17": "10%",
+  "A18": "EV / EBITDA",
+  "B18": "8",
+  "C18": "11",
+  "D18": "12",
+  "A19": "Net debt, $M",
+  "B19": "90",
+  "C19": "50",
+  "D19": "40",
+  "A20": "EBITDA, $M",
+  "A21": "Price per share",
+  "A22": "Change from today",
+  "A23": "Return a year",
+  "A24": "Chance",
+  "B24": "25%",
+  "C24": "50%",
+  "D24": "25%",
+  "A25": "Average outcome",
+  "A26": "Gain per $1 at risk",
+  "A27": "Base price at today's multiple"
+ },
+ "fmt": {},
+ "steps": [
+  {
+   "at": "B12",
+   "f": "=B6*B10+B7*B11",
+   "title": "Profit, piece by piece",
+   "teach": "Each business has its own margin. Multiply and add, instead of using one margin for everything.",
+   "do": "find this year's EBITDA from the two businesses.",
+   "hint": "Machine sales times machine margin, plus filter sales times filter margin.",
+   "why": "$225M. Filters bring $210M of it.",
+   "fmt": "n1"
+  },
+  {
+   "at": "C6",
+   "f": "=B6*(1+$B$8)",
+   "title": "Machines shrink",
+   "teach": "Next year is this year times one plus growth. The dollar signs keep the growth cell fixed when you copy.",
+   "do": "grow machine sales by one year, then copy it across.",
+   "hint": "B6 times (1 + the machine growth rate). Lock B8.",
+   "why": "The shrinking part is only $243M by year 2.",
+   "fmt": "n1",
+   "fill": "D6"
+  },
+  {
+   "at": "C7",
+   "f": "=B7*(1+$B$9)",
+   "title": "Filters grow",
+   "teach": "Same formula, different growth rate.",
+   "do": "grow filter sales by one year, then copy it across.",
+   "hint": "B7 times (1 + the filter growth rate). Lock B9.",
+   "why": "About $700M by year 2.",
+   "fmt": "n1",
+   "fill": "D7"
+  },
+  {
+   "at": "C12",
+   "f": "=C6*$B$10+C7*$B$11",
+   "title": "Now total EBITDA",
+   "teach": "Use the same margins. The total margin rises anyway, because the richer business is becoming a larger share.",
+   "do": "find EBITDA in year 1, then copy it across.",
+   "hint": "The B12 formula for column C, with both margins locked.",
+   "why": "$240M, then $257M. That is almost 7% a year, against 2% for revenue.",
+   "fmt": "n1",
+   "fill": "D12"
+  },
+  {
+   "at": "B13",
+   "f": "=B1*B2+B3",
+   "title": "What the market pays",
+   "teach": "Enterprise value is equity value plus net debt.",
+   "do": "find enterprise value today.",
+   "hint": "Price times shares, plus net debt.",
+   "why": "$2,250M.",
+   "fmt": "n1"
+  },
+  {
+   "at": "B14",
+   "f": "=B13/B12",
+   "title": "What the price believes",
+   "teach": "The multiple is the market's opinion in one number.",
+   "do": "find EV / EBITDA today.",
+   "hint": "Enterprise value divided by this year's EBITDA.",
+   "why": "10x. Machine makers get about 8x and filter companies about 13x.",
+   "fmt": "x"
+  },
+  {
+   "ex": {
+    "t": "mcq",
+    "id": "project-pitch-q1",
+    "q": "Corwin trades at 10x EBITDA, machine makers at 8x and filter companies at 13x. Filters earn 93% of its profit. What does the price suggest?",
+    "choices": [
+     "Investors see a business that is closer to a machine maker than to a filter company.",
+     "Investors expect filters to grow faster than any rival's filters.",
+     "The shares must reach 13x as soon as the next results come out.",
+     "The company has too much debt to be valued on EBITDA."
+    ],
+    "answer": 0,
+    "why": "That gap between the label and the profit is your thesis. It does not promise 13x, or a date."
+   }
+  },
+  {
+   "at": "B20",
+   "f": "=$B$6*(1+$B$8)^2*$B$10+$B$7*(1+B17)^2*$B$11",
+   "title": "Three futures",
+   "teach": "Each case has its own filter growth in row 17. Machines shrink the same way in all three.",
+   "do": "find year 2 EBITDA in the bear case, then copy it across.",
+   "hint": "Machine sales grown twice times its margin, plus filter sales grown twice at B17 times its margin. Lock everything except B17.",
+   "why": "$222M, $257M and $266M. The base case matches D12, which is a good check.",
+   "fmt": "n1",
+   "fill": "C20:D20"
+  },
+  {
+   "at": "B21",
+   "f": "=(B20*B18-B19)/$B$2",
+   "title": "Down to a share price",
+   "teach": "EBITDA times the multiple is enterprise value. Take off net debt, then divide by shares.",
+   "do": "find the price per share in each case.",
+   "hint": "(EBITDA x multiple - net debt) / shares. Lock the share count.",
+   "why": "About $34, $56 and $63.",
+   "fmt": "usd",
+   "fill": "C21:D21"
+  },
+  {
+   "at": "B22",
+   "f": "=B21/$B$1-1",
+   "title": "Gain or loss",
+   "teach": "Compare each case with today's price.",
+   "do": "find the change from today in each case.",
+   "hint": "Case price divided by today's price, minus 1.",
+   "why": "You lose 16% if you are wrong and gain 39% if you are right.",
+   "fmt": "pct",
+   "fill": "C22:D22"
+  },
+  {
+   "at": "B23",
+   "f": "=(B21/$B$1)^(1/2)-1",
+   "title": "What that is per year",
+   "teach": "The gain takes two years, so take the square root before subtracting 1.",
+   "do": "find the yearly return in each case.",
+   "hint": "(Case price / today's price)^(1/2) - 1.",
+   "why": "About 18% a year in the base case. Compare that with what similar shares should earn.",
+   "fmt": "pct",
+   "fill": "C23:D23"
+  },
+  {
+   "at": "B25",
+   "f": "=B21*B24+C21*C24+D21*D24",
+   "title": "Weigh the cases",
+   "teach": "Multiply each price by its chance and add them up. The chances are your judgment, so be ready to defend them.",
+   "do": "find the average outcome.",
+   "hint": "Three products, added together.",
+   "why": "About $52. Above $40, even with a real bear case included.",
+   "fmt": "usd"
+  },
+  {
+   "at": "B26",
+   "f": "=(C21-B1)/(B1-B21)",
+   "title": "Is the bet worth it?",
+   "teach": "Put what you gain in the base case over what you lose in the bear case.",
+   "do": "find the gain for each dollar at risk.",
+   "hint": "(Base price - today) / (today - bear price).",
+   "why": "About 2.5. Many investors look for at least 2 to 3.",
+   "fmt": "x"
+  },
+  {
+   "at": "B27",
+   "f": "=(C20*B14-C19)/B2",
+   "title": "Take away the generous part",
+   "teach": "Skeptics will attack the 11x. Find out whether the idea survives without it.",
+   "do": "find the base price using today's multiple.",
+   "hint": "Base EBITDA times today's multiple, minus base net debt, divided by shares.",
+   "why": "About $50. You make money even if nobody changes their mind about the multiple.",
+   "fmt": "usd"
+  },
+  {
+   "ex": {
+    "t": "mcq",
+    "id": "project-pitch-q2",
+    "q": "The base case is $56, but $50 if the multiple stays at 10x. The shares are $40. A judge says your target depends on the multiple. What is the best answer?",
+    "choices": [
+     "\"All targets depend on a multiple, so that is not a fair question.\"",
+     "\"Then I will raise the EBITDA forecast until the target no longer needs it.\"",
+     "\"About $10 of the $16 comes from profit growth and paying down debt. Only the other $5 or so needs a higher multiple.\"",
+     "\"The multiple will certainly rise, because peers already trade at 13x.\""
+    ],
+    "answer": 2,
+    "why": "You split the gain into its sources before anyone else did. That shows you know which part is solid."
+   }
+  },
+  {
+   "say": {
+    "id": "project-pitch-say",
+    "q": "You have two minutes. Pitch Corwin Filters at $40, using the numbers on your sheet.",
+    "level": "advanced",
+    "topic": "Project",
+    "points": [
+     {
+      "p": "Recommendation, price and target",
+      "k": [
+       "i would buy",
+       "i recommend"
+      ]
+     },
+     {
+      "p": "What the market sees",
+      "k": [
+       "investors see",
+       "market sees",
+       "market thinks"
+      ]
+     },
+     {
+      "p": "Filters earn most of the profit",
+      "k": [
+       "of the profit",
+       "93%",
+       "over 90%"
+      ]
+     },
+     {
+      "p": "The downside",
+      "k": [
+       "34",
+       "if i am wrong"
+      ]
+     },
+     {
+      "p": "A catalyst",
+      "k": [
+       "march",
+       "separately",
+       "catalyst"
+      ]
+     },
+     {
+      "p": "When you would sell",
+      "k": [
+       "i would sell",
+       "sell if"
+      ]
+     }
+    ],
+    "answer": "I would buy Corwin Filters at $40, with a target of $56 in two years. It sells air cleaning machines, then replacement filters for years. Investors see 2% revenue growth and pay 10 times EBITDA, but filters earn over 90% of the profit and grow 8%, so EBITDA grows about 7% a year. At today's multiple alone the shares are worth about $50, and I use 11 times. If I am wrong, I get about $34, so I risk $6 to make $16. In March the company reports filters separately. I would sell if filter growth fell below 4%.",
+    "follow": [
+     {
+      "q": "Why 11 times and not 13?",
+      "a": "Machines still weigh on the company, so I assume only a third of the gap to filter peers closes."
+     },
+     {
+      "q": "What if machine sales keep falling?",
+      "a": "It barely hurts for two years. After that, fewer machines in use would slow the filter orders, so I would lower my growth rate."
+     }
+    ]
+   }
+  }
+ ],
+ "end": {
+  "start": "B17",
+  "text": "You have a price for being right and a price for being wrong. That is a pitch, not an opinion.",
+  "say": "At $40 I risk about $6 to make about $16.",
+  "play": [
+   "Set the base filter growth in C17 to 4%. Does the idea still work?",
+   "Raise the share price in B1 to $50. What happens to the gain for each dollar at risk?",
+   "Replace every input with numbers from a real company you want to pitch."
+  ]
+ }
+}

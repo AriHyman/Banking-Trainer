@@ -162,6 +162,15 @@
   "steps": 15
  },
  {
+  "id": "project-pitch",
+  "kind": "project",
+  "title": "Price your pitch",
+  "unit": "pitch",
+  "minutes": 20,
+  "blurb": "Turn the Corwin Filters thesis into a bear, base and bull price, then deliver the pitch out loud.",
+  "steps": 16
+ },
+ {
   "id": "capstone",
   "kind": "capstone",
   "title": "Kestrel Coffee: the whole deal",

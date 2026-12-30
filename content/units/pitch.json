@@ -1,0 +1,1881 @@
+{
+ "id": "pitch",
+ "title": "The Stock Pitch",
+ "short": "Pitch",
+ "blurb": "Find one thing the market has wrong, put a price on it, and defend it in two minutes.",
+ "mode": "understand",
+ "lessons": [
+  {
+   "id": "pitch-1",
+   "title": "A good company is not enough",
+   "goal": "Tell the difference between a good business and a good stock, and know what a pitch has to prove.",
+   "use": "Every pitch gets the same first question: if it is so good, why is it not already in the price?",
+   "story": true,
+   "steps": [
+    {
+     "t": "teach",
+     "stage": "The decision",
+     "title": "Your first pitch",
+     "body": "You joined your school's investment fund. In three weeks you pitch one stock to a room that will try to break your idea.\n\nYou found **Corwin Filters**. It makes air cleaning machines for restaurants and hospitals, then sells the replacement filters that go inside.\n\n- Share price: **$40**\n- Earnings per share: **$2.50**\n- A clean business that customers like\n\nShould the fund buy it? \"It is a good company\" will not survive the first question."
+    },
+    {
+     "t": "teach",
+     "stage": "Work it out",
+     "title": "What the price already knows",
+     "body": "Picture two bakeries. One is loved by everyone, and its owner wants $2M. The other is dull, and its owner wants $200,000. Both make $100,000 a year.\n\nThe loved bakery may be the better business and the worse purchase. Its quality is **already in the asking price**.\n\nA stock works the same way. The share price reflects what most investors expect. You make money when things turn out **better than the price expects**, not when things are simply good.",
+     "say": "I am not paid for finding a good company. I am paid for being right about something the price has wrong."
+    },
+    {
+     "t": "teach",
+     "stage": "Work it out",
+     "title": "The four things a pitch must prove",
+     "body": "A **stock pitch** is a short argument that a share is worth more, or less, than it trades for. To convince anyone you need four things.",
+     "visual": {
+      "type": "table",
+      "head": [
+       "Question",
+       "Its name"
+      ],
+      "rows": [
+       [
+        "What does the market have wrong?",
+        "Investment thesis"
+       ],
+       [
+        "How much is it worth if I am right?",
+        "Valuation"
+       ],
+       [
+        "What will make others notice?",
+        "Catalysts"
+       ],
+       [
+        "What if I am wrong?",
+        "Risks"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "teach",
+     "stage": "Work it out",
+     "title": "Long or short",
+     "body": "If you think the price is too low, you pitch a **long**: buy and wait.\n\nIf you think it is too high, you pitch a **short**: borrow shares, sell them now, and buy them back later. You keep the difference if the price falls.\n\nThe two are not mirror images. A share you buy for $40 can lose $40. A share you short at $40 can rise to $100 or $200, so the loss has **no ceiling**. You also pay to borrow it while you wait."
+    },
+    {
+     "t": "mcq",
+     "id": "pitch-1-e1",
+     "stage": "Your turn",
+     "q": "A company everybody admires trades at 60x earnings. A dull packaging company trades at 9x. Which one is the better pitch?",
+     "choices": [
+      "The admired one, because quality always wins over time.",
+      "The dull one, because a low multiple means a stock is cheap.",
+      "You cannot tell yet. It depends on which price expects too little.",
+      "Neither, since both prices already include everything known."
+     ],
+     "answer": 2,
+     "why": "A high multiple can still be too low, and a low one can still be too high. The multiple tells you what is expected. Your job is to find out whether that is wrong."
+    },
+    {
+     "t": "num",
+     "id": "pitch-1-e2",
+     "stage": "Your turn",
+     "q": "You short a stock at $40. Good news sends it to $70 and you buy it back. What is your gain or loss, as a percent of the $40? Use a negative number for a loss.",
+     "answer": -75,
+     "tol": 0.5,
+     "unit": "%",
+     "steps": [
+      "You sold at $40 and paid $70 to buy it back",
+      "$40 - $70 = -$30",
+      "-$30 / $40 = -75%"
+     ],
+     "why": "Had it doubled to $80 you would have lost 100%, and it could keep going. That is why short pitches need a clear reason the price will fall soon."
+    },
+    {
+     "t": "bucket",
+     "id": "pitch-1-e3",
+     "stage": "A new situation",
+     "q": "You are pitching Corwin, a filter maker. Which part of the pitch does each line belong to?",
+     "buckets": [
+      "Thesis",
+      "Catalyst",
+      "Risk"
+     ],
+     "items": [
+      [
+       "Investors watch falling machine sales and miss that filters earn nearly all the profit.",
+       0
+      ],
+      [
+       "In March the company will report filters as a separate business for the first time.",
+       1
+      ],
+      [
+       "A cheaper copy of the filters could win over a big hospital chain.",
+       2
+      ],
+      [
+       "Every machine sold creates years of filter orders, and few customers leave.",
+       0
+      ],
+      [
+       "The new CFO presents a five-year plan in June.",
+       1
+      ],
+      [
+       "A recession could close restaurants, which would stop ordering.",
+       2
+      ]
+     ],
+     "why": "The thesis is about the business. The catalyst is an event with a date. The risk is what could prove you wrong. Mixing them up is the most common way a pitch falls apart."
+    },
+    {
+     "t": "mcq",
+     "id": "pitch-1-e4",
+     "stage": "A new situation",
+     "q": "A classmate pitches a sneaker brand: \"Revenue grew 20%, the shoes are everywhere, and I love them.\" What is missing?",
+     "choices": [
+      "Proof that the shoes will still be popular in thirty years.",
+      "A higher growth rate, because 20% is not enough to interest a fund.",
+      "A longer company history, starting from when it was founded.",
+      "Any reason to think the price does not already expect all of this."
+     ],
+     "answer": 3,
+     "why": "Everyone can see 20% growth. If the price assumes 30%, this company will disappoint its investors while growing fast."
+    },
+    {
+     "t": "intern",
+     "id": "pitch-1-e5",
+     "stage": "A new situation",
+     "q": "What do you tell Sam?",
+     "claim": "Prices already include all the news. So pitching a stock is pointless.",
+     "choices": [
+      "Prices are mostly fair, so we must name one specific thing they miss and explain why it is missed.",
+      "Agreed. We should only pitch stocks that have fallen a lot, because those must be mispriced.",
+      "Prices are usually wrong, so nearly any well-researched company will make a good pitch.",
+      "That only applies to large companies, so any small company we choose will be mispriced."
+     ],
+     "answer": 0,
+     "why": "It is not always right, but it usually is, so the burden is on us. We need to say exactly what is missed and why."
+    },
+    {
+     "t": "explain",
+     "id": "pitch-1-e6",
+     "stage": "In your own words",
+     "q": "A friend says: \"Corwin has great products and loyal customers, so we should buy the stock.\" What would you say back?",
+     "answer": "Those are reasons to like the business, and other investors can see them too, so they are probably in the $40 price. To buy the stock I need to know what the price expects and why the truth will be better than that. I would ask what we know about Corwin that most investors are missing, what the shares are worth if we are right, and what would make the price move.",
+     "look": [
+      "Separates a good business from a good stock",
+      "Says the price already reflects what people expect",
+      "Asks for something specific the market has wrong"
+     ]
+    },
+    {
+     "t": "teach",
+     "stage": "Back to the decision",
+     "title": "What you owe the room",
+     "body": "You will not walk in and say Corwin is a good company. You will say what the market has wrong, what the shares are worth, what will change minds, and what could sink you.\n\nYou have none of these yet. First you need to know how Corwin really makes money."
+    },
+    {
+     "t": "teach",
+     "stage": "Where interviewers use this",
+     "title": "You will be asked for one",
+     "body": "Expect \"pitch me a stock\" in interviews for sales and trading, equity research, asset management and many banking roles. Student investment funds almost always ask for one too.\n\nHave **one long pitch** you know deeply. A short pitch as a backup sets you apart. Pick a company whose business you can explain to a relative."
+    }
+   ]
+  },
+  {
+   "id": "pitch-2",
+   "title": "How does it really make money?",
+   "goal": "Take a company apart until you know which piece earns the profit.",
+   "use": "You cannot say what the market misses until you know the business better than its headline numbers.",
+   "story": true,
+   "steps": [
+    {
+     "t": "teach",
+     "stage": "The decision",
+     "title": "A company that looks stuck",
+     "body": "Corwin's revenue is **$900M** and barely growing. Investors have lost interest, and the stock trades at a lower multiple than its peers.\n\nThat might be fair. Or the total might be hiding something. Before you build any model, take the total apart."
+    },
+    {
+     "t": "teach",
+     "stage": "Work it out",
+     "title": "Split it until it makes sense",
+     "body": "Corwin sells two things. A **machine** is sold once. Its **filters** are replaced every few months, for years.",
+     "visual": {
+      "type": "table",
+      "head": [
+       "",
+       "Machines",
+       "Filters",
+       "Total"
+      ],
+      "rows": [
+       [
+        "Revenue",
+        "$300M",
+        "$600M",
+        "$900M"
+       ],
+       [
+        "Growth",
+        "-10%",
+        "+8%",
+        "+2%"
+       ],
+       [
+        "EBITDA margin",
+        "5%",
+        "35%",
+        "25%"
+       ],
+       [
+        "EBITDA",
+        "$15M",
+        "$210M",
+        "$225M"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "teach",
+     "stage": "Work it out",
+     "title": "Read what it says",
+     "body": "Machines are a third of revenue and only **7% of EBITDA**. Filters are two thirds of revenue and **93% of EBITDA**.\n\nSo the part that is shrinking hardly matters to profit, and the part that matters is growing 8%. The total growth of 2% is a true number that describes neither business.\n\nWhenever a company sells more than one thing, ask which one earns the money."
+    },
+    {
+     "t": "teach",
+     "stage": "Work it out",
+     "title": "Why does the good part last?",
+     "body": "A strong margin attracts rivals. So ask what stops them. This is the company's **competitive advantage**.\n\n- Filters must fit the machine, and Corwin holds the patents\n- Hospitals must retest the air if they change supplier\n- A filter is a tiny part of a hospital's costs, so nobody hunts for savings there\n\nAn advantage is only real if you can say **what a rival would have to do** to beat it."
+    },
+    {
+     "t": "teach",
+     "stage": "Work it out",
+     "title": "Where to look",
+     "body": "Start with the **10-K**, the yearly report US public companies must file. Read the business description, the risk factors and the segment note. Then the last few **earnings calls**, where managers answer questions.\n\nThen do what others skip: ask people. Call three restaurant managers and find out what they pay for filters and whether they would switch. One honest phone call often beats fifty pages of reports.\n\nUse only public information and ordinary conversations. Trading on inside information is illegal."
+    },
+    {
+     "t": "num",
+     "id": "pitch-2-e1",
+     "stage": "Your turn",
+     "q": "A printer company earns $20M of EBITDA on $400M of printers and $180M on $600M of ink. What percent of its EBITDA comes from ink?",
+     "answer": 90,
+     "tol": 0.5,
+     "unit": "%",
+     "steps": [
+      "Total EBITDA = $20M + $180M = $200M",
+      "$180M / $200M = 90%"
+     ],
+     "why": "Ink is 60% of revenue and 90% of profit. If you only read about printer sales, you are studying the wrong business."
+    },
+    {
+     "t": "num",
+     "id": "pitch-2-e2",
+     "stage": "Your turn",
+     "q": "Machines bring in $300M and shrink 10%. Filters bring in $600M and grow 8%. Machine EBITDA margin is 5% and filter margin is 35%. What is next year's total EBITDA, in $M?",
+     "answer": 240.3,
+     "tol": 0.6,
+     "unit": "$M",
+     "steps": [
+      "Machines: $270M x 5% = $13.5M",
+      "Filters: $648M x 35% = $226.8M",
+      "Total = $240.3M"
+     ],
+     "why": "Revenue grows 2%, but EBITDA grows almost 7%, because the mix shifts toward the richer business. Hold on to that gap. It is about to become your thesis."
+    },
+    {
+     "t": "chain",
+     "id": "pitch-2-e3",
+     "stage": "Your turn",
+     "q": "Corwin sells far fewer air cleaning machines this year, and none of the machines already installed are removed. Follow what happens.",
+     "links": [
+      {
+       "label": "Machine revenue this year",
+       "choices": [
+        "up",
+        "down",
+        "no change"
+       ],
+       "answer": 1,
+       "note": "Fewer units sold."
+      },
+      {
+       "label": "Machines in use",
+       "choices": [
+        "up",
+        "down",
+        "no change"
+       ],
+       "answer": 0,
+       "note": "New ones are still being added, only more slowly."
+      },
+      {
+       "label": "Filter orders this year",
+       "choices": [
+        "up",
+        "down",
+        "no change"
+       ],
+       "answer": 0,
+       "note": "More machines in use need more filters."
+      },
+      {
+       "label": "Growth in filter orders several years from now",
+       "choices": [
+        "up",
+        "down",
+        "no change"
+       ],
+       "answer": 1,
+       "note": "If few new machines go in, this growth eventually fades."
+      }
+     ],
+     "why": "Falling machine sales are mild this year and serious later. Good analysis says when a problem will arrive, not only that it exists."
+    },
+    {
+     "t": "mcq",
+     "id": "pitch-2-e4",
+     "stage": "A new situation",
+     "q": "A gym chain says members rose 12%, yet revenue rose only 3%. What should you find out first?",
+     "choices": [
+      "Whether the new members joined on big discounts or cheaper plans.",
+      "Whether the chain has enough treadmills for the extra members.",
+      "Whether the accountants recorded the number of members correctly.",
+      "Whether the share price rose by at least 12% as well."
+     ],
+     "answer": 0,
+     "why": "Revenue is members times price. If members rose much faster than revenue, the price per member fell. That could be a planned trade or a warning."
+    },
+    {
+     "t": "multi",
+     "id": "pitch-2-e5",
+     "stage": "A new situation",
+     "q": "Which of these would be real evidence that Corwin's hospital customers will not switch to a cheaper filter?",
+     "choices": [
+      "Only 3% of hospitals changed supplier in each of the last five years.",
+      "The annual report calls the filters \"best in class.\"",
+      "A hospital manager says a new supplier means weeks of air testing.",
+      "The share price rose last month.",
+      "Corwin raised prices 4% and order volumes held steady."
+     ],
+     "answers": [
+      0,
+      2,
+      4
+     ],
+     "why": "Evidence comes from what customers do, or what it costs them to leave. Slogans and the share price tell you nothing about switching."
+    },
+    {
+     "t": "explain",
+     "id": "pitch-2-e6",
+     "stage": "In your own words",
+     "q": "Explain how Corwin makes money to someone who has never heard of it, in three sentences.",
+     "answer": "Corwin sells air cleaning machines to restaurants and hospitals, and makes very little on them. Then those customers buy replacement filters for years, and that is where more than 90% of the profit comes from. Customers rarely leave because the filters must fit the machine, and hospitals would have to retest their air.",
+     "look": [
+      "Says what it sells and to whom",
+      "Says which part earns the profit",
+      "Says why customers stay"
+     ]
+    },
+    {
+     "t": "teach",
+     "stage": "Back to the decision",
+     "title": "Stuck, or misread?",
+     "body": "Revenue barely grows, yet the business that earns 93% of the EBITDA grows 8% a year. Now you suspect the market is reading the wrong line.\n\nA suspicion is not a thesis. Next, find out what the $40 price actually assumes."
+    },
+    {
+     "t": "teach",
+     "stage": "Where interviewers use this",
+     "title": "The follow-up they always ask",
+     "body": "\"Walk me through the business\" comes right after the company name. Aim for 30 seconds: what it sells, who buys, which part earns the profit, and why customers stay.\n\nInterviewers often know nothing about your company. If your first 30 seconds confuse them, the rest is lost."
+    }
+   ]
+  },
+  {
+   "id": "pitch-3",
+   "title": "What does the market have wrong?",
+   "goal": "Work out what a price assumes, then state a view that differs and can be tested.",
+   "use": "This is the thesis. It is the part that separates a pitch from a company report.",
+   "story": true,
+   "steps": [
+    {
+     "t": "teach",
+     "stage": "The decision",
+     "title": "Two readings of one company",
+     "body": "Corwin trades at $40. You think investors are reading the wrong line. But maybe they know something you do not.\n\nTo argue with the market, you first have to say what it believes. Then you can point at the exact number you disagree with."
+    },
+    {
+     "t": "teach",
+     "stage": "Work it out",
+     "title": "What are you paying today?",
+     "body": "Turn the share price into a multiple.\n\nThe multiple is **10x EBITDA**. Filter and supply companies with steady repeat sales trade near **13x**. Machine makers with shrinking sales trade near **8x**.",
+     "visual": {
+      "type": "table",
+      "head": [
+       "",
+       "$M"
+      ],
+      "rows": [
+       [
+        "50M shares x $40",
+        "2,000"
+       ],
+       [
+        "Plus net debt",
+        "250"
+       ],
+       [
+        "Enterprise value",
+        "2,250"
+       ],
+       [
+        "EBITDA",
+        "225"
+       ],
+       [
+        "EV / EBITDA",
+        "10.0x"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "teach",
+     "stage": "Work it out",
+     "title": "So what does the price believe?",
+     "body": "At 10x, investors price Corwin much closer to a machine maker than to a filter company.\n\nLook at what analysts publish, too. Their average forecast is the **consensus**. For Corwin it has EBITDA growing about 2% a year, the same as revenue. They have assumed that the margin stays at 25%.\n\nThere it is. The consensus treats every dollar of revenue as equal. You know a filter dollar earns seven times what a machine dollar earns."
+    },
+    {
+     "t": "teach",
+     "stage": "Work it out",
+     "title": "Say it so it can be wrong",
+     "body": "Your different view, backed by evidence, is your **variant perception**. A good one has three parts.\n\n- **They think:** EBITDA grows 2% a year, like revenue\n- **I think:** it grows about 7%, because filters take over the mix\n- **Because:** filters earn 35% margins, grow 8%, and hardly any customers leave\n\n\"Corwin will do well\" can never be proven wrong, so it says nothing. \"EBITDA reaches $257M in two years, not $234M\" can be checked.",
+     "say": "The market thinks X. I think Y, because of Z."
+    },
+    {
+     "t": "teach",
+     "stage": "Work it out",
+     "title": "Why has nobody noticed?",
+     "body": "This is the hardest question you will get. Good answers describe why others are not looking:\n\n- The company **does not report** the two businesses separately, so you had to dig\n- It is small, and only a few analysts follow it\n- Investors remember a bad year and stopped reading\n- Many funds only care about the next quarter\n\n\"I am smarter than they are\" is not an answer. If you cannot explain why the mistake exists, assume the mistake is yours."
+    },
+    {
+     "t": "num",
+     "id": "pitch-3-e1",
+     "stage": "Your turn",
+     "q": "A company has 80M shares at $25, $400M of net debt and $300M of EBITDA. What EV / EBITDA multiple does the market pay?",
+     "answer": 8,
+     "tol": 0.05,
+     "unit": "x",
+     "steps": [
+      "Equity value = 80M x $25 = $2,000M",
+      "Enterprise value = $2,000M + $400M = $2,400M",
+      "$2,400M / $300M = 8.0x"
+     ],
+     "why": "Start every pitch here. The multiple turns a price into a claim you can agree or disagree with."
+    },
+    {
+     "t": "num",
+     "id": "pitch-3-e2",
+     "stage": "Your turn",
+     "q": "Analysts expect Corwin's $225M of EBITDA to grow 2% a year. You expect 6.9% a year. After two years, how much higher is your EBITDA than theirs, in $M?",
+     "answer": 23.0312,
+     "tol": 0.8,
+     "unit": "$M",
+     "steps": [
+      "Theirs: $225M x 1.02^2 = $234.1M",
+      "Yours: $225M x 1.069^2 = $257.1M",
+      "Gap = $23.0M"
+     ],
+     "why": "About 10% higher. This gap is your edge, written as one number. If it were 1%, you would have an opinion but no pitch."
+    },
+    {
+     "t": "order",
+     "id": "pitch-3-e3",
+     "stage": "Your turn",
+     "q": "Put this thesis about Corwin in the order a listener can follow best.",
+     "items": [
+      "The market values Corwin like a machine maker with 2% growth.",
+      "I think EBITDA will grow about 7% a year.",
+      "That is because filters earn 93% of the profit and grow 8%.",
+      "In five years, only 3% of customers a year have left.",
+      "Others miss it because the company does not report filters separately."
+     ],
+     "why": "Start with what they believe, so the listener knows what you are arguing against. Then your view, the reason, the proof, and why it was missed."
+    },
+    {
+     "t": "mcq",
+     "id": "pitch-3-e4",
+     "stage": "A new situation",
+     "q": "Which of these is a real thesis on a streaming company?",
+     "choices": [
+      "It has a strong brand, great shows and an experienced management team.",
+      "Streaming is the future, and this company is one of the leaders in it.",
+      "Analysts model 6% more customers leaving after the price rise. App data for two months shows only 2% did, so profit should beat forecasts.",
+      "The stock fell 40% this year, so it has a lot of room to recover."
+     ],
+     "answer": 2,
+     "why": "It names what others expect, what you see, and the proof. The others are praise, a trend and a chart."
+    },
+    {
+     "t": "mcq",
+     "id": "pitch-3-e5",
+     "stage": "A new situation",
+     "q": "You think a retailer will earn $3.10 a share next year. Then you see that the analyst consensus is $3.12. What do you have?",
+     "choices": [
+      "A good short, because you are below the consensus forecast.",
+      "A good long, because earnings of $3.10 are still positive.",
+      "A mistake in your model, because it should not match theirs.",
+      "No thesis on earnings. You agree with the market, so any edge must come from somewhere else."
+     ],
+     "answer": 3,
+     "why": "Agreeing with everyone is not wrong. It only means the price probably reflects your view already. You could still disagree about risk, or about what happens after next year."
+    },
+    {
+     "t": "spot",
+     "id": "pitch-3-e6",
+     "stage": "A new situation",
+     "q": "One sentence in this thesis on a trucking company weakens it. Tap it.",
+     "sentences": [
+      "The market expects margins to stay at 6%.",
+      "I expect 8%, because the company is closing its two unprofitable depots.",
+      "The lease on the first depot has already ended.",
+      "The stock used to trade at 15x earnings, so it has to go back there."
+     ],
+     "answer": 3,
+     "fix": "Peers with 8% margins trade at 15x, and this company will reach 8% once both depots close.",
+     "why": "Everything else can be checked. A cheap past price is not a reason: the business may be worth less now. Say why the lower multiple is wrong today."
+    },
+    {
+     "t": "explain",
+     "id": "pitch-3-e7",
+     "stage": "In your own words",
+     "q": "Someone in the room asks: \"If this is so obvious, why has the market missed it?\" Answer for Corwin.",
+     "answer": "I do not think it is obvious. Corwin reports one set of numbers, so on the surface it is a company growing 2%. You only see that filters earn 93% of the EBITDA if you piece it together from the filings and talk to customers. It is also small, so few analysts follow it. That changes in March, when it starts reporting filters separately.",
+     "look": [
+      "Gives a specific reason the mistake exists",
+      "Does not claim to be smarter than everyone",
+      "Points to what you did that others did not"
+     ]
+    },
+    {
+     "t": "teach",
+     "stage": "Back to the decision",
+     "title": "You have a thesis",
+     "body": "The market pays 10x because it sees a stuck machine maker growing 2%. You see a filter business whose EBITDA grows about 7% a year.\n\nHow much is that worth? If the answer is $42 a share, you have an interesting fact and no reason to buy. Next, put a price on being right, and on being wrong."
+    },
+    {
+     "t": "teach",
+     "stage": "Where interviewers use this",
+     "title": "The question behind the question",
+     "body": "\"What is your edge?\", \"What is priced in?\" and \"Where do you differ from consensus?\" are the same question. Answer with one number the market uses, one number you use, and one reason."
+    }
+   ]
+  },
+  {
+   "id": "pitch-4",
+   "title": "What is it worth if you are right?",
+   "goal": "Turn a thesis into a target price, with a bear case you would show to a skeptic.",
+   "use": "A thesis without a price is an opinion. The bear case is what earns trust.",
+   "story": true,
+   "steps": [
+    {
+     "t": "teach",
+     "stage": "The decision",
+     "title": "How much could you make?",
+     "body": "You believe EBITDA will reach $257M in two years. The stock is $40.\n\nThe room will ask three things: what is it worth, how did you get there, and how much do we lose if you are wrong?"
+    },
+    {
+     "t": "teach",
+     "stage": "Work it out",
+     "title": "From EBITDA to a share price",
+     "body": "Work down the same bridge you know from enterprise value. Assume Corwin uses its spare cash to bring net debt from $250M to **$50M** in two years.\n\nEven if nobody changes their mind about the multiple, the shares would be worth **$50.42**, because profit grew and debt fell.",
+     "visual": {
+      "type": "table",
+      "head": [
+       "In two years",
+       "$M"
+      ],
+      "rows": [
+       [
+        "EBITDA",
+        "257"
+       ],
+       [
+        "x multiple",
+        "10.0x"
+       ],
+       [
+        "Enterprise value",
+        "2,571"
+       ],
+       [
+        "Less net debt",
+        "(50)"
+       ],
+       [
+        "Equity value",
+        "2,521"
+       ],
+       [
+        "Per share, 50M shares",
+        "$50.42"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "teach",
+     "stage": "Work it out",
+     "title": "Should the multiple rise?",
+     "body": "If investors start to see a filter company, they may pay more than 10x. Peers get 13x.\n\nDo not assume you get all of it. Your **base case** uses 11x, which closes a third of the gap. That gives $55.56 a share.\n\nKeep the two sources of gain apart: how much comes from **profit** and how much from a **higher multiple**. Profit is in the company's hands. The multiple is in other people's heads, so lean on it less."
+    },
+    {
+     "t": "teach",
+     "stage": "Work it out",
+     "title": "Three cases",
+     "body": "Change the inputs that matter most, and give each case a story.\n\n- **Bear:** a cheap copy stops filter growth, and the multiple falls to 8x\n- **Base:** filters grow 8%, and the multiple reaches 11x\n- **Bull:** filters grow 10%, and the market pays 12x\n\nThe bear case is not \"slightly less good.\" It is the world where **your thesis is wrong**.",
+     "visual": {
+      "type": "table",
+      "head": [
+       "",
+       "Bear",
+       "Base",
+       "Bull"
+      ],
+      "rows": [
+       [
+        "EBITDA in two years",
+        "$222M",
+        "$257M",
+        "$266M"
+       ],
+       [
+        "Multiple",
+        "8x",
+        "11x",
+        "12x"
+       ],
+       [
+        "Net debt",
+        "$90M",
+        "$50M",
+        "$40M"
+       ],
+       [
+        "Share price",
+        "$34",
+        "$56",
+        "$63"
+       ],
+       [
+        "Change from $40",
+        "-16%",
+        "+39%",
+        "+58%"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "teach",
+     "stage": "Work it out",
+     "title": "Is that a good bet?",
+     "body": "In the base case you gain about $16 a share. In the bear case you lose about $6. That is roughly **2.5 to 1** in your favor.\n\nNow add how likely each case is. Say 25% bear, 50% base and 25% bull. The average outcome is about **$52**, which is 30% above today.\n\nThe odds are your judgment, so say so. What matters is that you win enough when right to pay for the times you are wrong.",
+     "say": "I risk about 6 dollars to make about 16."
+    },
+    {
+     "t": "num",
+     "id": "pitch-4-e1",
+     "stage": "Your turn",
+     "q": "In two years a company should earn $257M of EBITDA. Use an 11x multiple, $50M of net debt and 50M shares. What is the target price per share?",
+     "answer": 55.54,
+     "tol": 0.15,
+     "unit": "$",
+     "steps": [
+      "Enterprise value = $257M x 11 = $2,827M",
+      "Equity value = $2,827M - $50M = $2,777M",
+      "$2,777M / 50M shares = $55.54"
+     ],
+     "why": "Forgetting the net debt would add a dollar here. At a company with heavy debt, that slip can wipe out the whole pitch."
+    },
+    {
+     "t": "num",
+     "id": "pitch-4-e2",
+     "stage": "Your turn",
+     "q": "You buy at $40 and expect $55.50 in two years, with no dividends. What yearly return is that?",
+     "answer": 17.7922,
+     "tol": 0.2,
+     "unit": "%",
+     "steps": [
+      "$55.50 / $40 = 1.3875",
+      "1.3875^(1/2) - 1 = 17.8%"
+     ],
+     "tvm": {
+      "n": "2",
+      "i": "",
+      "pv": "-40",
+      "pmt": "0",
+      "fv": "55.5"
+     },
+     "why": "A 39% gain sounds huge, and it takes two years. Quote it per year, so it can be compared with other ideas and with your cost of equity."
+    },
+    {
+     "t": "num",
+     "id": "pitch-4-e3",
+     "stage": "Your turn",
+     "q": "You give a stock a 25% chance of $34, a 50% chance of $56 and a 25% chance of $63. What is the average outcome, in dollars per share?",
+     "answer": 52.25,
+     "tol": 0.1,
+     "unit": "$",
+     "steps": [
+      "25% x $34 = $8.50",
+      "50% x $56 = $28.00",
+      "25% x $63 = $15.75",
+      "Total = $52.25"
+     ],
+     "why": "This is a probability-weighted price. Move ten points from the base to the bear and see how fast it drops. That is a fair test of how sure you need to be."
+    },
+    {
+     "t": "mcq",
+     "id": "pitch-4-e4",
+     "stage": "A new situation",
+     "q": "A pitch on a software stock shows 80% upside. Its profit grows 4% a year, and the rest comes from the multiple going from 12x to 20x. What is your best challenge?",
+     "choices": [
+      "80% is too high for any stock, so the model must contain an error.",
+      "Software companies should never be valued on a multiple of profit.",
+      "Profit growing 4% proves that this is a bad business to own.",
+      "Nearly all of the gain needs other people to change their minds. Why would they pay 20x for 4% growth?"
+     ],
+     "answer": 3,
+     "why": "Hoping for a higher multiple is the weakest kind of upside. It can be right, but it needs its own reason, such as a change in the mix of the business."
+    },
+    {
+     "t": "mcq",
+     "id": "pitch-4-e5",
+     "stage": "A new situation",
+     "q": "A pitch lists its bear case at 3% below today's price. What should you think?",
+     "choices": [
+      "The stock is unusually safe, so the fund should buy a large position.",
+      "The bear case is probably not a real one. Ask what happens if the thesis itself is wrong.",
+      "The base case must be too low, so the target price should be raised.",
+      "The pitch is finished, because the downside has been measured."
+     ],
+     "answer": 1,
+     "why": "If the thesis fails, both profit and the multiple usually fall together. A 3% loss means nobody imagined that world."
+    },
+    {
+     "t": "num",
+     "id": "pitch-4-e6",
+     "stage": "A new situation",
+     "q": "A stock trades at $50. Your base case is $65 and your bear case is $44. How many dollars do you stand to gain for each dollar at risk?",
+     "answer": 2.5,
+     "tol": 0.05,
+     "unit": "x",
+     "steps": [
+      "Gain = $65 - $50 = $15",
+      "Loss = $50 - $44 = $6",
+      "$15 / $6 = 2.5x"
+     ],
+     "why": "Many investors look for at least 2 or 3 to 1. If the shares rose to $58, the same idea would offer $7 for $14 of risk. Price changes the pitch even when the company does not."
+    },
+    {
+     "t": "explain",
+     "id": "pitch-4-e7",
+     "stage": "In your own words",
+     "q": "A judge says: \"Your target needs an 11x multiple, and it trades at 10x. Why should we believe that?\" Answer.",
+     "answer": "You do not need to. At today's 10x the shares are worth about $50, because EBITDA grows and debt falls, so we still make about 26% over two years. The 11x adds about $5 a share. I think it is fair because filter peers trade near 13x, and I assume only a third of that gap closes once filters are reported separately.",
+     "look": [
+      "Shows the gain with no change in the multiple",
+      "Gives a reason the multiple could rise",
+      "Stays below what peers trade at"
+     ]
+    },
+    {
+     "t": "teach",
+     "stage": "Back to the decision",
+     "title": "The price of being right",
+     "body": "Your target is about **$56**, or 18% a year. If your thesis is wrong, the shares might fall to about $34.\n\nNow the room asks: when? A stock can stay mispriced for years. You need a reason for others to notice, and a plan for being wrong."
+    },
+    {
+     "t": "teach",
+     "stage": "Where interviewers use this",
+     "title": "Which method should you use?",
+     "body": "Use the method people use for that kind of company, and check it with a second one. A steady business suits a DCF and EV / EBITDA. A bank needs P / E and price to book. A young company may need EV / Revenue.\n\nBe ready to name your **two most important assumptions** and what happens if each one is off."
+    }
+   ]
+  },
+  {
+   "id": "pitch-5",
+   "title": "Why now, and what if you are wrong?",
+   "goal": "Name the events that will move the price, the risks that matter, and when you would sell.",
+   "use": "Being right too early can cost as much as being wrong.",
+   "story": true,
+   "steps": [
+    {
+     "t": "teach",
+     "stage": "The decision",
+     "title": "Right, but when?",
+     "body": "Corwin might be worth $56. It might also sit at $40 for five years, while the fund's money could earn more elsewhere.\n\nTell the room what will change people's minds and when. Then show that you have thought harder about failing than they have."
+    },
+    {
+     "t": "teach",
+     "stage": "Work it out",
+     "title": "Catalysts have dates",
+     "body": "A **catalyst** is an event that pushes the price toward what the business is worth. It gives investors information or cash they did not have.\n\n- **March:** filters are reported separately for the first time\n- **June:** a new CFO presents a five-year plan\n- **Next winter:** a large hospital contract comes up for renewal\n\n\"The market will realize its value\" is a hope. \"In March, everyone will see a 35% margin\" is a catalyst."
+    },
+    {
+     "t": "teach",
+     "stage": "Work it out",
+     "title": "How long can you afford to wait?",
+     "body": "Your target was $56 against a price of $40. If it takes two years, that is about 18% a year. If it takes five, it is about 7%.\n\nThe same idea and the same target can be a good investment or a poor one, depending only on **time**. That is why the room asks \"why now?\"",
+     "visual": {
+      "type": "table",
+      "head": [
+       "Years to reach $56",
+       "Return a year"
+      ],
+      "rows": [
+       [
+        "1",
+        "40%"
+       ],
+       [
+        "2",
+        "18%"
+       ],
+       [
+        "3",
+        "12%"
+       ],
+       [
+        "5",
+        "7%"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "teach",
+     "stage": "Work it out",
+     "title": "Risks that are really yours",
+     "body": "\"A recession\" and \"competition\" are true for every company, so they show no thought. A useful risk has three parts.\n\n- **What:** a hospital chain that buys 18% of the filters switches to a cheap copy\n- **How bad:** 18% of $210M is about $38M of EBITDA, or 17% of the total\n- **How you would know:** the contract renewal, and prices from the copy maker\n\nThen say why you still like the odds. Do not pretend the risk is gone."
+    },
+    {
+     "t": "teach",
+     "stage": "Work it out",
+     "title": "Decide now when you will sell",
+     "body": "After you own a stock, you start defending it. So choose your exits **before** you buy.\n\n- **I am right:** it reaches $56. Sell, unless the business is now worth more\n- **I am wrong:** filter growth falls below 4% for two quarters, or the hospital chain leaves. Sell, even at a loss\n- **Nothing happens:** March passes and the price does not move. Go back and ask what I missed\n\nA lower price alone is not proof you are wrong. Broken evidence is.",
+     "say": "I would sell if filter growth fell below 4%, because then my thesis is wrong."
+    },
+    {
+     "t": "num",
+     "id": "pitch-5-e1",
+     "stage": "Your turn",
+     "q": "A hospital chain buys 18% of Corwin's filters. Filters earn $210M of EBITDA, and total EBITDA is $225M. If the chain leaves and its share of filter profit disappears, by what percent does total EBITDA fall?",
+     "answer": 16.8,
+     "tol": 0.4,
+     "unit": "%",
+     "steps": [
+      "Lost EBITDA = 18% x $210M = $37.8M",
+      "$37.8M / $225M = 16.8%"
+     ],
+     "why": "Putting a number on a risk changes the conversation. At 10x, that is $378M of enterprise value, or about $7.56 a share."
+    },
+    {
+     "t": "num",
+     "id": "pitch-5-e2",
+     "stage": "Your turn",
+     "q": "You think a $40 stock is worth $56, but it takes four years to get there. What yearly return do you earn?",
+     "answer": 8.7757,
+     "tol": 0.2,
+     "unit": "%",
+     "steps": [
+      "$56 / $40 = 1.40",
+      "1.40^(1/4) - 1 = 8.8%"
+     ],
+     "tvm": {
+      "n": "4",
+      "i": "",
+      "pv": "-40",
+      "pmt": "0",
+      "fv": "56"
+     },
+     "why": "You were right about the value and still earned less than most investors ask for. A catalyst is what protects you from this."
+    },
+    {
+     "t": "mcq",
+     "id": "pitch-5-e3",
+     "stage": "Your turn",
+     "q": "Which of these is the strongest catalyst for a toy company you think is undervalued?",
+     "choices": [
+      "The holiday season happens every year, and toys are popular gifts.",
+      "It signed a film license, and the first sales will show in results on February 12.",
+      "Over time, investors tend to recognize a good management team.",
+      "The shares look cheap compared with their price of five years ago."
+     ],
+     "answer": 1,
+     "why": "It is new, it has a date, and it will put a number in front of investors. Holidays are already expected by everyone."
+    },
+    {
+     "t": "event",
+     "stage": "It really happened",
+     "title": "Betting $1 billion on a collapse",
+     "year": 2012,
+     "body": "In 2012 the investor Bill Ackman revealed a $1 billion short position in **Herbalife**, a nutrition company. He argued that it was a pyramid scheme and that regulators would shut it down.\n\nIn 2016 Herbalife agreed to pay $200 million and restructure its US business. But regulators did not call it a pyramid scheme or close it, and the shares **rose** that day. Ackman confirmed in early 2018 that he had given up the bet, with the stock near a record high.",
+     "point": "He had a detailed thesis and a clear catalyst. The catalyst came, and the outcome was not the one he needed. Always ask what happens if your event arrives and nothing breaks.",
+     "sources": [
+      {
+       "title": "CBS News: Bill Ackman surrenders in long fight with Herbalife",
+       "url": "https://www.cbsnews.com/news/bill-ackman-surrenders-in-long-fight-with-herbalife"
+      },
+      {
+       "title": "Fortune: Herbalife settles with the FTC",
+       "url": "https://fortune.com/2016/07/15/herbalife-bill-ackman-settlement-ftc/"
+      }
+     ]
+    },
+    {
+     "t": "mcq",
+     "id": "pitch-5-e4",
+     "stage": "A new situation",
+     "q": "You own a stock at $40 because filter sales grow 8%. It falls to $32 in a weak market. Filter sales just grew 9%. What should you do?",
+     "choices": [
+      "Sell, because a 20% loss proves the thesis was wrong.",
+      "Hold and wait for $40, so that the fund does not record a loss.",
+      "Check that nothing else changed. If the thesis holds, the odds are better at $32 than at $40.",
+      "Buy more at once, because a falling price always means a bargain."
+     ],
+     "answer": 2,
+     "why": "The price moved and the evidence did not. Recheck the thesis, then judge the new odds. What you paid has nothing to do with it."
+    },
+    {
+     "t": "bucket",
+     "id": "pitch-5-e5",
+     "stage": "A new situation",
+     "q": "You pitched a coffee chain because new stores pay back their cost in two years. Which news breaks the thesis, and which is only noise?",
+     "buckets": [
+      "Breaks the thesis",
+      "Only noise"
+     ],
+     "items": [
+      [
+       "Stores opened this year need five years to pay back.",
+       0
+      ],
+      [
+       "The whole stock market falls 6% in a week.",
+       1
+      ],
+      [
+       "Rents for new locations double.",
+       0
+      ],
+      [
+       "One analyst lowers a target price from $52 to $50.",
+       1
+      ],
+      [
+       "New stores are taking customers from older ones.",
+       0
+      ]
+     ],
+     "why": "The thesis is about how fast new stores pay back. Anything that changes payback matters. A bad week in the market does not."
+    },
+    {
+     "t": "explain",
+     "id": "pitch-5-e6",
+     "stage": "In your own words",
+     "q": "Someone asks: \"What would make you sell Corwin at a loss?\" Give an answer that shows you mean it.",
+     "answer": "I would sell if filter sales grew less than 4% for two quarters in a row, or if the hospital chain that buys 18% of the filters moved to a cheaper copy. Either one means customers can leave more easily than I thought, and that is the heart of my thesis. A falling share price alone would not make me sell, but it would make me check both of those things.",
+     "look": [
+      "Names a specific, measurable sign",
+      "Ties it to the thesis",
+      "Treats the share price as different from the evidence"
+     ]
+    },
+    {
+     "t": "teach",
+     "stage": "Back to the decision",
+     "title": "The whole argument",
+     "body": "Now you have every part: a business you can explain, one thing the market has wrong, a target of $56 against a downside of $34, a date in March, and a point where you would admit you were wrong.\n\nOnly one thing is left. You have to say it out loud, in two minutes, to people who are looking for the hole."
+    },
+    {
+     "t": "teach",
+     "stage": "Where interviewers use this",
+     "title": "What wins arguments",
+     "body": "People trust you more after you explain how you could lose money. Bring up your biggest risk **before** they do.\n\nExpect \"why now?\", \"what is the bear case?\" and \"when would you sell?\" Those three catch most candidates, because they only prepared the good news."
+    }
+   ]
+  },
+  {
+   "id": "pitch-6",
+   "title": "Say it in two minutes",
+   "goal": "Put the pitch in order, deliver it, and handle the questions that follow.",
+   "use": "A good idea told badly loses to an ordinary idea told well.",
+   "story": true,
+   "steps": [
+    {
+     "t": "teach",
+     "stage": "The decision",
+     "title": "The room is waiting",
+     "body": "You have weeks of work on Corwin and about two minutes before attention drifts. Most people start with the company's history and run out of time before the point.\n\nWhat do you say first?"
+    },
+    {
+     "t": "teach",
+     "stage": "Work it out",
+     "title": "Answer first",
+     "body": "Open with the recommendation, the numbers and the one-line reason. If you were cut off after 15 seconds, the room would still know your view.\n\n\"I recommend buying Corwin Filters at $40, with a target of $56 in two years. The market sees a stuck machine maker. It is really a filter business growing 8%.\"\n\nEverything after that is support.",
+     "say": "Recommendation, price, target, reason. In the first 15 seconds."
+    },
+    {
+     "t": "teach",
+     "stage": "Work it out",
+     "title": "The order that works",
+     "body": "Keep one idea for each step. In an interview, take about two minutes in total. In a fund presentation, the same order becomes your slides.",
+     "visual": {
+      "type": "table",
+      "head": [
+       "Step",
+       "About how long"
+      ],
+      "rows": [
+       [
+        "Recommendation and target",
+        "15 seconds"
+       ],
+       [
+        "What the business does",
+        "20 seconds"
+       ],
+       [
+        "What the market has wrong, with proof",
+        "40 seconds"
+       ],
+       [
+        "What it is worth, and the downside",
+        "20 seconds"
+       ],
+       [
+        "Catalysts",
+        "10 seconds"
+       ],
+       [
+        "Biggest risk, and when you would sell",
+        "15 seconds"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "teach",
+     "stage": "Work it out",
+     "title": "A full example",
+     "body": "\"I would buy Corwin Filters at $40. It sells air cleaning machines, then replacement filters for years. Investors see 2% growth and pay 10 times EBITDA. But filters earn over 90% of the profit and grow 8%, so I expect EBITDA to grow about 7% a year.\n\nAt 11 times, that is $56 in two years. If I am wrong it is about $34. In March the company reports filters separately, so everyone will see it.\n\nMy main risk is one hospital chain with 18% of filter sales. If it left, I would sell.\""
+    },
+    {
+     "t": "teach",
+     "stage": "Work it out",
+     "title": "When they push back",
+     "body": "Do three things, in this order: **agree with what is true, answer with evidence, say what would change your mind**.\n\n\"You are right that machine sales are falling. They are 7% of EBITDA, so it hurts little for now. If they are still falling 10% in three years, filter growth will slow, and I would lower my target.\"\n\nIf you do not know, say so and say how you would find out. Making up a number is the fastest way to lose the room."
+    },
+    {
+     "t": "order",
+     "id": "pitch-6-e1",
+     "stage": "Your turn",
+     "q": "Put these lines from a pitch on a storage company in the best order.",
+     "items": [
+      "I recommend buying StoreRight at $30, with a target of $42.",
+      "It rents storage units, mostly to people who are moving home.",
+      "The market fears new supply, but permits in its cities have fallen by half.",
+      "At the same multiple and my higher rents, it is worth $42. If rents stay flat, $26.",
+      "New rental figures come out in May.",
+      "The main risk is a freeze in home sales. Two bad quarters would make me sell."
+     ],
+     "why": "Lead with the answer, then give people what they need to judge it. Finish with the risk, so that you raised it and not them."
+    },
+    {
+     "t": "spot",
+     "id": "pitch-6-e2",
+     "stage": "Your turn",
+     "q": "Which sentence should not be the opening of a two-minute pitch?",
+     "sentences": [
+      "I would short Dunmore Stores at $18, with a target of $11.",
+      "Dunmore was founded in 1962 by two brothers and grew from one shop.",
+      "Investors think its online sales are growing.",
+      "Its returns rose just as fast, so real sales are falling."
+     ],
+     "answer": 1,
+     "fix": "Cut it, or replace it with one line on what Dunmore sells and to whom.",
+     "why": "History uses up the only seconds when everyone is listening. Give it only if it explains the thesis."
+    },
+    {
+     "t": "mcq",
+     "id": "pitch-6-e3",
+     "stage": "A new situation",
+     "q": "In your pitch, a professor says: \"I think your 8% filter growth is far too high.\" What is the best reply?",
+     "choices": [
+      "\"It is what my model shows, and I checked the formulas twice.\"",
+      "\"It averaged 8% for five years with few customers leaving. At 4% the shares are worth about $47 at today's 10x, so we still do not lose.\"",
+      "\"You may be right. I can change it to whatever number you prefer.\"",
+      "\"Most analysts are positive about this company, so I am comfortable.\""
+     ],
+     "answer": 1,
+     "why": "It gives evidence for the number, then shows what happens if the professor is right. Knowing your own sensitivities ends most arguments."
+    },
+    {
+     "t": "mcq",
+     "id": "pitch-6-e4",
+     "stage": "A new situation",
+     "q": "An interviewer asks about Corwin's tax rate in Germany. You have no idea. What do you say?",
+     "choices": [
+      "\"About 22%, I believe. It was somewhere in the filings.\"",
+      "\"That is not relevant to the thesis, so I left it out.\"",
+      "\"I do not know. Germany is a small part of sales, so I doubt it changes my view, but I would check the tax note in the 10-K.\"",
+      "\"Good question. Let me tell you more about the filters instead.\""
+     ],
+     "answer": 2,
+     "why": "It is honest, says why it probably does not matter, and shows you know where to look. Guessing puts every other number you gave in doubt."
+    },
+    {
+     "t": "intern",
+     "id": "pitch-6-e5",
+     "stage": "A new situation",
+     "q": "What do you tell Sam?",
+     "claim": "I found ten reasons to buy this stock. I will use all ten, so the pitch cannot fail.",
+     "choices": [
+      "Good. The more reasons you list, the harder it becomes to disagree.",
+      "Keep the two or three that move the value most, and prove those well.",
+      "Keep all ten, but speak faster so they fit in two minutes.",
+      "Drop the reasons and only show the target price, since that is what counts."
+     ],
+     "answer": 1,
+     "why": "Nobody can judge ten reasons, and the weak ones invite attack. One strong reason with proof is easier to believe and to remember."
+    },
+    {
+     "t": "explain",
+     "id": "pitch-6-e6",
+     "stage": "In your own words",
+     "q": "Pitch Corwin Filters out loud in about two minutes, then compare. The price is $40.",
+     "answer": "I would buy Corwin Filters at $40, with a target of $56 in two years. It sells air cleaning machines to restaurants and hospitals, then replacement filters for years. Investors see revenue growing 2% and pay 10 times EBITDA. But filters earn over 90% of the profit, grow 8%, and lose only about 3% of customers a year. So I expect EBITDA to grow about 7% a year. At 11 times, that is $56. If I am wrong and filters stop growing, I get about $34. In March the company reports filters separately, which should make this visible. My main risk is a hospital chain with 18% of filter sales. If it left, or filter growth fell below 4%, I would sell.",
+     "look": [
+      "Recommendation and target in the first sentence",
+      "What the market thinks, what you think, and proof",
+      "A target and a downside",
+      "A dated catalyst, a real risk and a point to sell"
+     ]
+    },
+    {
+     "t": "teach",
+     "stage": "Back to the decision",
+     "title": "You are ready for the room",
+     "body": "You can state it, support it and defend it. The room may still say no. That is fine. A clear pitch that gets turned down teaches you more than a vague one that gets a polite nod.\n\nNext, do it again with a company you have never seen."
+    },
+    {
+     "t": "teach",
+     "stage": "Where interviewers use this",
+     "title": "Finding your own idea",
+     "body": "Start with something you understand better than most: a product you use, an industry your family works in, a store near you. Then look for a **gap between the story and the numbers**.\n\nGood hunting grounds are companies with one bad division hiding a good one, a recent fall for a reason that will pass, or a boring business few analysts follow. Avoid the largest, most famous names. It is hard to say something new about them."
+    }
+   ]
+  },
+  {
+   "id": "pitch-7",
+   "title": "Pitch a company you have never seen",
+   "goal": "Build a short pitch from raw facts, on your own.",
+   "use": "If you can do it on a new company, you have learned the method and not one example.",
+   "story": true,
+   "steps": [
+    {
+     "t": "teach",
+     "stage": "The decision",
+     "title": "A gym chain at its peak",
+     "body": "A new name is on your desk. **Vela Fitness** runs 200 gyms. The shares are **$60**, and everyone loves it.\n\n- 30M shares, $600M of net debt, $200M of EBITDA\n- Members grew 15% last year\n- Analysts expect EBITDA of $230M next year\n\nYou have the filings and one hour. Is there a pitch here, and in which direction?"
+    },
+    {
+     "t": "teach",
+     "stage": "Work it out",
+     "title": "What the filings say",
+     "body": "You go looking for the gap between the story and the numbers. You find these four lines.\n\nMembers grew mostly because Vela opened gyms. Look at gyms that were already open a year ago. That is **same-store** growth, and it shows whether the business itself is getting better.",
+     "visual": {
+      "type": "table",
+      "head": [
+       "",
+       "Last year",
+       "This year"
+      ],
+      "rows": [
+       [
+        "Gyms",
+        "170",
+        "200"
+       ],
+       [
+        "Members",
+        "850,000",
+        "977,500"
+       ],
+       [
+        "Members a gym",
+        "5,000",
+        "4,888"
+       ],
+       [
+        "Members who quit each month",
+        "3.0%",
+        "4.5%"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "teach",
+     "stage": "Work it out",
+     "title": "Plan before you calculate",
+     "body": "Run the same steps as with Corwin.\n\n1. What does the price assume?\n2. What do I see that differs, and why?\n3. What is it worth if I am right, and if I am wrong?\n4. What will make others notice, and when?\n5. What would make me change my mind?\n\nThe direction may be different this time. Let the numbers decide."
+    },
+    {
+     "t": "num",
+     "id": "pitch-7-e1",
+     "stage": "Your turn",
+     "q": "Vela Fitness has 30M shares at $60, $600M of net debt and $200M of EBITDA. What EV / EBITDA multiple does the market pay?",
+     "answer": 12,
+     "tol": 0.05,
+     "unit": "x",
+     "steps": [
+      "Equity value = 30M x $60 = $1,800M",
+      "Enterprise value = $1,800M + $600M = $2,400M",
+      "$2,400M / $200M = 12.0x"
+     ],
+     "why": "Gyms with slow growth trade near 8x. So the market is paying for a lot of growth to come."
+    },
+    {
+     "t": "mcq",
+     "id": "pitch-7-e2",
+     "stage": "A new situation",
+     "q": "A gym chain grew members 15% while adding 18% more gyms. Members who quit each month rose from 3.0% to 4.5%. What is the best reading?",
+     "choices": [
+      "The chain is thriving, because members grew by double digits.",
+      "Growth is being bought by opening gyms, and the existing gyms are getting weaker.",
+      "The new gyms are too small, so the chain should open larger ones.",
+      "Quitting is normal at gyms, so the change does not matter."
+     ],
+     "answer": 1,
+     "why": "Members per gym fell, and more people leave each month. Take away the openings, and the business is going backward."
+    },
+    {
+     "t": "num",
+     "id": "pitch-7-e3",
+     "stage": "A new situation",
+     "q": "You think a gym chain will earn $180M of EBITDA next year, and that investors will pay 9x. Net debt will be $650M because it keeps opening gyms. It has 30M shares. What is your target price?",
+     "answer": 32.3333,
+     "tol": 0.2,
+     "unit": "$",
+     "steps": [
+      "Enterprise value = $180M x 9 = $1,620M",
+      "Equity value = $1,620M - $650M = $970M",
+      "$970M / 30M = $32.33"
+     ],
+     "why": "EBITDA is 10% below today and the multiple falls by a quarter, yet the shares lose almost half. Debt makes the equity move much more than the business."
+    },
+    {
+     "t": "num",
+     "id": "pitch-7-e4",
+     "stage": "A new situation",
+     "q": "You short a gym stock at $60 with a target of $32. If you are wrong, analysts get their $230M of EBITDA at 12x, with $650M of net debt and 30M shares. How much do you lose per share?",
+     "answer": 10.3333,
+     "tol": 0.2,
+     "unit": "$",
+     "steps": [
+      "Enterprise value = $230M x 12 = $2,760M",
+      "Equity value = $2,760M - $650M = $2,110M",
+      "$2,110M / 30M = $70.33",
+      "$70.33 - $60 = $10.33 lost a share"
+     ],
+     "why": "You could gain about $28 and lose about $10. Good odds, but a short can lose more than any case you wrote down, so keep it small."
+    },
+    {
+     "t": "mcq",
+     "id": "pitch-7-e5",
+     "stage": "A new situation",
+     "q": "You want to short a gym chain because many members are quitting. Which event is the best catalyst?",
+     "choices": [
+      "Gyms are usually busiest in January, when people make resolutions.",
+      "The founder has said that she reads every customer review.",
+      "Investors may one day grow tired of gym companies as a group.",
+      "From April, the chain must publish how many members quit at its older gyms."
+     ],
+     "answer": 3,
+     "why": "It is dated, new, and shows exactly the number your thesis depends on."
+    },
+    {
+     "t": "multi",
+     "id": "pitch-7-e6",
+     "stage": "A new situation",
+     "q": "You are short a gym chain because members are leaving. Which findings should make you reconsider?",
+     "choices": [
+      "Members who quit fell back to 3% a month after a price cut.",
+      "A private equity firm is said to be preparing an offer at $75.",
+      "The stock rose 5% on a day when the whole market rose 5%.",
+      "Gyms open for more than a year added members again.",
+      "A friend likes the new showers."
+     ],
+     "answers": [
+      0,
+      1,
+      3
+     ],
+     "why": "Each of these would mean people are staying, or that somebody else sees value well above your target. A rising price alone is not evidence, though it can still cost you."
+    },
+    {
+     "t": "explain",
+     "id": "pitch-7-e7",
+     "stage": "In your own words",
+     "q": "Give your two-minute short pitch on Vela Fitness at $60. Then compare.",
+     "answer": "I would short Vela Fitness at $60, with a target of about $32 in a year. It runs 200 gyms, and investors pay 12 times EBITDA because members grew 15%. But it opened 18% more gyms, so members per gym fell, and monthly quitting rose from 3% to 4.5%. The older gyms are shrinking. I expect EBITDA of $180M, not the $230M analysts have, and gyms that do not grow trade near 9 times. If I am wrong, the shares could reach about $70. From April, Vela must publish quitting rates at older gyms, so investors will see it. I would close the short if quitting went back to 3%, or if a buyer appeared.",
+     "look": [
+      "Direction, price and target first",
+      "Growth comes from new gyms while old ones weaken",
+      "Your EBITDA against the analysts' number",
+      "What you lose if wrong, a dated catalyst and an exit"
+     ]
+    },
+    {
+     "t": "teach",
+     "stage": "Back to the decision",
+     "title": "You found the gap",
+     "body": "A 15% growth story hid gyms that were losing members. You got there with the same steps you used on Corwin, and this time they pointed the other way.\n\nThat is the point of a method. You do not decide you want to buy and then look for reasons."
+    },
+    {
+     "t": "teach",
+     "stage": "Where interviewers use this",
+     "title": "Now do a real one",
+     "body": "Pick a public company this week. Read its latest 10-K and one earnings call. Fill in one line for each: what the price assumes, what you see, what it is worth, the bear case, the catalyst, and when you would sell.\n\nIf you cannot fill in \"what the market has wrong\", drop it and pick another. Professionals drop most of their ideas too.\n\nThen build the numbers in this unit's project and practice the pitch in Interview prep."
+    }
+   ]
+  }
+ ],
+ "recite": [
+  {
+   "id": "pitch-r1",
+   "q": "Pitch me a stock.",
+   "level": "basic",
+   "topic": "the pitch",
+   "points": [
+    {
+     "p": "Recommendation and price first",
+     "k": [
+      "i would buy",
+      "i would short",
+      "i recommend"
+     ]
+    },
+    {
+     "p": "What the business does",
+     "k": [
+      "it sells",
+      "it makes",
+      "it runs"
+     ]
+    },
+    {
+     "p": "What the market has wrong",
+     "k": [
+      "investors see",
+      "market thinks",
+      "market sees",
+      "consensus"
+     ]
+    },
+    {
+     "p": "A target price",
+     "k": [
+      "target",
+      "worth"
+     ]
+    },
+    {
+     "p": "A catalyst",
+     "k": [
+      "in march",
+      "reports",
+      "catalyst"
+     ]
+    },
+    {
+     "p": "Risk and when you would sell",
+     "k": [
+      "risk",
+      "i would sell"
+     ]
+    }
+   ],
+   "answer": "I would buy Corwin Filters at $40, with a target of $56 in two years. It sells air cleaning machines and then replacement filters for years. Investors see 2% revenue growth and pay 10 times EBITDA, but filters earn over 90% of the profit and grow 8%, so EBITDA should grow about 7% a year. If I am wrong, the shares are worth about $34. In March the company reports filters separately for the first time. The main risk is one hospital chain with 18% of filter sales. If it left, I would sell.",
+   "follow": [
+    {
+     "q": "Why is it mispriced?",
+     "a": "The company reports one combined number, so the growth of the profitable part is hidden, and few analysts follow it."
+    },
+    {
+     "q": "What is your most important assumption?",
+     "a": "Filter growth of 8%. At 4% the shares are worth about $47 at the same multiple."
+    }
+   ]
+  },
+  {
+   "id": "pitch-r2",
+   "q": "What makes a good stock pitch?",
+   "level": "basic",
+   "topic": "the pitch",
+   "points": [
+    {
+     "p": "A view that differs from the market",
+     "k": [
+      "differs",
+      "different",
+      "market has wrong",
+      "disagree"
+     ]
+    },
+    {
+     "p": "Valuation with downside",
+     "k": [
+      "worth",
+      "valuation",
+      "downside"
+     ]
+    },
+    {
+     "p": "Catalyst",
+     "k": [
+      "catalyst",
+      "event",
+      "when"
+     ]
+    },
+    {
+     "p": "Risks",
+     "k": [
+      "risk",
+      "wrong"
+     ]
+    }
+   ],
+   "answer": "A good pitch says what the market has wrong and proves it. Then it shows what the shares are worth if you are right, and the downside if you are not. It names a catalyst, meaning an event that makes others notice, and the risks that could break the idea. A good company alone is not a pitch, because its quality may already be in the price.",
+   "follow": [
+    {
+     "q": "How is that different from a company report?",
+     "a": "A report describes. A pitch argues for an action, at a price, for a reason that others have missed."
+    }
+   ]
+  },
+  {
+   "id": "pitch-r3",
+   "q": "What is a variant perception?",
+   "level": "basic",
+   "topic": "thesis",
+   "points": [
+    {
+     "p": "Your view differs from consensus",
+     "k": [
+      "differs",
+      "different",
+      "consensus"
+     ]
+    },
+    {
+     "p": "It is backed by evidence",
+     "k": [
+      "evidence",
+      "proof",
+      "data"
+     ]
+    },
+    {
+     "p": "It can be tested",
+     "k": [
+      "tested",
+      "checked",
+      "number"
+     ]
+    }
+   ],
+   "answer": "It is a view that differs from the consensus and is backed by evidence. I say what the market thinks, what I think, and why. It should be a number that can be checked. For example, analysts model EBITDA growing 2% a year, and I expect 7%, because the profitable part of the business is growing faster than the total.",
+   "follow": [
+    {
+     "q": "Where do you find the consensus?",
+     "a": "In the average of analyst forecasts, and in the multiple itself, which shows how much growth investors are paying for."
+    }
+   ]
+  },
+  {
+   "id": "pitch-r4",
+   "q": "How do you know what is already priced in?",
+   "level": "advanced",
+   "topic": "thesis",
+   "points": [
+    {
+     "p": "Turn the price into a multiple",
+     "k": [
+      "multiple"
+     ]
+    },
+    {
+     "p": "Compare with peers",
+     "k": [
+      "peers",
+      "similar companies"
+     ]
+    },
+    {
+     "p": "Compare with analyst forecasts",
+     "k": [
+      "forecast",
+      "consensus",
+      "analysts"
+     ]
+    },
+    {
+     "p": "Work backward to the growth implied",
+     "k": [
+      "implies",
+      "implied",
+      "backward"
+     ]
+    }
+   ],
+   "answer": "I turn the share price into a multiple and compare it with peers. A lower multiple tells me investors expect less growth or more risk. Then I look at what analysts forecast. I can also run a DCF backward, and find the growth rate implied by today's price. If my forecast matches all of that, I have no edge.",
+   "follow": [
+    {
+     "q": "Can a stock at 50x earnings be cheap?",
+     "a": "Yes, if earnings will grow far faster than the price assumes. A multiple shows expectations. It does not show whether they are right."
+    }
+   ]
+  },
+  {
+   "id": "pitch-r5",
+   "q": "What is a catalyst, and why does it matter?",
+   "level": "basic",
+   "topic": "catalysts",
+   "points": [
+    {
+     "p": "An event that closes the gap",
+     "k": [
+      "event"
+     ]
+    },
+    {
+     "p": "It has a timing",
+     "k": [
+      "date",
+      "when",
+      "timing"
+     ]
+    },
+    {
+     "p": "Time changes your return",
+     "k": [
+      "a year",
+      "longer",
+      "wait",
+      "time"
+     ]
+    }
+   ],
+   "answer": "A catalyst is an event that moves the price toward what the business is worth, such as results, a new segment being reported, or a contract. It matters because time changes the return. A 40% gain in two years is about 18% a year. If I have to wait five years, it is only about 7%. A good catalyst has a date.",
+   "follow": [
+    {
+     "q": "What if there is no catalyst?",
+     "a": "Then I need a much larger gap, or a reason I am paid to wait, such as a dividend or steady buybacks."
+    }
+   ]
+  },
+  {
+   "id": "pitch-r6",
+   "q": "What is the bear case, and how do you build one?",
+   "level": "advanced",
+   "topic": "valuation",
+   "points": [
+    {
+     "p": "Assume the thesis is wrong",
+     "k": [
+      "thesis is wrong",
+      "thesis fails",
+      "i am wrong"
+     ]
+    },
+    {
+     "p": "Lower profit",
+     "k": [
+      "profit",
+      "ebitda",
+      "earnings"
+     ]
+    },
+    {
+     "p": "Lower multiple too",
+     "k": [
+      "multiple"
+     ]
+    },
+    {
+     "p": "Compare gain with loss",
+     "k": [
+      "gain",
+      "upside",
+      "compare"
+     ]
+    }
+   ],
+   "answer": "I start by assuming my thesis is wrong, rather than shaving a little off the base case. That usually means lower profit and a lower multiple at the same time, since investors pay less for a business that disappoints. Then I compare the loss with the gain in my base case. I want the upside to be at least two or three times the downside.",
+   "follow": [
+    {
+     "q": "Why do both fall together?",
+     "a": "The multiple reflects expected growth and risk. When profit disappoints, people expect less growth as well."
+    }
+   ]
+  },
+  {
+   "id": "pitch-r7",
+   "q": "When would you sell?",
+   "level": "basic",
+   "topic": "risk",
+   "points": [
+    {
+     "p": "Target reached",
+     "k": [
+      "target"
+     ]
+    },
+    {
+     "p": "Thesis broken",
+     "k": [
+      "thesis"
+     ]
+    },
+    {
+     "p": "Something measurable",
+     "k": [
+      "below",
+      "quarters",
+      "measur"
+     ]
+    },
+    {
+     "p": "Price alone is not a reason",
+     "k": [
+      "price alone",
+      "falling price",
+      "only because"
+     ]
+    }
+   ],
+   "answer": "I decide before I buy. I sell when the shares reach my target, unless the business has become worth more. I also sell when the thesis breaks, and I define that with something measurable, such as growth below 4% for two quarters. I do not sell only because the shares fell. A falling price tells me to recheck the evidence.",
+   "follow": [
+    {
+     "q": "Why decide in advance?",
+     "a": "Once you own something, you look for reasons to keep it. A rule written early protects you from that."
+    }
+   ]
+  },
+  {
+   "id": "pitch-r8",
+   "q": "How is a short different from a long?",
+   "level": "advanced",
+   "topic": "shorts",
+   "points": [
+    {
+     "p": "Borrow, sell, buy back",
+     "k": [
+      "borrow"
+     ]
+    },
+    {
+     "p": "Losses have no ceiling",
+     "k": [
+      "no limit",
+      "no ceiling",
+      "unlimited"
+     ]
+    },
+    {
+     "p": "It costs money to wait",
+     "k": [
+      "cost",
+      "fee",
+      "pay"
+     ]
+    },
+    {
+     "p": "Timing matters more",
+     "k": [
+      "catalyst",
+      "timing",
+      "soon"
+     ]
+    }
+   ],
+   "answer": "To short, I borrow shares, sell them, and hope to buy them back at a lower price. My gain is capped at 100%, because a price cannot fall below zero, but my loss has no limit. I also pay a fee to borrow the shares and owe any dividends. So timing matters more, and I want a strong catalyst and a small position.",
+   "follow": [
+    {
+     "q": "What is a short squeeze?",
+     "a": "A rising price forces short sellers to buy back shares, and that buying pushes the price up even further."
+    }
+   ]
+  },
+  {
+   "id": "pitch-r9",
+   "q": "Which matters more in your target price: profit growth or a higher multiple?",
+   "level": "advanced",
+   "topic": "valuation",
+   "points": [
+    {
+     "p": "Prefer profit growth",
+     "k": [
+      "profit growth",
+      "earnings growth",
+      "growth in profit"
+     ]
+    },
+    {
+     "p": "Multiple depends on others",
+     "k": [
+      "other investors",
+      "other people"
+     ]
+    },
+    {
+     "p": "Show value at today's multiple",
+     "k": [
+      "today s multiple",
+      "same multiple",
+      "todays multiple"
+     ]
+    }
+   ],
+   "answer": "I prefer to rely on profit growth, because the company controls it. A higher multiple depends on other investors changing their minds. So I first show what the shares are worth at today's multiple. Then I add a higher multiple only if something about the business has changed, and I stay below what peers trade at.",
+   "follow": [
+    {
+     "q": "When is a higher multiple reasonable?",
+     "a": "When the mix shifts toward steadier or faster-growing profit, debt falls, or a poor division is sold."
+    }
+   ]
+  },
+  {
+   "id": "pitch-r10",
+   "q": "Tell me about a stock you would not buy, even though you like the company.",
+   "level": "advanced",
+   "topic": "thesis",
+   "points": [
+    {
+     "p": "Good company",
+     "k": [
+      "good company",
+      "great company",
+      "like the"
+     ]
+    },
+    {
+     "p": "Price expects a lot",
+     "k": [
+      "price",
+      "expects",
+      "expect"
+     ]
+    },
+    {
+     "p": "What would change your mind",
+     "k": [
+      "change my mind",
+      "i would buy if",
+      "interested"
+     ]
+    }
+   ],
+   "answer": "I like the business of a coffee chain I use every day. It is a good company with loyal customers. But at 45 times earnings, the price expects about 20% growth for years, and it already has a store on most corners. I cannot see where that growth comes from. I would change my mind if the price fell by a third, or if new countries started paying back quickly.",
+   "follow": [
+    {
+     "q": "Would you short it?",
+     "a": "No. An expensive price alone is not enough. I would need evidence that growth is about to disappoint, and an event that shows it."
+    }
+   ]
+  }
+ ],
+ "glossary": [
+  {
+   "term": "Stock pitch",
+   "def": "A short argument that a share is worth more or less than its price."
+  },
+  {
+   "term": "Long",
+   "def": "Owning a share because you expect it to rise."
+  },
+  {
+   "term": "Short",
+   "def": "Borrowing and selling a share, hoping to buy it back for less. The loss has no ceiling."
+  },
+  {
+   "term": "Investment thesis",
+   "def": "What the market has wrong, and why."
+  },
+  {
+   "term": "Variant perception",
+   "def": "A view that differs from the consensus and is backed by evidence."
+  },
+  {
+   "term": "Consensus",
+   "def": "The average of analysts' forecasts. Often used for what the market expects."
+  },
+  {
+   "term": "Catalyst",
+   "def": "An event, ideally with a date, that moves the price toward value."
+  },
+  {
+   "term": "Bull, base and bear case",
+   "def": "What the shares are worth if things go very well, as expected, or if the thesis is wrong."
+  },
+  {
+   "term": "Target price",
+   "def": "What you think a share will be worth at a set date."
+  },
+  {
+   "term": "Competitive advantage",
+   "def": "What stops rivals from taking the profit."
+  },
+  {
+   "term": "Same-store growth",
+   "def": "Growth from locations already open a year ago. It leaves out new openings."
+  },
+  {
+   "term": "10-K",
+   "def": "The yearly report US public companies file, with the business, the risks and the full accounts."
+  },
+  {
+   "term": "Short squeeze",
+   "def": "A rising price forces short sellers to buy, which lifts the price further."
+  }
+ ],
+ "formulas": [
+  {
+   "name": "Target price",
+   "formula": "(EBITDA x multiple - net debt) / shares",
+   "note": "Use the same date for all of them"
+  },
+  {
+   "name": "Yearly return",
+   "formula": "(target / price)^(1/years) - 1",
+   "note": "Add dividends if there are any"
+  },
+  {
+   "name": "Gain for each dollar at risk",
+   "formula": "(base case - price) / (price - bear case)",
+   "note": "Many investors want 2x to 3x or more"
+  },
+  {
+   "name": "Probability-weighted price",
+   "formula": "Sum of chance x price for each case",
+   "note": "The chances are your judgment"
+  }
+ ]
+}
