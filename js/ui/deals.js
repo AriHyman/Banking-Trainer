@@ -15,6 +15,7 @@ const ONE = { merger: 'Merger', lbo: 'Buyout', ipo: 'IPO', debt: 'Debt', restruc
 export function DealsScreen({ id, query }) {
   const load = useLoad(loadDeals, []);
   return html`<${Await} load=${load} what="the deals">${(deals) => {
+    if (!id && !deals.length) return html`<div class="wrap page"><${PageHead} title="History">The real events behind the technicals, oldest first. Each one is taught in a lesson. A library of full deal stories is being written.<//><${TimelineView} deals=${deals} /></div>`;
     if (!id) return html`<${Library} deals=${deals} view=${query.view === 'timeline' ? 'timeline' : 'deals'} />`;
     const d = deals.find((x) => x.id === id);
     return d ? html`<${Deal} key=${id} d=${d} next=${deals[(deals.indexOf(d) + 1) % deals.length]} />` : html`<${NotFound} what="deal" />`;
@@ -38,7 +39,7 @@ function TimelineView({ deals }) {
   const have = new Set(deals.map((d) => d.id));
   let last = null;
   return html`<ol class="plain history">${[...load.data].sort((a, b) => a.year - b.year).map((e) => { const y = e.year !== last; last = e.year; return html`<li><span class="yr">${y ? e.year : ''}</span><div><h2 class="h4">${e.title}</h2>${e.date && html`<p class="small muted">${e.date}</p>`}<p>${inline(e.text)}</p>
-    <p class="row small">${e.deal && have.has(e.deal) && html`<a href=${`#/deals/${e.deal}`}>Read the deal</a>`}${(e.sources || []).map((s) => html`<a class="muted" href=${s.url} target="_blank" rel="noopener noreferrer">${s.title}</a>`)}</p></div></li>`; })}</ol>`;
+    <p class="row small">${e.point && html`<b>${inline(e.point)}</b>`}</p><p class="row small">${e.lesson && html`<a href=${`#/lesson/${e.lesson}`}>Lesson: ${e.lessonTitle}</a>`}${e.deal && have.has(e.deal) && html`<a href=${`#/deals/${e.deal}`}>Read the deal</a>`}${(e.sources || []).map((s) => html`<a class="muted" href=${s.url} target="_blank" rel="noopener noreferrer">${s.title}</a>`)}</p></div></li>`; })}</ol>`;
 }
 
 function Deal({ d, next }) {

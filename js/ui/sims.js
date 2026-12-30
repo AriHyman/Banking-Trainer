@@ -15,7 +15,7 @@ export function SimsScreen({ id }) { return id ? html`<${SimLoader} key=${id} id
 function SimList() {
   const load = useLoad(loadSims, []), state = useStore();
   return html`<${Await} load=${load} what="the simulations">${(sims) => html`<div class="wrap page"><${PageHead} title="Simulations">Real situations, with you in the chair. Read the exhibit, do the math, make the call, then see what really happened.<//>
-    <ul class="plain grid two">${sims.map((s) => html`<li><a class="card simcard" style=${unitStyle(s.units?.[0])} href=${`#/sims/${s.id}`}><span class="small muted">${s.year}, ${s.minutes} minutes</span><h2>${s.title}</h2><p class="role"><span class="dot"></span> Your seat: ${s.role.replace(/^You are /i, '')}</p><p>${inline(s.blurb)}</p>${state.sims[s.id] && html`<span class="told"><${Icon} name="check" size=${15} />Played. Best result ${Math.round(state.sims[s.id].best)} of 100</span>`}</a></li>`)}</ul></div>`}<//>`;
+    <ul class="plain grid two">${sims.map((s) => html`<li><a class="card simcard" style=${unitStyle(s.units?.[0])} href=${`#/sims/${s.id}`}><span class="small muted">${s.year}, ${s.minutes} minutes</span><h2>${s.title}</h2><p class="role"><span class="dot"></span> Your seat: ${s.role.replace(/^You are /i, '')}</p><p>${inline(s.blurb)}</p>${state.sims[s.id] && html`<span class="told"><${Icon} name="check" size=${15} />Played. Best result ${Math.round(state.sims[s.id].best)} of 100</span>`}</a></li>`)}</ul><p class="muted">More simulations are being written.</p></div>`}<//>`;
 }
 function SimLoader({ id }) {
   const load = useLoad(() => loadSim(id), [id]);
@@ -45,7 +45,7 @@ function Sim({ sim, again }) {
   const open = !node.ask || asked;
   return html`<div class="player sim"><${TopBar} exit="#/sims" value=${path.length / total} /><div class="metersbar"><${Meters} sim=${sim} m=${m} delta=${took?.effects} /></div>
     <div class="stagewrap" key=${at}><h1 class="q" ref=${top} tabindex="-1">${node.title}</h1><${Text} class="body" text=${node.text} />${node.exhibit && html`<${Visual} visual=${node.exhibit} />`}
-      ${node.ask && !asked && html`<div class="card"><p class="small muted">Work this out before you decide.</p><${Exercise} inPage step=${node.ask} onChecked=${(r) => recordAnswer(node.ask, r)} onDone=${() => setAsked(true)} doneLabel="Now make the call" /></div>`}
+      ${node.ask && !asked && html`<div class="card"><p class="small muted">Work this out before you decide.</p><${Exercise} inPage step=${node.ask} onChecked=${(r) => recordAnswer(node.ask, r, { review: false })} onDone=${() => setAsked(true)} doneLabel="Now make the call" /></div>`}
       ${open && !took && html`<section class="calls"><h2 class="h3">What do you do?</h2><div class="opts">${node.choices.map((c) => html`<button type="button" class="opt" onClick=${() => choose(c)}><span>${inline(c.label)}</span><${Icon} name="right" /></button>`)}</div></section>`}
       ${took && html`<section class="outcome plainsheet" ref=${res} tabindex="-1"><p class="small muted">You chose: ${inline(took.label)}</p><${Text} text=${took.result} />${node.history && html`<p class="note"><b>In real life.</b> ${inline(node.history)}</p>`}<button type="button" class="btn primary big" onClick=${move}>${took.next === 'end' ? 'See how it ends' : 'Continue'}</button></section>`}</div></div>`;
 }
