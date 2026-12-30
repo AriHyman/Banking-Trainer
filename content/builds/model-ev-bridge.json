@@ -1,0 +1,172 @@
+{
+ "id": "model-ev-bridge",
+ "kind": "model",
+ "unit": "ev",
+ "title": "Diluted shares and the EV bridge",
+ "minutes": 12,
+ "blurb": "Run the treasury stock method, build enterprise value, then redo it at a takeover price.",
+ "intro": "You have a share price and a page of footnotes for Tidewater Tools. You will get from there to enterprise value and a multiple.\n\nThen a buyer offers a premium, and you will see why the share count has to be worked out again.",
+ "rows": 24,
+ "cols": 3,
+ "cells": {
+  "A1": "Share price, $",
+  "B1": "$40.00",
+  "A2": "Basic shares, M",
+  "B2": "100",
+  "A3": "Options, M",
+  "B3": "10",
+  "A4": "Strike price, $",
+  "B4": "$25.00",
+  "A5": "RSUs, M",
+  "B5": "2",
+  "A6": "Cash, $M",
+  "B6": "300",
+  "A7": "Debt, $M",
+  "B7": "900",
+  "A8": "Preferred stock, $M",
+  "B8": "50",
+  "A9": "Noncontrolling interest, $M",
+  "B9": "80",
+  "A10": "EBITDA, $M",
+  "B10": "500",
+  "A12": "Cash from options, $M",
+  "A13": "Shares bought back, M",
+  "A14": "New shares from options, M",
+  "A15": "Diluted shares, M",
+  "A16": "Equity value, $M",
+  "A17": "Enterprise value, $M",
+  "A18": "EV / EBITDA",
+  "A20": "Offer premium",
+  "B20": "30%",
+  "A21": "Offer price, $",
+  "A22": "Diluted shares at offer, M",
+  "A23": "Offer equity value, $M",
+  "A24": "Offer EV / EBITDA"
+ },
+ "fmt": {
+  "B1": "usd",
+  "B4": "usd"
+ },
+ "steps": [
+  {
+   "at": "B12",
+   "f": "=IF(B1>B4,B3*B4,0)",
+   "title": "What option holders pay in",
+   "teach": "Holders will use their options only if the strike is **below** the share price. When they do, they pay the strike to the company.\n\n`IF(test, value if true, value if false)` handles that. Test whether the price is above the strike.",
+   "do": "if the price beats the strike, options times strike, otherwise zero.",
+   "hint": "IF(B1>B4, options times strike, 0).",
+   "why": "The company receives $250M. The IF means your model stays right when the share price falls under $25.",
+   "fmt": "n1"
+  },
+  {
+   "at": "B13",
+   "f": "=B12/B1",
+   "title": "Buy shares back with that cash",
+   "teach": "The treasury stock method assumes the company spends the cash on its own shares, at **today's price**, not at the strike.",
+   "do": "divide the cash received by the share price.",
+   "hint": "B12 divided by B1.",
+   "why": "They pay $25 for shares worth $40, so the cash buys back only 6.25M of the 10M created.",
+   "fmt": "n2"
+  },
+  {
+   "at": "B14",
+   "f": "=IF(B1>B4,B3-B13,0)",
+   "title": "New shares from options",
+   "teach": "The dilution is what is left: shares created less shares bought back. Again, only if the options are worth using.",
+   "do": "options less buybacks when in the money, otherwise zero.",
+   "hint": "IF(B1>B4, B3-B13, 0).",
+   "why": "Ten million options cost holders of the existing shares only 3.75M shares of dilution.",
+   "fmt": "n2"
+  },
+  {
+   "at": "B15",
+   "f": "=B2+B14+B5",
+   "title": "Diluted shares",
+   "teach": "Basic shares, plus net new shares from options, plus RSUs. RSUs have no strike price, so they count in full.",
+   "do": "add up all the shares.",
+   "hint": "B2 + B14 + B5.",
+   "why": "Always say \"diluted\". Basic shares understate what a buyer has to pay for.",
+   "fmt": "n2"
+  },
+  {
+   "at": "B16",
+   "f": "=B15*B1",
+   "title": "Equity value",
+   "teach": "What all the shares are worth together.",
+   "do": "multiply diluted shares by the price.",
+   "hint": "B15 times B1.",
+   "why": "This belongs to common shareholders only.",
+   "fmt": "n0"
+  },
+  {
+   "at": "B17",
+   "f": "=B16+B7+B8+B9-B6",
+   "title": "Cross the bridge to enterprise value",
+   "teach": "Enterprise value is the core business, to **all** investors. Add the other groups with a claim: lenders, preferred holders and minority owners. Subtract cash, which is not part of the core business.",
+   "do": "go from equity value to enterprise value.",
+   "hint": "Equity value + debt + preferred + noncontrolling interest − cash.",
+   "why": "Noncontrolling interest goes in because EBITDA includes 100% of the subsidiary's profit, so the value has to as well.",
+   "fmt": "n0"
+  },
+  {
+   "at": "B18",
+   "f": "=B17/B10",
+   "title": "The multiple",
+   "teach": "EBITDA is before interest, so it belongs to all investors. That pairs it with enterprise value, never with equity value.",
+   "do": "divide EV by EBITDA.",
+   "hint": "B17 divided by B10.",
+   "why": "About 9.9 times. Now you can compare it with companies that carry different debt.",
+   "fmt": "x"
+  },
+  {
+   "at": "B21",
+   "f": "=B1*(1+B20)",
+   "title": "A buyer appears",
+   "teach": "Someone offers a 30% premium to the share price.",
+   "do": "work out the offer price per share.",
+   "hint": "Price times (1 + premium).",
+   "why": "$52.00 a share.",
+   "fmt": "usd"
+  },
+  {
+   "at": "B22",
+   "f": "=B2+B5+IF(B21>B4,B3-B3*B4/B21,0)",
+   "title": "Dilution again, at the offer price",
+   "teach": "At a higher price the same cash buys back **fewer** shares, so more dilution gets through. Write the whole treasury stock method in one formula, using the offer price in B21.",
+   "do": "basic plus RSUs plus net options, all at the offer price.",
+   "hint": "B2 + B5 + IF(B21>B4, B3 − B3*B4/B21, 0).",
+   "why": "Shares go up, not just the price. Forgetting this is a classic mistake in a first merger model.",
+   "fmt": "n2"
+  },
+  {
+   "at": "B23",
+   "f": "=B22*B21",
+   "title": "What the buyer pays for the equity",
+   "teach": "Use the new share count and the offer price together.",
+   "do": "multiply the offer price by diluted shares at the offer.",
+   "hint": "B22 times B21.",
+   "why": "The equity costs a little more than 30% extra, because of the added dilution.",
+   "fmt": "n0"
+  },
+  {
+   "at": "B24",
+   "f": "=(B23+B7+B8+B9-B6)/B10",
+   "title": "The offer multiple",
+   "teach": "The buyer also takes on the debt and gets the cash. Build EV from the offer equity value, then divide by EBITDA, all in one cell.",
+   "do": "find offer EV over EBITDA.",
+   "hint": "Put the whole bridge in brackets before you divide.",
+   "why": "A 30% premium on the shares is about a 27% premium on the whole company. Debt does not get a premium.",
+   "fmt": "x"
+  }
+ ],
+ "end": {
+  "start": "B1",
+  "text": "You can now go from a share price to a takeover multiple.",
+  "say": "I take diluted shares using the treasury stock method, multiply by price for equity value, then add debt, preferred and noncontrolling interest and subtract cash.",
+  "play": [
+   "Drop the price in B1 to $20. What happens to the options?",
+   "Add $200M of debt and $200M of cash. Does EV move?",
+   "What premium takes the offer multiple to 14 times?"
+  ]
+ }
+}

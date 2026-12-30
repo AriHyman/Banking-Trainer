@@ -1,18 +1,19 @@
 import { html, useState } from '../vendor/preact.js';
-import { loadUnits, loadDeals } from '../core/content.js';
+import { loadUnits, loadDeals, loadBuilds } from '../core/content.js';
 import { mastery } from '../core/progress.js';
 import { useStore } from '../core/store.js';
 import { Await, NotFound, useLoad } from './bits.js';
 import { Icon, Rings } from './icons.js';
 import { inline } from './text.js';
+import { BuildCard } from './build.js';
 import { Pips, levelOf, timedOf } from './recite.js';
 import { unitStyle, seedOf, lessonsDone, recitedCount, lessonMinutes } from './units.js';
 
 export function UnitScreen({ id }) {
-  const load = useLoad(async () => ({ units: await loadUnits(), deals: await loadDeals().catch(() => []) }), []);
-  return html`<${Await} load=${load} what="the unit">${({ units, deals }) => { const u = units.find((x) => x.id === id); return u ? html`<${Unit} key=${id} u=${u} units=${units} deals=${deals.filter((d) => d.units?.includes(id))} />` : html`<${NotFound} what="unit" />`; }}<//>`;
+  const load = useLoad(async () => ({ units: await loadUnits(), deals: await loadDeals().catch(() => []), builds: await loadBuilds().catch(() => []) }), []);
+  return html`<${Await} load=${load} what="the unit">${({ units, deals, builds }) => { const u = units.find((x) => x.id === id); return u ? html`<${Unit} key=${id} u=${u} units=${units} deals=${deals.filter((d) => d.units?.includes(id))} builds=${builds.filter((b) => b.unit === id)} />` : html`<${NotFound} what="unit" />`; }}<//>`;
 }
-function Unit({ u, units, deals }) {
+function Unit({ u, units, deals, builds }) {
   const state = useStore(), [all, setAll] = useState(false);
   const m = mastery(state, u), n = lessonsDone(state, u), next = u.lessons.find((l) => !state.lessons[l.id]?.done);
   const after = units[units.indexOf(u) + 1], recite = all ? u.recite : u.recite.slice(0, 6);
@@ -23,6 +24,7 @@ function Unit({ u, units, deals }) {
     <div class="row">${next ? html`<a class="btn primary big" href=${`#/lesson/${next.id}`}>${n ? 'Continue' : 'Start'}: ${next.title}</a>` : html`<a class="btn primary big" href=${`#/recite/${u.id}?round=1`}>Recite this unit</a>`}<a class="btn big" href=${`#/checkpoint/${u.id}`}>${next ? 'Skip to checkpoint' : 'Take the checkpoint'}</a></div>
     <div class="cols"><div class="stack-lg">
       <section><h2>Lessons</h2><ol class="plain lessons">${u.lessons.map((l, i) => { const d = state.lessons[l.id]?.done; return html`<li><a href=${`#/lesson/${l.id}`} class=${l === next ? 'at' : ''}><span class=${`num ${d ? 'done' : ''}`}>${d ? html`<${Icon} name="check" size=${18} /><span class="sr">Done</span>` : i + 1}</span><span class="lt"><b>${l.title}</b><span class="muted small">${inline(l.goal)}</span></span><span class="small muted mono">${lessonMinutes(l)} min</span></a></li>`; })}</ol></section>
+      ${builds.length > 0 && html`<section><h2>Build it</h2><p class="muted">Put the unit to work in a spreadsheet.</p><ul class="plain grid two">${builds.map((b) => html`<li><${BuildCard} b=${b} state=${state} /></li>`)}</ul></section>`}
       <section><h2>Say it from memory</h2><ul class="plain qlist">${recite.map((r) => html`<li><a href=${`#/recite/${u.id}?id=${r.id}`}><span class="qt">${inline(r.q)}</span><${Pips} n=${levelOf(state, r.id) + (timedOf(state, r.id) ? 1 : 0)} /></a></li>`)}</ul>
         <div class="row">${!all && u.recite.length > 6 && html`<button type="button" class="btn" onClick=${() => setAll(true)}>Show all ${u.recite.length}</button>`}<a class="btn" href=${`#/recite/${u.id}?round=1`}>Start a round of five</a></div></section></div>
       <aside class="stack-lg"><section class="card"><h2 class="h3">Formulas</h2><dl class="formulas">${u.formulas.map((f) => html`<div><dt>${f.name}</dt><dd><code>${f.formula}</code>${f.note && html`<span class="small muted">${inline(f.note)}</span>`}</dd></div>`)}</dl></section>

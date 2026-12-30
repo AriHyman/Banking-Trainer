@@ -1,0 +1,202 @@
+{
+ "id": "model-metrics",
+ "kind": "model",
+ "unit": "evadvanced",
+ "title": "From raw statements to clean multiples",
+ "minutes": 14,
+ "blurb": "Strip out a one-time cost, build EBITDA, two kinds of free cash flow, and the multiples that pair with each.",
+ "intro": "Here is one year of numbers for Pinecrest Foods. SG&A already includes $100M of D&A and $30M of one-time restructuring.\n\nBankers never quote the raw figures. You will clean them up, then pair every metric with the right kind of value.",
+ "rows": 28,
+ "cols": 3,
+ "cells": {
+  "A1": "Revenue",
+  "B1": "2000",
+  "A2": "Cost of goods sold",
+  "B2": "1200",
+  "A3": "SG&A, all in",
+  "B3": "500",
+  "A4": "Restructuring, in SG&A",
+  "B4": "30",
+  "A5": "D&A, in SG&A",
+  "B5": "100",
+  "A6": "Interest",
+  "B6": "40",
+  "A7": "Tax rate",
+  "B7": "25%",
+  "A8": "Capex",
+  "B8": "120",
+  "A9": "Increase in working capital",
+  "B9": "15",
+  "A10": "Share price, $",
+  "B10": "$30.00",
+  "A11": "Diluted shares, M",
+  "B11": "100",
+  "A12": "Debt",
+  "B12": "700",
+  "A13": "Cash",
+  "B13": "200",
+  "A14": "Book equity",
+  "B14": "1200",
+  "A16": "Adjusted EBIT",
+  "A17": "Adjusted EBITDA",
+  "A18": "Net income, as reported",
+  "A19": "Equity value",
+  "A20": "Enterprise value",
+  "A21": "EV / Revenue",
+  "A22": "EV / EBITDA",
+  "A23": "P / E",
+  "A24": "Unlevered free cash flow",
+  "A25": "Levered free cash flow",
+  "A26": "Levered FCF yield",
+  "A27": "After-tax operating profit",
+  "A28": "ROIC"
+ },
+ "fmt": {
+  "B1": "n0",
+  "B2": "n0",
+  "B10": "usd",
+  "B14": "n0"
+ },
+ "steps": [
+  {
+   "at": "B16",
+   "f": "=B1-B2-B3+B4",
+   "title": "Adjusted EBIT",
+   "teach": "EBIT is revenue less cost of goods sold less SG&A. The restructuring charge will not happen again, so add it back. You are valuing the business going forward, not its worst quarter.",
+   "do": "find EBIT and add back the restructuring.",
+   "hint": "Revenue − COGS − SG&A + restructuring.",
+   "why": "Reported EBIT was $300M. Be ready to defend every add-back. Companies that restructure every year do not get to call it one-time.",
+   "fmt": "n0"
+  },
+  {
+   "at": "B17",
+   "f": "=B16+B5",
+   "title": "Adjusted EBITDA",
+   "teach": "Add back D&A. It was already taken out inside SG&A.",
+   "do": "add D&A to adjusted EBIT.",
+   "hint": "B16 plus B5.",
+   "why": "EBITDA is a rough stand-in for cash from the core business before financing, tax and capex.",
+   "fmt": "n0"
+  },
+  {
+   "at": "B18",
+   "f": "=(B1-B2-B3-B6)*(1-B7)",
+   "title": "Net income",
+   "teach": "This one stays as reported. Start from the raw lines, take off interest, then take off tax.",
+   "do": "reported pre-tax income times one minus the tax rate.",
+   "hint": "(Revenue − COGS − SG&A − interest) × (1 − tax rate).",
+   "why": "Net income is after interest, so it belongs to shareholders only.",
+   "fmt": "n0"
+  },
+  {
+   "at": "B19",
+   "f": "=B10*B11",
+   "title": "Equity value",
+   "teach": "Price times diluted shares.",
+   "do": "find equity value.",
+   "hint": "B10 times B11.",
+   "why": "$3 billion.",
+   "fmt": "n0"
+  },
+  {
+   "at": "B20",
+   "f": "=B19+B12-B13",
+   "title": "Enterprise value",
+   "teach": "Pinecrest has no preferred stock and no minority interest, so the bridge is just debt and cash.",
+   "do": "add debt and subtract cash.",
+   "hint": "B19 + B12 − B13.",
+   "why": "Net debt is $500M.",
+   "fmt": "n0"
+  },
+  {
+   "at": "B21",
+   "f": "=B20/B1",
+   "title": "EV to revenue",
+   "teach": "Revenue is available to everybody, so it pairs with EV. It ignores margins, so use it mainly when profit is tiny or negative.",
+   "do": "divide EV by revenue.",
+   "hint": "B20 over B1.",
+   "why": "Fine for a start-up, weak for a steady food company.",
+   "fmt": "x"
+  },
+  {
+   "at": "B22",
+   "f": "=B20/B17",
+   "title": "EV to EBITDA",
+   "teach": "The default multiple for most companies. Use the clean EBITDA.",
+   "do": "divide EV by adjusted EBITDA.",
+   "hint": "B20 over B17.",
+   "why": "On reported EBITDA it would look like 8.8 times, which is more expensive than the business really is.",
+   "fmt": "x"
+  },
+  {
+   "at": "B23",
+   "f": "=B19/B18",
+   "title": "P to E",
+   "teach": "Net income belongs to shareholders, so it pairs with **equity** value. Never put EV on top of net income.",
+   "do": "divide equity value by net income.",
+   "hint": "B19 over B18.",
+   "why": "The same as price per share over earnings per share.",
+   "fmt": "x"
+  },
+  {
+   "at": "B24",
+   "f": "=B16*(1-B7)+B5-B8-B9",
+   "title": "Unlevered free cash flow",
+   "teach": "Cash for all investors, as if there were no debt. Tax EBIT directly, add back D&A, subtract capex and the increase in working capital. **No interest anywhere.**",
+   "do": "build it from adjusted EBIT.",
+   "hint": "B16*(1−B7) + B5 − B8 − B9.",
+   "why": "This is what a DCF discounts at WACC.",
+   "fmt": "n1"
+  },
+  {
+   "at": "B25",
+   "f": "=B18+B5-B8-B9",
+   "title": "Levered free cash flow",
+   "teach": "Cash left for shareholders after paying lenders. Start from net income, which has interest taken out already.\n\nSome people also subtract required debt repayments. Pinecrest has none this year.",
+   "do": "build it from net income.",
+   "hint": "B18 + B5 − B8 − B9.",
+   "why": "Definitions differ, so say which one you are using.",
+   "fmt": "n1"
+  },
+  {
+   "at": "B26",
+   "f": "=B25/B19",
+   "title": "Free cash flow yield",
+   "teach": "Turn a multiple upside down and you have a yield. Levered cash goes with equity value.",
+   "do": "divide levered free cash flow by equity value.",
+   "hint": "B25 over B19.",
+   "why": "Buy the whole company and this is roughly the cash return in year one.",
+   "fmt": "pct"
+  },
+  {
+   "at": "B27",
+   "f": "=B16*(1-B7)",
+   "title": "After-tax operating profit",
+   "teach": "Often called NOPAT. It is what the business earns after tax, whoever funded it.",
+   "do": "tax adjusted EBIT.",
+   "hint": "B16 times (1 − tax rate).",
+   "why": "You already used this inside unlevered free cash flow.",
+   "fmt": "n1"
+  },
+  {
+   "at": "B28",
+   "f": "=B27/(B12+B14-B13)",
+   "title": "Return on invested capital",
+   "teach": "Divide by the money put into the business: debt plus **book** equity, less cash that is not being used.",
+   "do": "divide by debt plus book equity minus cash.",
+   "hint": "Put debt + book equity − cash in brackets.",
+   "why": "About 14.6%. If that is above the cost of capital, growth creates value. If it is below, growth destroys it.",
+   "fmt": "pct"
+  }
+ ],
+ "end": {
+  "start": "B12",
+  "text": "You turned one page of accounts into eight metrics, each matched to the right value.",
+  "say": "If the metric is before interest it goes with enterprise value. If it is after interest it goes with equity value.",
+  "play": [
+   "Add $300M to both debt and cash. Which multiples move?",
+   "Double interest in B6. Which free cash flow changes, and which stays put?",
+   "Take out the restructuring add-back in B4. What does it do to EV / EBITDA?"
+  ]
+ }
+}

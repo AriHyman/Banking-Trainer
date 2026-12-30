@@ -1,6 +1,6 @@
 // The spreadsheet grid. Cells live with the caller; this draws them and edits one at a time through a formula bar,
 // which works the same with a keyboard and with a thumb: while a formula is open, tapping a cell drops in its address.
-import { html, useEffect, useLayoutEffect, useMemo, useRef, useState } from '../vendor/preact.js';
+import { html, useLayoutEffect, useMemo, useRef, useState } from '../vendor/preact.js';
 import { addr, calc, colName, refsIn, show } from '../core/sheet.js';
 
 const KEYS = ['=', '+', '-', '*', '/', '^', '(', ')', '%', '$', ':', ',', 'SUM('];
@@ -13,14 +13,21 @@ const wantsRef = (s, at) => /^=/.test(s) && /[=+\-*/^(,:<>]\s*$/.test(s.slice(0,
 export function Sheet({ rows, cols, cells, onSet, fmt = () => null, locked = () => false, target, wide = 1, sel, onSel, after }) {
   const [own, setOwn] = useState('A1');
   const at = sel ?? own, pick = onSel || setOwn;
-  const [draft, setDraft] = useState(null); // null = not editing
-  const input = useRef(null), caret = useRef(null);
+  const [edit, setEdit] = useState(null); // {at, text}; belongs to one cell, so moving away drops it
+  const draft = edit?.at === at ? edit.text : null, setDraft = (text) => setEdit(text === null ? null : { at, text });
+  const input = useRef(null), box = useRef(null), caret = useRef(null);
   const get = useMemo(() => calc(cells), [cells]);
   const fm = (ref) => fmt(ref) || (/%\s*$/.test(cells[ref] ?? '') ? 'pct' : null);
   const text = draft ?? cells[at] ?? '', shut = locked(at);
   const used = new Set(refsIn(text));
-  useEffect(() => { setDraft(null); }, [at]);
   useLayoutEffect(() => { if (caret.current !== null && input.current) { input.current.setSelectionRange(caret.current, caret.current); caret.current = null; } }, [draft]);
+
+  useLayoutEffect(() => { // keep the selected cell in view inside the grid, clear of the sticky row and column heads
+    const b = box.current, td = b?.querySelector('td.c-at'); if (!td) return;
+    const x = td.offsetLeft, y = td.offsetTop, w = td.offsetWidth, h = td.offsetHeight, left = 30, top = 30;
+    if (x < b.scrollLeft + left || x + w > b.scrollLeft + b.clientWidth) b.scrollLeft = Math.max(0, x + w - b.clientWidth + 12);
+    if (y < b.scrollTop + top || y + h > b.scrollTop + b.clientHeight) b.scrollTop = Math.max(0, y - b.clientHeight / 2);
+  }, [at]);
 
   const commit = () => { if (draft !== null && !shut) { if (draft !== (cells[at] ?? '')) onSet(at, draft.trim()); setDraft(null); } };
   const insert = (s) => {
@@ -46,10 +53,10 @@ export function Sheet({ rows, cols, cells, onSet, fmt = () => null, locked = () 
       <button type="button" class="btn primary enter" disabled=${draft === null} onClick=${commit}>Enter</button></div>
     ${!shut && html`<div class="fkeys" role="group" aria-label="Formula keys">${KEYS.map((k) => html`<button type="button" class="mono" onPointerDown=${(e) => e.preventDefault()} onClick=${() => insert(k)}>${k === '*' ? '×' : k === '/' ? '÷' : k === '-' ? '−' : k.replace('(', k.length > 1 ? '' : '(')}</button>`)}</div>`}
     <p class="sr" aria-live="polite">${`${at}: ${show(shown, fm(at))}`}</p>
-    <div class="gridbox" tabindex="-1"><table><thead><tr><th></th>${Array.from({ length: cols }, (_, c) => html`<th scope="col" class=${c < wide ? 'w' : ''}>${colName(c)}</th>`)}</tr></thead>
+    <div class="gridbox" tabindex="-1" ref=${box}><table><thead><tr><th></th>${Array.from({ length: cols }, (_, c) => html`<th scope="col" class=${c < wide ? 'w' : ''}>${colName(c)}</th>`)}</tr></thead>
       <tbody>${Array.from({ length: rows }, (_, r) => html`<tr><th scope="row">${r + 1}</th>${Array.from({ length: cols }, (_, c) => {
         const ref = addr(c, r + 1), v = get(ref), num = typeof v === 'number', bad = v?.error;
-        return html`<td class=${`${ref === at ? 'at' : ''} ${target?.has(ref) ? 'c-target' : ''} ${used.has(ref) ? 'c-used' : ''} ${locked(ref) ? 'c-given' : ''} ${num ? 'num' : ''} ${bad ? 'err' : ''}`}>
+        return html`<td class=${`${ref === at ? 'c-at' : ''} ${target?.has(ref) ? 'c-target' : ''} ${used.has(ref) ? 'c-used' : ''} ${locked(ref) ? 'c-given' : ''} ${num && !/^=/.test(cells[ref] ?? '') ? 'c-input' : ''} ${num ? 'c-num' : ''} ${bad ? 'c-err' : ''}`}>
           <button type="button" tabindex="-1" onPointerDown=${(e) => e.preventDefault()} onClick=${() => tap(ref)} aria-label=${`${ref} ${show(v, fm(ref))}`}>${show(v, fm(ref))}</button></td>`;
       })}</tr>`)}</tbody></table></div></div>`;
 }

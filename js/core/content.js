@@ -33,4 +33,6 @@ export const loadUnits = () => cached('units', async () => {
 export const loadDeals = () => json('deals.json');
 export const loadTimeline = () => json('timeline.json');
 export const loadSims = () => json('sims/index.json');
+export const loadBuilds = () => json('builds/index.json');
+export const loadBuild = (id) => (/^[a-z0-9-]+$/i.test(id) ? json(`builds/${id}.json`) : Promise.reject(new Error('Unknown model')));
 export const loadSim = (id) => (/^[a-z0-9-]+$/i.test(id) ? json(`sims/${id}.json`) : Promise.reject(new Error('Unknown simulation')));

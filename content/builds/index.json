@@ -1,0 +1,83 @@
+[
+ {
+  "id": "model-npv",
+  "kind": "model",
+  "title": "Is the project worth it?",
+  "unit": "core",
+  "minutes": 10,
+  "blurb": "Discount five years of cash, get NPV and IRR, and check your work with the built-in functions.",
+  "steps": 7
+ },
+ {
+  "id": "model-three-statement",
+  "kind": "model",
+  "title": "A three statement model that balances",
+  "unit": "accounting",
+  "minutes": 25,
+  "blurb": "Project the income statement, cash flow and balance sheet for two years, and make the check row hit zero.",
+  "steps": 20
+ },
+ {
+  "id": "model-ev-bridge",
+  "kind": "model",
+  "title": "Diluted shares and the EV bridge",
+  "unit": "ev",
+  "minutes": 12,
+  "blurb": "Run the treasury stock method, build enterprise value, then redo it at a takeover price.",
+  "steps": 11
+ },
+ {
+  "id": "model-metrics",
+  "kind": "model",
+  "title": "From raw statements to clean multiples",
+  "unit": "evadvanced",
+  "minutes": 14,
+  "blurb": "Strip out a one-time cost, build EBITDA, two kinds of free cash flow, and the multiples that pair with each.",
+  "steps": 13
+ },
+ {
+  "id": "model-comps",
+  "kind": "model",
+  "title": "A comparable companies table",
+  "unit": "valuation",
+  "minutes": 12,
+  "blurb": "Turn five peers into a range of multiples, then into a price per share for a target.",
+  "steps": 8
+ },
+ {
+  "id": "model-dcf",
+  "kind": "model",
+  "title": "A full DCF, from WACC to share price",
+  "unit": "dcf",
+  "minutes": 25,
+  "blurb": "Build WACC with CAPM, project five years of free cash flow, find terminal value two ways, and land on a price per share.",
+  "steps": 19
+ },
+ {
+  "id": "model-merger",
+  "kind": "model",
+  "title": "Accretion and dilution",
+  "unit": "merger",
+  "minutes": 20,
+  "blurb": "Buy a company with cash, debt and stock, allocate the price, and see whether earnings per share go up.",
+  "steps": 21
+ },
+ {
+  "id": "model-lbo",
+  "kind": "model",
+  "title": "An LBO with a debt schedule",
+  "unit": "lbo",
+  "minutes": 25,
+  "blurb": "Buy a company with 6 turns of debt, sweep the cash for five years, sell it, and find the IRR.",
+  "steps": 24
+ },
+ {
+  "id": "model-bond",
+  "kind": "model",
+  "title": "Price a bond, then decide whether to refinance it",
+  "unit": "markets",
+  "minutes": 15,
+  "blurb": "Discount a bond by hand, check it with the functions, then see if paying a fee to replace it saves money.",
+  "steps": 17
+ }
+]

@@ -404,7 +404,10 @@ dialog.sheet::backdrop{background:rgba(14,15,12,.45)}
 .gridbox table{border-collapse:separate;border-spacing:0;min-width:100%}.gridbox th{position:sticky;background:#ece7da;font:500 .75rem/1 var(--mono);color:var(--graphite);padding:7px 6px;border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
 .gridbox thead th{top:0;z-index:2}.gridbox tbody th{left:0;z-index:1}.gridbox thead th:first-child{left:0;z-index:3}.gridbox th.w{min-width:9.5rem}
 .gridbox td{padding:0;border-right:1px solid var(--line);border-bottom:1px solid var(--line);min-width:5.2rem}.gridbox td button{display:block;width:100%;min-height:44px;padding:4px 8px;border:0;background:none;color:inherit;text-align:left;font-size:.875rem;line-height:1.25}
-.gridbox td.num button{text-align:right;font-family:var(--mono);font-variant-numeric:tabular-nums;white-space:nowrap}.gridbox td.c-given{background:#faf8f2}.gridbox td.c-given.num{color:#1d4f91}.gridbox td.err{color:var(--redink)}
-.gridbox td.c-target{background:#fff3cf;box-shadow:inset 0 0 0 2px var(--sun)}.gridbox td.c-used{box-shadow:inset 0 0 0 2px var(--bay)}.gridbox td.at{box-shadow:inset 0 0 0 2.5px var(--ink)}
+.gridbox td.c-num button{text-align:right;font-family:var(--mono);font-variant-numeric:tabular-nums;white-space:nowrap}.gridbox td.c-given{background:#faf8f2}.gridbox td.c-input{color:#1d4f91}.gridbox td.c-err{color:var(--redink)}
+.gridbox td.c-target{background:#fff3cf;box-shadow:inset 0 0 0 2px var(--sun)}.gridbox td.c-used{box-shadow:inset 0 0 0 2px var(--bay)}.gridbox td.c-at{box-shadow:inset 0 0 0 2.5px var(--ink)}
 @media (pointer:fine){.gridbox td button{min-height:34px}}
 .askrow .linkbtn{white-space:nowrap}.askrow{flex-wrap:wrap}
+.build .sheet{margin:14px 0}.behind{margin-top:2rem}.buildlist{margin-top:2.6rem}.build .task{margin:.6rem 0}.build code{overflow-wrap:anywhere}
+.build .gridbox{max-height:min(46dvh,30rem)}
+.gridbox{position:relative}.gridbox td.c-input button{color:#1d4f91}.build .task{position:static}

@@ -8,6 +8,7 @@ import { Forest } from './forest.js';
 import { nextLesson, dueCount, reciteDue, lessonsDone, recitedCount, unitStyle, seedOf, lessonMinutes } from './units.js';
 
 const WAYS = [
+  ['build', 'Build', 'Build each model in a spreadsheet, one formula at a time, then take on the projects.', 'var(--bay)', '15 min each'],
   ['interview', 'Mock interview', 'Five to fifteen questions on a clock, with follow-ups and a scorecard.', 'var(--ember)', '10 to 30 min'],
   ['recite', 'Recite', 'Every technical question, faded pass by pass until you can say it cold.', 'var(--fern)', '10 min'],
   ['drill', 'Drills', 'New numbers every time, with the working shown. Or three minutes flat out.', 'var(--sun)', 'Endless'],

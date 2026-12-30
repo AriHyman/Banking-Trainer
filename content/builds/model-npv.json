@@ -1,0 +1,112 @@
+{
+ "id": "model-npv",
+ "kind": "model",
+ "unit": "core",
+ "title": "Is the project worth it?",
+ "minutes": 10,
+ "blurb": "Discount five years of cash, get NPV and IRR, and check your work with the built-in functions.",
+ "intro": "A bakery chain can spend $500K on a second oven line. It brings in $130K of cash in year one, growing 5% a year, for five years. Similar projects earn 10%.\n\nYou will build the sheet that says yes or no. Every model later in this app is a bigger version of this one.",
+ "rows": 11,
+ "cols": 7,
+ "cells": {
+  "A1": "Discount rate",
+  "B1": "10%",
+  "A2": "Cash growth",
+  "B2": "5%",
+  "A4": "Year",
+  "B4": "0",
+  "C4": "1",
+  "D4": "2",
+  "E4": "3",
+  "F4": "4",
+  "G4": "5",
+  "A5": "Cash flow",
+  "B5": "-500",
+  "C5": "130",
+  "A6": "Discount factor",
+  "A7": "Present value",
+  "A9": "NPV",
+  "A10": "NPV by function",
+  "A11": "IRR"
+ },
+ "fmt": {},
+ "steps": [
+  {
+   "title": "How a model is laid out",
+   "teach": "Every model has the same three layers.\n\n- **Inputs** at the top: the numbers you chose. Here, the discount rate in B1 and growth in B2.\n- **Calculations** in the middle, one row per idea, one column per year.\n- **Answers** at the bottom.\n\nThe rule that matters most: type a number **once**, as an input. Everywhere else, point to it. Then changing one cell updates everything."
+  },
+  {
+   "at": "D5",
+   "f": "=C5*(1+$B$2)",
+   "title": "Grow the cash",
+   "teach": "Year 2 cash is year 1 cash, 5% bigger. Point to last year's cell and the growth input.\n\nYou will copy this formula to the right. Plain addresses slide along with it, so C5 becomes D5. The growth rate must **not** slide, so lock it with dollar signs: `$B$2`.",
+   "do": "write year 2 cash as last year's cash times one plus growth.",
+   "hint": "Last year is C5. Growth is $B$2. Multiply C5 by (1 + growth).",
+   "why": "C5 slides to D5 and E5 as you copy. The dollar signs keep growth pinned to B2.",
+   "fill": "E5:G5",
+   "fmt": "n1"
+  },
+  {
+   "at": "B6",
+   "f": "=1/(1+$B$1)^B4",
+   "title": "Work out the discount factor",
+   "teach": "The discount factor says what $1 in that year is worth today. It is 1 divided by (1 + rate), raised to the number of years.\n\nThe symbol for \"to the power of\" is `^`. Year 0 is today, so its factor should come out as exactly 1.",
+   "do": "write the discount factor using the rate in B1 and the year in B4.",
+   "hint": "1/(1+rate)^year. Lock the rate with dollar signs, but let the year slide.",
+   "why": "Anything to the power of zero is 1, so today's cash is not discounted at all. By year 5 a dollar is worth about 62 cents.",
+   "fill": "C6:G6",
+   "fmt": "n2"
+  },
+  {
+   "at": "B7",
+   "f": "=B5*B6",
+   "title": "Turn each cash flow into today's money",
+   "teach": "Multiply each year's cash by that year's factor. Now every column is in the same units, dollars today, so you are allowed to add them up.",
+   "do": "multiply the cash flow by its discount factor.",
+   "hint": "Cash flow is in row 5 and the factor is in row 6, same column.",
+   "why": "You could not add the raw cash flows, because a year 5 dollar is not a year 1 dollar. These you can add.",
+   "fill": "C7:G7",
+   "fmt": "n1"
+  },
+  {
+   "at": "B9",
+   "f": "=SUM(B7:G7)",
+   "title": "Add them up: NPV",
+   "teach": "Net present value is the sum of the present values, including what you spend today. Above zero means the project earns more than the 10% you could get elsewhere.",
+   "do": "add the whole present value row.",
+   "hint": "SUM takes a range, written first cell, colon, last cell.",
+   "why": "The project creates about $39K of value on top of a 10% return. That is a yes.",
+   "fmt": "n1"
+  },
+  {
+   "at": "B10",
+   "f": "=B5+NPV(B1,C5:G5)",
+   "title": "Check it with the NPV function",
+   "teach": "Spreadsheets have an NPV function, and it has a famous trap: it treats the **first** cash flow you give it as one year away.\n\nSo leave today's $500K out of the function and add it separately. If this does not match B9, one of the two is wrong.",
+   "do": "add today's cash flow to NPV of years 1 to 5.",
+   "hint": "B5 is already negative, so add it. Then NPV(rate, C5:G5).",
+   "why": "The two match. If you had put B5 inside the function, everything would have been discounted one year too many.",
+   "fmt": "n1"
+  },
+  {
+   "at": "B11",
+   "f": "=IRR(B5:G5)",
+   "title": "Find the IRR",
+   "teach": "The internal rate of return is the discount rate that would make NPV exactly zero. It is the project's own yearly return.\n\nThe IRR function takes the whole row, today included.",
+   "do": "find the IRR of the cash flow row.",
+   "hint": "IRR(first cell:last cell), starting with year 0.",
+   "why": "About 13%, above the 10% hurdle. NPV above zero and IRR above the discount rate always agree on a project like this one.",
+   "fmt": "pct"
+  }
+ ],
+ "end": {
+  "start": "B1",
+  "text": "You have a working NPV and IRR model, with a check built in.",
+  "say": "I discount each cash flow back at the required return and add them up. If NPV is above zero, or IRR beats my discount rate, the project creates value.",
+  "play": [
+   "Set the discount rate in B1 to the IRR you found. What does NPV become?",
+   "Change growth in B2 to 0%. Is it still a yes?",
+   "How much can the oven line cost in B5 before you walk away?"
+  ]
+ }
+}

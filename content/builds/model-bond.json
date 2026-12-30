@@ -1,0 +1,239 @@
+{
+ "id": "model-bond",
+ "kind": "model",
+ "unit": "markets",
+ "title": "Price a bond, then decide whether to refinance it",
+ "minutes": 15,
+ "blurb": "Discount a bond by hand, check it with the functions, then see if paying a fee to replace it saves money.",
+ "intro": "Hollis Freight has $500M of 8% bonds with five years left. Rates have dropped, and it could issue new ones at 6%.\n\nFirst you will price one bond. Then you will answer the question its CFO is asking.",
+ "rows": 27,
+ "cols": 7,
+ "cells": {
+  "A1": "Face value, $",
+  "B1": "1000",
+  "A2": "Coupon rate",
+  "B2": "8%",
+  "A3": "Market yield",
+  "B3": "6%",
+  "A4": "Bonds outstanding, $M",
+  "B4": "500",
+  "A5": "New bond rate",
+  "B5": "6%",
+  "A6": "Call premium",
+  "B6": "4%",
+  "A7": "New issue fees",
+  "B7": "2%",
+  "A8": "Tax rate",
+  "B8": "25%",
+  "A10": "Year",
+  "B10": "0",
+  "C10": "1",
+  "D10": "2",
+  "E10": "3",
+  "F10": "4",
+  "G10": "5",
+  "A11": "Payment, $",
+  "A12": "Present value, $",
+  "A13": "Price, $",
+  "A14": "Price by function, $",
+  "A15": "Current yield",
+  "A16": "Yield to maturity, estimated",
+  "A18": "Upfront cost, after tax, $M",
+  "A19": "Interest saved a year, $M",
+  "A20": "Net cash flow, $M",
+  "A21": "New bond cost, after tax",
+  "A22": "NPV of refinancing, $M",
+  "A23": "Years to break even",
+  "A25": "Price if yields rise 1 point, $",
+  "A26": "Price change",
+  "A27": "Yield to maturity, exact"
+ },
+ "fmt": {
+  "B1": "n0"
+ },
+ "steps": [
+  {
+   "at": "C11",
+   "f": "=$B$1*$B$2",
+   "title": "The yearly coupon",
+   "teach": "A bond is a promise of fixed payments. The coupon is the face value times the coupon rate, whatever the market does. This one pays once a year. Most US bonds pay half every six months.",
+   "do": "face value times coupon rate.",
+   "hint": "Lock both: $B$1*$B$2.",
+   "why": "$80 a year.",
+   "fill": "D11:F11",
+   "fmt": "n1"
+  },
+  {
+   "at": "G11",
+   "f": "=B1*B2+B1",
+   "title": "The last payment",
+   "teach": "In the final year you get the coupon **and** your $1,000 back.",
+   "do": "the coupon plus face value.",
+   "hint": "B1*B2 + B1.",
+   "why": "Most of the bond's value sits in this one cell.",
+   "fmt": "n1"
+  },
+  {
+   "at": "C12",
+   "f": "=C11/(1+$B$3)^C10",
+   "title": "Discount at the market yield",
+   "teach": "Use the yield investors want **today**, not the coupon rate.",
+   "do": "bring each payment back to today.",
+   "hint": "C11/(1+$B$3)^C10.",
+   "why": "The coupon sets the payments. The yield sets what they are worth.",
+   "fill": "D12:G12",
+   "fmt": "n1"
+  },
+  {
+   "at": "B13",
+   "f": "=SUM(C12:G12)",
+   "title": "The price",
+   "teach": "Add them up.",
+   "do": "sum the present values.",
+   "hint": "SUM(C12:G12).",
+   "why": "$1,084, above face value. It pays 8% in a 6% world, so people pay extra. That is a premium bond.",
+   "fmt": "n1"
+  },
+  {
+   "at": "B14",
+   "f": "=-PV(B3,G10,B1*B2,B1)",
+   "title": "Check it with PV",
+   "teach": "The PV function takes the rate, the number of periods, the payment and the final value. It returns a **negative** number, because it treats the price as money you pay out. Put a minus in front.",
+   "do": "price the bond with PV.",
+   "hint": "−PV(B3, G10, B1*B2, B1).",
+   "why": "It matches. Use the long way to understand, and the function to check.",
+   "fmt": "n1"
+  },
+  {
+   "at": "B15",
+   "f": "=B1*B2/B13",
+   "title": "Current yield",
+   "teach": "The yearly coupon over what you pay. Simple, and incomplete, because it ignores the $84 you lose by the time the bond pays back $1,000.",
+   "do": "coupon over price.",
+   "hint": "B1*B2/B13.",
+   "why": "Higher than the 6% true yield, because it leaves out that loss.",
+   "fmt": "pct"
+  },
+  {
+   "at": "B16",
+   "f": "=(B1*B2+(B1-B13)/G10)/((B1+B13)/2)",
+   "title": "Estimate yield to maturity in your head",
+   "teach": "Interviewers love this one. Take the coupon, add the gain to face value spread over the years (here it is a loss), and divide by the average of face value and price.",
+   "do": "write the approximation.",
+   "hint": "(coupon + (face − price)/years) / ((face + price)/2).",
+   "why": "About 6.1%, close to the true 6%. Good enough without a calculator.",
+   "fmt": "pct"
+  },
+  {
+   "at": "B27",
+   "f": "=RATE(G10,B1*B2,-B13,B1)",
+   "title": "Now the exact yield",
+   "teach": "RATE solves for it. Give it periods, payment, price as a **negative**, and face value.",
+   "do": "solve for the yield with RATE.",
+   "hint": "RATE(G10, B1*B2, −B13, B1).",
+   "why": "Exactly 6%, the yield you priced it at.",
+   "fmt": "pct"
+  },
+  {
+   "at": "B25",
+   "f": "=-PV(B3+1%,G10,B1*B2,B1)",
+   "title": "What if rates rise?",
+   "teach": "Price the same bond with the yield one point higher. You can type `1%` straight into a formula for a one-off test like this.",
+   "do": "reprice at the yield plus 1%.",
+   "hint": "Same as before, with B3+1% as the rate.",
+   "why": "Yields up, price down.",
+   "fmt": "n1"
+  },
+  {
+   "at": "B26",
+   "f": "=B25/B13-1",
+   "title": "How sensitive is it?",
+   "teach": "Turn it into a percentage.",
+   "do": "change in price.",
+   "hint": "B25/B13 − 1.",
+   "why": "About −4%. A longer bond or a smaller coupon would fall more.",
+   "fmt": "pct"
+  },
+  {
+   "at": "B18",
+   "f": "=B4*(B6+B7)*(1-B8)",
+   "title": "Refinancing: what it costs today",
+   "teach": "Now the CFO's question. Hollis pays a call premium to buy the old bonds back early, plus fees on the new ones. To keep it simple, treat both as deductible right away.",
+   "do": "bonds times the two costs, after tax.",
+   "hint": "B4*(B6+B7)*(1−B8).",
+   "why": "$22.5M out of the door on day one.",
+   "fmt": "n1"
+  },
+  {
+   "at": "B19",
+   "f": "=B4*(B2-B5)*(1-B8)",
+   "title": "What it saves each year",
+   "teach": "The drop in rate, on $500M. Less interest also means a smaller deduction, so take tax off.",
+   "do": "bonds times the rate difference, after tax.",
+   "hint": "B4*(B2−B5)*(1−B8).",
+   "why": "$7.5M a year.",
+   "fmt": "n1"
+  },
+  {
+   "at": "B20",
+   "f": "=-B18",
+   "title": "Lay out the cash flows",
+   "teach": "Year 0 is the cost, as a negative.",
+   "do": "the upfront cost as a cash outflow.",
+   "hint": "−B18.",
+   "why": "It is now an ordinary project, like the one in your first model.",
+   "fmt": "n1"
+  },
+  {
+   "at": "C20",
+   "f": "=$B$19",
+   "title": "The savings",
+   "teach": "The same saving every year until the old bonds would have come due.",
+   "do": "point to the yearly saving.",
+   "hint": "=$B$19, locked.",
+   "why": "Five equal payments.",
+   "fill": "D20:G20",
+   "fmt": "n1"
+  },
+  {
+   "at": "B21",
+   "f": "=B5*(1-B8)",
+   "title": "The right discount rate",
+   "teach": "The savings are as safe as the debt itself, so discount them at the after-tax cost of the **new** debt, not at WACC.",
+   "do": "new rate after tax.",
+   "hint": "B5*(1−B8).",
+   "why": "4.5%.",
+   "fmt": "pct"
+  },
+  {
+   "at": "B22",
+   "f": "=B20+NPV(B21,C20:G20)",
+   "title": "Should they do it?",
+   "teach": "NPV of the whole thing. Keep year 0 out of the function.",
+   "do": "year 0 plus the NPV of the savings.",
+   "hint": "B20 + NPV(B21, C20:G20).",
+   "why": "Positive, about $10M. Yes, refinance.",
+   "fmt": "n1"
+  },
+  {
+   "at": "B23",
+   "f": "=B18/B19",
+   "title": "Break-even",
+   "teach": "How long until the savings cover the cost, ignoring discounting?",
+   "do": "cost over yearly saving.",
+   "hint": "B18 over B19.",
+   "why": "Three years. If Hollis plans to pay off its debt in two, it should wait.",
+   "fmt": "n1"
+  }
+ ],
+ "end": {
+  "start": "B3",
+  "text": "You priced a bond two ways and used it to make a real financing decision.",
+  "say": "When yields fall, bond prices rise. A company should refinance when the present value of the after-tax interest it saves is more than the call premium and fees.",
+  "play": [
+   "Set the market yield in B3 to 8%. Why is the price exactly 1,000?",
+   "At what new rate in B5 does refinancing stop paying?",
+   "Double the call premium. Does the answer change?"
+  ]
+ }
+}

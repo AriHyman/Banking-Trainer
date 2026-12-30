@@ -103,3 +103,16 @@ time-value three-statement ev-bridge dcf accretion lbo bond football-field
 - Exercise component signature: `<Exercise step onDone=${({correct, confidence}) => ...} />` from `js/ui/exercise.js`.
 Routes: `#/` path, `#/lesson/:id`, `#/unit/:id`, `#/checkpoint/:unit`, `#/review`, `#/drill/:gen?`, `#/recite/:unit?`, `#/interview`, `#/deals/:id?`, `#/sims/:id?`, `#/labs/:id?`, `#/games/:id?`, `#/reference`, `#/progress`.
 `package.json` has `"type":"module"`; tests run with `node --test tests/`; `node tests/validate-content.mjs [file]` checks content.
+
+## Builds (`content/builds/*.json`)
+
+Models, unit projects and the capstone are spreadsheets built one step at a time. `index.json` lists `{id, kind, title, unit, minutes, blurb, steps}`; `kind` is `model`, `project` or `capstone`.
+
+A build is `{id, kind, unit, title, minutes, blurb, intro, rows, cols, cells, fmt, steps, end}`. `cells` holds the given inputs and labels as typed text. A step is one of:
+
+- a cell: `{at, f, title, teach, do, hint, why, fmt, fill?}`. `f` is the solution. `fill` is a range the formula is copied across.
+- a note: `{title, teach, visual?}`
+- a question: `{ex: <any lesson step>}`
+- a spoken answer: `{say: <recite item>}`
+
+`js/core/model.js` compares the learner's formula with `f` on the real inputs and on three changed sets, so any correct formula passes and typed numbers do not. `tests/builds.test.js` runs every step.
