@@ -9,6 +9,7 @@ import { makeGen } from '../core/generators.js';
 import { Text, inline } from './text.js';
 import { Icon } from './icons.js';
 import { STEP, isReady, toResponse, NEED } from './steps.js';
+import { ToolSheet } from './tools.js';
 import { Loading, ErrorCard, useLoad } from './bits.js';
 
 const BETS = [['sure', 'Sure'], ['think', 'Think so'], ['guess', 'Guessing']];
@@ -44,6 +45,7 @@ function Graded({ step, onDone, onChecked, inPage, doneLabel, noBet }) {
   const [result, setResult] = useState(null);
   const [started, setStarted] = useState(null);   // chain: the bet comes first
   const [hint, setHint] = useState(false);
+  const [tools, setTools] = useState(false);
   const keys = useRef(null), root = useRef(null), next = useRef(null), betBox = useRef(null);
   const Body = STEP[step.t];
   const predict = step.t === 'predict', chain = step.t === 'chain';
@@ -74,6 +76,7 @@ function Graded({ step, onDone, onChecked, inPage, doneLabel, noBet }) {
 
   useLayoutEffect(() => {
     const on = (e) => {
+      if (document.querySelector('dialog[open]')) return;
       if (e.metaKey || e.ctrlKey || e.altKey || !root.current) return;
       const t = e.target, typing = t.matches?.('input:not([type=range]), textarea, select');
       if (inPage && !root.current.contains(t)) return;
@@ -101,6 +104,7 @@ function Graded({ step, onDone, onChecked, inPage, doneLabel, noBet }) {
     <h2 class="q" id="stepq" tabindex="-1">${inline(step.q)}</h2>
     <${Body} step=${step} value=${value} set=${(v) => !result && set(v)} result=${result} keys=${keys} submit=${toCheck} started=${!!started} />
     ${hint && !result && html`<p class="note"><b>First step:</b> ${inline(step.steps[0])}</p>`}
+    ${tools && html`<${ToolSheet} q=${step.q} onUse=${step.t === 'num' ? (n) => set(String(Number(n.toFixed(4)))) : null} onClose=${() => setTools(false)} />`}
     <div aria-live="polite" class="fbwrap">${result && html`<section class=${`feedback ${ok || lowStakes ? 'good' : 'bad'}`}>
       <h3>${!lowStakes && html`<span class=${`mark ${ok ? 'ok' : 'no'}`}><${Icon} name=${ok ? 'check' : 'x'} size=${18} /></span>`}${title}</h3>
       ${predict && html`<${Text} text=${step.reveal} />`}
@@ -114,6 +118,7 @@ function Graded({ step, onDone, onChecked, inPage, doneLabel, noBet }) {
         : chain && !started ? html`<span class="ask">${`Can you trace all ${step.links.length} links? How sure are you?`}</span>${bets(setStarted, false)}`
         : chain ? html`<span class="small muted grow">Call each link before it falls.</span>`
         : html`<div class="askrow"><span class="ask" role="status">${simple ? (ready ? '' : NEED[step.t]) : ready ? 'How sure are you? Your pick checks it.' : NEED[step.t]}</span>
+            ${['num', 'stmt', 'spot'].includes(step.t) && html`<button type="button" class="linkbtn" onClick=${() => setTools(true)}>Calculator</button>`}
             ${canHint && !hint && html`<button type="button" class="linkbtn" onClick=${() => setHint(true)}>First step</button>`}
             ${!predict && html`<button type="button" class="linkbtn" onClick=${() => check('guess', true)}>Show me</button>`}</div>
           ${simple ? html`<button type="button" class="btn primary big grow" disabled=${!ready} onClick=${() => check(hint ? 'guess' : 'think')}>${predict ? 'Lock in my guess' : 'Check'}</button>`

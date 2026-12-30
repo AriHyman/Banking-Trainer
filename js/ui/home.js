@@ -14,6 +14,7 @@ const WAYS = [
   ['deals', 'History', 'More than fifty real deals, frauds and crises, each tied to the lesson that explains it.', 'var(--bay)', '1626 to now'],
   ['sims', 'Simulations', 'Take a seat in the room, run the numbers and live with the choice.', 'var(--bloom)', '12 min'],
   ['labs', 'Labs', 'Move one input and watch the whole model answer.', 'var(--moss)', 'Free play'],
+  ['tools', 'Tools', 'A calculator, a time value solver and a spreadsheet that works like Excel.', 'var(--sun)', 'Any time'],
   ['games', 'Games', 'Outbid rival funds, or price an IPO without breaking it.', 'var(--ember)', '5 min each'],
 ];
 

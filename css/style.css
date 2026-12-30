@@ -388,3 +388,23 @@ dialog.sheet{width:min(44rem,calc(100vw - 1.5rem));max-height:88dvh;padding:0;bo
 dialog.sheet::backdrop{background:rgba(14,15,12,.45)}
 .sheetin{padding:1.2rem 1.2rem 2rem}
 .sheetin section{margin-top:1.6rem}
+
+/* Tools: calculator, time value, cash flows, spreadsheet */
+.tools{display:grid;gap:18px;min-width:0}.tools>*{min-width:0}.toolq{margin:.8rem 0 1.2rem;padding:.8rem 1rem;background:var(--sheet);border-radius:12px;font-size:.95rem}
+.calc input.big{width:100%;font-size:1.5rem;min-height:60px;padding:6px 14px;text-align:right;border:1px solid var(--control);border-radius:12px;background:var(--sheet)}
+.calcout{text-align:right;font-size:1.25rem;min-height:1.6em;margin:.5rem 0}
+.pad{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-bottom:14px;max-width:24rem}.pad .btn{justify-content:center;min-height:50px;font-size:1.1rem;padding:0;border-radius:12px}
+.tape{margin-top:14px}.tape li{display:flex;justify-content:space-between;gap:1rem;border-top:1px solid var(--line);align-items:center;min-height:44px;overflow-wrap:anywhere}
+.tvm li{display:grid;grid-template-columns:minmax(4.5rem,1fr) auto auto;gap:10px;align-items:center;padding:8px 0;border-top:1px solid var(--line)}.tvm label{display:grid}.tvm .numinput input{width:5.4em}
+@media (max-width:480px){.tvm li{grid-template-columns:1fr auto}.tvm li label{grid-column:1/-1;display:flex;gap:.6rem;align-items:baseline}.tvm .numinput input{flex:1;min-width:0}}
+.sheet{min-width:0}.fbar{display:flex;gap:8px;align-items:center}.fbar input{flex:1;min-width:0;min-height:46px;padding:4px 12px;border:1px solid var(--control);border-radius:10px;background:var(--sheet);font-size:1rem}.fbar input[readonly]{background:var(--wash,#efeadd)}
+.cellname{min-width:2.6em;text-align:center;font-weight:600}.fbar .enter{padding-inline:16px}
+.fkeys{display:flex;gap:6px;overflow-x:auto;padding:8px 0;scrollbar-width:none}.fkeys button{flex:none;min-width:44px;min-height:44px;border:1px solid var(--line);border-radius:10px;background:var(--sheet);color:var(--ink);font-size:1rem;padding:0 10px}
+.gridbox{overflow:auto;max-height:min(60dvh,34rem);border:1px solid var(--line);border-radius:12px;background:var(--sheet);margin-top:4px}
+.gridbox table{border-collapse:separate;border-spacing:0;min-width:100%}.gridbox th{position:sticky;background:#ece7da;font:500 .75rem/1 var(--mono);color:var(--graphite);padding:7px 6px;border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
+.gridbox thead th{top:0;z-index:2}.gridbox tbody th{left:0;z-index:1}.gridbox thead th:first-child{left:0;z-index:3}.gridbox th.w{min-width:9.5rem}
+.gridbox td{padding:0;border-right:1px solid var(--line);border-bottom:1px solid var(--line);min-width:5.2rem}.gridbox td button{display:block;width:100%;min-height:44px;padding:4px 8px;border:0;background:none;color:inherit;text-align:left;font-size:.875rem;line-height:1.25}
+.gridbox td.num button{text-align:right;font-family:var(--mono);font-variant-numeric:tabular-nums;white-space:nowrap}.gridbox td.c-given{background:#faf8f2}.gridbox td.c-given.num{color:#1d4f91}.gridbox td.err{color:var(--redink)}
+.gridbox td.c-target{background:#fff3cf;box-shadow:inset 0 0 0 2px var(--sun)}.gridbox td.c-used{box-shadow:inset 0 0 0 2px var(--bay)}.gridbox td.at{box-shadow:inset 0 0 0 2.5px var(--ink)}
+@media (pointer:fine){.gridbox td button{min-height:34px}}
+.askrow .linkbtn{white-space:nowrap}.askrow{flex-wrap:wrap}

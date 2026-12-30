@@ -12,6 +12,7 @@ import { DealsScreen } from './ui/deals.js';
 import { SimsScreen } from './ui/sims.js';
 import { PlayScreen } from './ui/labs.js';
 import { ReferenceScreen } from './ui/reference.js';
+import { ToolsScreen } from './ui/tools.js';
 import { ProgressScreen } from './ui/progress.js';
 
 const ROUTES = {
@@ -28,6 +29,7 @@ const ROUTES = {
   labs: ['Labs', (r) => html`<${PlayScreen} kind="labs" id=${r.arg} />`],
   games: ['Games', (r) => html`<${PlayScreen} kind="games" id=${r.arg} />`],
   reference: ['Reference', (r) => html`<${ReferenceScreen} query=${r.query} />`],
+  tools: ['Tools', () => html`<${ToolsScreen} />`],
   progress: ['Progress', () => html`<${ProgressScreen} />`],
 };
 
