@@ -55,6 +55,10 @@ Text supports only: `**bold**`, `*italic*`, `` `formula` ``, blank line = new pa
 Visual: `{"type":"table","head":[],"rows":[[]]}` | `{"type":"bridge","items":[{"label","value","kind":"total|add|sub"}]}` (positive values; kind gives direction) |
 `{"type":"flow","steps":[]}` | `{"type":"formula","text"}` | `{"type":"bars","unit","items":[{"label","value"}]}` | `{"type":"compare","left":{"title","items":[]},"right":{...}}` | `{"type":"timeline","events":[{"year","text"}]}`
 
+`{"type":"tvm", ...setting}` shows a solved TVM Solver screen.
+
+**TVM Solver.** A step may carry `"tvm":{"n","i","pv","pmt","fv","py"?,"cy"?,"begin"?,"note"?}`, all strings, with exactly one of the first five empty: that is the line to solve for. Money paid out is negative. `num` steps then show a TVM Solver button, and the result shows the filled-in screen. The solved size must match the answer unless `note` explains the difference.
+
 ### Story lessons (unit one, the pilot)
 A unit with `"mode":"understand"` counts only lessons toward progress and offers reciting afterwards as interview prep. Its lessons set `"story":true`, which keeps the written order, `"use"` (why it matters) and a `"stage"` label on every step: a real decision, the reasoning worked out before the formula is named, practice, situations not seen before, an explanation in the learner's own words, then back to the decision. `"optional":true` marks background that does not count.
 - `explain` `q`, `answer` (one good answer), `look[]` (2 to 4 ideas to check for). Not graded.

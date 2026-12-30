@@ -653,7 +653,14 @@
       "1.25^5 = 3.052",
       "900 / 3.052 = 294.9"
      ],
-     "why": "In an interview, say 25% for 5 years is about 3x, so roughly $300M. That is close enough out loud."
+     "why": "In an interview, say 25% for 5 years is about 3x, so roughly $300M. That is close enough out loud.",
+     "tvm": {
+      "n": "5",
+      "i": "25",
+      "pv": "",
+      "pmt": "0",
+      "fv": "900"
+     }
     },
     {
      "t": "num",
@@ -921,7 +928,14 @@
      "steps": [
       "2.5^(1/5) - 1 = 20.1%"
      ],
-     "why": "Halfway between the two known points lands almost exactly on the truth. Interpolation is your friend for in-between multiples."
+     "why": "Halfway between the two known points lands almost exactly on the truth. Interpolation is your friend for in-between multiples.",
+     "tvm": {
+      "n": "5",
+      "i": "",
+      "pv": "-1",
+      "pmt": "0",
+      "fv": "2.5"
+     }
     },
     {
      "t": "gen",
@@ -1001,7 +1015,14 @@
      "steps": [
       "1.2^5 = 2.488"
      ],
-     "why": "Remember this one as 2.5x. A 7-year hold needs 1.2^7 = 3.58x for the same IRR, which is why long holds are so demanding."
+     "why": "Remember this one as 2.5x. A 7-year hold needs 1.2^7 = 3.58x for the same IRR, which is why long holds are so demanding.",
+     "tvm": {
+      "n": "5",
+      "i": "20",
+      "pv": "-1",
+      "pmt": "0",
+      "fv": ""
+     }
     },
     {
      "t": "chain",
@@ -1103,7 +1124,14 @@
       "2.5x in 5 years is about 20%, so slightly less",
       "2.441^(1/5) - 1 = 19.5%"
      ],
-     "why": "Even with a lower exit multiple the deal nearly hits 20%, because EBITDA growth and paydown did the work."
+     "why": "Even with a lower exit multiple the deal nearly hits 20%, because EBITDA growth and paydown did the work.",
+     "tvm": {
+      "n": "5",
+      "i": "",
+      "pv": "-288",
+      "pmt": "0",
+      "fv": "703"
+     }
     },
     {
      "t": "teach",
@@ -1125,7 +1153,14 @@
       "1,200 / 600 = 2.0x",
       "2^(1/4) - 1 = 18.9%"
      ],
-     "why": "If all $600M were repaid, equity would be 1,800 / 600 = 3.0x, or 31.6%. The real answer lies between 19% and 32%."
+     "why": "If all $600M were repaid, equity would be 1,800 / 600 = 3.0x, or 31.6%. The real answer lies between 19% and 32%.",
+     "tvm": {
+      "n": "4",
+      "i": "",
+      "pv": "-600",
+      "pmt": "0",
+      "fv": "1200"
+     }
     },
     {
      "t": "num",
@@ -1440,7 +1475,14 @@
      "steps": [
       "2.731^(1/5) - 1 = 22.3%"
      ],
-     "why": "Halfway between 20% and 25%. That beats most PE firms' 20% hurdle with no multiple expansion at all."
+     "why": "Halfway between 20% and 25%. That beats most PE firms' 20% hurdle with no multiple expansion at all.",
+     "tvm": {
+      "n": "5",
+      "i": "",
+      "pv": "-1",
+      "pmt": "0",
+      "fv": "2.731"
+     }
     },
     {
      "t": "intern",
@@ -2004,7 +2046,14 @@
      "steps": [
       "100 * 1.12^5 = 176.2"
      ],
-     "why": "The lender's IRR is 12%, the same as with cash pay. Only the timing changed."
+     "why": "The lender's IRR is 12%, the same as with cash pay. Only the timing changed.",
+     "tvm": {
+      "n": "5",
+      "i": "12",
+      "pv": "100",
+      "pmt": "0",
+      "fv": ""
+     }
     },
     {
      "t": "stmt",
@@ -2878,7 +2927,14 @@
       "715 / 350 = 2.04x",
       "2.043^(1/3) - 1 = 26.9%"
      ],
-     "why": "Just above a clean double, so just above 26%."
+     "why": "Just above a clean double, so just above 26%.",
+     "tvm": {
+      "n": "3",
+      "i": "",
+      "pv": "-350",
+      "pmt": "0",
+      "fv": "715"
+     }
     },
     {
      "t": "num",

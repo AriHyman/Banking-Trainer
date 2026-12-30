@@ -395,8 +395,6 @@ dialog.sheet::backdrop{background:rgba(14,15,12,.45)}
 .calcout{text-align:right;font-size:1.25rem;min-height:1.6em;margin:.5rem 0}
 .pad{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-bottom:14px;max-width:24rem}.pad .btn{justify-content:center;min-height:50px;font-size:1.1rem;padding:0;border-radius:12px}
 .tape{margin-top:14px}.tape li{display:flex;justify-content:space-between;gap:1rem;border-top:1px solid var(--line);align-items:center;min-height:44px;overflow-wrap:anywhere}
-.tvm li{display:grid;grid-template-columns:minmax(4.5rem,1fr) auto auto;gap:10px;align-items:center;padding:8px 0;border-top:1px solid var(--line)}.tvm label{display:grid}.tvm .numinput input{width:5.4em}
-@media (max-width:480px){.tvm li{grid-template-columns:1fr auto}.tvm li label{grid-column:1/-1;display:flex;gap:.6rem;align-items:baseline}.tvm .numinput input{flex:1;min-width:0}}
 .sheet{min-width:0}.fbar{display:flex;gap:8px;align-items:center}.fbar input{flex:1;min-width:0;min-height:46px;padding:4px 12px;border:1px solid var(--control);border-radius:10px;background:var(--sheet);font-size:1rem}.fbar input[readonly]{background:var(--wash,#efeadd)}
 .cellname{min-width:2.6em;text-align:center;font-weight:600}.fbar .enter{padding-inline:16px}
 .fkeys{display:flex;gap:6px;overflow-x:auto;padding:8px 0;scrollbar-width:none}.fkeys button{flex:none;min-width:44px;min-height:44px;border:1px solid var(--line);border-radius:10px;background:var(--sheet);color:var(--ink);font-size:1rem;padding:0 10px}
@@ -416,3 +414,13 @@ dialog.sheet::backdrop{background:rgba(14,15,12,.45)}
 /* Explain in your own words */
 .t-explain textarea{width:100%}.yours{border-left:6px solid var(--unit);padding:2px 0 4px 18px}.yours p{white-space:pre-wrap;overflow-wrap:anywhere}
 .looks{border:0;padding:0;margin:0;display:grid;gap:4px}.looks legend{font-weight:500;padding:0;margin-bottom:6px}.looks label{display:flex;gap:12px;align-items:center;min-height:44px}.looks input{width:22px;height:22px;flex:none;accent-color:var(--moss)}
+
+/* TVM Solver: a calculator screen */
+.lcd{background:#cfd8c3;color:#16201a;border-radius:14px;padding:10px 12px;border:1px solid #9aa78c;box-shadow:inset 0 2px 6px rgba(20,32,26,.18);font-family:var(--mono);font-size:1.125rem;max-width:26rem}
+.lcd li{display:grid;grid-template-columns:4.7rem minmax(0,1fr) 2.9rem;align-items:center;gap:6px;min-height:46px}
+.lcd .nm{display:flex;align-items:center;font:inherit;color:inherit;background:none;border:0;padding:0;min-height:44px;text-align:left;white-space:nowrap}.lcd .mk{width:1.15em;flex:none;font-size:.85em}
+.lcd input{font:inherit;font-size:1rem;min-height:40px;padding:4px 6px;border:1px solid transparent;border-bottom-color:#8b987d;border-radius:6px;background:transparent;color:inherit;width:100%;min-width:0}.lcd input:focus{background:#e4eadb;outline:2px solid #16201a}.lcd input::placeholder{color:#56624f;opacity:1}
+.lcd li.want input,.lcd li.solved input{background:#e4eadb;font-weight:600}.lcd .neg{font:inherit;font-size:.95rem;min-height:44px;min-width:44px;border:0;border-radius:8px;background:#b9c4ab;color:inherit;padding:0}
+.lcd .ends{display:flex;gap:6px;grid-column:2/4}.lcd .ends button{font:inherit;min-height:44px;padding:0 12px;border:0;border-radius:6px;background:none;color:inherit}.lcd .ends .on,.lcd.still b.on{background:#16201a;color:#dfe6d5}
+.lcd.still{max-width:20rem;font-size:1rem}.lcd.still li{display:flex;min-height:0;gap:4px;line-height:1.65}.lcd.still li>span:first-child{width:1em;flex:none}.lcd.still li.solved{font-weight:600}.lcd.still b{font-weight:500;padding:0 5px;border-radius:3px}
+.gloss2{display:grid;gap:6px;margin-top:8px}.gloss2 div{display:grid;grid-template-columns:4rem 1fr;gap:8px}.gloss2 dd{margin:0}

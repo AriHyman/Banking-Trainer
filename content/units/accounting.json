@@ -2653,7 +2653,14 @@
       "Year 2: 220 x 1.10 = 242",
       "Year 3: 242 x 1.10 = 266.20"
      ],
-     "why": "Simple interest would give $260. PIK charges interest on past interest, which is why it grows faster than people expect."
+     "why": "Simple interest would give $260. PIK charges interest on past interest, which is why it grows faster than people expect.",
+     "tvm": {
+      "n": "3",
+      "i": "10",
+      "pv": "200",
+      "pmt": "0",
+      "fv": ""
+     }
     },
     {
      "t": "stmt",
@@ -4343,7 +4350,14 @@
      "unit": "$",
      "answer": 840,
      "close": 40,
-     "reveal": "$840, the present value: 484 / 1.10 + 484 / 1.21 = 440 + 400. The liability is what the promise is worth today, so it is less than the total rent."
+     "reveal": "$840, the present value: 484 / 1.10 + 484 / 1.21 = 440 + 400. The liability is what the promise is worth today, so it is less than the total rent.",
+     "tvm": {
+      "n": "2",
+      "i": "10",
+      "pv": "",
+      "pmt": "484",
+      "fv": "0"
+     }
     },
     {
      "t": "teach",

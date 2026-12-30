@@ -2018,7 +2018,15 @@
       "Discount at 20%: $1,100M / 1.2^5 = $442M",
       "Add the debt: $442M + $600M = $1,042M"
      ],
-     "why": "Discounting the full $1,500M ignores that lenders are paid first at the exit."
+     "why": "Discounting the full $1,500M ignores that lenders are paid first at the exit.",
+     "tvm": {
+      "n": "5",
+      "i": "20",
+      "pv": "",
+      "pmt": "0",
+      "fv": "1100",
+      "note": "This is the most equity the fund can put in. Add the $600M it can borrow."
+     }
     },
     {
      "t": "chain",
@@ -2196,7 +2204,14 @@
       "Price in one year: 16 x $2.50 = $40.00",
       "$40.00 / 1.12 = $35.71"
      ],
-     "why": "Stopping at $40 gives a price one year from now. It has to be discounted like any other future value."
+     "why": "Stopping at $40 gives a price one year from now. It has to be discounted like any other future value.",
+     "tvm": {
+      "n": "1",
+      "i": "12",
+      "pv": "",
+      "pmt": "0",
+      "fv": "40"
+     }
     },
     {
      "t": "spot",
@@ -2534,7 +2549,14 @@
       "Tax saved each year: $50M x 25% = $12.5M",
       "PV of $12.5M for 4 years at 10% = $39.6M"
      ],
-     "why": "The headline figure is $200M of losses, but only the tax saving is worth anything. Bankers treat it like a cash-like asset, or leave it out if small."
+     "why": "The headline figure is $200M of losses, but only the tax saving is worth anything. Bankers treat it like a cash-like asset, or leave it out if small.",
+     "tvm": {
+      "n": "4",
+      "i": "10",
+      "pv": "",
+      "pmt": "12.5",
+      "fv": "0"
+     }
     },
     {
      "t": "mcq",

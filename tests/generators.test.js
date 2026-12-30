@@ -3,6 +3,7 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { GENERATORS, makeGen } from '../js/core/generators.js';
 import { grade } from '../js/core/grade.js';
+import { solveSetting } from '../js/core/tvm.js';
 import { UNIT_ORDER } from '../js/core/content.js';
 
 const src = readFileSync(new URL('./validate-content.mjs', import.meta.url), 'utf8');
@@ -23,6 +24,7 @@ for (const id of IDS) test(`${id}: ${SEEDS} seeds`, () => {
     assert.ok(Number.isFinite(s.answer) && s.tol > 0 && s.why && s.steps.length, at);
     assert.ok(!/NaN|undefined|Infinity|null|\[object|—|--|\$-/.test(all), at);
     assert.ok(!/\b[Aa] \$?(8|11\b|18\b)(?!,)|s's\b/.test(all), `grammar ${at}`);
+    if (s.tvm) { const { value } = solveSetting(s.tvm); assert.ok(s.tvm.note ? Number.isFinite(value) : Math.abs(Math.abs(value) - s.answer) <= s.tol, `solver gives ${value}. ${at}`); }
     const [lo, hi] = RANGE[s.unit];
     assert.ok(s.answer >= lo && s.answer <= hi, `${s.answer} ${s.unit} implausible. ${at}`);
     // The exact answer passes, and so does the answer as a person would write it.

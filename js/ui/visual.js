@@ -3,6 +3,7 @@
 import { html } from '../vendor/preact.js';
 import { inline } from './text.js';
 import { fmt } from './numinput.js';
+import { TvmScreen } from './tvm.js';
 
 const looksNumeric = (s) => /^[\s($+\-−]*[\d.,]+\s*[%xMBK)]*$/i.test(String(s)) || /^(-|n\/a|)$/i.test(String(s).trim());
 
@@ -54,6 +55,7 @@ export function Visual({ visual, ...rest }) {
     flow: () => html`<ol class="plain flow">${(v.steps || []).map((s) => html`<li>${inline(s)}</li>`)}</ol>`,
     formula: () => html`<p class="formula">${inline(v.text)}</p>`,
     compare: () => html`<${Compare} ...${v} />`,
+    tvm: () => html`<${TvmScreen} set=${v} />`,
     timeline: () => html`<${Timeline} ...${v} />`,
   }[v.type];
   return body ? html`<figure class="visual">${v.title && html`<figcaption>${v.title}</figcaption>`}${body()}</figure>` : null;

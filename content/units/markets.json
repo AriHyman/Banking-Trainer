@@ -1777,7 +1777,14 @@
      "unit": "$",
      "answer": 91.2,
      "close": 3,
-     "reveal": "It is worth about **$91.2**. Buyers can get 7.5% elsewhere, so they pay less than $100 for a 6% coupon. The shortfall of 1.5 a year for 8 years, brought to today, is the discount."
+     "reveal": "It is worth about **$91.2**. Buyers can get 7.5% elsewhere, so they pay less than $100 for a 6% coupon. The shortfall of 1.5 a year for 8 years, brought to today, is the discount.",
+     "tvm": {
+      "n": "8",
+      "i": "7.5",
+      "pv": "",
+      "pmt": "6",
+      "fv": "100"
+     }
     },
     {
      "t": "teach",
@@ -1833,7 +1840,15 @@
       "Yearly pull to par = (100 - 92) / 8 = $1.00",
       "(6.50 + 1.00) / ((100 + 92) / 2) = 7.50 / 96 = 7.81%"
      ],
-     "why": "The exact answer is 7.89%. The shortcut works well near par and for shorter bonds. It drifts at deep discounts."
+     "why": "The exact answer is 7.89%. The shortcut works well near par and for shorter bonds. It drifts at deep discounts.",
+     "tvm": {
+      "n": "8",
+      "i": "",
+      "pv": "-92",
+      "pmt": "6.5",
+      "fv": "100",
+      "note": "This is the exact answer. The shortcut gets you close without a calculator."
+     }
     },
     {
      "t": "gen",
@@ -2006,7 +2021,14 @@
      "unit": "$",
      "answer": 84.6,
      "close": 4,
-     "reveal": "About **$84.6**. A 5-year bond with the same coupon would fall only to $95.7. Time is what multiplies the damage: a low coupon hurts you for 30 years instead of 5."
+     "reveal": "About **$84.6**. A 5-year bond with the same coupon would fall only to $95.7. Time is what multiplies the damage: a low coupon hurts you for 30 years instead of 5.",
+     "tvm": {
+      "n": "30",
+      "i": "5",
+      "pv": "",
+      "pmt": "4",
+      "fv": "100"
+     }
     },
     {
      "t": "teach",
@@ -2283,7 +2305,15 @@
       "Yearly change = (103 - 106) / 3 = -$1.00",
       "(7.50 - 1.00) / ((103 + 106) / 2) = 6.50 / 104.5 = 6.22%"
      ],
-     "why": "Same shortcut as YTM: swap maturity for call date and par for call price. The exact answer is 6.19%."
+     "why": "Same shortcut as YTM: swap maturity for call date and par for call price. The exact answer is 6.19%.",
+     "tvm": {
+      "n": "3",
+      "i": "",
+      "pv": "-106",
+      "pmt": "7.5",
+      "fv": "103",
+      "note": "This is the exact answer. The shortcut gets you close without a calculator."
+     }
     },
     {
      "t": "spot",
@@ -2372,7 +2402,14 @@
       "PV of $100 in year 8 = $73.07",
       "Total = $120.20"
      ],
-     "why": "If similar corporate debt yields 6.5%, the bond is worth only about $103 in the market. Paying $120 rarely makes sense, which is the point."
+     "why": "If similar corporate debt yields 6.5%, the bond is worth only about $103 in the market. Paying $120 rarely makes sense, which is the point.",
+     "tvm": {
+      "n": "8",
+      "i": "4",
+      "pv": "",
+      "pmt": "7",
+      "fv": "100"
+     }
     },
     {
      "t": "teach",
@@ -2673,7 +2710,15 @@
       "Yearly change = (102 - 107) / 4 = -$1.25",
       "(8.00 - 1.25) / ((107 + 102) / 2) = 6.75 / 104.5 = 6.46%"
      ],
-     "why": "A replacement near that yield, at similar risk, is a fair opening offer. If the call came right away, holders would lose the $5 at once, so expect resistance."
+     "why": "A replacement near that yield, at similar risk, is a fair opening offer. If the call came right away, holders would lose the $5 at once, so expect resistance.",
+     "tvm": {
+      "n": "4",
+      "i": "",
+      "pv": "-107",
+      "pmt": "8",
+      "fv": "102",
+      "note": "This is the exact answer. The shortcut gets you close without a calculator."
+     }
     },
     {
      "t": "teach",

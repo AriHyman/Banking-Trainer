@@ -10,6 +10,7 @@ import { Text, inline } from './text.js';
 import { Icon } from './icons.js';
 import { STEP, isReady, toResponse, NEED } from './steps.js';
 import { ToolSheet } from './tools.js';
+import { TvmScreen } from './tvm.js';
 import { Loading, ErrorCard, useLoad } from './bits.js';
 
 const BETS = [['sure', 'Sure'], ['think', 'Think so'], ['guess', 'Guessing']];
@@ -104,13 +105,14 @@ function Graded({ step, onDone, onChecked, inPage, doneLabel, noBet }) {
     <h2 class="q" id="stepq" tabindex="-1">${inline(step.q)}</h2>
     <${Body} step=${step} value=${value} set=${(v) => !result && set(v)} result=${result} keys=${keys} submit=${toCheck} started=${!!started} />
     ${hint && !result && html`<p class="note"><b>First step:</b> ${inline(step.steps[0])}</p>`}
-    ${tools && html`<${ToolSheet} q=${step.q} onUse=${step.t === 'num' ? (n) => set(String(Number(n.toFixed(4)))) : null} onClose=${() => setTools(false)} />`}
+    ${tools && html`<${ToolSheet} tab=${tools === 'tvm' ? 'tvm' : null} q=${step.q} onUse=${step.t === 'num' ? (n) => set(String(Number(n.toFixed(4)))) : null} onClose=${() => setTools(false)} />`}
     <div aria-live="polite" class="fbwrap">${result && html`<section class=${`feedback ${ok || lowStakes ? 'good' : 'bad'}`}>
       <h3>${!lowStakes && html`<span class=${`mark ${ok ? 'ok' : 'no'}`}><${Icon} name=${ok ? 'check' : 'x'} size=${18} /></span>`}${title}</h3>
       ${predict && html`<${Text} text=${step.reveal} />`}
       ${!ok && !predict && result.detail?.hint && html`<p><b>${result.detail.hint}</b></p>`}
       ${step.why && html`<${Text} text=${step.why} />`}
       ${step.t === 'num' && step.steps?.length > 0 && html`<details open=${!ok}><summary>Worked solution</summary><ol class="plain worked">${step.steps.map((s) => html`<li>${inline(s)}</li>`)}</ol></details>`}
+      ${step.tvm?.n && html`<details><summary>On the TVM Solver</summary><${TvmScreen} set=${step.tvm} />${step.tvm.note && html`<p class="small muted">${step.tvm.note}</p>`}</details>`}
       ${!ok && !lowStakes && result.confidence === 'sure' && html`<p class="small"><b>You were sure of this one.</b> It will come back sooner than the rest.</p>`}
     </section>`}</div>
     <div class=${`bar ${inPage ? 'inpage' : ''}`}>
@@ -118,6 +120,7 @@ function Graded({ step, onDone, onChecked, inPage, doneLabel, noBet }) {
         : chain && !started ? html`<span class="ask">${`Can you trace all ${step.links.length} links? How sure are you?`}</span>${bets(setStarted, false)}`
         : chain ? html`<span class="small muted grow">Call each link before it falls.</span>`
         : html`<div class="askrow"><span class="ask" role="status">${simple ? (ready ? '' : NEED[step.t]) : ready ? 'How sure are you? Your pick checks it.' : NEED[step.t]}</span>
+            ${step.t === 'num' && step.tvm && html`<button type="button" class="linkbtn" onClick=${() => setTools('tvm')}>TVM Solver</button>`}
             ${['num', 'stmt', 'spot'].includes(step.t) && html`<button type="button" class="linkbtn" onClick=${() => setTools(true)}>Calculator</button>`}
             ${canHint && !hint && html`<button type="button" class="linkbtn" onClick=${() => setHint(true)}>First step</button>`}
             ${!predict && html`<button type="button" class="linkbtn" onClick=${() => check('guess', true)}>Show me</button>`}</div>

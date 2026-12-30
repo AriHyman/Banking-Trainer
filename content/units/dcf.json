@@ -1598,7 +1598,14 @@
      "unit": "%",
      "answer": 6.95,
      "close": 0.5,
-     "reveal": "About 6.9%. You collect the 5% coupon on a cheaper purchase, plus a gain as the price climbs back to 100. Using 5% as the cost of debt would understate WACC."
+     "reveal": "About 6.9%. You collect the 5% coupon on a cheaper purchase, plus a gain as the price climbs back to 100. Using 5% as the cost of debt would understate WACC.",
+     "tvm": {
+      "n": "5",
+      "i": "",
+      "pv": "-92",
+      "pmt": "5",
+      "fv": "100"
+     }
     },
     {
      "t": "order",
@@ -2373,7 +2380,14 @@
       "1.09 ^ 10 = 2.3674",
       "1,261.5 / 2.3674 = 532.9"
      ],
-     "why": "Using 11 years gives 488.9 and discounts one year too many. More than half the headline number disappears either way, which is why undiscounted terminal values are dangerous."
+     "why": "Using 11 years gives 488.9 and discounts one year too many. More than half the headline number disappears either way, which is why undiscounted terminal values are dangerous.",
+     "tvm": {
+      "n": "10",
+      "i": "9",
+      "pv": "",
+      "pmt": "0",
+      "fv": "1261.5"
+     }
     },
     {
      "t": "intern",
@@ -3512,7 +3526,14 @@
       "Annuity factor = (1 - 1 / 1.10^10) / 10% = 6.1446",
       "10 x 6.1446 = 61.4"
      ],
-     "why": "Ember's ten years are worth $87.6M. Adding a terminal value at 2% growth makes it $93.1M for Ember and $110.6M for Tide."
+     "why": "Ember's ten years are worth $87.6M. Adding a terminal value at 2% growth makes it $93.1M for Ember and $110.6M for Tide.",
+     "tvm": {
+      "n": "10",
+      "i": "10",
+      "pv": "",
+      "pmt": "10",
+      "fv": "0"
+     }
     },
     {
      "t": "chain",

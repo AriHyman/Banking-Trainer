@@ -3,6 +3,7 @@
 import { readFileSync, readdirSync, existsSync } from 'node:fs';
 import { join, basename, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { KEYS, read, solveSetting } from '../js/core/tvm.js';
 const C = join(dirname(fileURLToPath(import.meta.url)), '..', 'content');
 export const GENS = 'pv fv npv moic-irr perpetuity dep-flow nwc-cash ufcf lfcf tsm ev-bridge implied-price ev-multiple if-converted capm wacc relever-beta tv-growth tv-multiple implied-growth mini-dcf comps-median premium pe-accretion mixed-accretion synergies-breakeven goodwill exchange-ratio sources-uses paper-lbo lbo-irr credit-stats max-price ipo-proceeds ipo-dilution bond-price approx-ytm duration-move conversion-premium follow-on'.split(' ');
 export const LABS = 'time-value three-statement ev-bridge dcf accretion lbo bond football-field'.split(' ');
@@ -19,7 +20,7 @@ const uniq = (a, k) => new Set(a.map(String)).size === a.length || bad(`duplicat
 const id = (v) => { if (ids.has(v)) bad(`duplicate id ${v} (also in ${ids.get(v)})`); ids.set(v, where); };
 const sources = (o) => arr(o, 'sources', 1).forEach((s) => { str(s, 'title', 'url'); /^https:\/\//.test(s.url) || bad('source url must be https'); });
 function visual(v) {
-  const need = { table: () => { arr(v, 'head', 1); arr(v, 'rows', 1).forEach((r) => r.length === v.head.length || bad('visual table row width')); }, bridge: () => arr(v, 'items', 2).forEach((i) => { str(i, 'label'); fin(i, 'value'); i.value >= 0 || bad('bridge values are positive'); ['total', 'add', 'sub'].includes(i.kind) || bad('bridge kind'); }), flow: () => arr(v, 'steps', 2), formula: () => str(v, 'text'), bars: () => arr(v, 'items', 2).forEach((i) => { str(i, 'label'); fin(i, 'value'); }), compare: () => ['left', 'right'].forEach((s) => { str(v[s], 'title'); arr(v[s], 'items', 1); }), timeline: () => arr(v, 'events', 2) };
+  const need = { table: () => { arr(v, 'head', 1); arr(v, 'rows', 1).forEach((r) => r.length === v.head.length || bad('visual table row width')); }, bridge: () => arr(v, 'items', 2).forEach((i) => { str(i, 'label'); fin(i, 'value'); i.value >= 0 || bad('bridge values are positive'); ['total', 'add', 'sub'].includes(i.kind) || bad('bridge kind'); }), flow: () => arr(v, 'steps', 2), formula: () => str(v, 'text'), bars: () => arr(v, 'items', 2).forEach((i) => { str(i, 'label'); fin(i, 'value'); }), compare: () => ['left', 'right'].forEach((s) => { str(v[s], 'title'); arr(v[s], 'items', 1); }), timeline: () => arr(v, 'events', 2), tvm: () => str(v, 'n', 'pmt') };
   need[v.type] ? need[v.type]() : bad(`unknown visual ${v.type}`);
   if (v.type === 'bridge') { let run = null; for (const i of v.items) { if (i.kind === 'total') { if (run !== null && Math.abs(run - i.value) > 0.11) bad(`bridge does not foot: ${run} vs ${i.value} (${i.label})`); run = i.value; } else run = (run ?? 0) + (i.kind === 'add' ? i.value : -i.value); } }
 }
@@ -36,6 +37,12 @@ function step(s) {
     explain: () => { str(s, 'answer'); arr(s, 'look', 2, 4); },
     gen: () => GENS.includes(s.gen) || bad(`unknown generator ${s.gen}`), lab: () => { LABS.includes(s.lab) || bad(`unknown lab ${s.lab}`); str(s, 'task'); } };
   if (!T[s?.t]) return bad(`unknown step type ${s?.t}`);
+  if (s.tvm) { // the solver screen must reach the answer, or a note must say how it differs
+    const blank = KEYS.filter((k) => read(s.tvm[k]) === null), { value } = solveSetting(s.tvm);
+    if (blank.length !== 1) bad('tvm needs exactly one empty line');
+    else if (!Number.isFinite(value) || value === 0) bad('tvm has no solution');
+    else if (!s.tvm.note && !(Math.abs(Math.abs(value) - Math.abs(s.answer)) <= (s.t === 'predict' ? s.close : s.tol))) bad(`tvm solves to ${value}, answer is ${s.answer}`);
+  }
   const w = where; where = `${w} ${s.id || s.title || s.t}`;
   if (!['teach', 'event'].includes(s.t)) { str(s, 'id'); id(s.id); if (!['gen'].includes(s.t)) str(s, 'q'); if (!['gen', 'lab', 'predict', 'explain'].includes(s.t)) str(s, 'why'); }
   T[s.t](); if (/—/.test(JSON.stringify(s))) bad('em-dash'); where = w;

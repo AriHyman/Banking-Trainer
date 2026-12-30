@@ -1,15 +1,16 @@
 // Calculator, time value of money, cash flows and a scratch spreadsheet. Opens over any number question,
 // and has its own page at #/tools. What you typed stays while the app is open.
 import { html, useEffect, useRef, useState } from '../vendor/preact.js';
-import { calc, parseLiteral, shift, show, tvm, colIndex, addr } from '../core/sheet.js';
+import { calc, parseLiteral, shift, show, colIndex, addr } from '../core/sheet.js';
 import { npv, irr } from '../core/finance.js';
 import { getState, update } from '../core/store.js';
 import { NumInput, fmt } from './numinput.js';
 import { PageHead } from './bits.js';
 import { inline } from './text.js';
 import { Sheet } from './sheet.js';
+import { TvmSolver, EMPTY } from './tvm.js';
 
-const keep = { tab: 'calc', expr: '', log: [], tvm: { n: '5', i: '8', pv: '-1000', pmt: '0', fv: '' }, flows: '-100, 30, 30, 130', rate: '10' };
+const keep = { tab: 'calc', expr: '', log: [], tvm: EMPTY, q: null, flows: '-100, 30, 30, 130', rate: '10' };
 const useKept = (k) => { const [v, set] = useState(keep[k]); return [v, (x) => { keep[k] = x; set(x); }]; };
 const trim = (n) => String(Number(n.toPrecision(10)));
 const Use = ({ n, onUse }) => (onUse && Number.isFinite(n) ? html`<button type="button" class="btn" onClick=${() => onUse(n)}>Use as my answer</button>` : null);
@@ -30,21 +31,7 @@ function Calc({ onUse }) {
     ${log.length > 0 && html`<ul class="plain tape mono">${log.map((l) => html`<li><button type="button" class="linkbtn" onClick=${() => setExpr(l.e)}>${l.e}</button><span>${show(l.v)}</span></li>`)}</ul>`}</div>`;
 }
 
-const TV = [['n', 'N', 'Number of periods', 'years'], ['i', 'I/Y', 'Rate per period', '%'], ['pv', 'PV', 'Value today', '$'], ['pmt', 'PMT', 'Payment each period', '$'], ['fv', 'FV', 'Value at the end', '$']];
-function Tvm({ onUse }) {
-  const [v, set] = useKept('tvm'), [got, setGot] = useState(null);
-  const num = (k) => parseLiteral(v[k]) ?? 0;
-  const solve = (k) => {
-    const n = num('n'), i = num('i') / 100, pv = num('pv'), pmt = num('pmt'), fv = num('fv');
-    const x = { n: () => tvm.n(i, pmt, pv, fv), i: () => tvm.i(n, pmt, pv, fv) * 100, pv: () => tvm.pv(i, n, pmt, fv), pmt: () => tvm.pmt(i, n, pv, fv), fv: () => tvm.fv(i, n, pmt, pv) }[k]();
-    if (Number.isFinite(x)) { set({ ...v, [k]: trim(Math.round(x * 1e4) / 1e4) }); setGot({ k, x }); } else setGot({ k, x: null });
-  };
-  const row = got && TV.find((t) => t[0] === got.k);
-  return html`<div class="stack"><p class="small muted">Fill in four and tap Solve on the fifth. Money you pay out is negative and money you get back is positive, the same as on a finance calculator or in Excel.</p>
-    <ul class="plain tvm">${TV.map(([k, s, l, u]) => html`<li><label for=${`tvm-${k}`}><b class="mono">${s}</b><span class="small muted">${l}</span></label><${NumInput} id=${`tvm-${k}`} value=${v[k]} unit=${u === 'years' ? '' : u} label=${l} onInput=${(x) => { set({ ...v, [k]: x }); setGot(null); }} /><button type="button" class="btn" aria-label=${`Solve for ${l}`} onClick=${() => solve(k)}>Solve</button></li>`)}</ul>
-    <div aria-live="polite">${got && (got.x === null ? html`<p class="note bad">No answer fits those numbers. Check that money in and money out have opposite signs.</p>` : html`<p class="note good"><b>${row[2]}: ${row[3] === '%' ? `${got.x.toFixed(2)}%` : row[3] === '$' ? fmt(got.x, '$') : got.x.toFixed(2)}</b></p>`)}</div>
-    ${got && got.x !== null && html`<${Use} n=${Math.round(got.x * 1e4) / 1e4} onUse=${onUse} />`}</div>`;
-}
+function Tvm({ onUse }) { return html`<${TvmSolver} kept=${keep.tvm} onKeep=${(x) => { keep.tvm = x; }} onUse=${onUse} />`; }
 
 function Flows({ onUse }) {
   const [t, setT] = useKept('flows'), [r, setR] = useKept('rate');
@@ -53,7 +40,7 @@ function Flows({ onUse }) {
   const out = ok ? -flows.filter((x) => x < 0).reduce((a, b) => a + b, 0) : 0, back = ok ? flows.filter((x) => x > 0).reduce((a, b) => a + b, 0) : 0;
   return html`<div class="stack"><div class="field"><label for="cf">Cash flows, starting today</label><input id="cf" class="mono" type="text" value=${t} onInput=${(e) => setT(e.currentTarget.value)} /><span class="hint">Separate years with commas and leave commas out of the numbers. The first one happens today.</span></div>
     <div class="field"><label for="cfr">Discount rate</label><${NumInput} id="cfr" value=${r} unit="%" label="Discount rate" onInput=${setR} /></div>
-    ${ok ? html`<div class="panel-dark"><div class="stats"><div class="stat"><span class="v">${show(N, 'n2')}</span><span class="l">NPV</span></div><div class="stat"><span class="v">${Number.isFinite(R) ? `${R.toFixed(1)}%` : 'none'}</span><span class="l">IRR</span></div><div class="stat"><span class="v">${out ? `${(back / out).toFixed(2)}x` : 'n/a'}</span><span class="l">Money multiple</span></div></div></div>
+    ${ok ? html`<div class="panel-dark"><div class="stats"><div class="stat"><span class="v">${show(N, 'n2')}</span><span class="l">NPV</span></div><div class="stat"><span class="v">${Number.isFinite(R) ? `${R.toFixed(1)}%` : 'none'}</span><span class="l">IRR</span></div><div class="stat"><span class="v">${out ? `${(back / out).toFixed(2)}x` : 'n/a'}</span><span class="l">MoM multiple</span></div></div></div>
       ${onUse && html`<div class="row"><button type="button" class="btn" onClick=${() => onUse(N)}>Use the NPV</button>${Number.isFinite(R) && html`<button type="button" class="btn" onClick=${() => onUse(R)}>Use the IRR</button>`}</div>`}` : html`<p class="note">Type at least two numbers.</p>`}</div>`;
 }
 
@@ -67,18 +54,19 @@ function Scratch({ onUse }) {
     <p class="small muted">Knows + − × ÷ ^ % and SUM, AVERAGE, MEDIAN, MIN, MAX, ROUND, ABS, IF, NPV, IRR, PV, FV, PMT, RATE and NPER. As in Excel, NPV treats its first cash flow as one year away, so add today's cash flow outside it.</p></div>`;
 }
 
-const TABS = [['calc', 'Calculator', Calc], ['tvm', 'Time value', Tvm], ['flows', 'Cash flows', Flows], ['sheet', 'Spreadsheet', Scratch]];
+const TABS = [['calc', 'Calculator', Calc], ['tvm', 'TVM Solver', Tvm], ['flows', 'Cash flows', Flows], ['sheet', 'Spreadsheet', Scratch]];
 export function Tools({ onUse }) {
   const [tab, setTab] = useKept('tab'), Body = TABS.find((t) => t[0] === tab)[2];
   return html`<div class="tools"><div class="row chips" role="group" aria-label="Tool">${TABS.map(([k, l]) => html`<button type="button" class="chip" aria-pressed=${tab === k ? 'true' : 'false'} onClick=${() => setTab(k)}>${l}</button>`)}</div><${Body} onUse=${onUse} /></div>`;
 }
 /** The tools in a sheet over the question. */
-export function ToolSheet({ q, onUse, onClose }) {
+export function ToolSheet({ q, onUse, onClose, tab }) {
   const ref = useRef(null);
+  useState(() => { if (tab) keep.tab = tab; if (q !== keep.q) { keep.q = q; keep.tvm = EMPTY; } }); // a new question starts with a clean screen
   useEffect(() => { ref.current?.showModal(); }, []);
   const stop = (e) => e.stopPropagation(); // the question underneath also listens for keys
   return html`<dialog class="sheet" ref=${ref} onClose=${onClose} onKeyDown=${stop} onClick=${(e) => { if (e.target === e.currentTarget) e.currentTarget.close(); }} aria-label="Calculator and spreadsheet"><div class="sheetin">
     <div class="row between"><h2 class="h3">Tools</h2><button type="button" class="btn" onClick=${() => ref.current.close()}>Close</button></div>
     ${q && html`<p class="toolq">${inline(q)}</p>`}<${Tools} onUse=${onUse && ((n) => { onUse(n); ref.current.close(); })} /></div></dialog>`;
 }
-export const ToolsScreen = () => html`<div class="wrap page"><${PageHead} title="Tools">A calculator, a time value solver and a spreadsheet that works like Excel. The same tools open from any number question.<//><div class="card"><${Tools} /></div></div>`;
+export const ToolsScreen = () => html`<div class="wrap page"><${PageHead} title="Tools">A calculator, a TVM Solver laid out like the one on a TI-84 Plus, and a spreadsheet that works like Excel. The same tools open from any number question.<//><div class="card"><${Tools} /></div></div>`;

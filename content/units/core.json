@@ -100,6 +100,20 @@
      "say": "Money today is worth more than money tomorrow, because you could invest it and earn something. That is the time value of money."
     },
     {
+     "t": "teach",
+     "stage": "Work it out",
+     "title": "Let the calculator do it",
+     "body": "You can do this on a finance calculator, laid out like the **TVM Solver** on a TI-84 Plus. Fill in what you know, leave one line blank, and it solves that line.\n\nHere is your $100,000 at 10% for five years. **N** is the number of years, **I%** the yearly rate, **PV** the money today, **PMT** any payment each year and **FV** the money at the end.\n\nPV is **negative** because you pay it out. FV is positive because it comes back. You can open the solver from any question like the next one.",
+     "visual": {
+      "type": "tvm",
+      "n": "5",
+      "i": "10",
+      "pv": "-100000",
+      "pmt": "0",
+      "fv": ""
+     }
+    },
+    {
      "t": "num",
      "stage": "Your turn",
      "q": "A laundromat pays you $12,000 at the end of year 1. You reinvest it at 10% a year. How much is it by the end of year 5?",
@@ -112,7 +126,14 @@
       "= $17,569"
      ],
      "why": "Four years, not five. The money cannot earn anything before you have it.",
-     "id": "core-n1-e1"
+     "id": "core-n1-e1",
+     "tvm": {
+      "n": "4",
+      "i": "10",
+      "pv": "-12000",
+      "pmt": "0",
+      "fv": ""
+     }
     },
     {
      "t": "chain",
@@ -190,7 +211,14 @@
       "About 7.7% a year"
      ],
      "why": "If you can earn more than 7.7% at no extra risk, take the cash now. Splitting 16% into 8% a year is close, but it forgets that year two earns on year one.",
-     "id": "core-n1-e4"
+     "id": "core-n1-e4",
+     "tvm": {
+      "n": "2",
+      "i": "",
+      "pv": "-50000",
+      "pmt": "0",
+      "fv": "58000"
+     }
     },
     {
      "t": "mcq",
@@ -204,7 +232,16 @@
      ],
      "why": "The totals only say that monthly costs $600 more. That $600 is the price of keeping the cash longer. Whether it is worth paying depends on what the firm can do with it.",
      "answer": 2,
-     "id": "core-n1-e5"
+     "id": "core-n1-e5",
+     "tvm": {
+      "n": "12",
+      "i": "",
+      "pv": "9000",
+      "pmt": "-800",
+      "fv": "0",
+      "py": "12",
+      "note": "I% is the yearly rate you pay for choosing monthly. P/Y is 12 because there are twelve payments a year."
+     }
     },
     {
      "t": "intern",
@@ -366,7 +403,14 @@
       "$90,000 / 1.6105 = $55,883"
      ],
      "why": "More than a third of the sale price disappears because of the wait. Still, it is over half the value of the whole deal, so the sale price deserves a hard look.",
-     "id": "core-n2-e1"
+     "id": "core-n2-e1",
+     "tvm": {
+      "n": "5",
+      "i": "10",
+      "pv": "",
+      "pmt": "0",
+      "fv": "90000"
+     }
     },
     {
      "t": "spot",
@@ -789,7 +833,15 @@
       "Drop: $105.00"
      ],
      "why": "Four points took away about 30% of the value with no change in the promised cash. Long-dated cash is the most sensitive.",
-     "stage": "A new situation"
+     "stage": "A new situation",
+     "tvm": {
+      "n": "10",
+      "i": "11",
+      "pv": "",
+      "pmt": "0",
+      "fv": "1000",
+      "note": "Then change I% to 15 and solve for PV again. The drop is the difference."
+     }
     },
     {
      "t": "explain",
@@ -901,6 +953,20 @@
      "title": "Name it",
      "body": "That rate is the **internal rate of return**, or IRR. It is how you put a number on a deal's **potential return**: the discount rate at which the present value equals the asking price.\n\nAt that rate the value minus the price is zero. So \"IRR is the rate that makes NPV zero\" is not a second fact to memorize. It is the same sentence.",
      "say": "IRR is the discount rate at which NPV equals zero. If it is above my discount rate, I invest."
+    },
+    {
+     "t": "teach",
+     "stage": "Work it out",
+     "title": "Solve for the missing I%",
+     "body": "Hunting by hand shows what IRR means. The TVM Solver does the hunting for you.\n\nYou pay $100,000, collect $12,000 a year for five years and sell for $90,000. The only thing you do not know is the rate, so leave **I%** blank.\n\nThis works when the yearly payments are all the same. If they change from year to year, use the cash flow list instead.",
+     "visual": {
+      "type": "tvm",
+      "n": "5",
+      "i": "",
+      "pv": "-100000",
+      "pmt": "12000",
+      "fv": "90000"
+     }
     },
     {
      "t": "teach",
@@ -1024,7 +1090,14 @@
       "About 9.1% a year"
      ],
      "why": "A's IRR is 26% and B's is about 17%. Yet if you cannot reinvest at 9% or more, B leaves you richer. This is why investors look at both the return and the multiple of money.",
-     "id": "core-n4-e4"
+     "id": "core-n4-e4",
+     "tvm": {
+      "n": "3",
+      "i": "",
+      "pv": "-2",
+      "pmt": "0",
+      "fv": "2.6"
+     }
     },
     {
      "t": "intern",

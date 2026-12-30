@@ -3201,7 +3201,14 @@
      "unit": "%",
      "answer": 12.2033,
      "close": 2,
-     "reveal": "About 12.2%. You earn 7.5% a year in cash plus growth in the sale price. Beating a 10% WACC makes this attractive, if the exit price holds."
+     "reveal": "About 12.2%. You earn 7.5% a year in cash plus growth in the sale price. Beating a 10% WACC makes this attractive, if the exit price holds.",
+     "tvm": {
+      "n": "5",
+      "i": "",
+      "pv": "-400",
+      "pmt": "30",
+      "fv": "520"
+     }
     },
     {
      "t": "teach",
@@ -3877,7 +3884,14 @@
       "Expected payment = 80 x 60% = $48M",
       "48 / 1.10^2 = $39.7M"
      ],
-     "why": "The liability is recorded at fair value, not at the full $80M. It adds the same amount to goodwill. Interview questions often just hand you a number and use it in full."
+     "why": "The liability is recorded at fair value, not at the full $80M. It adds the same amount to goodwill. Interview questions often just hand you a number and use it in full.",
+     "tvm": {
+      "n": "2",
+      "i": "10",
+      "pv": "",
+      "pmt": "0",
+      "fv": "48"
+     }
     },
     {
      "t": "stmt",
