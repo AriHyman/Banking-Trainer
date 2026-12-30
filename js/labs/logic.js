@@ -45,7 +45,7 @@ export const dcfLab = {
     { key: 'growth', label: 'Revenue growth', min: 0, max: 20, step: 0.5, fmt: v => pct(v), main: true },
     { key: 'margin', label: 'EBIT margin', min: 5, max: 35, step: 0.5, fmt: v => pct(v), main: true },
     { key: 'wacc', label: 'WACC', min: 6, max: 16, step: 0.25, fmt: v => pct(v, 2), main: true },
-    { key: 'tg', label: 'Terminal growth', min: 0, max: 4.5, step: 0.25, fmt: v => pct(v, 2), main: true, when: s => s.method === 'growth' },
+    { key: 'tg', label: 'Terminal FCF growth', min: 0, max: 4.5, step: 0.25, fmt: v => pct(v, 2), main: true, when: s => s.method === 'growth' },
     { key: 'exitMult', label: 'Exit EV / EBITDA', min: 4, max: 20, step: 0.5, fmt: v => mult(v), main: true, when: s => s.method === 'multiple' },
     { key: 'capex', label: 'Capex, % of revenue', min: 2, max: 10, step: 0.5, fmt: v => pct(v) },
     { key: 'netDebt', label: 'Net debt', min: -400, max: 1500, step: 50, fmt: v => money(v) },
@@ -53,18 +53,18 @@ export const dcfLab = {
   challenges: [
     { id: 'reach-20', text: 'Get the share price above $20 without touching WACC or the terminal value.', hint: 'You are left with the business itself: growth, margin and capex. Which one feeds every year of cash flow?', lock: ['wacc', 'tg', 'exitMult', 'method', 'netDebt'],
       test: (s, r) => r.price > 20, why: 'Better operations raise every year of cash flow and the terminal value built on the last one, so value compounds through the whole model.' },
-    { id: 'tv-share', text: 'Bring terminal value below 65% of enterprise value.', hint: 'The terminal value is far away. A higher discount rate hurts it most. Lower terminal growth helps too.', lock: ['growth', 'margin', 'capex', 'method', 'exitMult'],
-      test: (s, r) => r.tvShare < 65, why: 'The terminal value sits furthest out, so a higher WACC or lower terminal growth shrinks it faster than the first five years.' },
+    { id: 'tv-share', text: 'Bring terminal value below 65% of enterprise value.', hint: 'The terminal value is far away. A higher discount rate hurts it most. Lower terminal FCF growth helps too.', lock: ['growth', 'margin', 'capex', 'method', 'exitMult'],
+      test: (s, r) => r.tvShare < 65, why: 'The terminal value sits furthest out, so a higher WACC or lower terminal FCF growth shrinks it faster than the first five years.' },
     { id: 'sane-multiple', text: 'Using an exit multiple, pick one that implies long-run growth between 2% and 3%.', hint: 'Watch implied growth under the results. A higher multiple needs faster growth forever to make sense.', start: { method: 'multiple', exitMult: 13 }, lock: ['method', 'growth', 'margin', 'capex', 'wacc'],
       test: (s, r) => s.method === 'multiple' && r.impliedG >= 2 && r.impliedG <= 3, why: 'Every exit multiple hides a growth rate. Checking it against long-run economic growth is how you catch a multiple that is too rich.' },
     { id: 'equity-gone', text: 'Leave enterprise value alone and cut the share price below $11.', hint: 'Which input sits between enterprise value and equity value?', lock: ['growth', 'margin', 'capex', 'wacc', 'tg', 'exitMult', 'method'],
       test: (s, r) => r.price < 11, why: 'Net debt comes off after enterprise value. Lenders get paid first, so more debt means less left for each share.' },
   ],
   explain(k, s0, s1, r0, r1) {
-    if (!r1.valid) return 'Terminal growth has reached WACC, so the perpetuity formula breaks. A company cannot outgrow its discount rate forever.';
+    if (!r1.valid) return 'Terminal FCF growth has reached WACC, so the perpetuity formula breaks. A company cannot outgrow its discount rate forever.';
     const p = `Price per share ${moved(r0.price, r1.price, 0.005)} ${from(r0.price, r1.price, v => dollars(v))}`, hi = up(s0[k], s1[k]);
     if (k === 'wacc') return `${p}. ${hi ? 'A higher WACC discounts every flow harder' : 'A lower WACC discounts every flow less'}, and the terminal value feels it most: it was ${pct(r0.tvShare, 0)} of value and is now ${pct(r1.tvShare, 0)}.`;
-    if (k === 'tg') return `${p}. Terminal growth changes only the terminal value, by narrowing or widening the gap between WACC and growth. Small moves matter because that gap is a small number.`;
+    if (k === 'tg') return `${p}. Terminal FCF growth changes only the terminal value, by narrowing or widening the gap between WACC and growth. Small moves matter because that gap is a small number.`;
     if (k === 'exitMult') return `${p}. The multiple scales the terminal value one for one. This one implies growth of ${pct(r1.impliedG)} a year forever.`;
     if (k === 'method') return `${p}. Two ways to value the same years beyond the forecast. If they disagree, one of your long-run assumptions is out of line.`;
     if (k === 'netDebt') return `${p}. Enterprise value did not change. Net debt only decides how that value is split between lenders and shareholders.`;
@@ -133,11 +133,11 @@ export const lboLab = {
       test: (s, r) => s.growth > 0 && r.moic < 0.5, why: 'Debt is owed in full however the sale goes. When exit value drops, the whole loss lands on the thin slice of equity.' },
   ],
   explain(k, s0, s1, r0, r1) {
-    if (r1.wiped) return 'The equity is gone. Exit value does not cover the debt, so lenders take the proceeds and the sponsor gets nothing.';
+    if (r1.wiped) return 'The equity is gone. Exit value does not cover the debt, so lenders take the proceeds and the PE firm gets nothing.';
     const i = `IRR ${moved(r0.irr, r1.irr)} ${from(r0.irr, r1.irr, v => pct(v))}`, hi = up(s0[k], s1[k]);
-    if (k === 'entry') return `${i}. The equity cheque went ${from(r0.eq0, r1.eq0, v => money(v))}, while the debt stayed the same. Price is paid entirely by the sponsor at the margin.`;
+    if (k === 'entry') return `${i}. The investor equity went ${from(r0.eq0, r1.eq0, v => money(v))}, while the debt stayed the same. Price is paid entirely by the PE firm at the margin.`;
     if (k === 'leverage') return `${i}. ${hi ? 'More' : 'Less'} debt means a ${hi ? 'smaller' : 'larger'} equity cheque, but interest is ${hi ? 'higher' : 'lower'}. First-year cover is now ${mult(r1.coverage)}.`;
-    if (k === 'exit') return `${i}. Exit EBITDA of ${money(r1.e1)} did not change. All of this move is multiple expansion or contraction, which the sponsor does not control.`;
+    if (k === 'exit') return `${i}. Exit EBITDA of ${money(r1.e1)} did not change. All of this move is multiple expansion or contraction, which the PE firm does not control.`;
     if (k === 'growth') return `${i}. Exit EBITDA went ${from(r0.e1, r1.e1, v => money(v))}. Each new dollar of EBITDA is worth ${mult(s1.exit)} at sale.`;
     if (k === 'marginUp') return `${i}. The same sales now produce ${hi ? 'more' : 'less'} EBITDA at exit, and that change is multiplied by ${mult(s1.exit)} in the sale price.`;
     if (k === 'rate') return `${i}. ${hi ? 'More' : 'Less'} cash goes to interest, so ${hi ? 'less' : 'more'} is left to pay down debt. A quarter of the change is absorbed by tax.`;
@@ -181,14 +181,14 @@ export const footballLab = {
     { key: 'ebitda', label: 'EBITDA', min: 100, max: 200, step: 5, fmt: v => money(v), main: true },
     { key: 'netDebt', label: 'Net debt', min: 0, max: 600, step: 25, fmt: v => money(v) },
     { key: 'wacc', label: 'WACC, midpoint', min: 8, max: 13, step: 0.25, fmt: v => pct(v, 2) },
-    { key: 'leverage', label: 'Debt a sponsor can raise', min: 3, max: 7, step: 0.25, fmt: v => mult(v, 2) },
+    { key: 'leverage', label: 'Debt a PE firm can raise', min: 3, max: 7, step: 0.25, fmt: v => mult(v, 2) },
   ],
   challenges: [
     { id: 'premium-30', text: 'Offer a 30% to 40% premium that still sits inside the precedent deals range.', hint: 'Today the stock trades at $20. Take the premium off that price first, then check the precedents bar.', lock: ['ebitda', 'netDebt', 'wacc', 'leverage'],
       test: (s, r) => r.premium >= 30 && r.premium <= 40 && r.bars[2].inside, why: 'Precedent deals already include a premium for control, so a takeover offer often lands there even when it is above where peers trade.' },
-    { id: 'beat-sponsor', text: 'Set the lowest offer you can that beats what a sponsor could pay, within $0.50.', hint: 'Find the right-hand end of the LBO bar. That is the most a sponsor can pay and still earn 20%.', lock: ['ebitda', 'netDebt', 'wacc', 'leverage'],
-      test: (s, r) => s.offer > r.bars[4].hi && s.offer - r.bars[4].hi <= 0.5, why: 'A sponsor has to hit its target return, which caps its price. A strategic buyer only has to clear that cap, not the full value of the synergies.' },
-    { id: 'three-ranges', text: 'Hold the offer at $26 and change the company until it falls inside at least three ranges.', hint: 'Most bars need to move right. EBITDA moves four of them at once. Then use the discount rate or sponsor debt to stretch one more.', start: { offer: 26 }, lock: ['offer'],
+    { id: 'beat-sponsor', text: 'Set the lowest offer you can that beats what a PE firm could pay, within $0.50.', hint: 'Find the right-hand end of the LBO bar. That is the most a PE firm can pay and still earn 20%.', lock: ['ebitda', 'netDebt', 'wacc', 'leverage'],
+      test: (s, r) => s.offer > r.bars[4].hi && s.offer - r.bars[4].hi <= 0.5, why: 'A PE firm has to hit its target return, which caps its price. A strategic buyer only has to clear that cap, not the full value of the synergies.' },
+    { id: 'three-ranges', text: 'Hold the offer at $26 and change the company until it falls inside at least three ranges.', hint: 'Most bars need to move right. EBITDA moves four of them at once. Then use the discount rate or PE firm debt to stretch one more.', start: { offer: 26 }, lock: ['offer'],
       test: (s, r) => s.offer === 26 && r.inside >= 3, why: 'Higher EBITDA lifts comps, precedents, DCF and LBO together. Several methods built on the same EBITDA are not independent opinions.' },
   ],
   explain(k, s0, s1, r0, r1) {
@@ -196,7 +196,7 @@ export const footballLab = {
     if (k === 'ebitda') return `Four of the five bars moved ${up(s0[k], s1[k]) ? 'right' : 'left'} together, because each is built on EBITDA. The trading range is history, so it did not.`;
     if (k === 'netDebt') return `Net debt changes nothing about the business. It comes off every enterprise value method, so each $50M moves those bars by $1.00 a share.`;
     if (k === 'wacc') return `Only the DCF moved. A ${up(s0[k], s1[k]) ? 'higher' : 'lower'} discount rate makes the same cash flows worth ${up(s0[k], s1[k]) ? 'less' : 'more'} today.`;
-    return `Only the LBO bar moved. ${up(s0[k], s1[k]) ? 'More' : 'Less'} debt changes the price a sponsor can reach while still earning 20% to 25%.`;
+    return `Only the LBO bar moved. ${up(s0[k], s1[k]) ? 'More' : 'Less'} debt changes the price a PE firm can reach while still earning 20% to 25%.`;
   },
 };
 

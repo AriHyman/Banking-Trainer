@@ -15,7 +15,7 @@
      "t": "teach",
      "stage": "The decision",
      "title": "Would you buy it?",
-     "body": "Your aunt is retiring and offers you her laundromat for **$100,000**.\n\nAfter paying for water, power, rent and taxes, it hands its owner **$12,000 a year**. You think you could sell it in five years for **$90,000**.\n\nAdd it up and you get $150,000 back. You put in $100,000. So is it a good deal?\n\nHold on to your gut answer. This unit is about being able to defend it.",
+     "body": "Your aunt is retiring and offers you her laundromat. Her **asking price** is **$100,000**.\n\nAfter paying for water, power, rent and taxes, it hands its owner **$12,000 a year**. You think you could sell it in five years for **$90,000**.\n\nAdd it up and you get $150,000 back. You put in $100,000. So is it a good deal?\n\nHold on to your gut answer. This unit is about being able to defend it.",
      "visual": {
       "type": "table",
       "head": [
@@ -57,7 +57,7 @@
      "t": "teach",
      "stage": "Work it out",
      "title": "What are you giving up?",
-     "body": "If you say no, your $100,000 does not sit still. Say you could buy into a similar small business and expect **10% a year**. After five years you would have about **$161,000**.\n\nThat beats $150,000. So the laundromat looks bad.\n\nThe return you give up by choosing one thing over your next best choice, at the same risk, is your **opportunity cost**. Every deal competes with it."
+     "body": "If you say no, your $100,000 does not sit still. Say you could buy into a similar small business and expect **10% a year**. After five years you would have about **$161,000**.\n\nThat beats $150,000. So the laundromat looks bad.\n\nWhat you could earn on other, similar investments is your **opportunity cost**. What this deal might earn you is its **potential return**. You invest when the potential return is higher than the opportunity cost."
     },
     {
      "t": "teach",
@@ -97,7 +97,7 @@
        ]
       ]
      },
-     "say": "Dollars from different years cannot be added until you move them to the same day."
+     "say": "Money today is worth more than money tomorrow, because you could invest it and earn something. That is the time value of money."
     },
     {
      "t": "num",
@@ -225,7 +225,7 @@
      "t": "explain",
      "stage": "In your own words",
      "q": "A friend says: \"I put in $100,000 and get $150,000 back over five years. That is obviously a good deal.\" What would you say back?",
-     "answer": "It depends on what else the $100,000 could be doing. The $150,000 arrives over five years, mostly at the end. If I could earn 10% a year on something just as risky, I would have about $161,000 by then. So before I call it good, I would move all the payments to the same date and compare it with that alternative.",
+     "answer": "It depends on what else the $100,000 could be doing. The $150,000 arrives over five years, mostly at the end. My opportunity cost matters: if I could earn 10% a year on something just as risky, I would have about $161,000 by then. So before I call it good, I would move all the payments to the same date and compare it with that alternative.",
      "look": [
       "The money arrives later, and later is worth less",
       "It has to be compared with another use of the same money",
@@ -237,13 +237,38 @@
      "t": "teach",
      "stage": "Back to the decision",
      "title": "What you know so far",
-     "body": "The laundromat beats a 10% alternative, but only by about $2,000 after five years.\n\nThere is still something awkward. You had to drag everything out to year five to compare. Your aunt wants to know what you will pay **today**.\n\nNext, you will turn the same idea around and bring the future back to now."
+     "body": "The laundromat's potential return beats your 10% opportunity cost, but only by about $2,000 after five years.\n\nThere is still something awkward. You had to drag everything out to year five to compare. Your aunt wants to know what you will pay **today**.\n\nNext, you will turn the same idea around and bring the future back to now."
     },
     {
      "t": "teach",
      "stage": "Where interviewers use this",
      "title": "Rarely asked, always there",
-     "body": "You are unlikely to be asked \"what is the time value of money?\" on its own.\n\nIt sits underneath questions you will be asked: why a DCF discounts cash flows, why a buyout fund cares about getting paid early, why late-paying customers hurt a company. If you can reason about your aunt's laundromat, you can answer those without memorizing anything."
+     "body": "You are unlikely to be asked \"what is the time value of money?\" on its own.\n\nIt sits underneath questions you will be asked: why a DCF discounts cash flows, why a buyout fund cares about getting paid early, why late-paying customers hurt a company. If you can reason about your aunt's laundromat, you can answer those without memorizing anything.",
+     "visual": {
+      "type": "table",
+      "head": [
+       "In the story",
+       "What to call it"
+      ],
+      "rows": [
+       [
+        "What the seller wants",
+        "Asking price"
+       ],
+       [
+        "What a similar deal would earn you",
+        "Opportunity cost"
+       ],
+       [
+        "What this deal might earn you",
+        "Potential return"
+       ],
+       [
+        "Why sooner beats later",
+        "Time value of money"
+       ]
+      ]
+     }
     }
    ]
   },
@@ -258,7 +283,7 @@
      "t": "teach",
      "stage": "The decision",
      "title": "Name your price",
-     "body": "Your aunt's laundromat pays $12,000 a year for five years, then sells for $90,000. She wants $100,000. A cousin says you should offer $110,000 before someone else does.\n\nYour next best choice at the same risk earns 10% a year.\n\nWhat is the **most** you could pay and still do as well as that alternative?"
+     "body": "Your aunt's laundromat pays $12,000 a year for five years, then sells for $90,000. She wants $100,000. A cousin says you should offer $110,000 before someone else does.\n\nYour opportunity cost is 10% a year.\n\nWhat is the **most** you could pay and still do as well as that alternative?"
     },
     {
      "t": "teach",
@@ -270,7 +295,7 @@
      "t": "teach",
      "stage": "Work it out",
      "title": "Now it can have a name",
-     "body": "That fair price today is the **present value**. The rate you divide by is the **discount rate**. It is just your opportunity cost doing a job.\n\nYou do not need to memorize this formula. If you forget it, ask: \"What would I need today to end up with that?\"",
+     "body": "That fair price today is the **present value**, or PV. Dividing to get there is called **discounting**. The rate you divide by is the **discount rate**, which is finance's name for your opportunity cost.\n\nYou do not need to memorize this formula. If you forget it, ask: \"What would I need today to end up with that?\"",
      "visual": {
       "type": "formula",
       "text": "Present value = Future cash / (1 + rate)^years"
@@ -280,7 +305,7 @@
      "t": "teach",
      "stage": "Work it out",
      "title": "Add them up, today",
-     "body": "All five values are now in today's dollars, so you are allowed to add them.\n\nThe total is **$101,372**. Pay that and you earn exactly 10%. Pay less and you earn more.",
+     "body": "All five values are now in today's dollars, so you are allowed to add them.\n\nThe total is **$101,372**. The present value of everything an asset will pay you is its **intrinsic value**, also called its **implied value**. Pay that and you earn exactly 10%.",
      "visual": {
       "type": "table",
       "head": [
@@ -321,13 +346,13 @@
        ]
       ]
      },
-     "say": "The most I should pay is what the future cash is worth to me today."
+     "say": "Intrinsic value is the present value of the future cash flows. I invest when the asking price is below it."
     },
     {
      "t": "teach",
      "stage": "Work it out",
      "title": "What is left after you pay",
-     "body": "Your aunt asks $100,000 for something worth $101,372 to you. The gap, **$1,372**, is the **net present value**, or NPV.\n\nBe careful with zero. An NPV of zero does not mean you earn nothing. It means you earn exactly your 10%. A positive NPV is what you get **on top**.\n\nYour cousin's $110,000 would have an NPV of about -$8,600. You would still get more dollars back than you paid. You would just do worse than your alternative."
+     "body": "The asking price is $100,000 and the intrinsic value is $101,372. The gap, **$1,372**, is the **net present value**, or NPV.\n\nBe careful with zero. An NPV of zero does not mean you earn nothing. It means you earn exactly your 10%. A positive NPV is what you get **on top**.\n\nYour cousin's $110,000 would have an NPV of about -$8,600. You would still get more dollars back than you paid. You would just do worse than your alternative."
     },
     {
      "t": "num",
@@ -455,8 +480,8 @@
     {
      "t": "explain",
      "stage": "In your own words",
-     "q": "The cash flows have not changed, but you raised the discount rate and the value fell. Why does that make sense?",
-     "answer": "A higher discount rate means I have something better to do with my money at the same risk. If I could earn 12% elsewhere instead of 10%, I need less money today to end up with the same future cash. So I would pay less for this one. The business did not get worse. My alternatives got better.",
+     "q": "The cash flows have not changed, but you raised the discount rate and the present value fell. Why does that make sense?",
+     "answer": "The discount rate is my opportunity cost. A higher one means I have something better to do with my money at the same risk. If I could earn 12% elsewhere instead of 10%, I need less money today to end up with the same future cash. So I would pay less for this one. The business did not get worse. My alternatives got better.",
      "look": [
       "The rate stands for what else you could earn",
       "Better alternatives mean you would pay less for the same cash",
@@ -468,12 +493,12 @@
      "t": "teach",
      "stage": "Back to the decision",
      "title": "Yes, but barely",
-     "body": "At 10%, the laundromat is worth $101,372 and costs $100,000. You would buy.\n\nNow use 12% instead. It is worth **$94,326**, and you would walk away.\n\nTwo points on one input flipped the decision. So where does 10% come from, and how sure are you of it? That is next.",
+     "body": "At a 10% discount rate, the intrinsic value is $101,372 and the asking price is $100,000. You would buy.\n\nNow use 12% instead. The intrinsic value is **$94,326**, and you would walk away.\n\nTwo points on one input flipped the decision. So where does 10% come from, and how sure are you of it? That is next.",
      "visual": {
       "type": "table",
       "head": [
        "Discount rate",
-       "Worth today",
+       "Intrinsic value",
        "At $100,000"
       ],
       "rows": [
@@ -499,7 +524,28 @@
      "t": "teach",
      "stage": "Where interviewers use this",
      "title": "This is a DCF",
-     "body": "\"Walk me through a DCF\" is one of the most common technical questions. You just did one. Swap the laundromat's payments for a company's cash flows, swap the sale for its value at the end of the forecast, and every step is the same.\n\nOne spreadsheet trap: Excel's `NPV` function assumes its first number arrives a year from now. Keep today's price outside it: `=NPV(10%, cash flows) - price`."
+     "body": "\"Walk me through a DCF\" is one of the most common technical questions. You just did one. Swap the laundromat's payments for a company's cash flows, swap the sale for its value at the end of the forecast, and every step is the same.\n\nOne spreadsheet trap: Excel's `NPV` function assumes its first number arrives a year from now. Keep today's price outside it: `=NPV(10%, cash flows) - price`.",
+     "visual": {
+      "type": "table",
+      "head": [
+       "In the story",
+       "What to call it"
+      ],
+      "rows": [
+       [
+        "What it is worth to you today",
+        "Present value, intrinsic value or implied value"
+       ],
+       [
+        "The rate you divide by",
+        "Discount rate"
+       ],
+       [
+        "Value minus asking price",
+        "Net present value (NPV)"
+       ]
+      ]
+     }
     }
    ]
   },
@@ -533,7 +579,7 @@
      "t": "teach",
      "stage": "Work it out",
      "title": "Two people fund it",
-     "body": "Say you put in $50,000 and a bank lends $50,000 at 8%. The bank gets its $4,000 of interest first.\n\nIn a normal year the laundromat makes $12,000, so you keep $8,000. In a bad year it makes $4,000, and you keep nothing. The bank barely notices.\n\nYou took on the bumps the bank refused, so you should want more than 8%. Say you need **14%**.",
+     "body": "Say you put in $50,000 and a bank lends $50,000 at 8%. The bank gets its $4,000 of interest first.\n\nIn a normal year the laundromat makes $12,000, so you keep $8,000. In a bad year it makes $4,000, and you keep nothing. The bank barely notices.\n\nYour ownership money is **equity**. The bank's loan is **debt**. You took on the bumps the bank refused, so your **cost of equity**, say **14%**, is higher than the 8% **cost of debt**.",
      "visual": {
       "type": "table",
       "head": [
@@ -568,33 +614,33 @@
      "t": "teach",
      "stage": "Work it out",
      "title": "Blend the two",
-     "body": "The business has to satisfy both of you. Interest also lowers its tax bill. At a 25% tax rate, 8% debt really costs 6%.\n\nHalf the money wants 14% and half costs 6%. The average is **10%**. That is where the bar came from.\n\nFor a company this is called the **weighted average cost of capital**, or WACC.",
+     "body": "The business has to satisfy both of you. Interest also lowers its tax bill. At a 25% tax rate, the after-tax cost of debt is 6%.\n\nHalf the money is equity at 14% and half is debt at 6%. The average is **10%**. That is where the bar came from.\n\nFor a company this is called the **weighted average cost of capital**, or WACC.",
      "visual": {
       "type": "formula",
-      "text": "WACC = 50% x 14% + 50% x 8% x (1 - 25%) = 10%"
+      "text": "WACC = % Equity x Cost of equity + % Debt x Cost of debt x (1 - Tax rate)"
      },
-     "say": "WACC is the return a business must earn to keep everyone who funded it satisfied."
+     "say": "WACC is the discount rate for a whole company: the average of what its equity and debt cost, weighted by how much of each it uses."
     },
     {
      "t": "num",
      "stage": "Your turn",
-     "q": "A cafe is funded 70% by its owner, who needs 12%, and 30% by a bank loan at 8%. Its tax rate is 25%. What is its cost of capital?",
+     "q": "A cafe is 70% equity, with a 12% cost of equity, and 30% debt, with an 8% cost of debt before tax. Its tax rate is 25%. What is its WACC?",
      "answer": 10.2,
      "tol": 0.06,
      "unit": "%",
      "steps": [
-      "After-tax debt: 8% x (1 - 25%) = 6%",
-      "Owner: 70% x 12% = 8.4%",
-      "Bank: 30% x 6% = 1.8%",
+      "After-tax cost of debt: 8% x (1 - 25%) = 6%",
+      "Equity: 70% x 12% = 8.4%",
+      "Debt: 30% x 6% = 1.8%",
       "Total = 10.2%"
      ],
-     "why": "Check it against your sense of things: the answer must sit between 6% and 12%, and closer to 12% because most of the money is the owner's.",
+     "why": "Check it against your sense of things: the answer must sit between 6% and 12%, and closer to 12% because most of the funding is equity.",
      "id": "core-n3-e1"
     },
     {
      "t": "mcq",
      "stage": "Your turn",
-     "q": "A company's debt costs 6% after tax and its equity costs 14%. Why not fund 95% of it with debt and get a very low cost of capital?",
+     "q": "A company's after-tax cost of debt is 6% and its cost of equity is 14%. Why not fund 95% of it with debt and get a very low WACC?",
      "choices": [
       "Because the law caps how much debt a company may have.",
       "Because interest is not really a cost once tax is counted.",
@@ -667,9 +713,9 @@
     {
      "t": "mcq",
      "stage": "A new situation",
-     "q": "A phone company has steady customers and an 8% cost of capital. It wants to buy a film studio, where one flop can wipe out a year. The CFO discounts the studio's cash at 8%, \"because that is our cost.\" What goes wrong?",
+     "q": "A phone company has steady customers and an 8% WACC. It wants to buy a film studio, where one flop can wipe out a year. The CFO discounts the studio's cash at 8%, \"because that is our WACC.\" What goes wrong?",
      "choices": [
-      "Nothing. The buyer's own cost is always the right rate.",
+      "Nothing. The buyer's own WACC is always the right rate.",
       "The studio looks worth more than it is, so the company may overpay.",
       "The studio looks worth less than it is, so the company may miss a bargain.",
       "The rate does not matter, because it affects buyer and seller equally."
@@ -752,7 +798,7 @@
      "answer": "The savings account is safe and the business is not. The 4% is what you get for taking almost no risk. To judge a risky business, you need the return people expect on things that are about that risky, maybe 10% or more. Using 4% makes the cash look worth far more than anyone should pay for it.",
      "look": [
       "The two investments do not carry the same risk",
-      "The rate should match the risk of the cash you are buying",
+      "The discount rate should match the risk of the cash you are buying",
       "Too low a rate makes you overpay"
      ],
      "id": "core-n3-e5"
@@ -761,13 +807,42 @@
      "t": "teach",
      "stage": "Back to the decision",
      "title": "A bar you can defend",
-     "body": "You can now say where 10% comes from: half your money at 14%, half the bank's at 6% after tax.\n\nIt is still an estimate. Someone sensible could argue for 9% or 11%. At 10% you have only $1,372 to spare, so a careful buyer would call this **fairly priced**, not a bargain.\n\nThat is a more honest answer than yes or no."
+     "body": "You can now say where 10% comes from: half equity at 14%, half debt at 6% after tax. That is the laundromat's WACC.\n\nIt is still an estimate. Someone sensible could argue for 9% or 11%. At 10% you have only $1,372 to spare, so a careful buyer would call this **fairly priced**, not a bargain.\n\nThat is a more honest answer than yes or no."
     },
     {
      "t": "teach",
      "stage": "Where interviewers use this",
      "title": "What you will be asked",
-     "body": "Expect \"What does WACC mean?\", \"Why is equity more expensive than debt?\" and \"What happens to WACC if a company adds debt?\"\n\nEach one is the bank and you splitting a laundromat. Picture who gets paid first and who carries the bad years, and the answer falls out."
+     "body": "Expect \"What does WACC mean?\", \"Why is equity more expensive than debt?\" and \"What happens to WACC if a company adds debt?\"\n\nEach one is the bank and you splitting a laundromat. Picture who gets paid first and who carries the bad years, and the answer falls out.",
+     "visual": {
+      "type": "table",
+      "head": [
+       "In the story",
+       "What to call it"
+      ],
+      "rows": [
+       [
+        "Your own money in the deal",
+        "Equity"
+       ],
+       [
+        "The bank's loan",
+        "Debt"
+       ],
+       [
+        "What owners need to earn",
+        "Cost of equity"
+       ],
+       [
+        "What lenders charge",
+        "Cost of debt"
+       ],
+       [
+        "The two blended",
+        "WACC, the discount rate for a company"
+       ]
+      ]
+     }
     }
    ]
   },
@@ -824,21 +899,21 @@
      "t": "teach",
      "stage": "Work it out",
      "title": "Name it",
-     "body": "That rate is the **internal rate of return**, or IRR: the rate at which the cash is worth exactly what you paid.\n\nAt that rate the value minus the price is zero. So \"IRR is the rate that makes NPV zero\" is not a second fact to memorize. It is the same sentence.",
-     "say": "IRR is the yearly return you earn if you pay this price and get these cash flows."
+     "body": "That rate is the **internal rate of return**, or IRR. It is how you put a number on a deal's **potential return**: the discount rate at which the present value equals the asking price.\n\nAt that rate the value minus the price is zero. So \"IRR is the rate that makes NPV zero\" is not a second fact to memorize. It is the same sentence.",
+     "say": "IRR is the discount rate at which NPV equals zero. If it is above my discount rate, I invest."
     },
     {
      "t": "teach",
      "stage": "Work it out",
      "title": "Why the two tests agree",
-     "body": "If you earn 10.4% and only need 10%, the deal beats your bar. If the deal beats your bar, it must be worth more than it costs.\n\nOne test speaks in percent and the other in dollars. For a normal deal, with money out first and money in later, they always give the same yes or no.",
+     "body": "If the IRR is 10.4% and your discount rate is 10%, the potential return beats your opportunity cost. Then the intrinsic value must be above the asking price.\n\nOne test speaks in percent and the other in dollars. For a normal deal, with money out first and money in later, they always give the same yes or no.",
      "visual": {
       "type": "flow",
       "steps": [
-       "You need 10%",
-       "You earn 10.4%",
-       "So it is worth more than the price",
-       "So NPV is above zero"
+       "IRR above the discount rate",
+       "Present value above the asking price",
+       "NPV above zero",
+       "Invest"
       ]
      }
     },
@@ -865,7 +940,7 @@
     {
      "t": "chain",
      "stage": "Your turn",
-     "q": "The seller of a laundromat drops the price from $100,000 to $95,000. Nothing else changes. Your required return is still 10%.",
+     "q": "The seller of a laundromat drops the price from $100,000 to $95,000. Nothing else changes. Your discount rate is still 10%.",
      "links": [
       {
        "label": "The cash you will receive",
@@ -878,14 +953,14 @@
        "note": "The machines do not know what you paid."
       },
       {
-       "label": "What that cash is worth to you today",
+       "label": "Present value of that cash",
        "choices": [
         "up",
         "down",
         "no change"
        ],
        "answer": 2,
-       "note": "Same cash, same required return."
+       "note": "Same cash, same discount rate."
       },
       {
        "label": "NPV",
@@ -908,7 +983,7 @@
        "note": "The same cash on less money."
       },
       {
-       "label": "The return you require",
+       "label": "Your discount rate",
        "choices": [
         "up",
         "down",
@@ -977,7 +1052,7 @@
     {
      "t": "explain",
      "stage": "In your own words",
-     "q": "Your required return goes from 10% to 11%. A deal you were about to sign has an IRR of 10.4%. What changes, and what does not?",
+     "q": "Your discount rate goes from 10% to 11%. A deal you were about to sign has an IRR of 10.4%. What changes, and what does not?",
      "answer": "The IRR stays at 10.4%, because it comes only from the price and the cash flows, and neither moved. What changed is the bar. At 10% the deal cleared it and the NPV was positive. At 11% it falls short, so the NPV is now negative and I would no longer sign, unless the price comes down.",
      "look": [
       "The IRR does not move",
@@ -990,13 +1065,34 @@
      "t": "teach",
      "stage": "Back to the decision",
      "title": "Now you can negotiate",
-     "body": "You earn about **10.4%** at $100,000. You need 10%. It clears the bar with almost nothing to spare.\n\nThis also tells you what to say to your aunt. If you want 12% for taking this on, the price that gives you 12% is **$94,326**. Start there.\n\nBut everything so far assumes you sell for $90,000 in five years. Where did that number come from?"
+     "body": "At a $100,000 asking price, the IRR is about **10.4%**. Your discount rate is 10%. It clears with almost nothing to spare.\n\nThis also tells you what to say to your aunt. If you want 12% for taking this on, the price that gives you 12% is **$94,326**. Start there.\n\nBut everything so far assumes you sell for $90,000 in five years. Where did that number come from?"
     },
     {
      "t": "teach",
      "stage": "Where interviewers use this",
-     "title": "What you will be asked",
-     "body": "Private equity firms live by IRR, so expect \"What is IRR?\", \"What raises it?\" and quick estimates such as doubling your money in three years.\n\nYou can rebuild all of it from one thought: it is the rate at which the cash is worth what you paid. Pay less, get more, or get it sooner, and it goes up."
+     "title": "Where IRR shows up",
+     "body": "Private equity firms live by IRR, so expect \"What is IRR?\", \"What raises it?\" and quick estimates such as doubling your money in three years.\n\nYou can rebuild all of it from one thought: it is the rate at which the cash is worth what you paid. Pay less, get more, or get it sooner, and it goes up.",
+     "visual": {
+      "type": "table",
+      "head": [
+       "In the story",
+       "What to call it"
+      ],
+      "rows": [
+       [
+        "The return hidden in the price",
+        "Internal rate of return (IRR)"
+       ],
+       [
+        "The bar it must beat",
+        "Discount rate, or WACC for a company"
+       ],
+       [
+        "The cash is worth what you paid",
+        "NPV equals zero"
+       ]
+      ]
+     }
     }
    ]
   },
@@ -1023,10 +1119,10 @@
      "t": "teach",
      "stage": "Work it out",
      "title": "How big a pile pays $9,000 forever?",
-     "body": "Imagine an account that pays 10%. How much would you need in it to take out $9,000 every year and never shrink it?\n\nThe pile times 10% must equal $9,000. So the pile is $9,000 / 10% = **$90,000**.\n\nThat is what the steady laundromat is worth to anyone who wants 10%. It is also why the next owner would pay you $90,000. The sale price was never a guess. It was this.",
+     "body": "The yearly return you want for your money is your **targeted yield**. It is another way to think about the discount rate. Yours is 10%, so imagine an account that pays 10%. How much would you need in it to take out $9,000 every year and never shrink it?\n\nThe pile times 10% must equal $9,000. So the pile is $9,000 / 10% = **$90,000**.\n\nThat is also why the next owner would pay you $90,000. The sale price was never a guess. It was this.",
      "visual": {
       "type": "formula",
-      "text": "Value = Yearly cash / Return you want"
+      "text": "Company value = Cash flow / Discount rate"
      },
      "say": "The value of flat cash forever is the size of the pile that would pay it."
     },
@@ -1034,23 +1130,23 @@
      "t": "teach",
      "stage": "Work it out",
      "title": "Now let prices rise",
-     "body": "Suppose you can raise prices a little and cash grows **2% a year**.\n\nYou want 10% in total. If the business itself becomes 2% more valuable every year, growth hands you 2 of your 10 points. The cash only has to cover the other **8**.\n\n$9,000 / 8% = **$112,500**. You can pay more because growth is doing part of the work.",
+     "body": "Suppose you can raise prices a little. Cash grows 2% a year, so your **cash flow growth rate** is **2%**.\n\nYou want 10% in total. If the business itself becomes 2% more valuable every year, growth hands you 2 of your 10 points. The cash only has to cover the other **8**.\n\n$9,000 / 8% = **$112,500**. You can pay more because growth is doing part of the work.",
      "visual": {
       "type": "formula",
-      "text": "Value = Next year's cash / (Return you want - Growth)"
+      "text": "Company value = Cash flow / (Discount rate - Cash flow growth rate)"
      },
-     "say": "Subtract growth because it pays part of the return you need."
+     "say": "Company value is next year's cash flow over the discount rate minus the cash flow growth rate."
     },
     {
      "t": "teach",
      "stage": "Work it out",
      "title": "How far can growth go?",
-     "body": "Try 9% growth with a 10% return: $9,000 / 1% = $900,000 for one laundromat. Something is off.\n\nThe formula says \"forever\", and it means it. Anything that outgrows the whole economy forever would eventually **be** the whole economy. For long-run growth, a mature business deserves something like 1% to 3%, near inflation.\n\nWhen the formula gives a silly answer, the growth rate is usually the reason."
+     "body": "The cash flow growth rate must stay below the discount rate. Try 9% growth with a 10% rate: $9,000 / 1% = $900,000 for one laundromat. Something is off.\n\nThe formula says \"forever\", and it means it. Anything that outgrows the whole economy forever would eventually **be** the whole economy. For long-run growth, a mature business deserves something like 1% to 3%, near inflation.\n\nWhen the formula gives a silly answer, the growth rate is usually the reason."
     },
     {
      "t": "num",
      "stage": "Your turn",
-     "q": "A laundromat will produce $9,000 of cash next year, after setting money aside for new machines. You want a 10% return, and the price is $100,000. What yearly growth, forever, do you need to believe in?",
+     "q": "A laundromat will produce $9,000 of cash next year, after setting money aside for new machines. You want a 10% return, and the price is $100,000. What cash flow growth rate, forever, do you need to believe in?",
      "answer": 1,
      "tol": 0.06,
      "unit": "%",
@@ -1137,7 +1233,7 @@
     {
      "t": "num",
      "stage": "A new situation",
-     "q": "A band's song catalog earns $3M next year. The seller wants $75M, and buyers of music rights want 8%. What growth, forever, is the seller asking you to believe in?",
+     "q": "A band's song catalog earns $3M next year. The seller wants $75M, and buyers of music rights want 8%. What cash flow growth rate, forever, is the seller asking you to believe in?",
      "answer": 4,
      "tol": 0.1,
      "unit": "%",
@@ -1200,12 +1296,12 @@
      "t": "teach",
      "stage": "Back to the decision",
      "title": "What the price claims",
-     "body": "The laundromat with no growth is worth **$90,000**. With 1% it is worth **$100,000**. With 2% it is worth **$112,500**.\n\nSo your aunt's price is fair if prices can rise about 1% a year, below normal inflation. That seems safe to believe, and it gives you a second reason to buy that does not depend on selling in year five.\n\nThen a letter arrives about the empty lot next door.",
+     "body": "The laundromat with no growth is worth **$90,000**. With 1% it is worth **$100,000**. With 2% it is worth **$112,500**.\n\nSo the asking price is fair if cash flow can grow about 1% a year, below normal inflation. That seems safe to believe, and it gives you a second reason to buy that does not depend on selling in year five.\n\nThen a letter arrives about the empty lot next door.",
      "visual": {
       "type": "table",
       "head": [
-       "Growth forever",
-       "Worth today"
+       "Cash flow growth rate",
+       "Intrinsic value"
       ],
       "rows": [
        [
@@ -1226,8 +1322,29 @@
     {
      "t": "teach",
      "stage": "Where interviewers use this",
-     "title": "What you will be asked",
-     "body": "In a DCF, everything after the forecast is valued with this formula. It is called the **terminal value**, and it is often most of the answer.\n\nExpect \"How do you pick the growth rate?\" and \"What if the terminal value looks too high?\" You already know both: ask what the number is claiming, and whether a real business could do that forever."
+     "title": "The most important formula",
+     "body": "In a DCF, everything after the forecast is valued with this formula. It is called the **terminal value**, and it is often most of the answer.\n\nExpect \"How do you pick the growth rate?\" and \"What if the terminal value looks too high?\" You already know both: ask what the number is claiming, and whether a real business could do that forever.",
+     "visual": {
+      "type": "table",
+      "head": [
+       "In the story",
+       "What to call it"
+      ],
+      "rows": [
+       [
+        "The yearly return you want",
+        "Targeted yield, or discount rate"
+       ],
+       [
+        "How fast cash rises each year",
+        "Cash flow growth rate"
+       ],
+       [
+        "Value of everything after the forecast",
+        "Terminal value"
+       ]
+      ]
+     }
     }
    ]
   },
@@ -1248,7 +1365,7 @@
      "t": "teach",
      "stage": "Work it out",
      "title": "Do not force it",
-     "body": "None of them. The formula only works once growth is steady, and for three years it is not.\n\nSo split the future where the story changes. Work out the bumpy years one at a time, the way you did in lesson 2.",
+     "body": "None of them. The company value formula only works once the cash flow growth rate is steady, and for three years it is not.\n\nSo split the future where the story changes. Work out the bumpy years one at a time, the way you did in lesson 2.",
      "visual": {
       "type": "table",
       "head": [
@@ -1289,14 +1406,14 @@
      "t": "teach",
      "stage": "Work it out",
      "title": "Then use the shortcut",
-     "body": "From year 4 on, growth is a steady 2%, so the formula works. Year 4 cash is $13,662 x 1.02 = $13,935.\n\n$13,935 / (10% - 2%) = **$174,191**.\n\nWhat is that number? It is what a buyer would pay you **at the end of year 3**. So it is just a sale, three years away. Bring it back like any other: $174,191 / 1.10^3 = **$130,872**.",
-     "say": "The value at the end of the forecast is a future sale price, so it has to be discounted too."
+     "body": "From year 4 on, growth is a steady 2%, so the formula works. Year 4 cash is $13,662 x 1.02 = $13,935.\n\n$13,935 / (10% - 2%) = **$174,191**.\n\nThis is the **terminal value**: what a buyer would pay you **at the end of year 3**. So it is just a sale, three years away. Bring it back like any other: $174,191 / 1.10^3 = **$130,872**.",
+     "say": "Terminal value is the value at the end of the forecast, so I discount it to present value too."
     },
     {
      "t": "teach",
      "stage": "Work it out",
      "title": "Look where the value sits",
-     "body": "Add the two parts: $30,347 + $130,872 = **$161,219**. That is above $150,000, so it looks like a buy.\n\nBut **81%** of it comes from after year 3, which rests on one quiet assumption: 2% forever. Use 1% instead and the total drops to about **$145,537**, below the price.\n\nYou spent your effort on three years of growth. The answer mostly depends on the part you spent one line on.",
+     "body": "Add the two parts: $30,347 + $130,872 = **$161,219**. That intrinsic value is above the $150,000 asking price, so it looks like a buy.\n\nBut **81%** of it comes from after year 3, which rests on one quiet assumption: 2% forever. Use 1% instead and the total drops to about **$145,537**, below the price.\n\nYou spent your effort on three years of growth. The answer mostly depends on the part you spent one line on.",
      "visual": {
       "type": "bars",
       "unit": "$",
@@ -1306,7 +1423,7 @@
         "value": 30347
        },
        {
-        "label": "Everything after",
+        "label": "Terminal value",
         "value": 130872
        }
       ]
@@ -1321,7 +1438,7 @@
      "unit": "$",
      "steps": [
       "Year 3 cash: $25,000 x 1.03 = $25,750",
-      "Value at the end of year 2: $25,750 / (11% - 3%) = $321,875",
+      "Terminal value at the end of year 2: $25,750 / (11% - 3%) = $321,875",
       "Bring it back two years: $321,875 / 1.11^2 = $261,240",
       "Year 1: $20,000 / 1.11 = $18,018",
       "Year 2: $25,000 / 1.11^2 = $20,291",
@@ -1348,11 +1465,11 @@
     {
      "t": "mcq",
      "stage": "Your turn",
-     "q": "You value a company with a five-year forecast. 80% of the value comes from after year 5. A colleague says that proves the model is broken. What do you say?",
+     "q": "You value a company with a five-year forecast. 80% of the value comes from the terminal value. A colleague says that proves the model is broken. What do you say?",
      "choices": [
       "Agreed. More than half should always come from the forecast years.",
       "Not by itself. A business lives far longer than five years, but it tells us which assumption to test hardest.",
-      "Agreed. We should cut the final growth rate until it falls to 50%.",
+      "Agreed. We should cut the long-run cash flow growth rate until it falls to 50%.",
       "It does not matter, since the total is what counts."
      ],
      "why": "A high share is normal, because five years is a short slice of a company's life. The right response is to ask what the long-run numbers claim, not to bend them until the split looks nice.",
@@ -1477,8 +1594,29 @@
     {
      "t": "teach",
      "stage": "Where interviewers use this",
-     "title": "What you will be asked",
-     "body": "You will hear \"Why not just use one formula for the whole company?\" and \"What does it mean if most of the value is in the terminal value?\"\n\nThink of the building. You forecast year by year while the story is changing, use the shortcut once it is steady, and then ask which part of the story the answer depends on."
+     "title": "The shape of a real DCF",
+     "body": "You will hear \"Why not just use one formula for the whole company?\" and \"What does it mean if most of the value is in the terminal value?\"\n\nThink of the building. You forecast year by year while the story is changing, use the shortcut once it is steady, and then ask which part of the story the answer depends on.",
+     "visual": {
+      "type": "table",
+      "head": [
+       "In the story",
+       "What to call it"
+      ],
+      "rows": [
+       [
+        "The years you work out one by one",
+        "Forecast period, often 5 to 10 years"
+       ],
+       [
+        "The sale price at the end of them",
+        "Terminal value"
+       ],
+       [
+        "Both brought back and added",
+        "Intrinsic value, or implied value"
+       ]
+      ]
+     }
     }
    ]
   },
@@ -1493,19 +1631,19 @@
      "t": "teach",
      "stage": "The decision",
      "title": "Your first client",
-     "body": "You now work at a bank. **Harbor Foods**, a large and steady grocery company, wants to buy **Fen & Rye**, a chain of 60 bakery cafes.\n\n- Price: **$240M**\n- Cash next year, after replacing ovens: **$15M**\n- Fen & Rye's managers say cash will grow **5% a year forever**\n- An adviser says it is worth $375M, \"a steal\"\n\nThe board meets tomorrow and wants one sentence from you."
+     "body": "You now work at a bank. **Harbor Foods**, a large and steady grocery company, wants to buy **Fen & Rye**, a chain of 60 bakery cafes.\n\n- Asking price: **$240M**\n- Cash next year, after replacing ovens: **$15M**\n- Fen & Rye's managers say cash will grow **5% a year forever**\n- An adviser puts its intrinsic value at $375M, \"a steal\"\n\nThe board meets tomorrow and wants one sentence from you."
     },
     {
      "t": "teach",
      "stage": "Work it out",
      "title": "Three questions for any deal",
-     "body": "You do not need new formulas. Ask the three things you asked about the laundromat.\n\n- **What cash do I really get**, after what it takes to keep going?\n- **What else could I expect** at this level of risk?\n- **What must I believe** for this price to make sense?\n\nMost bad deals fail on the third one, because nobody asked."
+     "body": "You do not need new formulas. Ask the three things you asked about the laundromat.\n\n- **Cash flow:** what do I really get, after what it takes to keep going?\n- **Discount rate:** what could I expect elsewhere at this level of risk?\n- **Cash flow growth rate:** what must I believe for the asking price to make sense?\n\nMost bad deals fail on the third one, because nobody asked."
     },
     {
      "t": "teach",
      "stage": "Work it out",
      "title": "How to give advice",
-     "body": "Say the answer first. Then the one or two reasons that carry it. Then what would change your mind.\n\n\"I would not pay $240M. At a fair rate and realistic growth, it is worth about $190M. I would change my mind if we could show savings from combining the two.\"\n\nA board can act on that. They cannot act on \"it depends.\"",
+     "body": "Say the answer first. Then the one or two reasons that carry it. Then what would change your mind.\n\n\"I would not pay $240M. At a fair discount rate and realistic growth, its intrinsic value is about $190M. I would change my mind if we could show savings from combining the two.\"\n\nA board can act on that. They cannot act on \"it depends.\"",
      "say": "Answer, reason, what would change my mind."
     },
     {
@@ -1514,9 +1652,9 @@
      "q": "Here is the adviser's note on Fen & Rye, a cafe chain that steady Harbor Foods may buy. One sentence is a mistake in reasoning. Tap it.",
      "sentences": [
       "Fen & Rye should make $15M of cash next year, after replacing its ovens.",
-      "We used a 9% discount rate, because that is Harbor Foods' own cost of capital.",
-      "Cash flow forever, growing at a steady rate, is next year's cash divided by the rate minus growth.",
-      "A value above the price would mean the deal earns more than the required return."
+      "We used a 9% discount rate, because that is Harbor Foods' own WACC.",
+      "Company value is next year's cash flow divided by the discount rate minus the cash flow growth rate.",
+      "An intrinsic value above the asking price would mean the IRR is above the discount rate."
      ],
      "answer": 1,
      "fix": "Use the return expected on businesses as risky as Fen & Rye. Similar cafe chains need about 11%.",
@@ -1526,7 +1664,7 @@
     {
      "t": "num",
      "stage": "A new situation",
-     "q": "Fix only the rate. Fen & Rye makes $15M next year, growing 5% a year forever, as its managers claim. Cafe chains need an 11% return. What is it worth, in $M?",
+     "q": "Fix only the discount rate. Fen & Rye makes $15M next year, growing 5% a year forever, as its managers claim. Cafe chains call for an 11% discount rate. What is it worth, in $M?",
      "answer": 250,
      "tol": 1,
      "unit": "$M",
@@ -1554,7 +1692,7 @@
     {
      "t": "num",
      "stage": "A new situation",
-     "q": "A cafe chain makes $15M next year. Use an 11% required return and 3% growth forever. What is it worth, in $M?",
+     "q": "A cafe chain makes $15M next year. Use an 11% discount rate and a 3% cash flow growth rate forever. What is its intrinsic value, in $M?",
      "answer": 187.5,
      "tol": 1,
      "unit": "$M",
@@ -1587,7 +1725,7 @@
     {
      "t": "num",
      "stage": "A new situation",
-     "q": "You need an 11% return and expect 3% growth forever. A cafe chain makes $15M next year and costs $240M. How much **extra** cash next year, in $M, must the buyer create to justify the price?",
+     "q": "Your discount rate is 11% and you expect 3% growth forever. A cafe chain makes $15M next year and costs $240M. How much **extra** cash next year, in $M, must the buyer create to justify the price?",
      "answer": 4.2,
      "tol": 0.06,
      "unit": "$M",
@@ -1645,10 +1783,10 @@
      "t": "explain",
      "stage": "In your own words",
      "q": "Your aunt wants your final answer on the laundromat at $100,000, before any news about the building. Give it in three or four sentences.",
-     "answer": "I would buy it at $100,000, but I would not go much higher. At the 10% return I need, it is worth about $101,000, and I would earn around 10.4%. The price also makes sense if cash grows only 1% a year, which seems safe. I would change my mind if a rival opened nearby, or if the machines needed replacing sooner than we think.",
+     "answer": "I would buy it at $100,000, but I would not go much higher. At a 10% discount rate, its intrinsic value is about $101,000, and the IRR is around 10.4%. The price also makes sense if cash grows only 1% a year, which seems safe. I would change my mind if a rival opened nearby, or if the machines needed replacing sooner than we think.",
      "look": [
       "Starts with a clear yes or no and a price",
-      "Compares value with price, or return with what you need",
+      "Compares intrinsic value with the asking price, or IRR with the discount rate",
       "Names something that would change your mind"
      ],
      "id": "core-n7-e9"
@@ -1657,7 +1795,7 @@
      "t": "teach",
      "stage": "Back to the decision",
      "title": "What you can do now",
-     "body": "You started with $150,000 back for $100,000 and a gut feeling. Now you can:\n\n- put cash from different years on the same day\n- say what return a risk deserves, and why\n- find the return hidden in a price\n- turn any price into a claim about the future\n- say what would change your mind\n\nEvery later unit does this with more detail. Accounting tells you what cash is really yours. Valuation and DCF put it all together for a whole company."
+     "body": "You started with $150,000 back for $100,000 and a gut feeling. Now you can:\n\n- discount cash flows to **present value**\n- defend a **discount rate** or **WACC**\n- find and use an **IRR**\n- turn an **asking price** into a claim about the **cash flow growth rate**\n- say what would change your mind\n\nEvery later unit does this with more detail. Accounting tells you what cash is really yours. Valuation and DCF put it all together for a whole company."
     },
     {
      "t": "teach",
@@ -2940,6 +3078,26 @@
   {
    "term": "Financial model",
    "def": "A simplified picture of a business in numbers, built to support a decision."
+  },
+  {
+   "term": "Potential returns",
+   "def": "What an investment could earn you. You compare it with your opportunity cost, and measure it with the IRR."
+  },
+  {
+   "term": "Targeted yield",
+   "def": "The yearly return you want on your money. Another way to describe the discount rate."
+  },
+  {
+   "term": "Cash flow growth rate",
+   "def": "How fast cash flow rises each year. In the company value formula it must be below the discount rate."
+  },
+  {
+   "term": "Implied value",
+   "def": "Another name for intrinsic value: what your own assumptions say an asset is worth."
+  },
+  {
+   "term": "Terminal value",
+   "def": "The value, at the end of the forecast, of all the cash flows after it."
   }
  ],
  "formulas": [
@@ -2955,7 +3113,7 @@
   },
   {
    "name": "Net present value",
-   "formula": "NPV = PV of future cash - Upfront price",
+   "formula": "NPV = PV of future cash flows - Asking price",
    "note": "The Excel NPV function leaves out the \"minus price\" step."
   },
   {
@@ -2969,14 +3127,14 @@
    "note": "A quick check, best between about 5% and 12%."
   },
   {
-   "name": "Flat perpetuity",
-   "formula": "Value = Cash flow / r",
+   "name": "Company value, no growth",
+   "formula": "Company value = Cash flow / Discount rate",
    "note": "Same payment every year forever."
   },
   {
-   "name": "Growing perpetuity",
-   "formula": "Value = Next year's cash flow / (r - g)",
-   "note": "Only works when g is below r and both are steady."
+   "name": "Company value, with growth",
+   "formula": "Company value = Cash flow / (Discount rate - Cash flow growth rate)",
+   "note": "Use next year's cash flow. The growth rate must be below the discount rate."
   },
   {
    "name": "WACC",
@@ -2985,7 +3143,7 @@
   },
   {
    "name": "Decision rule",
-   "formula": "Invest if price < intrinsic value, or IRR > discount rate",
+   "formula": "Invest if asking price < intrinsic value, or IRR > discount rate",
    "note": "Same answer for a normal single project."
   }
  ],

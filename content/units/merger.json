@@ -24,13 +24,13 @@
     {
      "t": "teach",
      "title": "Buying time",
-     "body": "A bakery chain wants 50 shops in a new city. It can open them one by one over eight years, or buy a local chain with 50 shops next month. The purchase costs more up front, but it buys **time**, customers and staff who already know the job.\n\nThat is most of M&A. The buyer thinks it will be better off owning the target than building the same thing alone.",
+     "body": "A bakery chain wants 50 shops in a new city. It can open them one by one over eight years, or buy a local chain with 50 shops next month. The purchase costs more up front, but it buys **time**, customers and staff who already know the job.\n\nThat is most of M&A. The **buyer**, or acquirer, thinks it will be better off owning the **seller**, or target, than building the same thing alone.",
      "say": "A company buys another when it expects to be better off than if it built the same thing itself."
     },
     {
      "t": "teach",
      "title": "Test one: pay less than it is worth",
-     "body": "Value is the present value of future cash flow. For a steady business you can use the growing perpetuity shortcut.\n\nSay a target makes $60M of cash flow, growing 3% a year, and you need 11%. It is worth $750M to you. Pay $650M and you win, **if your forecast is right**.",
+     "body": "Value is the present value of future cash flow. For a steady business you can use the growing perpetuity shortcut.\n\nSay a seller makes $60M of cash flow, growing 3% a year, and you need 11%. It is worth $750M to you. Pay $650M and you win, **if your forecast is right**.",
      "visual": {
       "type": "formula",
       "text": "Value = Cash flow / (Discount rate - Growth)"
@@ -178,18 +178,18 @@
       "$19,000M / 450M users",
       "= $42.2 per user"
      ],
-     "why": "Price per user is the back-of-envelope check for a target with no earnings. The next question is whether each user can ever be worth more than about $42 in present value."
+     "why": "Price per user is the back-of-envelope check for a seller with no earnings. The next question is whether each user can ever be worth more than about $42 in present value."
     },
     {
      "t": "intern",
      "id": "merger-1-e6",
      "q": "Sam, a summer analyst, says this. What is the best reply?",
-     "claim": "We only need to look at price versus value. If the target is cheap, EPS does not matter because investors are rational.",
+     "claim": "We only need to look at price versus value. If the seller is cheap, EPS does not matter because investors are rational.",
      "choices": [
       "Value comes first, but a public buyer also cares about EPS because a surprise drop can hit its stock",
-      "Right, no public board spends time on EPS once a discounted cash flow says the target is cheap",
+      "Right, no public board spends time on EPS once a discounted cash flow says the seller is cheap",
       "Actually EPS is the only test, because cash flow value is too theoretical to show a board",
-      "EPS only matters when the target is a private company without a quoted share price"
+      "EPS only matters when the seller is a private company without a quoted share price"
      ],
      "answer": 0,
      "why": "Good candidates hold both ideas: value decides whether the deal is worth doing, EPS decides how the market is likely to greet it."
@@ -197,13 +197,13 @@
     {
      "t": "multi",
      "id": "merger-1-e7",
-     "q": "Which of these would support buying a target? Pick every one that works.",
+     "q": "Which of these would support buying a company? Pick every one that works.",
      "choices": [
       "The buyer's expected IRR on the deal is above its WACC",
-      "The asking price is below the present value of the target's cash flows",
+      "The asking price is below the present value of the seller's cash flows",
       "The deal would make the buyer the largest company in its sector by revenue",
       "Combining plants would cut costs by more than the premium is worth",
-      "The target's stock price has fallen a lot this year"
+      "The seller's stock price has fallen a lot this year"
      ],
      "answers": [
       0,
@@ -216,7 +216,7 @@
      "t": "fill",
      "id": "merger-1-e8",
      "q": "Complete the sentence you would say in an interview.",
-     "text": "A buyer should want the deal when the price is below the target's {{0}} value, which is the same as saying its {{1}} is above its {{2}}. A public buyer also checks whether the deal is {{3}} to EPS.",
+     "text": "A buyer should want the deal when the price is below the seller's {{0}} value, which is the same as saying its {{1}} is above its {{2}}. A public buyer also checks whether the deal is {{3}} to EPS.",
      "answers": [
       "intrinsic",
       "IRR",
@@ -290,7 +290,7 @@
     {
      "t": "teach",
      "title": "The buy side is a search",
-     "body": "Advising a buyer, there is no company to market. You screen a sector for targets, approach the owners, and learn if they would sell at all. Then you value the target, help with diligence, line up the financing, and negotiate terms.\n\nSell side: many buyers chase one company. Buy side: one buyer studies many companies.",
+     "body": "Advising a buyer, there is no company to market. You screen a sector for sellers, approach the owners, and learn if they would sell at all. Then you value the seller, help with diligence, line up the financing, and negotiate terms.\n\nSell side: many buyers chase one company. Buy side: one buyer studies many companies.",
      "visual": {
       "type": "compare",
       "left": {
@@ -304,7 +304,7 @@
       "right": {
        "title": "Buy side",
        "items": [
-        "Screens many targets",
+        "Screens many sellers",
         "Wants no competition",
         "Runs valuation, financing and diligence"
        ]
@@ -314,7 +314,7 @@
     {
      "t": "teach",
      "title": "Merger or acquisition?",
-     "body": "The mechanics are identical: there is always a legal buyer and a target. The word **merger** is used when the two are close in size. That has consequences.\n\nA buyer rarely has enough cash or debt capacity to swallow a company its own size, so mergers lean on **stock**. The fight is then about who owns what share of the combined company, and who runs it.",
+     "body": "The mechanics are identical: there is always a legal buyer and a seller. The word **merger** is used when the two are close in size. That has consequences.\n\nA buyer rarely has enough cash or debt capacity to swallow a company its own size, so mergers lean on **stock**. The fight is then about who owns what share of the combined company, and who runs it.",
      "say": "Same mechanics. A merger is between companies closer in size, so it is usually paid in stock and argued over ownership."
     },
     {
@@ -337,7 +337,7 @@
     {
      "t": "teach",
      "title": "Two roads to the shares",
-     "body": "In a **merger agreement**, both boards negotiate, then the target's shareholders vote.\n\nIn a **tender offer**, the buyer offers a price straight to shareholders, who each decide. A US offer must stay open at least 20 business days. It can be fast when few approvals are needed, and it can go around an unwilling board. The buyer sets a minimum, often just over 50%, and need not buy if too few shares come in.",
+     "body": "In a **merger agreement**, both boards negotiate, then the seller's shareholders vote.\n\nIn a **tender offer**, the buyer offers a price straight to shareholders, who each decide. A US offer must stay open at least 20 business days. It can be fast when few approvals are needed, and it can go around an unwilling board. The buyer sets a minimum, often just over 50%, and need not buy if too few shares come in.",
      "visual": {
       "type": "compare",
       "left": {
@@ -368,7 +368,7 @@
      ],
      "items": [
       [
-       "The target's board refuses to talk, so the buyer goes to its owners",
+       "The seller's board refuses to talk, so the buyer goes to its owners",
        1
       ],
       [
@@ -395,7 +395,7 @@
      "title": "Two suit sellers try to buy each other",
      "year": 2014,
      "body": "In late 2013 Jos. A. Bank offered to buy its larger rival, Men's Wearhouse. Men's Wearhouse refused, then turned around and bid for Jos. A. Bank instead, a reply bankers call a **Pac-Man defense**. After months of public letters and tender offers, the two signed in March 2014 at **$65 per share in cash, about $1.8 billion**.",
-     "point": "The original bidder can end up as the target. Public deals are fights over price, control and patience.",
+     "point": "The original bidder can end up as the seller. Public deals are fights over price, control and patience.",
      "sources": [
       {
        "title": "Jos. A. Bank 8-K exhibit: merger agreement press release, March 2014",
@@ -435,7 +435,7 @@
        "Ego"
       ],
       [
-       "The target's profit collapses after signing for its own reasons",
+       "The seller's profit collapses after signing for its own reasons",
        "Material adverse change"
       ]
      ],
@@ -512,13 +512,13 @@
      "q": "Sam, a summer analyst, says this. What is the best reply?",
      "claim": "If the whole economy goes into recession after we sign, we can just call it a material adverse change and leave.",
      "choices": [
-      "Yes, any fall in the target's earnings after signing gives the buyer a clean right to leave without cost",
-      "Yes, but only if the buyer's own share price has fallen by more than the target's share price",
-      "Usually not. These clauses normally exclude market-wide shocks unless the target is hit much harder than its peers",
+      "Yes, any fall in the seller's earnings after signing gives the buyer a clean right to leave without cost",
+      "Yes, but only if the buyer's own share price has fallen by more than the seller's share price",
+      "Usually not. These clauses normally exclude market-wide shocks unless the seller is hit much harder than its peers",
       "No, because once a merger agreement is signed there is no legal way out for either of the two sides"
      ],
      "answer": 2,
-     "why": "General economic risk is normally carved out and stays with the buyer. The target has to suffer a severe, lasting and usually company-specific decline."
+     "why": "General economic risk is normally carved out and stays with the buyer. The seller has to suffer a severe, lasting and usually company-specific decline."
     },
     {
      "t": "spot",
@@ -634,7 +634,7 @@
       "head": [
        "Line",
        "Buyer",
-       "Target",
+       "Seller",
        "Combined"
       ],
       "rows": [
@@ -842,12 +842,12 @@
   {
    "id": "merger-4",
    "title": "Accretive or dilutive in 30 seconds",
-   "goal": "Compare what the target yields with what the buyer gives up, and know when the P/E shortcut works.",
+   "goal": "Compare what the seller yields with what the buyer gives up, and know when the P/E shortcut works.",
    "steps": [
     {
      "t": "predict",
      "id": "merger-4-e1",
-     "q": "A buyer trades at 20x earnings and pays 12x earnings for a target, all in stock. Guess the change in the buyer's EPS if the two companies have equal net income. (Percent; negative means it falls.)",
+     "q": "A buyer trades at 20x earnings and pays 12x earnings for a seller, all in stock. Guess the change in the buyer's EPS if the two companies have equal net income. (Percent; negative means it falls.)",
      "min": -40,
      "max": 60,
      "step": 1,
@@ -858,18 +858,18 @@
     },
     {
      "t": "teach",
-     "title": "The yield of the target",
-     "body": "Think of the target as a machine that pays you earnings. Its **yield** is net income divided by the price you pay, which is 1 / purchase P/E.\n\nPay $500M for $25M of net income and you get a 5% yield. Use the price **with** the premium, not today's market value.",
+     "title": "The yield of the seller",
+     "body": "Think of the seller as a machine that pays you earnings. Its **yield** is net income divided by the price you pay, which is 1 / purchase P/E.\n\nPay $500M for $25M of net income and you get a 5% yield. Use the price **with** the premium, not today's market value.",
      "visual": {
       "type": "formula",
-      "text": "Target yield = Net income / Purchase equity value = 1 / Purchase P/E"
+      "text": "Seller yield = Net income / Purchase equity value = 1 / Purchase P/E"
      },
-     "say": "The target's yield is its net income over what I actually pay, one over the purchase P/E."
+     "say": "The seller's yield is its net income over what I actually pay, one over the purchase P/E."
     },
     {
      "t": "num",
      "id": "merger-4-e2",
-     "q": "A target trades at a market value of $400M and earns $25M. You pay a 25% premium. What yield do you get?",
+     "q": "A seller trades at a market value of $400M and earns $25M. You pay a 25% premium. What yield do you get?",
      "answer": 5.0,
      "tol": 0.05,
      "unit": "%",
@@ -918,12 +918,12 @@
        ]
       ]
      },
-     "say": "If the target yields more than my weighted after-tax cost, the deal is accretive."
+     "say": "If the seller yields more than my weighted after-tax cost, the deal is accretive."
     },
     {
      "t": "mcq",
      "id": "merger-4-e3",
-     "q": "With that 4.6% cost, the target is bought at 22x earnings. Accretive or dilutive?",
+     "q": "With that 4.6% cost, the seller is bought at 22x earnings. Accretive or dilutive?",
      "choices": [
       "Slightly accretive: the 22x multiple is above the buyer's own 20x",
       "Clearly accretive: 80% of the price is cheap cash and cheap debt",
@@ -989,7 +989,7 @@
     {
      "t": "tf",
      "id": "merger-4-e6",
-     "q": "Halden Corp trades at 28x and buys a target at 17x. You know nothing else. True or false: you can say it is accretive.",
+     "q": "Halden Corp trades at 28x and buys a seller at 17x. You know nothing else. True or false: you can say it is accretive.",
      "answer": false,
      "why": "You need to know it is a 100% stock deal. With a high enough debt rate the same purchase could be dilutive: 1 / 17 is 5.9%, so after-tax debt above 5.9% would do it."
     },
@@ -997,12 +997,12 @@
      "t": "intern",
      "id": "merger-4-e7",
      "q": "Sam, a summer analyst, says this. What is the best reply?",
-     "claim": "Company A has a P/E of 28x and the target costs 17x. So the deal is accretive because 28 is bigger than 17.",
+     "claim": "Company A has a P/E of 28x and the seller costs 17x. So the deal is accretive because 28 is bigger than 17.",
      "choices": [
       "Correct, the higher P/E buyer always gets accretion no matter which way the deal is being paid for",
-      "Only if it is paid entirely in stock. With cash or debt you compare the target's yield with after-tax interest costs",
-      "Wrong, because a buyer with a higher P/E than its target always ends up with lower EPS after the deal",
-      "Correct, but only once you add the premium to the buyer's own P/E multiple as well as the target's"
+      "Only if it is paid entirely in stock. With cash or debt you compare the seller's yield with after-tax interest costs",
+      "Wrong, because a buyer with a higher P/E than its seller always ends up with lower EPS after the deal",
+      "Correct, but only once you add the premium to the buyer's own P/E multiple as well as the seller's"
      ],
      "answer": 1,
      "why": "This is the classic trap question. The first words out of your mouth should be: is this all stock?"
@@ -1023,7 +1023,7 @@
        "note": "From 4.5% to 6.75% at 25% tax."
       },
       {
-       "label": "Target's yield at the purchase price",
+       "label": "Seller's yield at the purchase price",
        "choices": [
         "up",
         "down",
@@ -1063,7 +1063,7 @@
        "note": "Lower earnings over the same shares."
       }
      ],
-     "why": "Financing changes the cost side only. The target's yield moves with the price or its earnings."
+     "why": "Financing changes the cost side only. The seller's yield moves with the price or its earnings."
     },
     {
      "t": "gen",
@@ -1091,7 +1091,7 @@
       "head": [
        "",
        "Meridian Outdoor (buyer)",
-       "Trailhead Gear (target)"
+       "Trailhead Gear (seller)"
       ],
       "rows": [
        [
@@ -1166,7 +1166,7 @@
       "Stock portion = 25% x 1,200 = $300M",
       "300 / $48 = 6.25M shares"
      ],
-     "why": "Divide by the **buyer's** share price. Dividing by Trailhead's $30 gives 10M, the count of target shares being swapped, which is a different thing."
+     "why": "Divide by the **buyer's** share price. Dividing by Trailhead's $30 gives 10M, the count of seller shares being swapped, which is a different thing."
     },
     {
      "t": "num",
@@ -1322,14 +1322,14 @@
     {
      "t": "predict",
      "id": "merger-6-e1",
-     "q": "A target costs 12.5x earnings. Tax is 25%. If you paid entirely with debt, what interest rate would make the deal exactly neutral?",
+     "q": "A seller costs 12.5x earnings. Tax is 25%. If you paid entirely with debt, what interest rate would make the deal exactly neutral?",
      "min": 2,
      "max": 20,
      "step": 0.25,
      "unit": "%",
      "answer": 10.6667,
      "close": 1.25,
-     "reveal": "About 10.7%. The target yields 1 / 12.5 = 8% after tax. Interest is pre-tax, so gross it up: 8% / 75%. Most investment-grade borrowers pay far less, which is why debt deals look accretive so often."
+     "reveal": "About 10.7%. The seller yields 1 / 12.5 = 8% after tax. Interest is pre-tax, so gross it up: 8% / 75%. Most investment-grade borrowers pay far less, which is why debt deals look accretive so often."
     },
     {
      "t": "teach",
@@ -1344,7 +1344,7 @@
     {
      "t": "num",
      "id": "merger-6-e2",
-     "q": "A target is bought at 16x earnings, all debt, 25% tax. Above what interest rate does the deal turn dilutive? One decimal.",
+     "q": "A seller is bought at 16x earnings, all debt, 25% tax. Above what interest rate does the deal turn dilutive? One decimal.",
      "answer": 8.3333,
      "tol": 0.06,
      "unit": "%",
@@ -1357,12 +1357,12 @@
     {
      "t": "teach",
      "title": "How much synergy would it take?",
-     "body": "A 15x buyer worth $1,500M pays $900M in stock for a target earning $36M. That is 25x: dilutive.\n\nTo break even, the target must yield the buyer's 1/15. So it needs 900 / 15 = **$60M** of net income. It has $36M. The gap is $24M after tax, or 24 / 75% = **$32M** before tax.",
+     "body": "A 15x buyer worth $1,500M pays $900M in stock for a seller earning $36M. That is 25x: dilutive.\n\nTo break even, the seller must yield the buyer's 1/15. So it needs 900 / 15 = **$60M** of net income. It has $36M. The gap is $24M after tax, or 24 / 75% = **$32M** before tax.",
      "visual": {
       "type": "bridge",
       "items": [
        {
-        "label": "Target net income",
+        "label": "Seller net income",
         "value": 36,
         "kind": "total"
        },
@@ -1383,7 +1383,7 @@
     {
      "t": "num",
      "id": "merger-6-e3",
-     "q": "A 16x buyer pays $640M, all stock, for a target with net income of $25M. Tax is 25%. What pre-tax synergies make the deal neutral?",
+     "q": "A 16x buyer pays $640M, all stock, for a seller with net income of $25M. Tax is 25%. What pre-tax synergies make the deal neutral?",
      "answer": 20.0,
      "tol": 0.2,
      "unit": "$M",
@@ -1397,14 +1397,14 @@
     {
      "t": "predict",
      "id": "merger-6-e4",
-     "q": "A 24x buyer pays 16x in stock for a target. Accretion is 16.7% when the buyer earns $20M and the target $15M. If the buyer were three times larger, same multiples, what would accretion be?",
+     "q": "A 24x buyer pays 16x in stock for a seller. Accretion is 16.7% when the buyer earns $20M and the seller $15M. If the buyer were three times larger, same multiples, what would accretion be?",
      "min": 0,
      "max": 40,
      "step": 0.5,
      "unit": "%",
      "answer": 7.1429,
      "close": 2.5,
-     "reveal": "It drops to 7.1%. The target's cheap earnings are now a small part of a big pool. (Buyer: 60 + 15 = $75M over 60M + 10M shares, versus $1.00 before.) Bigger buyer, smaller effect, in both directions."
+     "reveal": "It drops to 7.1%. The seller's cheap earnings are now a small part of a big pool. (Buyer: 60 + 15 = $75M over 60M + 10M shares, versus $1.00 before.) Bigger buyer, smaller effect, in both directions."
     },
     {
      "t": "chain",
@@ -1439,7 +1439,7 @@
         "no change"
        ],
        "answer": 1,
-       "note": "The target is a smaller share of the total."
+       "note": "The seller is a smaller share of the total."
       },
       {
        "label": "Combined P/E",
@@ -1457,7 +1457,7 @@
     {
      "t": "num",
      "id": "merger-6-e6",
-     "q": "The bigger buyer is worth $1,440M and earns $60M. It issues $240M of stock for a target earning $15M. What is the combined P/E? One decimal.",
+     "q": "The bigger buyer is worth $1,440M and earns $60M. It issues $240M of stock for a seller earning $15M. What is the combined P/E? One decimal.",
      "answer": 22.4,
      "tol": 0.06,
      "unit": "x",
@@ -1471,7 +1471,7 @@
     {
      "t": "teach",
      "title": "Accretive does not mean good",
-     "body": "Cash earning 4% costs 3% after tax. Any target under 33x earnings beats that. So an all-cash deal nearly always looks accretive, even a terrible one.\n\nEPS maths ignores:\n\n- **Risk**: lost customers, lawsuits, failed systems\n- **Cash flow**: profit is not cash\n- **Culture and people**\n- **Better uses** of the same money",
+     "body": "Cash earning 4% costs 3% after tax. Any seller under 33x earnings beats that. So an all-cash deal nearly always looks accretive, even a terrible one.\n\nEPS maths ignores:\n\n- **Risk**: lost customers, lawsuits, failed systems\n- **Cash flow**: profit is not cash\n- **Culture and people**\n- **Better uses** of the same money",
      "say": "Accretion is arithmetic about financing. It is not proof of value."
     },
     {
@@ -1481,9 +1481,9 @@
      "claim": "The deal is 9% accretive in year one, so we can tell the board it creates value.",
      "choices": [
       "Agreed, because a higher EPS always moves the share price up by the same percentage as the accretion",
-      "It only creates value if the accretion is higher than the premium paid to the target's shareholders",
+      "It only creates value if the accretion is higher than the premium paid to the seller's shareholders",
       "Not in year one, but a deal that is accretive for three years in a row has created value by definition",
-      "Accretion shows cheap financing beats the target's yield. Value needs the return to beat the cost of capital"
+      "Accretion shows cheap financing beats the seller's yield. Value needs the return to beat the cost of capital"
      ],
      "answer": 3,
      "why": "Debt at 5.25% after tax can fund a 6% yielding asset and lift EPS while destroying value at a 9% cost of capital."
@@ -1518,7 +1518,7 @@
        0
       ]
      ],
-     "why": "EPS analysis matters when the buyer is public, profitable, and the target is large enough to move the number."
+     "why": "EPS analysis matters when the buyer is public, profitable, and the seller is large enough to move the number."
     },
     {
      "t": "teach",
@@ -1554,7 +1554,7 @@
   {
    "id": "merger-7",
    "title": "What to pay, and what you can afford",
-   "goal": "Set an offer for a public or private target, size the funding, and find the biggest deal a buyer could do.",
+   "goal": "Set an offer for a public or private seller, size the funding, and find the biggest deal a buyer could do.",
    "steps": [
     {
      "t": "predict",
@@ -1570,13 +1570,13 @@
     },
     {
      "t": "teach",
-     "title": "Public target: start from the market",
+     "title": "Public seller: start from the market",
      "body": "Take the current share price and add a **control premium**, based on what buyers paid in similar recent deals. Then use a DCF, comparable companies and past deals as a sanity check.\n\nIf stock is $20, similar premiums run about 30%, and your valuation range is $22 to $31, an offer of $26 is easy to defend.\n\nMeasure the premium against the price **before** any takeover rumor.",
      "say": "Public: market price plus a premium, checked against valuation. Valuation confirms the price; it does not set it."
     },
     {
      "t": "teach",
-     "title": "Private target: start from value",
+     "title": "Private seller: start from value",
      "body": "There is no share price, so there is no premium to add. Buyers usually apply an **EBITDA or EBIT multiple** from similar companies and deals, then subtract net debt to reach equity value.\n\nThe floor is whatever the owners will accept.\n\nOther common features: a working capital target at closing, earn-outs, and clean-up of the books, since a small firm's accounts may mix in the family's expenses."
     },
     {
@@ -1595,10 +1595,10 @@
     {
      "t": "bucket",
      "id": "merger-7-e3",
-     "q": "Does this describe pricing a public target or a private one?",
+     "q": "Does this describe pricing a public seller or a private one?",
      "buckets": [
-      "Public target",
-      "Private target"
+      "Public seller",
+      "Private seller"
      ],
      "items": [
       [
@@ -1666,7 +1666,7 @@
        "note": "More of the benefit goes to the seller."
       },
       {
-       "label": "Target's yield at the purchase price",
+       "label": "Seller's yield at the purchase price",
        "choices": [
         "up",
         "down",
@@ -1691,7 +1691,7 @@
     {
      "t": "teach",
      "title": "How much could the buyer raise?",
-     "body": "Work down the ladder.\n\n- **Cash**: balance minus the minimum it needs to operate.\n- **Debt**: borrow until combined Debt / EBITDA reaches the level of peers. Include the **target's EBITDA**.\n- **Stock**: whatever remains. Few buyers give up control, and many stop where the deal turns dilutive.",
+     "body": "Work down the ladder.\n\n- **Cash**: balance minus the minimum it needs to operate.\n- **Debt**: borrow until combined Debt / EBITDA reaches the level of peers. Include the **seller's EBITDA**.\n- **Stock**: whatever remains. Few buyers give up control, and many stop where the deal turns dilutive.",
      "visual": {
       "type": "flow",
       "steps": [
@@ -1772,7 +1772,7 @@
       "Capacity = 3.5 x 200 = $700M",
       "Less existing debt of $300M = $400M"
      ],
-     "why": "Using only Redfern's $150M of EBITDA gives $225M and misses the target's earnings, which also support the loan."
+     "why": "Using only Redfern's $150M of EBITDA gives $225M and misses the seller's earnings, which also support the loan."
     },
     {
      "t": "num",
@@ -1802,19 +1802,19 @@
     {
      "t": "teach",
      "title": "What does the buyer really pay?",
-     "body": "The bill starts at purchase equity value: you must buy the shares. Then the terms move it.\n\n- Target debt **repaid** from the funding: adds\n- Target debt **assumed or replaced** with new debt: no extra cash needed\n- Target cash **used** in the deal: reduces\n- Fees: add\n\nSo the real check often lands between equity value and enterprise value, and fees can push it higher.",
-     "say": "Start at purchase equity value, add debt I repay and fees, subtract target cash I actually use."
+     "body": "The bill starts at purchase equity value: you must buy the shares. Then the terms move it.\n\n- Seller debt **repaid** from the funding: adds\n- Seller debt **assumed or replaced** with new debt: no extra cash needed\n- Seller cash **used** in the deal: reduces\n- Fees: add\n\nSo the real check often lands between equity value and enterprise value, and fees can push it higher.",
+     "say": "Start at purchase equity value, add debt I repay and fees, subtract seller cash I actually use."
     },
     {
      "t": "num",
      "id": "merger-7-e10",
-     "q": "Purchase equity value is $600M. The buyer repays the target's $150M of debt, uses $50M of the target's $90M cash, and pays $15M of fees. What does the deal cost the buyer?",
+     "q": "Purchase equity value is $600M. The buyer repays the seller's $150M of debt, uses $50M of the seller's $90M cash, and pays $15M of fees. What does the deal cost the buyer?",
      "answer": 715,
      "tol": 0.5,
      "unit": "$M",
      "steps": [
       "600 + 150 = $750M",
-      "- 50 of target cash used = $700M",
+      "- 50 of seller cash used = $700M",
       "+ 15 of fees = $715M"
      ],
      "why": "Purchase enterprise value is 600 + 150 - 90 = $660M, and it is not the bill. The buyer could not use all the cash, and fees are real."
@@ -1827,11 +1827,11 @@
       "The offer of $31 is a 24% premium to the undisturbed price of $25.",
       "The headline value of $2.1 billion includes $300 million of net debt.",
       "The buyer will therefore write a check for exactly $2.1 billion.",
-      "The target's bonds will stay in place after closing.",
+      "The seller's bonds will stay in place after closing.",
       "Fees and expenses should come to about $40 million."
      ],
      "answer": 2,
-     "fix": "The headline includes assumed net debt. With the bonds staying in place, the cash needed is about **$1.8 billion plus fees**, before using any target cash.",
+     "fix": "The headline includes assumed net debt. With the bonds staying in place, the cash needed is about **$1.8 billion plus fees**, before using any seller cash.",
      "why": "'Including assumed net debt' in a press release means enterprise value. It is for calculating multiples, not the wire transfer."
     },
     {
@@ -1849,19 +1849,19 @@
     {
      "t": "predict",
      "id": "merger-8-e1",
-     "q": "A buyer with a $900M equity value pays $300M in cash for a target. Ignoring any market reaction, what is the combined equity value?",
+     "q": "A buyer with a $900M equity value pays $300M in cash for a seller. Ignoring any market reaction, what is the combined equity value?",
      "min": 600,
      "max": 1500,
      "step": 25,
      "unit": "$M",
      "answer": 900,
      "close": 50,
-     "reveal": "Still $900M. No stock was issued, so the buyer's owners hold the same shares. The $300M of target value came in and $300M of cash went out. The target's equity did not vanish; it swapped places with cash."
+     "reveal": "Still $900M. No stock was issued, so the buyer's owners hold the same shares. The $300M of seller value came in and $300M of cash went out. The seller's equity did not vanish; it swapped places with cash."
     },
     {
      "t": "teach",
      "title": "Two rules to memorize",
-     "body": "Right after closing, before the market changes its mind:\n\n- **Combined equity value** = buyer's equity value + value of stock issued\n- **Combined enterprise value** = buyer's EV + target's purchase EV\n\nThe first depends on how you pay. The second does not.",
+     "body": "Right after closing, before the market changes its mind:\n\n- **Combined equity value** = buyer's equity value + value of stock issued\n- **Combined enterprise value** = buyer's EV + seller's purchase EV\n\nThe first depends on how you pay. The second does not.",
      "say": "Equity value grows only by the stock issued. Enterprise value always adds up."
     },
     {
@@ -2060,7 +2060,7 @@
      "t": "intern",
      "id": "merger-8-e7",
      "q": "Sam, a summer analyst, says this. What is the best reply?",
-     "claim": "In an all-cash deal, the target's $300M of equity value just disappears, so value is destroyed.",
+     "claim": "In an all-cash deal, the seller's $300M of equity value just disappears, so value is destroyed.",
      "choices": [
       "Right, and that is the reason cash deals are always worse for the buyer's owners than stock deals of the same size",
       "It turned into cash that left the buyer. Net debt is higher by the same amount, and combined EV still includes both businesses",
@@ -2068,7 +2068,7 @@
       "It does not disappear, because it sits in goodwill, and goodwill is counted as part of the combined equity value"
      ],
      "answer": 1,
-     "why": "The target's old owners walked away with $300M of cash. The business they sold is still inside the group's enterprise value."
+     "why": "The seller's old owners walked away with $300M of cash. The business they sold is still inside the group's enterprise value."
     },
     {
      "t": "teach",
@@ -2079,19 +2079,19 @@
     {
      "t": "tf",
      "id": "merger-8-e8",
-     "q": "Buyer and target both trade at 18x earnings. After an all-cash deal, the combined P/E must also be 18x.",
+     "q": "Buyer and seller both trade at 18x earnings. After an all-cash deal, the combined P/E must also be 18x.",
      "answer": false,
-     "why": "Equity value stays at the buyer's level while earnings rise by the target's profit minus a small interest loss. The multiple drops, to about 16x with the numbers in the card above."
+     "why": "Equity value stays at the buyer's level while earnings rise by the seller's profit minus a small interest loss. The multiple drops, to about 16x with the numbers in the card above."
     },
     {
      "t": "spot",
      "id": "merger-8-e9",
-     "q": "A 9.0x buyer purchases a 14.0x target. EBITDA is $200M for the buyer and $50M for the target. One cell is wrong.",
+     "q": "A 9.0x buyer purchases a 14.0x seller. EBITDA is $200M for the buyer and $50M for the seller. One cell is wrong.",
      "table": {
       "head": [
        "Item",
        "Buyer",
-       "Target",
+       "Seller",
        "Combined"
       ],
       "rows": [
@@ -2137,7 +2137,7 @@
     {
      "t": "predict",
      "id": "merger-9-e1",
-     "q": "A buyer pays $1,000M for a company whose books show $550M of equity. Nothing is marked up. How much goodwill appears if the target already had none?",
+     "q": "A buyer pays $1,000M for a company whose books show $550M of equity. Nothing is marked up. How much goodwill appears if the seller already had none?",
      "min": 0,
      "max": 1000,
      "step": 25,
@@ -2155,7 +2155,7 @@
     {
      "t": "teach",
      "title": "Sources and uses",
-     "body": "**Uses**: everything that needs money at closing. Target shares, debt being repaid, fees.\n\n**Sources**: where it comes from. Buyer cash, target cash, new debt, new stock.\n\nThe two totals must match. The table is important because it shows what the buyer **really** pays, which purchase equity value and purchase EV both miss. If old debt is replaced with new, it appears on both sides.",
+     "body": "**Uses**: everything that needs money at closing. Seller shares, debt being repaid, fees.\n\n**Sources**: where it comes from. Buyer cash, seller cash, new debt, new stock.\n\nThe two totals must match. The table is important because it shows what the buyer **really** pays, which purchase equity value and purchase EV both miss. If old debt is replaced with new, it appears on both sides.",
      "visual": {
       "type": "table",
       "head": [
@@ -2168,13 +2168,13 @@
        [
         "Buyer cash",
         "180",
-        "Target equity",
+        "Seller equity",
         "1,000"
        ],
        [
-        "Target cash",
+        "Seller cash",
         "50",
-        "Repay target debt",
+        "Repay seller debt",
         "200"
        ],
        [
@@ -2202,7 +2202,7 @@
     {
      "t": "num",
      "id": "merger-9-e2",
-     "q": "Uses: target equity $850M, target debt repaid $120M, fees $20M. Sources so far: buyer cash $150M, target cash $40M, new stock $200M. How much new debt is needed?",
+     "q": "Uses: seller equity $850M, seller debt repaid $120M, fees $20M. Sources so far: buyer cash $150M, seller cash $40M, new stock $200M. How much new debt is needed?",
      "answer": 600,
      "tol": 0.5,
      "unit": "$M",
@@ -2228,7 +2228,7 @@
        0
       ],
       [
-       "Repaying the target's old bonds",
+       "Repaying the seller's old bonds",
        1
       ],
       [
@@ -2236,7 +2236,7 @@
        1
       ],
       [
-       "Excess cash on the target's balance sheet, spent at closing",
+       "Excess cash on the seller's balance sheet, spent at closing",
        0
       ],
       [
@@ -2248,7 +2248,7 @@
        2
       ],
       [
-       "Shares issued to the target's holders",
+       "Shares issued to the seller's holders",
        0
       ]
      ],
@@ -2257,14 +2257,14 @@
     {
      "t": "teach",
      "title": "Why goodwill exists",
-     "body": "At closing, the target's old equity is wiped off the books, since those shares are gone. But you paid far more than book equity. Without a fix, the balance sheet will not balance.\n\nAccounting rules say: first restate every asset and liability you can identify at **fair value**. Whatever price is left unexplained is **goodwill**: the workforce, the synergies, the overpayment.",
+     "body": "At closing, the seller's old equity is wiped off the books, since those shares are gone. But you paid far more than book equity. Without a fix, the balance sheet will not balance.\n\nAccounting rules say: first restate every asset and liability you can identify at **fair value**. Whatever price is left unexplained is **goodwill**: the workforce, the synergies, the overpayment.",
      "say": "Goodwill is the price paid minus the fair value of identifiable net assets."
     },
     {
      "t": "fill",
      "id": "merger-9-e4",
      "q": "Fill in the goodwill recipe.",
-     "text": "Purchase equity value minus the target's {{0}}, plus any {{1}} already on its books, minus asset {{2}}, plus new deferred tax {{3}} equals new goodwill.",
+     "text": "Purchase equity value minus the seller's {{0}}, plus any {{1}} already on its books, minus asset {{2}}, plus new deferred tax {{3}} equals new goodwill.",
      "answers": [
       "book equity",
       "old goodwill",
@@ -2341,7 +2341,7 @@
     {
      "t": "num",
      "id": "merger-9-e6",
-     "q": "Same deal, but the target's $900M of book equity includes $60M of old goodwill. New goodwill?",
+     "q": "Same deal, but the seller's $900M of book equity includes $60M of old goodwill. New goodwill?",
      "answer": 410,
      "tol": 0.5,
      "unit": "$M",
@@ -2354,7 +2354,7 @@
     {
      "t": "chain",
      "id": "merger-9-e7",
-     "q": "At closing, an appraiser finds the target's customer list is worth $40M more than first thought. Same price, 25% tax, stock purchase.",
+     "q": "At closing, an appraiser finds the seller's customer list is worth $40M more than first thought. Same price, 25% tax, stock purchase.",
      "links": [
       {
        "label": "Other intangible assets",
@@ -2610,20 +2610,20 @@
     },
     {
      "t": "teach",
-     "title": "What happens to the target's old deferred taxes?",
-     "body": "The classic interview answer: in a stock purchase, wipe out the target's existing DTAs and DTLs and create a new DTL on the write-ups.\n\nUnder current US rules it is more careful. Deferred taxes are **recomputed** from the new fair values and the target's old tax values, so real differences survive in the new number, and tax loss assets stay if they can be used. Give the simple answer, then add that nuance.",
+     "title": "What happens to the seller's old deferred taxes?",
+     "body": "The classic interview answer: in a stock purchase, wipe out the seller's existing DTAs and DTLs and create a new DTL on the write-ups.\n\nUnder current US rules it is more careful. Deferred taxes are **recomputed** from the new fair values and the seller's old tax values, so real differences survive in the new number, and tax loss assets stay if they can be used. Give the simple answer, then add that nuance.",
      "say": "Simple version: old deferred taxes go, a new DTL comes. Precise version: they are remeasured at closing."
     },
     {
      "t": "teach",
      "title": "Building the combined balance sheet",
-     "body": "Add the two balance sheets, then adjust:\n\n- Cash used: down\n- New debt: up, net of its financing fees\n- Stock issued: equity up\n- Target's equity: **eliminated**\n- PP&E, intangibles, goodwill: up\n- Old goodwill: out\n- New DTL: up\n- Deal advisory fees: expensed, so equity falls\n- Balances the two companies owe each other: cancelled",
-     "say": "Add line by line, swap out the target's equity, then book the funding, the write-ups, the goodwill and the DTL."
+     "body": "Add the two balance sheets, then adjust:\n\n- Cash used: down\n- New debt: up, net of its financing fees\n- Stock issued: equity up\n- Seller's equity: **eliminated**\n- PP&E, intangibles, goodwill: up\n- Old goodwill: out\n- New DTL: up\n- Deal advisory fees: expensed, so equity falls\n- Balances the two companies owe each other: cancelled",
+     "say": "Add line by line, swap out the seller's equity, then book the funding, the write-ups, the goodwill and the DTL."
     },
     {
      "t": "stmt",
      "id": "merger-10-e4",
-     "q": "Buyer pays $640M: $100M cash, $300M debt, $240M stock. It also pays $10M of advisory fees in cash. Target book equity is $400M (no old goodwill). Write-ups: PP&E $60M, intangibles $100M. Tax is 25%. Enter the closing adjustments to the simple sum of the two balance sheets.",
+     "q": "Buyer pays $640M: $100M cash, $300M debt, $240M stock. It also pays $10M of advisory fees in cash. Seller book equity is $400M (no old goodwill). Write-ups: PP&E $60M, intangibles $100M. Tax is 25%. Enter the closing adjustments to the simple sum of the two balance sheets.",
      "lines": [
       {
        "s": "BS",
@@ -2669,7 +2669,7 @@
       }
      ],
      "check": "Assets (-110 + 60 + 100 + 120 = 170) = L+E (300 + 40 - 170 = 170)",
-     "why": "Goodwill = 640 - 400 - 160 + 40 = $120M. Equity gains $240M of new stock, loses the target's $400M, and takes the $10M fee. (Fees shown with no tax effect, as deal advice is generally not deductible right away.)"
+     "why": "Goodwill = 640 - 400 - 160 + 40 = $120M. Equity gains $240M of new stock, loses the seller's $400M, and takes the $10M fee. (Fees shown with no tax effect, as deal advice is generally not deductible right away.)"
     },
     {
      "t": "multi",
@@ -2696,7 +2696,7 @@
     {
      "t": "stmt",
      "id": "merger-10-e6",
-     "q": "Buyer pays $90M cash for a target with assets of $260M and liabilities of $150M, all at fair value. No tax on the gain. Enter the changes to the buyer's balance sheet.",
+     "q": "Buyer pays $90M cash for a seller with assets of $260M and liabilities of $150M, all at fair value. No tax on the gain. Enter the changes to the buyer's balance sheet.",
      "lines": [
       {
        "s": "IS",
@@ -2762,7 +2762,7 @@
        "Price that no identifiable asset explains"
       ],
       [
-       "Elimination of the target's equity",
+       "Elimination of the seller's equity",
        "Its old shares no longer exist"
       ],
       [
@@ -2776,11 +2776,11 @@
      "t": "intern",
      "id": "merger-10-e8",
      "q": "Sam, a summer analyst, says this. What is the best reply?",
-     "claim": "The target has $50M of deferred revenue. I will write most of it off, because after a deal you can only keep the profit part.",
+     "claim": "The seller has $50M of deferred revenue. I will write most of it off, because after a deal you can only keep the profit part.",
      "choices": [
-      "Right, all of the target's liabilities are cut to the profit portion whenever there is a change of control",
+      "Right, all of the seller's liabilities are cut to the profit portion whenever there is a change of control",
       "No, deferred revenue is moved into goodwill at closing because it is not an identifiable liability",
-      "No, deferred revenue has to be recognized as income in full by the target on the day the deal closes",
+      "No, deferred revenue has to be recognized as income in full by the seller on the day the deal closes",
       "That is the old approach. US GAAP now generally carries these balances over with no haircut"
      ],
      "answer": 3,
@@ -2820,7 +2820,7 @@
     {
      "t": "num",
      "id": "merger-11-e2",
-     "q": "The buyer has 40,000 customers. You expect 5% to buy the target's $600 product each year, at a 40% margin after all costs. What is the yearly pre-tax benefit? Answer in $M to two decimals.",
+     "q": "The buyer has 40,000 customers. You expect 5% to buy the seller's $600 product each year, at a 40% margin after all costs. What is the yearly pre-tax benefit? Answer in $M to two decimals.",
      "answer": 0.48,
      "tol": 0.011,
      "unit": "$M",
@@ -2888,7 +2888,7 @@
      "q": "Which items lower combined pre-tax income in year one? Pick every one.",
      "choices": [
       "Amortization of the customer list created at closing",
-      "Interest saved because the target's old bonds were repaid",
+      "Interest saved because the seller's old bonds were repaid",
       "Interest given up on cash spent at closing",
       "Severance from closing an office",
       "Creation of goodwill"
@@ -3038,7 +3038,7 @@
       "Good, since every non-cash charge must be added back in full in a merger model and in a DCF",
       "Leave it as a cost. If you add it back, you must also model the extra shares it creates",
       "Move it to the financing section so that it lowers the debt balance instead of the cash balance",
-      "It should be added back twice, once for the buyer's staff and once for the target's staff"
+      "It should be added back twice, once for the buyer's staff and once for the seller's staff"
      ],
      "answer": 1,
      "why": "Counting it as a real cost and holding the share count flat is the simple, honest approach. Adding it back with no new shares makes the pay look free."
@@ -3079,13 +3079,13 @@
     {
      "t": "teach",
      "title": "Contribution analysis",
-     "body": "In a stock deal, ask: what does each side **bring**, and what does each side **own**?\n\nIf the target brings 30% of EBITDA and net income but its holders receive 38% of the company, the buyer looks generous. If they receive 22%, the target's board should complain.\n\nIt is built for mergers of equals and mostly-stock deals. In a cash deal, the target's holders own nothing after, so there is nothing to compare.",
+     "body": "In a stock deal, ask: what does each side **bring**, and what does each side **own**?\n\nIf the seller brings 30% of EBITDA and net income but its holders receive 38% of the company, the buyer looks generous. If they receive 22%, the seller's board should complain.\n\nIt is built for mergers of equals and mostly-stock deals. In a cash deal, the seller's holders own nothing after, so there is nothing to compare.",
      "visual": {
       "type": "table",
       "head": [
        "",
        "Buyer",
-       "Target"
+       "Seller"
       ],
       "rows": [
        [
@@ -3117,23 +3117,23 @@
      "id": "merger-12-e2",
      "q": "In that table, who has the better argument for changing the price?",
      "choices": [
-      "The target: it brings 33% to 38% of the profit and would own only 30%",
+      "The seller: it brings 33% to 38% of the profit and would own only 30%",
       "The buyer: it brings 75% of revenue and would own only 70%",
       "Neither: the split is within five points on every single line",
       "The buyer: ownership should follow revenue in a stock merger"
      ],
      "answer": 0,
-     "why": "Profit lines carry far more weight than revenue, because owners are paid from profit. The buyer will point to revenue, and the target should not accept it."
+     "why": "Profit lines carry far more weight than revenue, because owners are paid from profit. The buyer will point to revenue, and the seller should not accept it."
     },
     {
      "t": "num",
      "id": "merger-12-e3",
-     "q": "Combined enterprise value is $1,500M. The target contributes 35% of EBITDA and has $75M of net debt. The buyer has $175M of net debt. What ownership does the target deserve on EBITDA?",
+     "q": "Combined enterprise value is $1,500M. The seller contributes 35% of EBITDA and has $75M of net debt. The buyer has $175M of net debt. What ownership does the seller deserve on EBITDA?",
      "answer": 36.0,
      "tol": 0.3,
      "unit": "%",
      "steps": [
-      "Target EV = 35% x 1,500 = $525M, less 75 = $450M of equity",
+      "Seller EV = 35% x 1,500 = $525M, less 75 = $450M of equity",
       "Buyer EV = 65% x 1,500 = $975M, less 175 = $800M of equity",
       "450 / (450 + 800) = 36%"
      ],
@@ -3142,7 +3142,7 @@
     {
      "t": "teach",
      "title": "Value creation: premium versus synergies",
-     "body": "Here is the cleanest test. The buyer hands over a premium today and gets synergies later.\n\n**Value created for the buyer** = present value of synergies - premium - integration costs\n\nThis assumes the target was fairly priced before the bid. Without synergies, a premium simply moves money to the seller.",
+     "body": "Here is the cleanest test. The buyer hands over a premium today and gets synergies later.\n\n**Value created for the buyer** = present value of synergies - premium - integration costs\n\nThis assumes the seller was fairly priced before the bid. Without synergies, a premium simply moves money to the seller.",
      "visual": {
       "type": "formula",
       "text": "Buyer's value = PV of synergies - Premium paid - Integration cost"
@@ -3152,7 +3152,7 @@
     {
      "t": "num",
      "id": "merger-12-e4",
-     "q": "A target worth $500M is bought at a 30% premium. After-tax synergies are $20M a year forever, valued at 10%. Integration costs $30M today. What value does the buyer gain?",
+     "q": "A seller worth $500M is bought at a 30% premium. After-tax synergies are $20M a year forever, valued at 10%. Integration costs $30M today. What value does the buyer gain?",
      "answer": 20.0,
      "tol": 0.5,
      "unit": "$M",
@@ -3180,7 +3180,7 @@
     {
      "t": "num",
      "id": "merger-12-e6",
-     "q": "A target earns $60M of EBIT. You expect $20M of cost synergies. The price is $750M plus $50M of integration costs. Tax is 25%. What is the return on invested capital?",
+     "q": "A seller earns $60M of EBIT. You expect $20M of cost synergies. The price is $750M plus $50M of integration costs. Tax is 25%. What is the return on invested capital?",
      "answer": 7.5,
      "tol": 0.05,
      "unit": "%",
@@ -3206,7 +3206,7 @@
     {
      "t": "teach",
      "title": "IRR versus WACC",
-     "body": "Treat the deal as an investment: price out, cash flows in, a sale value at the end. If IRR beats the cost of capital **for that target's risk**, go ahead.\n\nIt is sound theory but less often shown to the public. It needs a long forecast and an exit price, and no CEO enjoys saying 'we may sell this in five years.'\n\nIt suits a sizable target with steady cash flows, bought by a much larger company.",
+     "body": "Treat the deal as an investment: price out, cash flows in, a sale value at the end. If IRR beats the cost of capital **for that seller's risk**, go ahead.\n\nIt is sound theory but less often shown to the public. It needs a long forecast and an exit price, and no CEO enjoys saying 'we may sell this in five years.'\n\nIt suits a sizable seller with steady cash flows, bought by a much larger company.",
      "say": "IRR against WACC is the right theory. It is hard to show because it needs an exit price."
     },
     {
@@ -3220,7 +3220,7 @@
       ],
       [
        "EPS accretion/dilution",
-       "Profitable listed buyer, sizable target"
+       "Profitable listed buyer, sizable seller"
       ],
       [
        "Cost per user and growth scenarios",
@@ -3386,12 +3386,12 @@
      "id": "merger-14-e2",
      "q": "A buyer issues its own shares and uses them to buy only two factories and a brand from the seller. This is an asset purchase.",
      "answer": true,
-     "why": "The label follows **what is bought**, not the currency. 'Stock purchase' means the target's shares changed hands, even if the buyer pays in cash."
+     "why": "The label follows **what is bought**, not the currency. 'Stock purchase' means the seller's shares changed hands, even if the buyer pays in cash."
     },
     {
      "t": "teach",
      "title": "338(h)(10): the hybrid",
-     "body": "Legally a stock purchase, but treated as an asset purchase **for US tax**. The buyer gets the whole company **and** the step-up.\n\nConditions: the buyer is a corporation getting at least **80%** within 12 months, both sides agree, and the target is an **S corporation** or a **subsidiary** of a US corporate group. A listed regular corporation does not qualify.\n\nThe seller usually already faces one layer of tax, which is why it may agree, for a price.",
+     "body": "Legally a stock purchase, but treated as an asset purchase **for US tax**. The buyer gets the whole company **and** the step-up.\n\nConditions: the buyer is a corporation getting at least **80%** within 12 months, both sides agree, and the seller is an **S corporation** or a **subsidiary** of a US corporate group. A listed regular corporation does not qualify.\n\nThe seller usually already faces one layer of tax, which is why it may agree, for a price.",
      "visual": {
       "type": "table",
       "head": [
@@ -3420,7 +3420,7 @@
         "No"
        ],
        [
-        "Target's NOLs",
+        "Seller's NOLs",
         "Limited use",
         "Stay with seller",
         "Lost to buyer"
@@ -3482,7 +3482,7 @@
     {
      "t": "teach",
      "title": "NOLs after a change of control",
-     "body": "Section 382 caps how much of a target's old losses the buyer can use each year.\n\n**Annual cap** = target's equity value x long-term tax-exempt rate (highest of the last three months).\n\nLosses from before 2018 expire after 20 years. Newer ones do not expire, but can offset only 80% of taxable income. If some will expire unused, write that part off at closing, together with its share of the DTA.",
+     "body": "Section 382 caps how much of a seller's old losses the buyer can use each year.\n\n**Annual cap** = seller's equity value x long-term tax-exempt rate (highest of the last three months).\n\nLosses from before 2018 expire after 20 years. Newer ones do not expire, but can offset only 80% of taxable income. If some will expire unused, write that part off at closing, together with its share of the DTA.",
      "visual": {
       "type": "formula",
       "text": "Annual NOL limit = Equity purchase price x Long-term tax-exempt rate"
@@ -3492,7 +3492,7 @@
     {
      "t": "num",
      "id": "merger-14-e5",
-     "q": "Stock purchase for $800M. The rate is 3.5%. The target has $150M of old NOLs that expire in 4 years. How much of the NOL balance must be written off at closing?",
+     "q": "Stock purchase for $800M. The rate is 3.5%. The seller has $150M of old NOLs that expire in 4 years. How much of the NOL balance must be written off at closing?",
      "answer": 38.0,
      "tol": 0.5,
      "unit": "$M",
@@ -3583,13 +3583,13 @@
     {
      "t": "teach",
      "title": "Mismatched calendars",
-     "body": "Always convert the target to the **buyer's fiscal year**. If your buyer ends in June and the target in December, the buyer's year is the second half of one target year plus the first half of the next.\n\nIf closing falls mid-period, roll both balance sheets forward to that date, and build a **stub period** to the next period end.\n\nStill quote accretion on the first **full** year. A stub tells investors little.",
+     "body": "Always convert the seller to the **buyer's fiscal year**. If your buyer ends in June and the seller in December, the buyer's year is the second half of one seller year plus the first half of the next.\n\nIf closing falls mid-period, roll both balance sheets forward to that date, and build a **stub period** to the next period end.\n\nStill quote accretion on the first **full** year. A stub tells investors little.",
      "say": "Use the buyer's fiscal year, add a stub, and judge accretion on the first full year."
     },
     {
      "t": "num",
      "id": "merger-14-e8",
-     "q": "The buyer's year ends June 30, 2027. The target's calendar-year revenue is $400M in 2026 and $460M in 2027, spread evenly. What target revenue goes into the buyer's fiscal 2027?",
+     "q": "The buyer's year ends June 30, 2027. The seller's calendar-year revenue is $400M in 2026 and $460M in 2027, spread evenly. What seller revenue goes into the buyer's fiscal 2027?",
      "answer": 430.0,
      "tol": 0.5,
      "unit": "$M",
@@ -3641,7 +3641,7 @@
      "choices": [
       "Add 100% of it. Control means full consolidation, and the outsiders' 40% of profit comes out near the bottom",
       "Right, revenue should always be weighted by the percentage of shares that the buyer has acquired",
-      "Add none of it, and show 60% of the target's net income as a single line instead",
+      "Add none of it, and show 60% of the seller's net income as a single line instead",
       "Add 100% of revenue but only 60% of costs, since the outsiders are responsible for the rest"
      ],
      "answer": 0,
@@ -3657,7 +3657,7 @@
     {
      "t": "predict",
      "id": "merger-13-e1",
-     "q": "A buyer at $60 offers $36 of its stock for each target share. How many buyer shares does each target share receive?",
+     "q": "A buyer at $60 offers $36 of its stock for each seller share. How many buyer shares does each seller share receive?",
      "min": 0,
      "max": 2,
      "step": 0.05,
@@ -3669,17 +3669,17 @@
     {
      "t": "teach",
      "title": "The exchange ratio",
-     "body": "**Exchange ratio** = offer price per target share / buyer's share price.\n\nAt 0.60, a target with 50M shares receives 30M new buyer shares. If the buyer already has 120M, the target's owners end up with 30 / 150 = **20%**.\n\nStock deals are quoted this way since shares, not dollars, change hands.",
+     "body": "**Exchange ratio** = offer price per seller share / buyer's share price.\n\nAt 0.60, a seller with 50M shares receives 30M new buyer shares. If the buyer already has 120M, the seller's owners end up with 30 / 150 = **20%**.\n\nStock deals are quoted this way since shares, not dollars, change hands.",
      "visual": {
       "type": "formula",
-      "text": "Exchange ratio = Offer price per target share / Buyer share price"
+      "text": "Exchange ratio = Offer price per seller share / Buyer share price"
      },
-     "say": "Exchange ratio is offer price over the buyer's share price: buyer shares per target share."
+     "say": "Exchange ratio is offer price over the buyer's share price: buyer shares per seller share."
     },
     {
      "t": "num",
      "id": "merger-13-e2",
-     "q": "A target has 80M shares. The buyer has 200M and offers 0.75 of a share for each. What share of the combined company do the target's holders own? One decimal.",
+     "q": "A seller has 80M shares. The buyer has 200M and offers 0.75 of a share for each. What share of the combined company do the seller's holders own? One decimal.",
      "answer": 23.0769,
      "tol": 0.1,
      "unit": "%",
@@ -3718,7 +3718,7 @@
     {
      "t": "num",
      "id": "merger-13-e3",
-     "q": "Under a floating ratio worth $36 per target share, the buyer's stock drops from $60 to $50. The target has 50M shares. How many new shares are issued?",
+     "q": "Under a floating ratio worth $36 per seller share, the buyer's stock drops from $60 to $50. The seller has 50M shares. How many new shares are issued?",
      "answer": 36.0,
      "tol": 0.05,
      "unit": "M shares",
@@ -3726,7 +3726,7 @@
       "New ratio = 36 / 50 = 0.72",
       "50M x 0.72 = 36M shares"
      ],
-     "why": "At $60 it was 30M. The buyer's owners absorb the fall through 6M extra shares, and the target's stake rises from 20.0% to 23.1%."
+     "why": "At $60 it was 30M. The buyer's owners absorb the fall through 6M extra shares, and the seller's stake rises from 20.0% to 23.1%."
     },
     {
      "t": "chain",
@@ -3744,7 +3744,7 @@
        "note": "The ratio is locked."
       },
       {
-       "label": "Value received per target share",
+       "label": "Value received per seller share",
        "choices": [
         "up",
         "down",
@@ -3754,7 +3754,7 @@
        "note": "0.60 x 50 = $30, down from $36."
       },
       {
-       "label": "Target holders' percentage ownership",
+       "label": "Seller holders' percentage ownership",
        "choices": [
         "up",
         "down",
@@ -3774,7 +3774,7 @@
        "note": "Accounting values the stock at closing, so less price means less goodwill."
       },
       {
-       "label": "Chance the target's holders vote no",
+       "label": "Chance the seller's holders vote no",
        "choices": [
         "up",
         "down",
@@ -3800,7 +3800,7 @@
       "head": [
        "Buyer price",
        "Ratio",
-       "Value per target share"
+       "Value per seller share"
       ],
       "rows": [
        [
@@ -3825,7 +3825,7 @@
     {
      "t": "num",
      "id": "merger-13-e5",
-     "q": "Same collar. The buyer closes at $48. How many buyer shares does each target share receive? Three decimals.",
+     "q": "Same collar. The buyer closes at $48. How many buyer shares does each seller share receive? Three decimals.",
      "answer": 0.675,
      "tol": 0.003,
      "unit": "x",
@@ -3882,7 +3882,7 @@
     {
      "t": "stmt",
      "id": "merger-13-e8",
-     "q": "A year later the target is struggling. The buyer cuts the earn-out liability from $40M to $20M. Ignore tax. Enter the changes.",
+     "q": "A year later the seller is struggling. The buyer cuts the earn-out liability from $40M to $20M. Ignore tax. Enter the changes.",
      "lines": [
       {
        "s": "IS",
@@ -3975,7 +3975,7 @@
        1
       ]
      ],
-     "why": "Collars and floating ratios handle the buyer's share price. Earn-outs handle doubt about the target's own future."
+     "why": "Collars and floating ratios handle the buyer's share price. Earn-outs handle doubt about the seller's own future."
     },
     {
      "t": "gen",
@@ -4039,11 +4039,11 @@
      ]
     }
    ],
-   "answer": "Because it thinks it will be better off after the deal than if it built the same thing itself. In financial terms, the price is less than the present value of the target's cash flows, which is the same as saying the IRR beats the buyer's WACC. That value usually comes from somewhere specific: cutting costs by combining operations, reaching new customers or regions, or adding products. And then there are softer reasons, such as getting a technology, taking out a rival early, or, honestly, a CEO's ego. Those are harder to put a number on, so I would test them more.",
+   "answer": "Because it thinks it will be better off after the deal than if it built the same thing itself. In financial terms, the price is less than the present value of the seller's cash flows, which is the same as saying the IRR beats the buyer's WACC. That value usually comes from somewhere specific: cutting costs by combining operations, reaching new customers or regions, or adding products. And then there are softer reasons, such as getting a technology, taking out a rival early, or, honestly, a CEO's ego. Those are harder to put a number on, so I would test them more.",
    "follow": [
     {
-     "q": "If the target is worth more than the price, why would its owners sell?",
-     "a": "They may value it lower on their own, need liquidity, or be unable to get the synergies. The target can be worth more to this buyer than to anyone else."
+     "q": "If the seller is worth more than the price, why would its owners sell?",
+     "a": "They may value it lower on their own, need liquidity, or be unable to get the synergies. The seller can be worth more to this buyer than to anyone else."
     },
     {
      "q": "Are the price test and the IRR test different?",
@@ -4067,13 +4067,14 @@
      ]
     },
     {
-     "p": "Value the target and compare with the price",
+     "p": "Value the seller and compare with the price",
      "k": [
       "value the target",
       "valuation",
       "dcf",
       "intrinsic",
-      "overpaying"
+      "overpaying",
+      "value the seller"
      ]
     },
     {
@@ -4105,7 +4106,7 @@
      ]
     }
    ],
-   "answer": "I would start with the strategic logic: does it bring customers, products, technology or cost savings that the buyer could not get more cheaply alone? Then the numbers. I would value the target with a DCF and comparables to see if we are overpaying, and compare the expected return, IRR or ROIC, with the cost of capital. If the buyer is public I would run EPS accretion and dilution, because the market will react to it. Finally I would ask what could go wrong: integration, culture, and how much leverage the combined company carries. I want the strategy and the numbers to agree.",
+   "answer": "I would start with the strategic logic: does it bring customers, products, technology or cost savings that the buyer could not get more cheaply alone? Then the numbers. I would value the seller with a DCF and comparables to see if we are overpaying, and compare the expected return, IRR or ROIC, with the cost of capital. If the buyer is public I would run EPS accretion and dilution, because the market will react to it. Finally I would ask what could go wrong: integration, culture, and how much leverage the combined company carries. I want the strategy and the numbers to agree.",
    "follow": [
     {
      "q": "What if the strategy is great but the deal is dilutive?",
@@ -4177,14 +4178,14 @@
      ]
     }
    ],
-   "answer": "First I project the buyer's and the target's financials. Then I set a purchase price and the mix of cash, debt and stock. A sources and uses table shows what the deal really costs, and a purchase price allocation gives me write-ups, the deferred tax liability and goodwill. Next I combine the balance sheets and then the income statements: add both, layer in synergies and new depreciation and amortization, take out lost interest on cash, and add interest on the new debt. I tax pre-tax income at the buyer's tax rate and divide by the buyer's existing shares plus the new shares. Last, I compare that EPS with the buyer's standalone EPS. If it is higher, the deal is accretive.",
+   "answer": "First I project the buyer's and the seller's financials. Then I set a purchase price and the mix of cash, debt and stock. A sources and uses table shows what the deal really costs, and a purchase price allocation gives me write-ups, the deferred tax liability and goodwill. Next I combine the balance sheets and then the income statements: add both, layer in synergies and new depreciation and amortization, take out lost interest on cash, and add interest on the new debt. I tax pre-tax income at the buyer's tax rate and divide by the buyer's existing shares plus the new shares. Last, I compare that EPS with the buyer's standalone EPS. If it is higher, the deal is accretive.",
    "follow": [
     {
      "q": "Why do you tax everything at the buyer's rate?",
-     "a": "The target becomes part of the buyer's group, so it is the standard simplification. A cross-border group would use a blended rate."
+     "a": "The seller becomes part of the buyer's group, so it is the standard simplification. A cross-border group would use a blended rate."
     },
     {
-     "q": "What happens to the target's shares?",
+     "q": "What happens to the seller's shares?",
      "a": "They are bought and cancelled, so only the buyer's old and new shares count."
     },
     {
@@ -4200,13 +4201,16 @@
    "topic": "Accretion and dilution",
    "points": [
     {
-     "p": "The target adds earnings",
+     "p": "The seller adds earnings",
      "k": [
       "targets earnings",
       "targets profit",
       "income it adds",
       "adds earnings",
-      "targets income"
+      "targets income",
+      "sellers earnings",
+      "sellers profit",
+      "sellers income"
      ]
     },
     {
@@ -4237,10 +4241,10 @@
      ]
     }
    ],
-   "answer": "It comes down to what the target adds against what the deal costs. The target's earnings come in. Against that, the buyer gives up interest on any cash it used, pays interest on new debt, and splits profit over any new shares. If the income it adds is more than those costs, EPS goes up and the deal is accretive. Say the target brings $80M of pre-tax income and the debt costs $55M a year with no new shares: net income rises, so EPS rises. If the interest were $95M, the deal would be dilutive.",
+   "answer": "It comes down to what the seller adds against what the deal costs. The seller's earnings come in. Against that, the buyer gives up interest on any cash it used, pays interest on new debt, and splits profit over any new shares. If the income it adds is more than those costs, EPS goes up and the deal is accretive. Say the seller brings $80M of pre-tax income and the debt costs $55M a year with no new shares: net income rises, so EPS rises. If the interest were $95M, the deal would be dilutive.",
    "follow": [
     {
-     "q": "Can a loss-making target be accretive?",
+     "q": "Can a loss-making seller be accretive?",
      "a": "Not without synergies. It adds negative earnings on top of the financing cost, so you need savings big enough to cover both."
     },
     {
@@ -4256,7 +4260,7 @@
    "topic": "Accretion and dilution",
    "points": [
     {
-     "p": "Compare weighted cost of acquisition with the target's yield",
+     "p": "Compare weighted cost of acquisition with the seller's yield",
      "k": [
       "weighted",
       "blended cost",
@@ -4284,14 +4288,15 @@
      ]
     },
     {
-     "p": "Target's yield is net income over purchase price, or one over purchase P/E",
+     "p": "Seller's yield is net income over purchase price, or one over purchase P/E",
      "k": [
       "targets yield",
       "earnings yield",
       "purchase p e",
       "over the purchase price",
       "yields",
-      "purchase pe"
+      "purchase pe",
+      "sellers yield"
      ]
     },
     {
@@ -4304,7 +4309,7 @@
      ]
     }
    ],
-   "answer": "I compare the blended cost of what the buyer is paying with, to the target's yield. The cost of cash is the interest rate it earned times one minus the tax rate. The cost of debt is the borrowing rate, also after tax. The cost of stock is one over the buyer's P/E. I weight those by the payment mix. The target's yield is its net income over the purchase price, so one over the purchase P/E, including the premium. If the weighted cost is lower than the yield, the deal is accretive. If it is an all-stock deal, I can just compare the two P/E multiples.",
+   "answer": "I compare the blended cost of what the buyer is paying with, to the seller's yield. The cost of cash is the interest rate it earned times one minus the tax rate. The cost of debt is the borrowing rate, also after tax. The cost of stock is one over the buyer's P/E. I weight those by the payment mix. The seller's yield is its net income over the purchase price, so one over the purchase P/E, including the premium. If the weighted cost is lower than the yield, the deal is accretive. If it is an all-stock deal, I can just compare the two P/E multiples.",
    "follow": [
     {
      "q": "When does this shortcut break?",
@@ -4377,7 +4382,7 @@
    "topic": "Purchase price",
    "points": [
     {
-     "p": "Public target: premium to the share price",
+     "p": "Public seller: premium to the share price",
      "k": [
       "premium",
       "above the share price",
@@ -4404,7 +4409,7 @@
      ]
     },
     {
-     "p": "Private target: a multiple such as EV/EBITDA",
+     "p": "Private seller: a multiple such as EV/EBITDA",
      "k": [
       "ebitda multiple",
       "multiple of ebitda",
@@ -4420,7 +4425,7 @@
      ]
     }
    ],
-   "answer": "It depends on whether the target is public. For a public company I start from the undisturbed share price and add a premium based on similar deals, often around 20% to 40%. Then I check the result with a DCF and comparable companies. If the price is far above what those support, I would tell the client to walk. For a private company there is no share price, so I usually apply a multiple of EBITDA, take off net debt to get to equity, and see if the owners would accept. Synergies raise the most a buyer can afford, but it should not hand all of them to the seller.",
+   "answer": "It depends on whether the seller is public. For a public company I start from the undisturbed share price and add a premium based on similar deals, often around 20% to 40%. Then I check the result with a DCF and comparable companies. If the price is far above what those support, I would tell the client to walk. For a private company there is no share price, so I usually apply a multiple of EBITDA, take off net debt to get to equity, and see if the owners would accept. Synergies raise the most a buyer can afford, but it should not hand all of them to the seller.",
    "follow": [
     {
      "q": "Your DCF says $18 but the stock trades at $27. What do you offer?",
@@ -4484,7 +4489,7 @@
    "answer": "Cash is normally the cheapest, because companies earn little on it after tax, and it is the quickest to close. The downside is less flexibility if something goes wrong. Debt costs more than cash but usually less than stock, partly because interest is deductible. It takes time to raise, adds leverage, and makes the next loan harder. Stock keeps cash in the company and carries no interest, but it dilutes existing owners and is often the most expensive in EPS terms. The exception is a buyer with a high P/E: at 60 times earnings, its stock costs under 2%, so it may be the cheapest choice.",
    "follow": [
     {
-     "q": "Which one does the target's board worry about most?",
+     "q": "Which one does the seller's board worry about most?",
      "a": "Stock, because the value can move before closing. The board has to form a view on the buyer's business too."
     },
     {
@@ -4517,10 +4522,11 @@
      ]
     },
     {
-     "p": "Include the target's EBITDA in debt capacity",
+     "p": "Include the seller's EBITDA in debt capacity",
      "k": [
       "combined ebitda",
-      "targets ebitda"
+      "targets ebitda",
+      "sellers ebitda"
      ]
     },
     {
@@ -4532,7 +4538,7 @@
      ]
     }
    ],
-   "answer": "It usually works from the cheapest source to the most expensive. First, spare cash, meaning the balance less the minimum the business needs. Second, debt, up to the point where Debt / EBITDA and interest coverage look like those of similar companies. I would use combined EBITDA, because the target's earnings help support the loan. Whatever is left is stock. There is no hard cap on stock, but few buyers will give up control, and many stop where the deal turns dilutive. If the buyer trades at a very high multiple, I would flip the order and consider stock earlier.",
+   "answer": "It usually works from the cheapest source to the most expensive. First, spare cash, meaning the balance less the minimum the business needs. Second, debt, up to the point where Debt / EBITDA and interest coverage look like those of similar companies. I would use combined EBITDA, because the seller's earnings help support the loan. Whatever is left is stock. There is no hard cap on stock, but few buyers will give up control, and many stop where the deal turns dilutive. If the buyer trades at a very high multiple, I would flip the order and consider stock earlier.",
    "follow": [
     {
      "q": "Why not lever up beyond peers?",
@@ -4644,8 +4650,8 @@
    "answer": "Cash costs the interest income the buyer gives up. Debt costs the interest expense on the new borrowing. For both, I multiply the rate by one minus the tax rate, because interest changes taxable income. So 4% on cash is 3% after a 25% tax rate, and 8% debt is 6%. Stock has no interest, but the new shares claim part of the earnings. So its cost in EPS terms is one over the buyer's P/E: a buyer at 16 times earnings has a cost of stock of 6.25%.",
    "follow": [
     {
-     "q": "Does the target's P/E affect the cost of stock?",
-     "a": "No. The cost depends on whose shares are issued, and those are the buyer's. The target's P/E sets the yield you get."
+     "q": "Does the seller's P/E affect the cost of stock?",
+     "a": "No. The cost depends on whose shares are issued, and those are the buyer's. The seller's P/E sets the yield you get."
     },
     {
      "q": "Which has the smallest effect on net income?",
@@ -4705,7 +4711,7 @@
     },
     {
      "q": "What if the cash earned nothing?",
-     "a": "Then the cost in the EPS math is zero, and almost any profitable target is accretive. It shows why EPS cannot measure value."
+     "a": "Then the cost in the EPS math is zero, and almost any profitable seller is accretive. It shows why EPS cannot measure value."
     }
    ]
   },
@@ -4757,7 +4763,7 @@
    "follow": [
     {
      "q": "So can a deal be accretive and still destroy value?",
-     "a": "Yes. At 4% the stock looks cheap in the EPS math, but shareholders still want 10%. A target yielding 6% passes one test and fails the other."
+     "a": "Yes. At 4% the stock looks cheap in the EPS math, but shareholders still want 10%. A seller yielding 6% passes one test and fails the other."
     },
     {
      "q": "When would the two be equal?",
@@ -4840,13 +4846,14 @@
      ]
     },
     {
-     "p": "Target tiny compared with the buyer",
+     "p": "Seller tiny compared with the buyer",
      "k": [
       "much larger",
       "much bigger",
       "far bigger",
       "tiny",
-      "small target"
+      "small target",
+      "small seller"
      ]
     },
     {
@@ -4874,7 +4881,7 @@
      ]
     }
    ],
-   "answer": "It matters little if the buyer is private, if it is losing money, or if the target is tiny next to it. A $300 billion company buying a $500 million one will not see its EPS move. In those cases I would look at the strategic case first. Then the return: IRR or ROIC against the cost of capital. I could value the buyer before and after the deal, per share, to see if it creates value. And in a stock deal, a contribution analysis compares what each side brings with what each side will own.",
+   "answer": "It matters little if the buyer is private, if it is losing money, or if the seller is tiny next to it. A $300 billion company buying a $500 million one will not see its EPS move. In those cases I would look at the strategic case first. Then the return: IRR or ROIC against the cost of capital. I could value the buyer before and after the deal, per share, to see if it creates value. And in a stock deal, a contribution analysis compares what each side brings with what each side will own.",
    "follow": [
     {
      "q": "Do private companies have EPS?",
@@ -4934,7 +4941,7 @@
      ]
     }
    ],
-   "answer": "In the model there is no real difference. There is always a buyer and a target for accounting purposes, and the steps are the same. In practice, people say merger when the two are similar in size, and acquisition when the buyer is much larger. That matters for payment. A company can seldom raise enough cash or debt to buy a peer its own size, so mergers are mostly done in stock. Then the debate shifts to ownership: who gets what share of the combined company, and who runs it. So a contribution analysis carries more weight.",
+   "answer": "In the model there is no real difference. There is always a buyer and a seller for accounting purposes, and the steps are the same. In practice, people say merger when the two are similar in size, and acquisition when the buyer is much larger. That matters for payment. A company can seldom raise enough cash or debt to buy a peer its own size, so mergers are mostly done in stock. Then the debate shifts to ownership: who gets what share of the combined company, and who runs it. So a contribution analysis carries more weight.",
    "follow": [
     {
      "q": "Is there really such a thing as a merger of equals?",
@@ -4988,7 +4995,7 @@
      ]
     }
    ],
-   "answer": "The biggest one is that they do not show risk. With cash earning 4%, almost any target under about 33 times earnings looks accretive in a cash deal, even a terrible one. Second, EPS is not cash flow. A deal can lift earnings and still drain cash. Third, EPS is not always meaningful, for example if the buyer is private or losing money. And finally, a model cannot see culture, or whether two management teams can work together, and those often decide if the deal works. So I would use it to screen and negotiate, not to make the decision.",
+   "answer": "The biggest one is that they do not show risk. With cash earning 4%, almost any seller under about 33 times earnings looks accretive in a cash deal, even a terrible one. Second, EPS is not cash flow. A deal can lift earnings and still drain cash. Third, EPS is not always meaningful, for example if the buyer is private or losing money. And finally, a model cannot see culture, or whether two management teams can work together, and those often decide if the deal works. So I would use it to screen and negotiate, not to make the decision.",
    "follow": [
     {
      "q": "How would you bring risk into the analysis?",
@@ -5111,7 +5118,7 @@
   },
   {
    "id": "merger-r20",
-   "q": "Walk me through the math. The buyer has 20M shares at $22 and net income of $20M. It buys a target for $280M, all in stock. The target earns $20M. Same tax rate. How accretive is it?",
+   "q": "Walk me through the math. The buyer has 20M shares at $22 and net income of $20M. It buys a seller for $280M, all in stock. The seller earns $20M. Same tax rate. How accretive is it?",
    "level": "basic",
    "topic": "Accretion and dilution",
    "points": [
@@ -5163,7 +5170,7 @@
   },
   {
    "id": "merger-r21",
-   "q": "The target costs 14x earnings and the buyer pays entirely with 8% debt. Tax is 25%. Is it accretive, and at what rate does it turn dilutive?",
+   "q": "The seller costs 14x earnings and the buyer pays entirely with 8% debt. Tax is 25%. Is it accretive, and at what rate does it turn dilutive?",
    "level": "basic",
    "topic": "Accretion and dilution",
    "points": [
@@ -5176,7 +5183,7 @@
      ]
     },
     {
-     "p": "Target's yield is 1/14, about 7.1%",
+     "p": "Seller's yield is 1/14, about 7.1%",
      "k": [
       "7.1%",
       "7.1 percent"
@@ -5200,21 +5207,21 @@
      ]
     }
    ],
-   "answer": "The after-tax cost of debt is 8% times 75%, so 6%. The target's yield is one over 14, about 7.1%. The cost is below the yield, so the deal is accretive. To find the breakeven, I set the after-tax rate equal to the yield and gross it up: 7.1% divided by 0.75 is about 9.5%. Any rate above that makes it dilutive.",
+   "answer": "The after-tax cost of debt is 8% times 75%, so 6%. The seller's yield is one over 14, about 7.1%. The cost is below the yield, so the deal is accretive. To find the breakeven, I set the after-tax rate equal to the yield and gross it up: 7.1% divided by 0.75 is about 9.5%. Any rate above that makes it dilutive.",
    "follow": [
     {
      "q": "Why divide by 0.75 instead of multiplying?",
      "a": "The yield is after tax and I want a pre-tax rate, so I reverse the tax shield."
     },
     {
-     "q": "What if the target cost 10x instead?",
+     "q": "What if the seller cost 10x instead?",
      "a": "The yield would be 10%, so the breakeven rate is 13.3%. That is high-yield territory, so a debt deal would almost surely be accretive."
     }
    ]
   },
   {
    "id": "merger-r22",
-   "q": "In an all-stock deal, a buyer worth $440M acquires a target for $280M. Neither has debt or cash. What are the combined equity value and enterprise value?",
+   "q": "In an all-stock deal, a buyer worth $440M acquires a seller for $280M. Neither has debt or cash. What are the combined equity value and enterprise value?",
    "level": "basic",
    "topic": "Equity value and EV",
    "points": [
@@ -5233,7 +5240,7 @@
      ]
     },
     {
-     "p": "Combined EV = buyer's EV plus target's purchase EV",
+     "p": "Combined EV = buyer's EV plus seller's purchase EV",
      "k": [
       "enterprise value",
       "both evs",
@@ -5250,7 +5257,7 @@
      ]
     }
    ],
-   "answer": "Both are $720M. Combined equity value is the buyer's equity value plus the stock issued in the deal, so $440M plus $280M. Combined enterprise value is the buyer's enterprise value plus the target's purchase enterprise value. With no debt or cash on either side, that is also 440 plus 280, or 720. If the buyer had paid with debt, equity value would have stayed at $440M, but enterprise value would still be $720M.",
+   "answer": "Both are $720M. Combined equity value is the buyer's equity value plus the stock issued in the deal, so $440M plus $280M. Combined enterprise value is the buyer's enterprise value plus the seller's purchase enterprise value. With no debt or cash on either side, that is also 440 plus 280, or 720. If the buyer had paid with debt, equity value would have stayed at $440M, but enterprise value would still be $720M.",
    "follow": [
     {
      "q": "What if investors think the buyer overpaid?",
@@ -5264,7 +5271,7 @@
   },
   {
    "id": "merger-r23",
-   "q": "A buyer at 25x pays 15x for a target. Without math, what combined P/E do you expect, and can you average the two?",
+   "q": "A buyer at 25x pays 15x for a seller. Without math, what combined P/E do you expect, and can you average the two?",
    "level": "advanced",
    "topic": "Equity value and EV",
    "points": [
@@ -5303,7 +5310,7 @@
      ]
     }
    ],
-   "answer": "If it is all stock, somewhere between 15 and 25 times, and closer to whichever company is bigger. If the buyer is much larger, I would say 22 to 24. I would not take a simple average, because that treats both as the same size. Even an earnings-weighted average only works for an all-stock deal. With cash or debt, the combined equity value does not include the target's price, and net income takes an interest hit. So the combined P/E can even fall outside the range.",
+   "answer": "If it is all stock, somewhere between 15 and 25 times, and closer to whichever company is bigger. If the buyer is much larger, I would say 22 to 24. I would not take a simple average, because that treats both as the same size. Even an earnings-weighted average only works for an all-stock deal. With cash or debt, the combined equity value does not include the seller's price, and net income takes an interest hit. So the combined P/E can even fall outside the range.",
    "follow": [
     {
      "q": "Give an example outside the range.",
@@ -5331,7 +5338,7 @@
      ]
     },
     {
-     "p": "Target is a smaller share of the total",
+     "p": "Seller is a smaller share of the total",
      "k": [
       "smaller share",
       "smaller part",
@@ -5358,7 +5365,7 @@
      ]
     }
    ],
-   "answer": "Less accretive, though still accretive. The direction depends on the P/E multiples, and those have not changed. But the target is now a smaller share of the combined earnings, so it moves the total less. Say the buyer trades at 24 times and pays 16. If it earns $20M and the target earns $15M, accretion is about 17%. Make the buyer three times larger, earning $60M, and it issues the same $240M of stock. EPS goes from $1.00 to 75 over 70, so about $1.07, or 7% accretion.",
+   "answer": "Less accretive, though still accretive. The direction depends on the P/E multiples, and those have not changed. But the seller is now a smaller share of the combined earnings, so it moves the total less. Say the buyer trades at 24 times and pays 16. If it earns $20M and the seller earns $15M, accretion is about 17%. Make the buyer three times larger, earning $60M, and it issues the same $240M of stock. EPS goes from $1.00 to 75 over 70, so about $1.07, or 7% accretion.",
    "follow": [
     {
      "q": "And the combined P/E?",
@@ -5372,7 +5379,7 @@
   },
   {
    "id": "merger-r25",
-   "q": "The buyer trades at 12x, borrows at 9%, earns 4% on cash and pays 25% tax. It buys a target at 17x with one third each of stock, debt and cash. Accretive?",
+   "q": "The buyer trades at 12x, borrows at 9%, earns 4% on cash and pays 25% tax. It buys a seller at 17x with one third each of stock, debt and cash. Accretive?",
    "level": "advanced",
    "topic": "Accretion and dilution",
    "points": [
@@ -5420,11 +5427,11 @@
      ]
     }
    ],
-   "answer": "I will price each source. Stock costs one over 12, about 8.3%. Debt is 9% times 75%, so 6.75%. Cash is 4% times 75%, so 3%. One third of each gives a weighted cost of about 6.0%. The target's yield at 17 times is one over 17, about 5.9%. The cost is slightly higher than the yield, so the deal is slightly dilutive. It is so close that a small amount of synergies, or a bit less stock, would turn it around.",
+   "answer": "I will price each source. Stock costs one over 12, about 8.3%. Debt is 9% times 75%, so 6.75%. Cash is 4% times 75%, so 3%. One third of each gives a weighted cost of about 6.0%. The seller's yield at 17 times is one over 17, about 5.9%. The cost is slightly higher than the yield, so the deal is slightly dilutive. It is so close that a small amount of synergies, or a bit less stock, would turn it around.",
    "follow": [
     {
      "q": "Which change helps most: less stock, less debt or less cash?",
-     "a": "Less stock, because at 8.3% it is the only source with a cost well above the target's yield. Swap it for cash or debt."
+     "a": "Less stock, because at 8.3% it is the only source with a cost well above the seller's yield. Swap it for cash or debt."
     },
     {
      "q": "Would you call this a bad deal?",
@@ -5434,7 +5441,7 @@
   },
   {
    "id": "merger-r26",
-   "q": "The buyer is worth $1,200M and earns $100M. It buys a target for $1,800M, all in stock, and the target earns $60M. What pre-tax synergies make the deal break even at a 25% tax rate?",
+   "q": "The buyer is worth $1,200M and earns $100M. It buys a seller for $1,800M, all in stock, and the seller earns $60M. What pre-tax synergies make the deal break even at a 25% tax rate?",
    "level": "advanced",
    "topic": "Accretion and dilution",
    "points": [
@@ -5448,7 +5455,7 @@
      ]
     },
     {
-     "p": "Target needs $150M of net income",
+     "p": "Seller needs $150M of net income",
      "k": [
       "150"
      ]
@@ -5468,11 +5475,11 @@
      ]
     }
    ],
-   "answer": "The buyer trades at 12 times: $1,200M over $100M. In an all-stock deal, breakeven means buying the target at 12 times as well. At a price of $1,800M, that takes $150M of net income. The target earns only $60M, so I need another $90M after tax. Divide by 75% and that is $120M of pre-tax synergies. For a target earning $60M, that is huge, so I would tell the client the price or the payment mix has to change.",
+   "answer": "The buyer trades at 12 times: $1,200M over $100M. In an all-stock deal, breakeven means buying the seller at 12 times as well. At a price of $1,800M, that takes $150M of net income. The seller earns only $60M, so I need another $90M after tax. Divide by 75% and that is $120M of pre-tax synergies. For a seller earning $60M, that is huge, so I would tell the client the price or the payment mix has to change.",
    "follow": [
     {
      "q": "What would you check about that $120M?",
-     "a": "Compare it with the target's total cost base. If it is more than about 10% of costs, I would be doubtful."
+     "a": "Compare it with the seller's total cost base. If it is more than about 10% of costs, I would be doubtful."
     },
     {
      "q": "Would synergies need to be higher if amortization were included?",
@@ -5482,7 +5489,7 @@
   },
   {
    "id": "merger-r27",
-   "q": "A buyer has a $1.2 billion market value, $60M of net income, $40M of cash, $120M of EBITDA and 2x Debt / EBITDA. Peers are at 4x. The target costs $500M, earns $40M of EBITDA and has no debt. How should it pay?",
+   "q": "A buyer has a $1.2 billion market value, $60M of net income, $40M of cash, $120M of EBITDA and 2x Debt / EBITDA. Peers are at 4x. The seller costs $500M, earns $40M of EBITDA and has no debt. How should it pay?",
    "level": "advanced",
    "topic": "Payment method",
    "points": [
@@ -5534,7 +5541,7 @@
      "a": "Only if cash flows are steady and the plan brings leverage down quickly. I would stress the downside case first."
     },
     {
-     "q": "How does the answer change if the target had $80M of debt?",
+     "q": "How does the answer change if the seller had $80M of debt?",
      "a": "If it stays in place, it uses up $80M of the capacity, so new debt falls to $320M and stock rises."
     }
    ]
@@ -5554,11 +5561,12 @@
      ]
     },
     {
-     "p": "Debt up to peer leverage, more with the target's EBITDA",
+     "p": "Debt up to peer leverage, more with the seller's EBITDA",
      "k": [
       "peer",
       "similar companies",
-      "targets ebitda"
+      "targets ebitda",
+      "sellers ebitda"
      ]
     },
     {
@@ -5578,21 +5586,21 @@
      ]
     }
    ],
-   "answer": "I would add up three sources and give a range. First, cash above the minimum. Second, new debt, up to the leverage similar companies carry, and more if the target brings EBITDA of its own. Third, stock. In theory a company could issue stock equal to its whole market value, but then its owners would be down to half. Say it is worth $600M, has $60M of spare cash and $80M of debt capacity. The theoretical limit is about $740M. A more realistic figure uses stock worth half the market value, so roughly $440M. I would stop earlier if the deal turns dilutive.",
+   "answer": "I would add up three sources and give a range. First, cash above the minimum. Second, new debt, up to the leverage similar companies carry, and more if the seller brings EBITDA of its own. Third, stock. In theory a company could issue stock equal to its whole market value, but then its owners would be down to half. Say it is worth $600M, has $60M of spare cash and $80M of debt capacity. The theoretical limit is about $740M. A more realistic figure uses stock worth half the market value, so roughly $440M. I would stop earlier if the deal turns dilutive.",
    "follow": [
     {
-     "q": "What single fact about the target would help most?",
+     "q": "What single fact about the seller would help most?",
      "a": "Its EBITDA and existing debt, since they change borrowing capacity directly."
     },
     {
      "q": "How do you find the point where stock makes it dilutive?",
-     "a": "Set the weighted cost of acquisition equal to the target's yield and solve for the percentage of stock."
+     "a": "Set the weighted cost of acquisition equal to the seller's yield and solve for the percentage of stock."
     }
    ]
   },
   {
    "id": "merger-r29",
-   "q": "A buyer with a $700M equity value and $850M enterprise value pays a $200M equity price, $260M enterprise value, for a target. What are the combined values?",
+   "q": "A buyer with a $700M equity value and $850M enterprise value pays a $200M equity price, $260M enterprise value, for a seller. What are the combined values?",
    "level": "basic",
    "topic": "Equity value and EV",
    "points": [
@@ -5632,7 +5640,7 @@
    "follow": [
     {
      "q": "Why doesn't new debt raise EV by itself?",
-     "a": "The debt pays for the target. The increase in EV comes from the business acquired, and the debt is just how that value is funded."
+     "a": "The debt pays for the seller. The increase in EV comes from the business acquired, and the debt is just how that value is funded."
     },
     {
      "q": "Which would you use to compare combined EV / EBITDA with peers?",
@@ -5683,7 +5691,7 @@
      ]
     }
    ],
-   "answer": "Combined equity value is the buyer's equity value plus the value of the stock issued. So the payment method matters: with no stock it stays the same, and in an all-stock deal it goes up by the full purchase equity value. Combined enterprise value is the buyer's enterprise value plus the target's purchase enterprise value, no matter how it is paid for. If the buyer uses cash or debt instead of stock, equity value is lower but net debt is higher by the same amount, so they cancel out.",
+   "answer": "Combined equity value is the buyer's equity value plus the value of the stock issued. So the payment method matters: with no stock it stays the same, and in an all-stock deal it goes up by the full purchase equity value. Combined enterprise value is the buyer's enterprise value plus the seller's purchase enterprise value, no matter how it is paid for. If the buyer uses cash or debt instead of stock, equity value is lower but net debt is higher by the same amount, so they cancel out.",
    "follow": [
     {
      "q": "Is this exactly true in practice?",
@@ -5691,13 +5699,13 @@
     },
     {
      "q": "What part of the rule surprises candidates?",
-     "a": "That the target's equity value is not added in a cash or debt deal."
+     "a": "That the seller's equity value is not added in a cash or debt deal."
     }
    ]
   },
   {
    "id": "merger-r31",
-   "q": "In an all-cash deal, does the target's equity value just disappear?",
+   "q": "In an all-cash deal, does the seller's equity value just disappear?",
    "level": "basic",
    "topic": "Equity value and EV",
    "points": [
@@ -5728,10 +5736,10 @@
      ]
     }
    ],
-   "answer": "No. It was swapped for the cash or debt that the buyer used. The target's owners gave up their shares and walked away with the money. The buyer issued no new stock, so its equity value stays the same, but its net debt is higher by the price it paid. You can see that nothing is lost by looking at enterprise value: it still includes both businesses in full.",
+   "answer": "No. It was swapped for the cash or debt that the buyer used. The seller's owners gave up their shares and walked away with the money. The buyer issued no new stock, so its equity value stays the same, but its net debt is higher by the price it paid. You can see that nothing is lost by looking at enterprise value: it still includes both businesses in full.",
    "follow": [
     {
-     "q": "Then who owns the target's future profits?",
+     "q": "Then who owns the seller's future profits?",
      "a": "The buyer's existing shareholders, all of them. That is why cash deals carry more upside and more risk for them."
     },
     {
@@ -5742,7 +5750,7 @@
   },
   {
    "id": "merger-r32",
-   "q": "The buyer has $800M of equity value, $1,000M of EV, $125M of EBITDA and $64M of net income. The target costs $280M of equity, $350M of EV, with $35M of EBITDA and $26M of net income. What are the combined multiples in an all-stock deal?",
+   "q": "The buyer has $800M of equity value, $1,000M of EV, $125M of EBITDA and $64M of net income. The seller costs $280M of equity, $350M of EV, with $35M of EBITDA and $26M of net income. What are the combined multiples in an all-stock deal?",
    "level": "advanced",
    "topic": "Equity value and EV",
    "points": [
@@ -5781,7 +5789,7 @@
    "follow": [
     {
      "q": "Check: what were the individual multiples?",
-     "a": "The buyer is at 8.0x and 12.5x. The target is at 10.0x and about 10.8x. So 8.4x and 12x both fit."
+     "a": "The buyer is at 8.0x and 12.5x. The seller is at 10.0x and about 10.8x. So 8.4x and 12x both fit."
     },
     {
      "q": "What would change with synergies?",
@@ -5901,7 +5909,7 @@
      ]
     }
    ],
-   "answer": "EV / EBITDA should land between the buyer's multiple and the target's purchase multiple, closer to the bigger company. A simple average treats a giant and a minnow as equals. The right way is to add the enterprise values, add the EBITDAs, and divide. That is the same as an average weighted by EBITDA. For P/E, the range rule works for an all-stock deal. With cash or debt it can break, because the interest cost and the missing stock change the top and the bottom by different amounts.",
+   "answer": "EV / EBITDA should land between the buyer's multiple and the seller's purchase multiple, closer to the bigger company. A simple average treats a giant and a minnow as equals. The right way is to add the enterprise values, add the EBITDAs, and divide. That is the same as an average weighted by EBITDA. For P/E, the range rule works for an all-stock deal. With cash or debt it can break, because the interest cost and the missing stock change the top and the bottom by different amounts.",
    "follow": [
     {
      "q": "A 9x company buys a 14x company with a quarter of its EBITDA. Combined multiple?",
@@ -5909,7 +5917,7 @@
     },
     {
      "q": "What does it mean if the market values the group above that blend?",
-     "a": "Investors expect synergies or see the target's growth deserving the buyer's multiple."
+     "a": "Investors expect synergies or see the seller's growth deserving the buyer's multiple."
     }
    ]
   },
@@ -6016,27 +6024,30 @@
   },
   {
    "id": "merger-r37",
-   "q": "Why isn't the real price of a deal exactly the target's equity value or its enterprise value?",
+   "q": "Why isn't the real price of a deal exactly the seller's equity value or its enterprise value?",
    "level": "basic",
    "topic": "Sources and uses",
    "points": [
     {
-     "p": "Depends on treatment of the target's debt",
+     "p": "Depends on treatment of the seller's debt",
      "k": [
       "repay",
       "assume",
       "refinanc",
       "target debt",
-      "targets debt"
+      "targets debt",
+      "seller debt",
+      "sellers debt"
      ]
     },
     {
-     "p": "Buyer can rarely use all the target's cash",
+     "p": "Buyer can rarely use all the seller's cash",
      "k": [
       "targets cash",
       "its cash",
       "all the cash",
-      "some of the cash"
+      "some of the cash",
+      "sellers cash"
      ]
     },
     {
@@ -6056,7 +6067,7 @@
      ]
     }
    ],
-   "answer": "At a minimum, the buyer pays for the shares, so purchase equity value is the starting point. Then it depends on the terms. If the buyer repays the target's debt with deal money, that adds to the cost. If the debt is assumed or replaced with new debt, no extra cash is needed. The target's cash can cut the bill, but the buyer can seldom use all of it, as the business needs some to run. Fees go on top. So the real cost is usually somewhere between equity value and enterprise value, and I would build a sources and uses table to find it.",
+   "answer": "At a minimum, the buyer pays for the shares, so purchase equity value is the starting point. Then it depends on the terms. If the buyer repays the seller's debt with deal money, that adds to the cost. If the debt is assumed or replaced with new debt, no extra cash is needed. The seller's cash can cut the bill, but the buyer can seldom use all of it, as the business needs some to run. Fees go on top. So the real cost is usually somewhere between equity value and enterprise value, and I would build a sources and uses table to find it.",
    "follow": [
     {
      "q": "What does 'including assumed debt' mean in a headline?",
@@ -6169,15 +6180,17 @@
      ]
     },
     {
-     "p": "Handles odd cases, such as target cash being used",
+     "p": "Handles odd cases, such as seller cash being used",
      "k": [
       "targets own cash",
       "targets cash",
-      "refinanc"
+      "refinanc",
+      "sellers own cash",
+      "sellers cash"
      ]
     }
    ],
-   "answer": "It shows what the buyer really pays, which neither purchase equity value nor enterprise value does. On the uses side I list the target's shares, any debt being repaid, and fees. On the sources side I list where the money comes from: buyer cash, new debt and stock. The two sides must equal each other. It also handles odd cases cleanly, such as the target's own cash being used in the deal, or old debt being replaced with new debt, which shows up on both sides.",
+   "answer": "It shows what the buyer really pays, which neither purchase equity value nor enterprise value does. On the uses side I list the seller's shares, any debt being repaid, and fees. On the sources side I list where the money comes from: buyer cash, new debt and stock. The two sides must equal each other. It also handles odd cases cleanly, such as the seller's own cash being used in the deal, or old debt being replaced with new debt, which shows up on both sides.",
    "follow": [
     {
      "q": "If uses are bigger than sources, what gives?",
@@ -6228,15 +6241,16 @@
      ]
     },
     {
-     "p": "Balance sheet must balance after target's equity is removed",
+     "p": "Balance sheet must balance after seller's equity is removed",
      "k": [
       "balance",
       "target s equity is removed",
-      "out of balance"
+      "out of balance",
+      "seller s equity is removed"
      ]
     }
    ],
-   "answer": "It explains where the purchase price went. Buyers normally pay far more than the target's book equity. At closing that equity is eliminated, so without an adjustment the balance sheet would not balance. The allocation marks assets and liabilities to fair value, creates intangible assets such as customer lists, and records a deferred tax liability on the write-ups. The part of the price that nothing explains is goodwill. It also matters for EPS, because the write-ups lead to new depreciation and amortization, while goodwill does not.",
+   "answer": "It explains where the purchase price went. Buyers normally pay far more than the seller's book equity. At closing that equity is eliminated, so without an adjustment the balance sheet would not balance. The allocation marks assets and liabilities to fair value, creates intangible assets such as customer lists, and records a deferred tax liability on the write-ups. The part of the price that nothing explains is goodwill. It also matters for EPS, because the write-ups lead to new depreciation and amortization, while goodwill does not.",
    "follow": [
     {
      "q": "Why does the split between intangibles and goodwill matter to a CEO?",
@@ -6314,7 +6328,7 @@
   },
   {
    "id": "merger-r42",
-   "q": "A buyer pays $750M in a stock purchase. The target has $420M of book equity and no goodwill. Write-ups on PP&E and intangibles are $160M in total, and tax is 25%. How much goodwill is created?",
+   "q": "A buyer pays $750M in a stock purchase. The seller has $420M of book equity and no goodwill. Write-ups on PP&E and intangibles are $160M in total, and tax is 25%. How much goodwill is created?",
    "level": "basic",
    "topic": "Goodwill",
    "points": [
@@ -6344,7 +6358,7 @@
      ]
     }
    ],
-   "answer": "Start with the price less book equity: 750 minus 420 is $330M that needs explaining. The write-ups explain $160M of it, which leaves $170M. Then I add the new deferred tax liability, 25% of 160, so $40 million, because a liability reduces the net assets acquired. That gives $210M of goodwill. If the target already had goodwill on its books, I would remove it from book equity first, and new goodwill would be higher by that amount.",
+   "answer": "Start with the price less book equity: 750 minus 420 is $330M that needs explaining. The write-ups explain $160M of it, which leaves $170M. Then I add the new deferred tax liability, 25% of 160, so $40 million, because a liability reduces the net assets acquired. That gives $210M of goodwill. If the seller already had goodwill on its books, I would remove it from book equity first, and new goodwill would be higher by that amount.",
    "follow": [
     {
      "q": "What if it were an asset purchase?",
@@ -6358,7 +6372,7 @@
   },
   {
    "id": "merger-r43",
-   "q": "What happens if the buyer pays less than the fair value of the target's net assets?",
+   "q": "What happens if the buyer pays less than the fair value of the seller's net assets?",
    "level": "advanced",
    "topic": "Goodwill",
    "points": [
@@ -6409,7 +6423,7 @@
   },
   {
    "id": "merger-r44",
-   "q": "A buyer pays $90 in cash for a target with $260 of assets and $150 of liabilities at fair value. Walk me through the statements.",
+   "q": "A buyer pays $90 in cash for a seller with $260 of assets and $150 of liabilities at fair value. Walk me through the statements.",
    "level": "advanced",
    "topic": "Goodwill",
    "points": [
@@ -6454,8 +6468,8 @@
      "a": "Net income rises by $15. If the $5 is paid in cash, cash is down $95 in total, assets are up $165, and liabilities plus equity are 150 + 15 = 165."
     },
     {
-     "q": "Where does the target's old equity go?",
-     "a": "It is eliminated. The buyer records the assets and liabilities, not the target's $110 of equity."
+     "q": "Where does the seller's old equity go?",
+     "a": "It is eliminated. The buyer records the assets and liabilities, not the seller's $110 of equity."
     }
    ]
   },
@@ -6474,12 +6488,14 @@
      ]
     },
     {
-     "p": "Eliminate the target's equity",
+     "p": "Eliminate the seller's equity",
      "k": [
       "eliminate",
       "wipe out",
       "remove the targets equity",
-      "write off the targets equity"
+      "write off the targets equity",
+      "remove the sellers equity",
+      "write off the sellers equity"
      ]
     },
     {
@@ -6516,7 +6532,7 @@
      ]
     }
    ],
-   "answer": "First, how it was funded: cash used goes down, new debt goes up, and stock issued goes into equity. Second, I eliminate the target's shareholders' equity. Third, the allocation: write up PP&E and intangibles, remove any old goodwill, add new goodwill, and record the new deferred tax liability. Fourth, fees. Advisory fees are expensed, so they lower equity, while financing fees are netted against the new debt. Finally, small items such as amounts the two companies owe each other. Older guides also cut deferred revenue, but US GAAP mostly ended that. Then I check that it balances.",
+   "answer": "First, how it was funded: cash used goes down, new debt goes up, and stock issued goes into equity. Second, I eliminate the seller's shareholders' equity. Third, the allocation: write up PP&E and intangibles, remove any old goodwill, add new goodwill, and record the new deferred tax liability. Fourth, fees. Advisory fees are expensed, so they lower equity, while financing fees are netted against the new debt. Finally, small items such as amounts the two companies owe each other. Older guides also cut deferred revenue, but US GAAP mostly ended that. Then I check that it balances.",
    "follow": [
     {
      "q": "It is off by exactly the DTL. What did you miss?",
@@ -6569,11 +6585,11 @@
      ]
     }
    ],
-   "answer": "For revenue, say the buyer has 40,000 customers and I think 5% will buy the target's $600 product. That is 2,000 customers and $1.2M of sales. But I only count the margin. At 40% after all costs, that adds about half a million dollars to pre-tax income. For costs, say the two companies have 12 offices and need only 9. If each costs $2.5M a year, that saves $7.5M before tax. I trust the second one more, because management controls its own offices, but not what customers buy.",
+   "answer": "For revenue, say the buyer has 40,000 customers and I think 5% will buy the seller's $600 product. That is 2,000 customers and $1.2M of sales. But I only count the margin. At 40% after all costs, that adds about half a million dollars to pre-tax income. For costs, say the two companies have 12 offices and need only 9. If each costs $2.5M a year, that saves $7.5M before tax. I trust the second one more, because management controls its own offices, but not what customers buy.",
    "follow": [
     {
      "q": "How would an outsider estimate cost synergies?",
-     "a": "As a percentage of the target's cost base, using announced synergies from past deals in the same industry."
+     "a": "As a percentage of the seller's cost base, using announced synergies from past deals in the same industry."
     },
     {
      "q": "Which would you pay for in the price?",
@@ -6629,7 +6645,7 @@
    "follow": [
     {
      "q": "How would you test a synergy number?",
-     "a": "Compare it to the target's total costs. If they claim 25% of the cost base and past deals got 5% to 10%, I would ask for a line-by-line list."
+     "a": "Compare it to the seller's total costs. If they claim 25% of the cost base and past deals got 5% to 10%, I would ask for a line-by-line list."
     },
     {
      "q": "Do you put integration costs in EPS?",
@@ -6799,7 +6815,7 @@
      "a": "You pretend employees were paid with nothing. Cash flow and debt paydown look too good."
     },
     {
-     "q": "How do unvested target awards get treated in a deal?",
+     "q": "How do unvested seller awards get treated in a deal?",
      "a": "They are often rolled into buyer awards. Part counts as purchase price, and the rest is an expense after closing."
     }
    ]
@@ -7006,7 +7022,7 @@
      ]
     },
     {
-     "p": "Target's NOLs lost to buyer",
+     "p": "Seller's NOLs lost to buyer",
      "k": [
       "nol",
       "tax losses",
@@ -7014,7 +7030,7 @@
      ]
     }
    ],
-   "answer": "It is a US tax election where the buyer purchases the stock, but for tax purposes it is treated as an asset purchase. The buyer gets the whole company, with its contracts in place, and also a tax step-up, so depreciation on write-ups and amortization of goodwill are deductible. There is no day-one deferred tax liability on those write-ups. The conditions are tight: the target has to be an S corporation or a subsidiary of a US group, a corporate buyer must acquire at least 80%, and both sides must agree. The buyer does not get the target's NOLs.",
+   "answer": "It is a US tax election where the buyer purchases the stock, but for tax purposes it is treated as an asset purchase. The buyer gets the whole company, with its contracts in place, and also a tax step-up, so depreciation on write-ups and amortization of goodwill are deductible. There is no day-one deferred tax liability on those write-ups. The conditions are tight: the seller has to be an S corporation or a subsidiary of a US group, a corporate buyer must acquire at least 80%, and both sides must agree. The buyer does not get the seller's NOLs.",
    "follow": [
     {
      "q": "Why would a seller agree?",
@@ -7028,7 +7044,7 @@
   },
   {
    "id": "merger-r55",
-   "q": "If a target has a very large NOL balance, which deal structure should the buyer use, and why?",
+   "q": "If a seller has a very large NOL balance, which deal structure should the buyer use, and why?",
    "level": "advanced",
    "topic": "NOLs",
    "points": [
@@ -7079,7 +7095,7 @@
   },
   {
    "id": "merger-r56",
-   "q": "A buyer pays $1,500M in a stock purchase. The target has $400M of NOLs that expire in 5 years. The long-term tax-exempt rates for the last three months were 3.0%, 3.4% and 3.2%. Tax is 25%. What happens to the NOLs?",
+   "q": "A buyer pays $1,500M in a stock purchase. The seller has $400M of NOLs that expire in 5 years. The long-term tax-exempt rates for the last three months were 3.0%, 3.4% and 3.2%. Tax is 25%. What happens to the NOLs?",
    "level": "advanced",
    "topic": "NOLs",
    "points": [
@@ -7134,7 +7150,7 @@
    "topic": "Earn-outs",
    "points": [
     {
-     "p": "They disagree on the target's future",
+     "p": "They disagree on the seller's future",
      "k": [
       "disagree",
       "different view",
@@ -7169,7 +7185,7 @@
      ]
     }
    ],
-   "answer": "Because they disagree about the target's future and can't settle on one price. Say the buyer expects 5% growth and thinks the company is worth $100M, while the founder expects 20% growth and wants $150M. An earn-out pays $100M up front and up to $50M later if the company hits a target, such as EBITDA in year two or a drug approval. It shifts the risk of the forecast to the seller. You see it mostly with private, tech and biotech companies, since public shareholders want their money at closing.",
+   "answer": "Because they disagree about the seller's future and can't settle on one price. Say the buyer expects 5% growth and thinks the company is worth $100M, while the founder expects 20% growth and wants $150M. An earn-out pays $100M up front and up to $50M later if the company hits a seller, such as EBITDA in year two or a drug approval. It shifts the risk of the forecast to the seller. You see it mostly with private, tech and biotech companies, since public shareholders want their money at closing.",
    "follow": [
     {
      "q": "What can go wrong with it?",
@@ -7183,7 +7199,7 @@
   },
   {
    "id": "merger-r58",
-   "q": "A buyer pays $900M in a stock purchase, plus an earn-out with a fair value of $70M. The target's book equity is $540M with no goodwill. Write-ups are $120M and tax is 25%. Walk me through the allocation.",
+   "q": "A buyer pays $900M in a stock purchase, plus an earn-out with a fair value of $70M. The seller's book equity is $540M with no goodwill. Write-ups are $120M and tax is 25%. Walk me through the allocation.",
    "level": "advanced",
    "topic": "Earn-outs",
    "points": [
@@ -7233,7 +7249,7 @@
   },
   {
    "id": "merger-r59",
-   "q": "The buyer cuts the value of an earn-out liability by $40M because the target is behind plan. Walk me through the three statements at a 25% tax rate.",
+   "q": "The buyer cuts the value of an earn-out liability by $40M because the seller is behind plan. Walk me through the three statements at a 25% tax rate.",
    "level": "advanced",
    "topic": "Earn-outs",
    "points": [
@@ -7277,7 +7293,7 @@
      "a": "Often not. In many stock deals the change is not taxable, so net income rises by the full $40M and cash does not move. I would state my assumption."
     },
     {
-     "q": "What if the target were ahead of plan instead?",
+     "q": "What if the seller were ahead of plan instead?",
      "a": "The liability goes up and the buyer books a loss, even though the business is doing well."
     }
    ]
@@ -7376,7 +7392,7 @@
      ]
     }
    ],
-   "answer": "With a fixed exchange ratio, the number of shares is set, for example 0.6 buyer shares for each target share. If the buyer's stock falls, the seller gets less value, but ownership stays the same. With a floating ratio, the dollar value is set, so if the stock falls, the buyer has to issue more shares. Buyers usually care about limiting dilution, so they often prefer fixed. But if a buyer is confident its stock will rise before closing, floating works better, because it would issue fewer shares. Sellers worried about the buyer's stock want floating.",
+   "answer": "With a fixed exchange ratio, the number of shares is set, for example 0.6 buyer shares for each seller share. If the buyer's stock falls, the seller gets less value, but ownership stays the same. With a floating ratio, the dollar value is set, so if the stock falls, the buyer has to issue more shares. Buyers usually care about limiting dilution, so they often prefer fixed. But if a buyer is confident its stock will rise before closing, floating works better, because it would issue fewer shares. Sellers worried about the buyer's stock want floating.",
    "follow": [
     {
      "q": "Buyer drops from $60 to $50 on a $36 floating deal. What is the new ratio?",
@@ -7532,7 +7548,7 @@
      ]
     }
    ],
-   "answer": "At 25% the buyer has influence but not control, so it uses the equity method, with no consolidation and no goodwill line. The stake costs $100M. On the asset side, cash falls by $50M and a new equity investment of $100M appears, so assets are up $50M. Debt is up $50M on the other side, so it balances. The income statement does not change on day one. After that, the buyer adds 25% of the target's net income to its own as one line, and reverses it on the cash flow statement except for dividends received. The investment grows with income and shrinks with dividends.",
+   "answer": "At 25% the buyer has influence but not control, so it uses the equity method, with no consolidation and no goodwill line. The stake costs $100M. On the asset side, cash falls by $50M and a new equity investment of $100M appears, so assets are up $50M. Debt is up $50M on the other side, so it balances. The income statement does not change on day one. After that, the buyer adds 25% of the seller's net income to its own as one line, and reverses it on the cash flow statement except for dividends received. The investment grows with income and shrinks with dividends.",
    "follow": [
     {
      "q": "What if the stake were only 8%?",
@@ -7540,7 +7556,7 @@
     },
     {
      "q": "Is EPS accretion useful for a minority stake?",
-     "a": "Not very. I would focus on whether the price of the stake makes sense against the target's value."
+     "a": "Not very. I would focus on whether the price of the stake makes sense against the seller's value."
     }
    ]
   },
@@ -7583,7 +7599,7 @@
      ]
     },
     {
-     "p": "Target's equity eliminated",
+     "p": "Seller's equity eliminated",
      "k": [
       "eliminate",
       "wipe out",
@@ -7591,7 +7607,7 @@
      ]
     }
    ],
-   "answer": "Now the buyer has control, so it must consolidate 100% of the target's statements, not 75%. It eliminates the target's equity and does a full purchase price allocation. Under US GAAP goodwill is based on the whole $400M value. The 25% it does not own is worth $100M, and shows up as a noncontrolling interest in equity. It paid $300M, so cash falls by $150M and debt rises by $150M. I can't give the goodwill number until I know the book equity and the write-ups, but once I add it, everything balances. Each year, 25% of the target's profit is taken out near the bottom.",
+   "answer": "Now the buyer has control, so it must consolidate 100% of the seller's statements, not 75%. It eliminates the seller's equity and does a full purchase price allocation. Under US GAAP goodwill is based on the whole $400M value. The 25% it does not own is worth $100M, and shows up as a noncontrolling interest in equity. It paid $300M, so cash falls by $150M and debt rises by $150M. I can't give the goodwill number until I know the book equity and the write-ups, but once I add it, everything balances. Each year, 25% of the seller's profit is taken out near the bottom.",
    "follow": [
     {
      "q": "What if the buyer already owned 20% before this?",
@@ -7599,7 +7615,7 @@
     },
     {
      "q": "How does the noncontrolling interest affect enterprise value?",
-     "a": "You add it. EBITDA includes 100% of the target, so EV has to include the outside owners' share too."
+     "a": "You add it. EBITDA includes 100% of the seller, so EV has to include the outside owners' share too."
     }
    ]
   },
@@ -7626,7 +7642,7 @@
      ]
     },
     {
-     "p": "Convert the target to the buyer's fiscal year",
+     "p": "Convert the seller to the buyer's fiscal year",
      "k": [
       "buyers fiscal year",
       "calendar"
@@ -7642,10 +7658,10 @@
      ]
     }
    ],
-   "answer": "Two fixes. For the calendar, I always use the buyer's fiscal year. If it ends in June and the target's ends in December, I add up the target's quarters from July to June so the periods match. For the date, I roll both balance sheets forward to August 15, and date the sources and uses and the purchase price allocation then too. Then I build a stub period from August 15 to the end of the quarter, usually by taking a share of that quarter's income and cash flow. You can't do that to a balance sheet. I would still quote accretion for the first full year, because a stub means little.",
+   "answer": "Two fixes. For the calendar, I always use the buyer's fiscal year. If it ends in June and the seller's ends in December, I add up the seller's quarters from July to June so the periods match. For the date, I roll both balance sheets forward to August 15, and date the sources and uses and the purchase price allocation then too. Then I build a stub period from August 15 to the end of the quarter, usually by taking a share of that quarter's income and cash flow. You can't do that to a balance sheet. I would still quote accretion for the first full year, because a stub means little.",
    "follow": [
     {
-     "q": "Why does the target not keep its own fiscal year?",
+     "q": "Why does the seller not keep its own fiscal year?",
      "a": "It becomes part of the buyer's reports, so everything has to cover the same months."
     },
     {
@@ -7693,11 +7709,11 @@
      ]
     }
    ],
-   "answer": "It compares what each company brings to the combined group with what its shareholders will own. If the target contributes 35% of EBITDA and net income but its holders get only 28%, its board can argue for a higher price. It is most useful in all-stock deals and mergers of equals, because every change in price moves ownership. In a cash deal, the target's holders own nothing afterward, so it means little. I would focus on profit metrics over revenue, and adjust the EBITDA result for each side's net debt before comparing it with ownership.",
+   "answer": "It compares what each company brings to the combined group with what its shareholders will own. If the seller contributes 35% of EBITDA and net income but its holders get only 28%, its board can argue for a higher price. It is most useful in all-stock deals and mergers of equals, because every change in price moves ownership. In a cash deal, the seller's holders own nothing afterward, so it means little. I would focus on profit metrics over revenue, and adjust the EBITDA result for each side's net debt before comparing it with ownership.",
    "follow": [
     {
      "q": "A buyer contributes 70% of net income and will own 62%. What does that say?",
-     "a": "On this measure it is overpaying, unless its growth is slower or the target brings large synergies."
+     "a": "On this measure it is overpaying, unless its growth is slower or the seller brings large synergies."
     },
     {
      "q": "Why does revenue get less weight?",
@@ -7748,7 +7764,7 @@
      ]
     }
    ],
-   "answer": "Yes, and it happens often. Accretion only says that the target's earnings yield beats the cost of the financing. Debt at 5% after tax is cheap, so buying something at a 6% yield lifts EPS. But if the return on invested capital is 6 or 7% and the cost of capital is 9%, the deal destroys value. The added debt also makes the shares riskier. A second test is the premium: if the buyer pays a $150M premium for synergies with a present value of $120M, it has handed over $30M of its owners' money.",
+   "answer": "Yes, and it happens often. Accretion only says that the seller's earnings yield beats the cost of the financing. Debt at 5% after tax is cheap, so buying something at a 6% yield lifts EPS. But if the return on invested capital is 6 or 7% and the cost of capital is 9%, the deal destroys value. The added debt also makes the shares riskier. A second test is the premium: if the buyer pays a $150M premium for synergies with a present value of $120M, it has handed over $30M of its owners' money.",
    "follow": [
     {
      "q": "Can the reverse happen, dilutive but good?",
@@ -7812,7 +7828,7 @@
    "follow": [
     {
      "q": "How is the buy side different?",
-     "a": "You are searching for targets instead of buyers, and you help with valuation, diligence and financing."
+     "a": "You are searching for sellers instead of buyers, and you help with valuation, diligence and financing."
     },
     {
      "q": "Why not contact every possible buyer?",
@@ -7860,7 +7876,7 @@
      ]
     }
    ],
-   "answer": "In a merger with a vote, the two boards negotiate an agreement, and the target's shareholders vote on it at a meeting. In a tender offer, the buyer makes its offer straight to the shareholders, and each one decides whether to hand in shares. It has a minimum condition, so if fewer than, say, a majority come in, the buyer does not have to pay. Tender offers can be faster, since there is no meeting, so friendly buyers use them too. They are also the route for hostile bids, when the board will not talk.",
+   "answer": "In a merger with a vote, the two boards negotiate an agreement, and the seller's shareholders vote on it at a meeting. In a tender offer, the buyer makes its offer straight to the shareholders, and each one decides whether to hand in shares. It has a minimum condition, so if fewer than, say, a majority come in, the buyer does not have to pay. Tender offers can be faster, since there is no meeting, so friendly buyers use them too. They are also the route for hostile bids, when the board will not talk.",
    "follow": [
     {
      "q": "When is a vote just as good?",
@@ -7922,11 +7938,11 @@
      ]
     }
    ],
-   "answer": "Usually one of five things. Price: the seller remembers last year's high. Time: diligence drags on, momentum fades, and something changes. Terms: how long the founders must stay, or the representations and warranties. Ego: two CEOs both want to run the combined company. And outside events: regulators object, or the target suffers a material adverse change. That last one is a very high bar. In Akorn and Fresenius, in 2018, the Delaware court let a buyer walk for that reason for the first time. Most talks end before signing. Once a deal is announced, it usually closes.",
+   "answer": "Usually one of five things. Price: the seller remembers last year's high. Time: diligence drags on, momentum fades, and something changes. Terms: how long the founders must stay, or the representations and warranties. Ego: two CEOs both want to run the combined company. And outside events: regulators object, or the seller suffers a material adverse change. That last one is a very high bar. In Akorn and Fresenius, in 2018, the Delaware court let a buyer walk for that reason for the first time. Most talks end before signing. Once a deal is announced, it usually closes.",
    "follow": [
     {
      "q": "Does a recession count as a material adverse change?",
-     "a": "Normally no. General market conditions are carved out unless the target is hit far worse than its peers."
+     "a": "Normally no. General market conditions are carved out unless the seller is hit far worse than its peers."
     },
     {
      "q": "What protects a seller if regulators block it?",
@@ -7997,14 +8013,14 @@
   },
   {
    "term": "Control premium",
-   "def": "The amount paid above the target's undisturbed share price to win control."
+   "def": "The amount paid above the seller's undisturbed share price to win control."
   },
   {
    "term": "Purchase equity value",
-   "def": "Offer price times the target's diluted shares. The starting point for what a buyer pays."
+   "def": "Offer price times the seller's diluted shares. The starting point for what a buyer pays."
   },
   {
-   "term": "Yield (target)",
+   "term": "Yield of Seller",
    "def": "Net income divided by the purchase price. One over the purchase P/E."
   },
   {
@@ -8029,7 +8045,7 @@
   },
   {
    "term": "Purchase price allocation (PPA)",
-   "def": "Assigning the price paid to the target's assets and liabilities at fair value, with goodwill as the remainder."
+   "def": "Assigning the price paid to the seller's assets and liabilities at fair value, with goodwill as the remainder."
   },
   {
    "term": "Goodwill",
@@ -8057,7 +8073,7 @@
   },
   {
    "term": "Exchange ratio",
-   "def": "The number of buyer shares given for each target share."
+   "def": "The number of buyer shares given for each seller share."
   },
   {
    "term": "Fixed exchange ratio",
@@ -8073,15 +8089,15 @@
   },
   {
    "term": "Earn-out",
-   "def": "Part of the price that is paid later only if the target reaches agreed goals."
+   "def": "Part of the price that is paid later only if the seller reaches agreed goals."
   },
   {
    "term": "Contingent value right (CVR)",
-   "def": "A security that pays target shareholders extra if a stated event happens. The public company version of an earn-out."
+   "def": "A security that pays seller shareholders extra if a stated event happens. The public company version of an earn-out."
   },
   {
    "term": "Stock purchase",
-   "def": "Buying the target's shares and therefore the whole legal company. It does not mean paying with stock."
+   "def": "Buying the seller's shares and therefore the whole legal company. It does not mean paying with stock."
   },
   {
    "term": "Asset purchase",
@@ -8089,7 +8105,7 @@
   },
   {
    "term": "338(h)(10) election",
-   "def": "A US election to tax a purchase of shares as if it were a purchase of assets. Only certain targets qualify."
+   "def": "A US election to tax a purchase of shares as if it were a purchase of assets. Only certain sellers qualify."
   },
   {
    "term": "Net operating loss (NOL)",
@@ -8097,7 +8113,7 @@
   },
   {
    "term": "Section 382",
-   "def": "The US rule that caps yearly use of a target's old NOLs after an ownership change."
+   "def": "The US rule that caps yearly use of a seller's old NOLs after an ownership change."
   },
   {
    "term": "Equity method",
@@ -8117,7 +8133,7 @@
   },
   {
    "term": "Material adverse change (MAC)",
-   "def": "A severe, lasting decline in the target that can let the buyer walk away before closing."
+   "def": "A severe, lasting decline in the seller that can let the buyer walk away before closing."
   },
   {
    "term": "CIM",
@@ -8126,6 +8142,14 @@
   {
    "term": "Pro forma or adjusted EPS",
    "def": "EPS with certain deal charges added back. There is no standard definition."
+  },
+  {
+   "term": "Buyer (acquirer)",
+   "def": "The company making the purchase."
+  },
+  {
+   "term": "Seller (target)",
+   "def": "The company being bought. In interviews you will hear both words."
   }
  ],
  "formulas": [
@@ -8145,23 +8169,23 @@
    "note": "Not the CAPM cost of equity."
   },
   {
-   "name": "Target's yield",
+   "name": "Seller's yield",
    "formula": "Net income / Purchase equity value",
    "note": "Include the premium in the price."
   },
   {
    "name": "Accretion test",
-   "formula": "Weighted cost of acquisition < Target's yield",
+   "formula": "Weighted cost of acquisition < Seller's yield",
    "note": "Before synergies and new amortization."
   },
   {
    "name": "New shares issued",
    "formula": "Stock portion of price / Buyer's share price",
-   "note": "Never the target's share price."
+   "note": "Never the seller's share price."
   },
   {
    "name": "Combined EPS",
-   "formula": "(Buyer + Target pre-tax income - Lost interest - New interest + Synergies - New D&A) x (1 - Tax rate) / (Buyer shares + New shares)",
+   "formula": "(Buyer + Seller pre-tax income - Lost interest - New interest + Synergies - New D&A) x (1 - Tax rate) / (Buyer shares + New shares)",
    "note": "Uses the buyer's tax rate."
   },
   {
@@ -8171,12 +8195,12 @@
   },
   {
    "name": "Breakeven debt rate",
-   "formula": "Target's yield / (1 - Tax rate)",
+   "formula": "Seller's yield / (1 - Tax rate)",
    "note": "For a 100% debt deal."
   },
   {
    "name": "Pre-tax synergies to break even (all stock)",
-   "formula": "(Price / Buyer's P/E - Target net income) / (1 - Tax rate)",
+   "formula": "(Price / Buyer's P/E - Seller net income) / (1 - Tax rate)",
    "note": "If the result is negative, the deal is already accretive."
   },
   {
@@ -8186,7 +8210,7 @@
   },
   {
    "name": "Combined enterprise value",
-   "formula": "Buyer's EV + Target's purchase EV",
+   "formula": "Buyer's EV + Seller's purchase EV",
    "note": "Does not depend on the payment method."
   },
   {
@@ -8202,17 +8226,17 @@
   {
    "name": "Value created for the buyer",
    "formula": "PV of synergies - Premium - Integration costs",
-   "note": "Assumes the target was fairly priced before the bid."
+   "note": "Assumes the seller was fairly priced before the bid."
   },
   {
    "name": "Deal ROIC",
-   "formula": "(Target EBIT + Synergies) x (1 - Tax rate) / (Purchase price + Integration costs)",
+   "formula": "(Seller EBIT + Synergies) x (1 - Tax rate) / (Purchase price + Integration costs)",
    "note": "Use enterprise value for the price. Compare with the cost of capital."
   },
   {
    "name": "Exchange ratio",
-   "formula": "Offer price per target share / Buyer share price",
-   "note": "Buyer shares per target share."
+   "formula": "Offer price per seller share / Buyer share price",
+   "note": "Buyer shares per seller share."
   },
   {
    "name": "Annual NOL limit",

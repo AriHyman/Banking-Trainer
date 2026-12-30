@@ -29,7 +29,7 @@
   "B9": "5%",
   "A10": "Working capital, % of revenue",
   "B10": "10%",
-  "A11": "Terminal growth",
+  "A11": "Terminal FCF growth",
   "B11": "2.5%",
   "A12": "Exit EV / EBITDA",
   "B12": "9.0",
@@ -199,7 +199,7 @@
    "f": "=(G22+G24)*B12",
    "title": "Terminal value, multiple method",
    "teach": "Another way: assume someone buys it in year 5 at a market multiple. Rebuild EBITDA from EBIT plus D&A.",
-   "do": "final year EBITDA times the exit multiple.",
+   "do": "final year EBITDA times the terminal multiple.",
    "hint": "(G22 + G24) times B12.",
    "why": "Two methods, two numbers. Next you find out whether they agree.",
    "fmt": "n0"
@@ -280,7 +280,7 @@
   "text": "You built a DCF from CAPM to share price, with two terminal values that check each other.",
   "say": "I project unlevered free cash flow, discount it at WACC, add a terminal value, and that gives enterprise value. Then I subtract net debt and divide by diluted shares.",
   "play": [
-   "Raise terminal growth from 2.5% to 3.5%. How much of the price came from one point of growth?",
+   "Raise terminal FCF growth from 2.5% to 3.5%. How much of the price came from one point of growth?",
    "Take beta from 1.2 to 1.5. Follow the change through three cells.",
    "Set capex equal to D&A. Which way does value move?"
   ]

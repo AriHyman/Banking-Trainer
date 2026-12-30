@@ -10150,6 +10150,10 @@
   {
    "term": "Reverse factoring",
    "def": "A bank pays suppliers early and the company repays the bank later. Can hide debt-like obligations."
+  },
+  {
+   "term": "Change in working capital",
+   "def": "The cash flow statement line for movements in operating assets and liabilities. It is negative when working capital uses cash."
   }
  ],
  "formulas": [

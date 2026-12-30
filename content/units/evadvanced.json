@@ -37,7 +37,7 @@
       "rows": [
        [
         "Equity value",
-        "All, core and non-core",
+        "All, core-business and non-core-business",
         "Common shareholders"
        ],
        [
@@ -126,8 +126,8 @@
     {
      "t": "teach",
      "title": "The bridge explains itself",
-     "body": "Going from equity value to enterprise value you change both answers:\n\n- Drop from *all assets* to *core assets*: **subtract** the non-core ones.\n- Widen from *shareholders* to *all investors*: **add** the other groups.\n\nThat is the whole reason for every plus and minus.",
-     "say": "Subtract non-core assets. Add other investor groups."
+     "body": "Going from equity value to enterprise value you change both answers:\n\n- Drop from *all assets* to *core-business assets*: **subtract** the non-core ones.\n- Widen from *shareholders* to *all investors*: **add** the other groups.\n\nThat is the whole reason for every plus and minus.",
+     "say": "Subtract non-core-business assets. Add other investor groups."
     },
     {
      "t": "teach",
@@ -521,7 +521,7 @@
        1
       ],
       [
-       "Redeem maturing bonds at face value",
+       "Redeem maturing bonds at par value",
        1
       ],
       [
@@ -747,7 +747,7 @@
      "t": "teach",
      "title": "Spending cash on assets",
      "body": "Equity value does not care *which* asset you hold, only the total. Enterprise value does care.\n\n- Cash into a **core** asset (factory, whole company): EV rises, equity value flat.\n- Cash into a **non-core** asset (short-term bonds): neither moves.\n\nWe assume the asset is worth what you paid.",
-     "say": "Turn cash into a core asset and enterprise value rises."
+     "say": "Turn cash into a core-business asset and enterprise value rises."
     },
     {
      "t": "num",
@@ -797,7 +797,7 @@
        0
       ]
      ],
-     "why": "The stock issue alone does nothing to EV. After that, ask only whether the cash became a core asset."
+     "why": "The stock issue alone does nothing to EV. After that, ask only whether the cash became a core-business asset."
     },
     {
      "t": "teach",
@@ -837,7 +837,7 @@
         "no change"
        ],
        "answer": 0,
-       "note": "A core asset was bought: +$200M."
+       "note": "A core-business asset was bought: +$200M."
       },
       {
        "label": "EV / EBITDA on the old EBITDA",
@@ -881,7 +881,7 @@
       "EBITDA after: 100",
       "1,400 / 100 = 14.0x"
      ],
-     "why": "EV falls because a core asset became cash, but the multiple rises because the piece sold had a low one. That is part of why companies shed weak divisions."
+     "why": "EV falls because a core-business asset became cash, but the multiple rises because the piece sold had a low one. That is part of why companies shed weak divisions."
     },
     {
      "t": "intern",
@@ -2163,7 +2163,7 @@
      "q": "You find an odd line on a balance sheet. Put your checks in a sensible order.",
      "items": [
       "Read the note to see what is really in it",
-      "Ask whether it is long-term funding or a non-core asset",
+      "Ask whether it is long-term funding or a non-core-business asset",
       "Check whether your metric already includes its cost or income",
       "Estimate its market value, after tax if that applies",
       "Treat it the same way for every company in the set"
@@ -2182,12 +2182,12 @@
   {
    "id": "evadvanced-11",
    "title": "Owning pieces of other companies",
-   "goal": "Adjust for associates and subsidiaries precisely, and spot when the market gets the pieces wrong.",
+   "goal": "Adjust for associate companies and subsidiaries precisely, and spot when the market gets the pieces wrong.",
    "steps": [
     {
      "t": "teach",
      "title": "Ownership decides the accounting",
-     "body": "- **Under about 20%**: a simple investment.\n- **About 20% to 50%**: an *associate*. One line near the bottom of the income statement shows your share of its profit.\n- **Over 50%**: a *subsidiary*. You report 100% of it, line by line.\n\nThe legal test is influence or control, not an exact number. But these cut-offs are what interviewers expect."
+     "body": "- **Under about 20%**: a simple investment.\n- **About 20% to 50%**: an *associate company*. One line near the bottom of the income statement shows your share of its profit.\n- **Over 50%**: a *subsidiary*. You report 100% of it, line by line.\n\nThe legal test is influence or control, not an exact number. But these cut-offs are what interviewers expect."
     },
     {
      "t": "chain",
@@ -2222,7 +2222,7 @@
         "no change"
        ],
        "answer": 1,
-       "note": "The stake is no longer an associate."
+       "note": "The stake is no longer an associate company."
       },
       {
        "label": "Noncontrolling interest in the bridge",
@@ -2240,13 +2240,13 @@
     {
      "t": "num",
      "id": "evadvanced-11-e2",
-     "q": "A parent has $900M of equity value, $300M of debt and $100M of cash. It owns 60% of a subsidiary worth $500M and 40% of an associate worth $250M. What is enterprise value?",
+     "q": "A parent has $900M of equity value, $300M of debt and $100M of cash. It owns 60% of a subsidiary worth $500M and 40% of an associate company worth $250M. What is enterprise value?",
      "answer": 1200,
      "tol": 0.5,
      "unit": "$M",
      "steps": [
       "Noncontrolling interest: 40% x 500 = 200, add",
-      "Associate stake: 40% x 250 = 100, subtract",
+      "Associate company stake: 40% x 250 = 100, subtract",
       "900 + 300 - 100 + 200 - 100 = 1,200"
      ],
      "why": "Both percentages are 40%, but for opposite reasons. In one case it is what you do *not* own, in the other what you do."
@@ -2254,7 +2254,7 @@
     {
      "t": "num",
      "id": "evadvanced-11-e3",
-     "q": "The same parent reports $150M of EBITDA, which includes all of the subsidiary and none of the associate. What is the correct EV / EBITDA?",
+     "q": "The same parent reports $150M of EBITDA, which includes all of the subsidiary and none of the associate company. What is the correct EV / EBITDA?",
      "answer": 8,
      "tol": 0.01,
      "unit": "x",
@@ -2266,12 +2266,12 @@
     {
      "t": "teach",
      "title": "Why not fix EBITDA instead?",
-     "body": "You could leave EV alone and add 40% of the associate's EBITDA, or remove the outsiders' part of the subsidiary's.\n\nTwo problems:\n\n- Companies rarely disclose enough to do it.\n- The stake is still a non-core asset, and the outsiders are still an investor group. By definition the value is what needs fixing."
+     "body": "You could leave EV alone and add 40% of the associate company's EBITDA, or remove the outsiders' part of the subsidiary's.\n\nTwo problems:\n\n- Companies rarely disclose enough to do it.\n- The stake is still a non-core-business asset, and the outsiders are still an investor group. By definition the value is what needs fixing."
     },
     {
      "t": "teach",
      "title": "Book value is a trap here",
-     "body": "On the balance sheet, a noncontrolling interest can sit near its value on the day of the deal, for years.\n\nIf the subsidiary is listed, use its share price. If not, apply a peer multiple to its profit, then take the outsiders' percentage.\n\nThe same goes for associates. This is often where a sharp analyst finds a mispriced conglomerate."
+     "body": "On the balance sheet, a noncontrolling interest can sit near its value on the day of the deal, for years.\n\nIf the subsidiary is listed, use its share price. If not, apply a peer multiple to its profit, then take the outsiders' percentage.\n\nThe same goes for associate companies. This is often where a sharp analyst finds a mispriced conglomerate."
     },
     {
      "t": "num",
@@ -2288,14 +2288,14 @@
     },
     {
      "t": "teach",
-     "title": "An exception for associates",
-     "body": "You subtract an associate because EBITDA contains none of its profit.\n\nBut some metrics near the bottom of the income statement **do** contain it, like net income. If your metric includes the associate's profit, do **not** remove the stake from the value.\n\nThat is why P / E uses plain equity value: both parts include it.",
+     "title": "An exception for associate companies",
+     "body": "You subtract an associate company because EBITDA contains none of its profit.\n\nBut some metrics near the bottom of the income statement **do** contain it, like net income. If your metric includes the associate company's profit, do **not** remove the stake from the value.\n\nThat is why P / E uses plain equity value: both parts include it.",
      "say": "Subtract the stake only if the metric leaves its profit out."
     },
     {
      "t": "bucket",
      "id": "evadvanced-11-e5",
-     "q": "A company owns 35% of an associate. For each multiple, should the value on top include that stake?",
+     "q": "A company owns 35% of an associate company. For each multiple, should the value on top include that stake?",
      "buckets": [
       "Exclude the stake",
       "Include the stake"
@@ -2318,11 +2318,11 @@
        0
       ],
       [
-       "Equity value / a cash flow that keeps associate profit",
+       "Equity value / a cash flow that keeps associate company profit",
        1
       ]
      ],
-     "why": "Look at whether the bottom includes the associate's profit. Then make the top agree."
+     "why": "Look at whether the bottom includes the associate company's profit. Then make the top agree."
     },
     {
      "t": "event",
@@ -2673,7 +2673,7 @@
      ]
     }
    ],
-   "answer": "Equity value is the value of everything the company has, core and non-core, but only to common shareholders, so after every other claim is met. Enterprise value is the value of just the core business operations, but to all investors: common shareholders, lenders, preferred holders and anyone else who provides long-term funding. So they differ in two ways, which assets are counted, and for whom. All the additions and subtractions in the bridge come from those two differences.",
+   "answer": "Equity value is the value of everything the company has, core-business and non-core-business, but only to common shareholders, so after every other claim is met. Enterprise value is the value of just the core business operations, but to all investors: common shareholders, lenders, preferred holders and anyone else who provides long-term funding. So they differ in two ways, which assets are counted, and for whom. All the additions and subtractions in the bridge come from those two differences.",
    "follow": [
     {
      "q": "Give me a one-line example.",
@@ -2729,7 +2729,7 @@
      ]
     }
    ],
-   "answer": "Current enterprise value is what the market says the core business is worth today. I get it from the share price: diluted equity value, subtract non-core assets, add the other investor groups. Implied enterprise value is what I think it is worth from my own analysis, using a DCF, comparable companies or precedent transactions. Comparing the two is the point of a valuation. If implied is well above current, the stock may be undervalued, or I may be too optimistic.",
+   "answer": "Current enterprise value is what the market says the core business is worth today. I get it from the share price: diluted equity value, subtract non-core-business assets, add the other investor groups. Implied enterprise value is what I think it is worth from my own analysis, using a DCF, comparable companies or precedent transactions. Comparing the two is the point of a valuation. If implied is well above current, the stock may be undervalued, or I may be too optimistic.",
    "follow": [
     {
      "q": "How do you compare for a public company?",
@@ -2809,7 +2809,8 @@
       "investments",
       "held for sale",
       "associate",
-      "discontinued"
+      "discontinued",
+      "associate company"
      ]
     },
     {
@@ -2822,7 +2823,7 @@
      ]
     }
    ],
-   "answer": "Because I am changing two things. Equity value counts all the assets, and enterprise value counts only core operations, so I subtract the non-core assets: spare cash, investments, stakes in associates, assets held for sale. And equity value is only for common shareholders, while enterprise value is for everyone, so I add the other investor groups: debt, preferred stock, noncontrolling interests, and often leases and unfunded pensions. If an item is neither a non-core asset nor another investor group, like inventory or payables, I leave it alone.",
+   "answer": "Because I am changing two things. Equity value counts all the assets, and enterprise value counts only core operations, so I subtract the non-core-business assets: spare cash, investments, stakes in associate companies, assets held for sale. And equity value is only for common shareholders, while enterprise value is for everyone, so I add the other investor groups: debt, preferred stock, noncontrolling interests, and often leases and unfunded pensions. If an item is neither a non-core-business asset nor another investor group, like inventory or payables, I leave it alone.",
    "follow": [
     {
      "q": "Is it right to say debt adds to enterprise value?",
@@ -3028,7 +3029,7 @@
      ]
     }
    ],
-   "answer": "Changes to the core business itself, meaning anything that changes the cash flow all investors can expect. Examples are winning a major contract, sales coming in ahead of forecast, closing a loss-making plant, getting cheaper supplies, or an expansion abroad that works. Turning spare cash into an operating asset, like buying a factory or a competitor, also raises it, because a non-core asset becomes a core one. In practice financing can have a small effect too, through the cost of capital, but operations are the main driver.",
+   "answer": "Changes to the core business itself, meaning anything that changes the cash flow all investors can expect. Examples are winning a major contract, sales coming in ahead of forecast, closing a loss-making plant, getting cheaper supplies, or an expansion abroad that works. Turning spare cash into an operating asset, like buying a factory or a competitor, also raises it, because a non-core-business asset becomes a core one. In practice financing can have a small effect too, through the cost of capital, but operations are the main driver.",
    "follow": [
     {
      "q": "Does a change in interest rates matter?",
@@ -3338,12 +3339,13 @@
      ]
     },
     {
-     "p": "Enterprise value up $100M: cash became a core asset",
+     "p": "Enterprise value up $100M: cash became a core-business asset",
      "k": [
       "core asset",
       "core business",
       "up 100",
-      "by 100"
+      "by 100",
+      "core-business asset"
      ]
     },
     {
@@ -3355,7 +3357,7 @@
      ]
     }
    ],
-   "answer": "The issue raises equity value by $200 million and leaves enterprise value alone. Then $100 million of cash is turned into a business. For equity value that is just a swap of one asset for another, so it is still up $200 million. For enterprise value, a non-core asset has become a core asset, so it rises by 100. Right after the deal, both multiples go up, P / E and EV / EBITDA, because I have not yet added the new company's profits. Once I do, the EV / EBITDA multiple blends the two businesses.",
+   "answer": "The issue raises equity value by $200 million and leaves enterprise value alone. Then $100 million of cash is turned into a business. For equity value that is just a swap of one asset for another, so it is still up $200 million. For enterprise value, a non-core-business asset has become a core-business asset, so it rises by 100. Right after the deal, both multiples go up, P / E and EV / EBITDA, because I have not yet added the new company's profits. Once I do, the EV / EBITDA multiple blends the two businesses.",
    "follow": [
     {
      "q": "Why is it fairer to include the target's EBITDA?",
@@ -3379,7 +3381,8 @@
       "depends",
       "core asset",
       "is it core",
-      "whether"
+      "whether",
+      "core-business asset"
      ]
     },
     {
@@ -3409,7 +3412,7 @@
      ]
     }
    ],
-   "answer": "It depends on whether the asset is core. If the company buys a factory it will use, cash has become an operating asset, so enterprise value rises by $100 million and so does EV / EBITDA for now. If it buys short-term investments, it swapped one non-core asset for another, and enterprise value does not change. Either way, equity value is up by the $200 million from the stock issue and P / E is higher, because equity value does not care which kind of asset you hold.",
+   "answer": "It depends on whether the asset is core. If the company buys a factory it will use, cash has become an operating asset, so enterprise value rises by $100 million and so does EV / EBITDA for now. If it buys short-term investments, it swapped one non-core-business asset for another, and enterprise value does not change. Either way, equity value is up by the $200 million from the stock issue and P / E is higher, because equity value does not care which kind of asset you hold.",
    "follow": [
     {
      "q": "What about buying land it might sell later?",
@@ -3443,7 +3446,7 @@
      ]
     },
     {
-     "p": "Buying core assets still raises enterprise value",
+     "p": "Buying core-business assets still raises enterprise value",
      "k": [
       "still rises",
       "still raises",
@@ -3458,7 +3461,7 @@
      ]
     }
    ],
-   "answer": "The main change is that equity value stays flat, because the new cash is matched by a new claim from lenders. So P / E does not change either. Enterprise value also does not change from the borrowing alone. If the company then spends $100 million on a core asset or a business, enterprise value rises by $100 million, the same as before. If it uses $100 million to pay a dividend, equity value falls by $100 million and P / E falls, while enterprise value stays put.",
+   "answer": "The main change is that equity value stays flat, because the new cash is matched by a new claim from lenders. So P / E does not change either. Enterprise value also does not change from the borrowing alone. If the company then spends $100 million on a core-business asset or a business, enterprise value rises by $100 million, the same as before. If it uses $100 million to pay a dividend, equity value falls by $100 million and P / E falls, while enterprise value stays put.",
    "follow": [
     {
      "q": "Does P / E really stay the same over time?",
@@ -3500,13 +3503,13 @@
      ]
     },
     {
-     "p": "Goodwill is a core asset",
+     "p": "Goodwill is a core-business asset",
      "k": [
       "core"
      ]
     }
    ],
-   "answer": "Not for these values. In both cases the borrowing changes nothing, and then $200 million of cash becomes a core business. So enterprise value rises by $200 million and equity value stays the same. P / E stays the same, and EV / EBITDA goes up until I include the target's EBITDA. If the target's book equity is only $100 million, the buyer records the other $100 million as goodwill and other intangibles. But goodwill is also a core asset, since it stands for the acquired operations.",
+   "answer": "Not for these values. In both cases the borrowing changes nothing, and then $200 million of cash becomes a core business. So enterprise value rises by $200 million and equity value stays the same. P / E stays the same, and EV / EBITDA goes up until I include the target's EBITDA. If the target's book equity is only $100 million, the buyer records the other $100 million as goodwill and other intangibles. But goodwill is also a core-business asset, since it stands for the acquired operations.",
    "follow": [
     {
      "q": "When would goodwill matter later?",
@@ -3616,14 +3619,14 @@
      ]
     },
     {
-     "p": "Non-core cash became a core asset",
+     "p": "Non-core cash became a core-business asset",
      "k": [
       "core",
       "operating asset"
      ]
     }
    ],
-   "answer": "Enterprise value starts at 300 plus 120 minus 60, which is $360. Buying the equipment swaps cash for another asset, so equity value is unchanged at $300. Cash falls to $20, so enterprise value is now 300 plus 120 minus 20, which is $400. It rose by $40 because a non-core asset became a core operating asset. P / E stays the same, and EV / EBITDA goes up until the equipment starts to earn something.",
+   "answer": "Enterprise value starts at 300 plus 120 minus 60, which is $360. Buying the equipment swaps cash for another asset, so equity value is unchanged at $300. Cash falls to $20, so enterprise value is now 300 plus 120 minus 20, which is $400. It rose by $40 because a non-core-business asset became a core operating asset. P / E stays the same, and EV / EBITDA goes up until the equipment starts to earn something.",
    "follow": [
     {
      "q": "What are you assuming?",
@@ -3754,11 +3757,11 @@
      ]
     }
    ],
-   "answer": "Equity value goes up by $100. There is more cash, and it belongs to the shareholders because no lender or other investor provided it. Enterprise value does not change, because cash is a non-core asset. In the bridge, equity value rises by $100 and I subtract $100 more of cash. So P / E ticks up, and EV / EBITDA stays the same. If he had found something the business uses, such as a machine, then enterprise value would rise too.",
+   "answer": "Equity value goes up by $100. There is more cash, and it belongs to the shareholders because no lender or other investor provided it. Enterprise value does not change, because cash is a non-core-business asset. In the bridge, equity value rises by $100 and I subtract $100 more of cash. So P / E ticks up, and EV / EBITDA stays the same. If he had found something the business uses, such as a machine, then enterprise value would rise too.",
    "follow": [
     {
      "q": "What if it was a customer paying an old bill?",
-     "a": "Then a receivable turned into cash. Equity value is flat, and technically enterprise value falls slightly, because a core asset became a non-core one."
+     "a": "Then a receivable turned into cash. Equity value is flat, and technically enterprise value falls slightly, because a core-business asset became a non-core one."
     },
     {
      "q": "Where does the $100 go on the balance sheet?",
@@ -4974,7 +4977,7 @@
      ]
     },
     {
-     "p": "Because a core asset becomes cash",
+     "p": "Because a core-business asset becomes cash",
      "k": [
       "turns into cash",
       "becomes cash",
@@ -5005,7 +5008,7 @@
      ]
     }
    ],
-   "answer": "If the division is part of the core business, enterprise value falls, because a core asset turns into cash, and cash is not in enterprise value. But the multiple goes up. Say EBITDA is $100 million, so enterprise value is $1,200 million. The division has $25 million of EBITDA and sells at 4 times, for $100 million. Now enterprise value is $1,100 million over $75 million of EBITDA, or about 14.7 times. That is because it sold a piece at a lower multiple than the whole. If the asset were non-core, enterprise value would not change.",
+   "answer": "If the division is part of the core business, enterprise value falls, because a core-business asset turns into cash, and cash is not in enterprise value. But the multiple goes up. Say EBITDA is $100 million, so enterprise value is $1,200 million. The division has $25 million of EBITDA and sells at 4 times, for $100 million. Now enterprise value is $1,100 million over $75 million of EBITDA, or about 14.7 times. That is because it sold a piece at a lower multiple than the whole. If the asset were non-core, enterprise value would not change.",
    "follow": [
     {
      "q": "Did shareholders gain?",
@@ -5024,7 +5027,7 @@
    "topic": "Bridge logic",
    "points": [
     {
-     "p": "Goodwill is a core asset",
+     "p": "Goodwill is a core-business asset",
      "k": [
       "core"
      ]
@@ -5049,7 +5052,7 @@
      ]
     }
    ],
-   "answer": "Because goodwill is a core asset. It records the part of the price paid for past acquisitions above the fair value of their identifiable net assets. If those businesses are still part of the company, their revenue and EBITDA are in my metric, so their value must be in the numerator. Subtracting goodwill would be like saying those acquisitions are not part of the company. If a unit is sold or shut, its goodwill goes with it.",
+   "answer": "Because goodwill is a core-business asset. It records the part of the price paid for past acquisitions above the fair value of their identifiable net assets. If those businesses are still part of the company, their revenue and EBITDA are in my metric, so their value must be in the numerator. Subtracting goodwill would be like saying those acquisitions are not part of the company. If a unit is sold or shut, its goodwill goes with it.",
    "follow": [
     {
      "q": "When do you take goodwill out?",
@@ -5213,12 +5216,12 @@
   },
   {
    "id": "evadvanced-r51",
-   "q": "Why do you subtract equity investments, also called associates, when moving to enterprise value?",
+   "q": "Why do you subtract equity investments, also called associate companies, when moving to enterprise value?",
    "level": "basic",
    "topic": "Bridge details",
    "points": [
     {
-     "p": "They are non-core assets",
+     "p": "They are non-core-business assets",
      "k": [
       "non core",
       "not core",
@@ -5256,7 +5259,7 @@
      ]
     }
    ],
-   "answer": "Two reasons. First, they are non-core. The company could run its business without a 30% stake in someone else. Second, it keeps the multiple consistent. When you own between about 20% and 50%, you do not consolidate, so your revenue, EBIT and EBITDA include none of the associate's results. But your equity value includes the value of the stake. If I do not subtract it, the numerator has something the denominator does not, and the company looks too expensive.",
+   "answer": "Two reasons. First, they are non-core. The company could run its business without a 30% stake in someone else. Second, it keeps the multiple consistent. When you own between about 20% and 50%, you do not consolidate, so your revenue, EBIT and EBITDA include none of the associate company's results. But your equity value includes the value of the stake. If I do not subtract it, the numerator has something the denominator does not, and the company looks too expensive.",
    "follow": [
     {
      "q": "Book or market value?",
@@ -5284,13 +5287,13 @@
      ]
     },
     {
-     "p": "EBITDA, EBIT and revenue exclude associates, so subtract",
+     "p": "EBITDA, EBIT and revenue exclude associate companies, so subtract",
      "k": [
       "ebitda"
      ]
     },
     {
-     "p": "Net income includes associate income, so do not subtract",
+     "p": "Net income includes associate company income, so do not subtract",
      "k": [
       "net income"
      ]
@@ -5308,10 +5311,10 @@
      ]
     }
    ],
-   "answer": "It depends on what the metric includes. For revenue, EBITDA and EBIT, associate profit is left out, so I subtract the stake. But net income includes my share of associate profit. If I use a metric built on it without taking that profit out, I should leave the stake in the value, so both sides match. Noncontrolling interests have practically no exceptions in enterprise value multiples, because subsidiaries are always consolidated at 100%. For P / E, I use net income to the parent and plain equity value, so no adjustment is needed.",
+   "answer": "It depends on what the metric includes. For revenue, EBITDA and EBIT, associate company profit is left out, so I subtract the stake. But net income includes my share of associate company profit. If I use a metric built on it without taking that profit out, I should leave the stake in the value, so both sides match. Noncontrolling interests have practically no exceptions in enterprise value multiples, because subsidiaries are always consolidated at 100%. For P / E, I use net income to the parent and plain equity value, so no adjustment is needed.",
    "follow": [
     {
-     "q": "Does cash from operations include associate profit?",
+     "q": "Does cash from operations include associate company profit?",
      "a": "Usually not. The cash flow statement takes the non-cash profit out and adds only dividends received."
     },
     {
@@ -5650,11 +5653,11 @@
    "def": "What your own analysis says it is worth."
   },
   {
-   "term": "Core assets",
+   "term": "Core-business assets",
    "def": "Assets the operations need, such as factories, inventory and goodwill from businesses still owned."
   },
   {
-   "term": "Non-core assets",
+   "term": "Non-core-business assets",
    "def": "Assets the business could run without, such as spare cash, investments, and stakes in other companies."
   },
   {
@@ -5706,7 +5709,7 @@
    "def": "The part of an acquisition price above the fair value of the target's identifiable net assets."
   },
   {
-   "term": "Associate",
+   "term": "Associate company",
    "def": "A company you influence but do not control, usually 20% to 50% owned. Same as an equity investment."
   },
   {
@@ -5732,6 +5735,18 @@
   {
    "term": "Earnings yield",
    "def": "Net income / equity value. The inverse of P / E."
+  },
+  {
+   "term": "EV / IC",
+   "def": "Enterprise value divided by invested capital. It shows what investors pay for each dollar put into the business, so read it next to ROIC."
+  },
+  {
+   "term": "Free Cash Flow to Firm (FCFF)",
+   "def": "Another name for unlevered free cash flow, the cash available to every investor group."
+  },
+  {
+   "term": "Free Cash Flow to Equity (FCFE)",
+   "def": "Another name for levered free cash flow, the cash left for equity investors."
   }
  ],
  "formulas": [
@@ -5752,7 +5767,7 @@
   },
   {
    "name": "Fuller enterprise value",
-   "formula": "Equity value + debt + preferred + noncontrolling interests + finance leases + unfunded pension - cash - investments - associates - value of NOLs",
+   "formula": "Equity value + debt + preferred + noncontrolling interests + finance leases + unfunded pension - cash - investments - associate companies - value of NOLs",
    "note": "Judgment items vary by bank. Be consistent."
   },
   {

@@ -904,7 +904,7 @@
       "Final year margin is still climbing two points a year",
       "Terminal value is 95% of total value",
       "Terminal value is 60% of total value",
-      "Final year cash flow grows 15% but terminal growth is 2%",
+      "Final year cash flow grows 15% but terminal FCF growth is 2%",
       "CapEx falls below D&A while sales keep growing",
       "Final year growth of 3.5% with a terminal rate of 2.5%"
      ],
@@ -1748,7 +1748,7 @@
      "t": "event",
      "title": "A real WACC range, in a public filing",
      "year": "2012",
-     "body": "Bristol-Myers Squibb offered $31.00 a share for diabetes drug maker Amylin. Amylin's SEC filing shows how its banker, Credit Suisse, ran the DCF: cash flows out to 2024, discount rates of **10.5% to 13.0%** based on a WACC calculation using peers, and terminal growth of **-1.0% to 1.0%**. Tax losses were valued as well.\n\nThe answer was a range of $22.50 to $34.70 a share.",
+     "body": "Bristol-Myers Squibb offered $31.00 a share for diabetes drug maker Amylin. Amylin's SEC filing shows how its banker, Credit Suisse, ran the DCF: cash flows out to 2024, discount rates of **10.5% to 13.0%** based on a WACC calculation using peers, and terminal FCF growth of **-1.0% to 1.0%**. Tax losses were valued as well.\n\nThe answer was a range of $22.50 to $34.70 a share.",
      "point": "Real banks disclose a range, not a point. The low growth rates fit drug cash flows, which tend to fade once patents end.",
      "sources": [
       {
@@ -2145,7 +2145,7 @@
     {
      "t": "num",
      "id": "dcf-9-e2",
-     "q": "Final year FCF is $80M, WACC is 9.0% and terminal growth is 2.5%. What is the terminal value?",
+     "q": "Final year FCF is $80M, WACC is 9.0% and terminal FCF growth is 2.5%. What is the terminal value?",
      "answer": 1261.5385,
      "tol": 2,
      "unit": "$M",
@@ -2159,7 +2159,7 @@
     {
      "t": "num",
      "id": "dcf-9-e3",
-     "q": "Same company, but terminal growth is 3.5% instead of 2.5%. What is the terminal value now?",
+     "q": "Same company, but terminal FCF growth is 3.5% instead of 2.5%. What is the terminal value now?",
      "answer": 1505.4545,
      "tol": 2,
      "unit": "$M",
@@ -2173,7 +2173,7 @@
     {
      "t": "chain",
      "id": "dcf-9-e4",
-     "q": "You lower the terminal growth rate. Follow it to the share price.",
+     "q": "You lower the terminal FCF growth rate. Follow it to the share price.",
      "links": [
       {
        "label": "First terminal year cash flow",
@@ -2249,7 +2249,7 @@
     {
      "t": "bucket",
      "id": "dcf-9-e6",
-     "q": "Would you accept these terminal growth rates for a US company with a 9% WACC?",
+     "q": "Would you accept these terminal FCF growth rate for a US company with a 9% WACC?",
      "buckets": [
       "Reasonable",
       "Too high",
@@ -2383,7 +2383,7 @@
      "choices": [
       "Good catch. We should also use 11 years when we discount the final forecast year.",
       "Use 10.5, since the terminal cash flows arrive on average halfway through each year.",
-      "Use 11 for the growth method and use 10 when we apply an exit multiple instead.",
+      "Use 11 for the growth method and use 10 when we apply a terminal multiple instead.",
       "The formula gives a value one year before its first cash flow. That is the end of Year 10, so use 10."
      ],
      "answer": 3,
@@ -2415,14 +2415,14 @@
      "id": "dcf-9-e13",
      "lab": "dcf",
      "q": "Find the breaking point",
-     "task": "Set WACC to 9%. Raise terminal growth from 1% to 6% one step at a time and watch how the value and the terminal share react. Then work out why the jumps get bigger each time."
+     "task": "Set WACC to 9%. Raise terminal FCF growth from 1% to 6% one step at a time and watch how the value and the terminal share react. Then work out why the jumps get bigger each time."
     }
    ]
   },
   {
    "id": "dcf-10",
    "title": "Terminal value: multiples and cross-checks",
-   "goal": "Use an exit multiple, then make it prove itself.",
+   "goal": "Use a terminal multiple, then make it prove itself.",
    "steps": [
     {
      "t": "predict",
@@ -2494,7 +2494,7 @@
     {
      "t": "num",
      "id": "dcf-10-e5",
-     "q": "At 7.0x the terminal value is $1,050M. Final year FCF is $60M and WACC is 9%. What terminal growth does that imply?",
+     "q": "At 7.0x the terminal value is $1,050M. Final year FCF is $60M and WACC is 9%. What terminal FCF growth does that imply?",
      "answer": 3.1081,
      "tol": 0.05,
      "unit": "%",
@@ -2553,7 +2553,7 @@
      "items": [
       "Choose a starting multiple from forward public comps",
       "Calculate terminal value from final year EBITDA",
-      "Back out the implied terminal growth rate",
+      "Back out the implied terminal FCF growth rate",
       "Compare it with long-run economic growth and inflation",
       "Move the multiple until the growth rate makes sense",
       "Build the sensitivity table around that multiple"
@@ -2673,7 +2673,7 @@
        "note": "Same EBITDA, higher multiple."
       },
       {
-       "label": "Implied terminal growth rate",
+       "label": "Implied terminal FCF growth rate",
        "choices": [
         "up",
         "down",
@@ -2907,7 +2907,7 @@
     {
      "t": "num",
      "id": "dcf-11-e9",
-     "q": "Step 8. Terminal growth is 3.0%. What is the terminal value at the end of Year 3?",
+     "q": "Step 8. Terminal FCF growth is 3.0%. What is the terminal value at the end of Year 3?",
      "answer": 1115.8333,
      "tol": 2,
      "unit": "$M",
@@ -3230,7 +3230,7 @@
     {
      "t": "num",
      "id": "dcf-13-e6",
-     "q": "The first terminal year's FCF is $65M, WACC is 9% and terminal growth is 2.5%. You use the mid-year convention. What terminal value, as of year end, should you use?",
+     "q": "The first terminal year's FCF is $65M, WACC is 9% and terminal FCF growth is 2.5%. You use the mid-year convention. What terminal value, as of year end, should you use?",
      "answer": 1044.0307,
      "tol": 2,
      "unit": "$M",
@@ -3239,7 +3239,7 @@
       "1.09 ^ 0.5 = 1.0440",
       "1,000 x 1.0440 = 1,044.0"
      ],
-     "why": "Without the adjustment you compare a figure from one date with an exit multiple figure from another, and you undervalue the company."
+     "why": "Without the adjustment you compare a figure from one date with a terminal multiple figure from another, and you undervalue the company."
     },
     {
      "t": "bucket",
@@ -3264,7 +3264,7 @@
        1
       ],
       [
-       "Terminal value from an exit multiple",
+       "Terminal value from a terminal multiple",
        1
       ],
       [
@@ -3355,12 +3355,12 @@
     {
      "t": "intern",
      "id": "dcf-13-e10",
-     "claim": "With the mid-year convention, I discount the exit multiple terminal value by 9.5 years rather than 10.",
+     "claim": "With the mid-year convention, I discount the terminal multiple terminal value by 9.5 years rather than 10.",
      "q": "Sam, summer analyst, says this. What is your best reply?",
      "choices": [
-      "Right, and the exit multiple should then be multiplied by (1 + WACC) to the power 0.5.",
+      "Right, and the terminal multiple should then be multiplied by (1 + WACC) to the power 0.5.",
       "No, the terminal value should use 10.5, since the buyer collects cash half a year later.",
-      "An exit multiple is a sale at year end, so it stays at 10. Only the yearly cash flows shift.",
+      "A terminal multiple is a sale at year end, so it stays at 10. Only the yearly cash flows shift.",
       "Right, since every number in the model has to be moved by the same half-year amount."
      ],
      "answer": 2,
@@ -3376,7 +3376,7 @@
     {
      "t": "predict",
      "id": "dcf-12-e1",
-     "q": "Our model company: $1 billion of revenue, 10-year forecast, 9% WACC, 2.5% terminal growth. Raise WACC from 9% to 10%. By what percent does enterprise value change?",
+     "q": "Our model company: $1 billion of revenue, 10-year forecast, 9% WACC, 2.5% terminal FCF growth. Raise WACC from 9% to 10%. By what percent does enterprise value change?",
      "min": -40,
      "max": 10,
      "step": 1,
@@ -3410,7 +3410,7 @@
         "value": 19.1
        },
        {
-        "label": "Terminal growth +1 pt",
+        "label": "Terminal FCF growth +1 pt",
         "value": 11.08
        },
        {
@@ -3439,7 +3439,7 @@
      "q": "Rank these changes to the model company from largest effect on value to smallest.",
      "items": [
       "WACC falls from 9% to 8%",
-      "Terminal growth rises from 2.5% to 3.5%",
+      "Terminal FCF growth rises from 2.5% to 3.5%",
       "EBIT margin rises from 20% to 21%",
       "Starting growth rises from 9% to 10%",
       "Working capital need rises from 10% to 12% of added revenue"
@@ -3578,7 +3578,7 @@
      "q": "You can show the client three inputs in sensitivity tables. Which deserve a place?",
      "choices": [
       "The deferred tax percentage",
-      "Terminal growth rate or terminal multiple",
+      "Terminal FCF growth rate or terminal multiple",
       "Revenue growth and operating margin",
       "The number of days in the stub period",
       "Working capital as a percent of revenue",
@@ -4010,7 +4010,7 @@
      ]
     }
    ],
-   "answer": "Mostly, but not completely. A DCF is built on the company's own future cash flows, so it is intrinsic in that sense. But the discount rate uses market data, such as treasury yields and peer betas. And if I use an exit multiple for terminal value, that comes from peers too. So I would say a DCF is more intrinsic than comps or precedents, but it is not purely intrinsic.",
+   "answer": "Mostly, but not completely. A DCF is built on the company's own future cash flows, so it is intrinsic in that sense. But the discount rate uses market data, such as treasury yields and peer betas. And if I use a terminal multiple for terminal value, that comes from peers too. So I would say a DCF is more intrinsic than comps or precedents, but it is not purely intrinsic.",
    "follow": [
     {
      "q": "How could you make it less market-dependent?",
@@ -4186,7 +4186,7 @@
    "answer": "The same way I would value a company. First, I would forecast the cash flow it produces: how many apples each year, at what price, minus water, labor and picking. I would discount that at my opportunity cost, meaning what I could earn on similar orchards. I would add a terminal value, and because trees age, that might be small or just the wood. Then I would check my answer against what similar trees have sold for recently.",
    "follow": [
     {
-     "q": "Would you use a positive terminal growth rate?",
+     "q": "Would you use a positive terminal FCF growth rate?",
      "a": "Not for one tree. It ages and dies, so I would forecast its full life or use a negative growth rate. An orchard that replants could be different."
     }
    ]
@@ -4297,7 +4297,7 @@
      ]
     }
    ],
-   "answer": "A DCF values a company as the present value of its future cash flows. First I project unlevered free cash flow for five to ten years, using assumptions for revenue, margins, CapEx and working capital. I discount those cash flows at WACC. Then I estimate a terminal value for everything after the forecast, using either perpetuity growth or an exit multiple, and discount that back too. The sum is implied enterprise value. I add cash, subtract debt and other claims to get equity value, and divide by diluted shares. Finally, I compare that with the current share price across a range of assumptions.",
+   "answer": "A DCF values a company as the present value of its future cash flows. First I project unlevered free cash flow for five to ten years, using assumptions for revenue, margins, CapEx and working capital. I discount those cash flows at WACC. Then I estimate a terminal value for everything after the forecast, using either perpetuity growth or a terminal multiple, and discount that back too. The sum is implied enterprise value. I add cash, subtract debt and other claims to get equity value, and divide by diluted shares. Finally, I compare that with the current share price across a range of assumptions.",
    "follow": [
     {
      "q": "Why unlevered cash flow?",
@@ -4511,7 +4511,7 @@
      ]
     },
     {
-     "p": "Final year growth is far from terminal growth",
+     "p": "Final year growth is far from terminal FCF growth",
      "k": [
       "final year",
       "last year",
@@ -4522,7 +4522,7 @@
      ]
     }
    ],
-   "answer": "I look for four things. First, is the terminal value too large a share? Over half is normal, but 95% means the forecast is doing nothing. Second, does the implied terminal growth or multiple make sense? An exit multiple that implies 7% growth forever, above GDP, is a problem. Third, have I double-counted, for example by deducting rent in cash flow and also subtracting the lease liability? Fourth, does growth fall off a cliff, like 14% in the final year and then 2% forever?",
+   "answer": "I look for four things. First, is the terminal value too large a share? Over half is normal, but 95% means the forecast is doing nothing. Second, does the implied terminal FCF growth or multiple make sense? A terminal multiple that implies 7% growth forever, above GDP, is a problem. Third, have I double-counted, for example by deducting rent in cash flow and also subtracting the lease liability? Fourth, does growth fall off a cliff, like 14% in the final year and then 2% forever?",
    "follow": [
     {
      "q": "Is there a check on CapEx?",
@@ -4557,7 +4557,7 @@
      ]
     },
     {
-     "p": "Lower the terminal growth or multiple",
+     "p": "Lower the terminal FCF growth or multiple",
      "k": [
       "lower the terminal",
       "lower terminal",
@@ -4574,7 +4574,7 @@
      ]
     }
    ],
-   "answer": "The simplest fix is to extend the forecast, say from five years to ten or fifteen. More of the value then comes from cash flows I have actually thought about, and growth has time to fade toward the terminal rate. If the result is still rich, I would lower the terminal growth rate or multiple, because people tend to overstate terminal value. And I would go line by line to make sure nothing is counted twice between the cash flows and the bridge.",
+   "answer": "The simplest fix is to extend the forecast, say from five years to ten or fifteen. More of the value then comes from cash flows I have actually thought about, and growth has time to fade toward the terminal rate. If the result is still rich, I would lower the terminal FCF growth rate or multiple, because people tend to overstate terminal value. And I would go line by line to make sure nothing is counted twice between the cash flows and the bridge.",
    "follow": [
     {
      "q": "Why not just cut the terminal multiple first?",
@@ -6961,7 +6961,7 @@
   },
   {
    "id": "dcf-r58",
-   "q": "What terminal growth rate would you use, and how do you justify it?",
+   "q": "What terminal FCF growth rate would you use, and how do you justify it?",
    "level": "basic",
    "topic": "Terminal value",
    "points": [
@@ -7078,7 +7078,7 @@
      ]
     },
     {
-     "p": "Add cash and other non-core assets",
+     "p": "Add cash and other non-core-business assets",
      "k": [
       "add cash",
       "plus cash",
@@ -7116,7 +7116,7 @@
      ]
     }
    ],
-   "answer": "In an unlevered DCF, adding them gives implied enterprise value. To reach equity value, I add cash and other non-core assets such as investments, and subtract debt, preferred stock, noncontrolling interests and any debt-like items. Then I divide by diluted shares to get an implied share price and compare it with the current one. In a levered DCF, the sum is already equity value, so I would go straight to the share price.",
+   "answer": "In an unlevered DCF, adding them gives implied enterprise value. To reach equity value, I add cash and other non-core-business assets such as investments, and subtract debt, preferred stock, noncontrolling interests and any debt-like items. Then I divide by diluted shares to get an implied share price and compare it with the current one. In a levered DCF, the sum is already equity value, so I would go straight to the share price.",
    "follow": [
     {
      "q": "Is the diluted share count simple?",
@@ -7194,7 +7194,8 @@
       "implied growth",
       "implied terminal growth",
       "growth rate it implies",
-      "growth it implies"
+      "growth it implies",
+      "implied terminal fcf growth"
      ]
     },
     {
@@ -7302,7 +7303,7 @@
   },
   {
    "id": "dcf-r64",
-   "q": "Would you ever use a negative terminal growth rate?",
+   "q": "Would you ever use a negative terminal FCF growth rate?",
    "level": "basic",
    "topic": "Terminal value",
    "points": [
@@ -7365,7 +7366,7 @@
      ]
     },
     {
-     "p": "Terminal growth or multiple",
+     "p": "Terminal FCF growth or multiple",
      "k": [
       "terminal"
      ]
@@ -7396,7 +7397,7 @@
      ]
     }
    ],
-   "answer": "The ones that move value a lot and are uncertain. That is always WACC and the terminal growth rate or multiple, and usually revenue growth and operating margins. I would not normally spend a table on working capital or CapEx, because the effect tends to be small. I would add an industry-specific driver when there is one, such as the patent expiry date for a drug company or the oil price for a producer.",
+   "answer": "The ones that move value a lot and are uncertain. That is always WACC and the terminal FCF growth rate or multiple, and usually revenue growth and operating margins. I would not normally spend a table on working capital or CapEx, because the effect tends to be small. I would add an industry-specific driver when there is one, such as the patent expiry date for a drug company or the oil price for a producer.",
    "follow": [
     {
      "q": "How do you read one quickly for errors?",
@@ -8019,12 +8020,13 @@
      ]
     },
     {
-     "p": "Keep terminal growth moderate",
+     "p": "Keep terminal FCF growth moderate",
      "k": [
       "terminal growth",
       "long run growth",
       "3%",
-      "4%"
+      "4%",
+      "terminal fcf growth"
      ]
     },
     {
@@ -8036,7 +8038,7 @@
      ]
     }
    ],
-   "answer": "The structure is the same, but I would be careful in four places. First, currency: if the cash flows are in local currency, the discount rate has to be too, with the same inflation. Second, I would add a country risk premium, once, either in the risk-free rate or in the equity premium. Third, I would keep terminal growth moderate, because a country growing 7% today will slow down. Fourth, for political risk I would run scenarios, because one higher rate cannot really describe an expropriation or a currency crisis.",
+   "answer": "The structure is the same, but I would be careful in four places. First, currency: if the cash flows are in local currency, the discount rate has to be too, with the same inflation. Second, I would add a country risk premium, once, either in the risk-free rate or in the equity premium. Third, I would keep terminal FCF growth moderate, because a country growing 7% today will slow down. Fourth, for political risk I would run scenarios, because one higher rate cannot really describe an expropriation or a currency crisis.",
    "follow": [
     {
      "q": "Would value be higher or lower than for a US peer?",
@@ -8188,11 +8190,11 @@
    "def": "Terminal value from one cash flow growing at a constant rate forever. Also called perpetuity growth."
   },
   {
-   "term": "Exit (terminal) multiple",
+   "term": "Terminal multiple",
    "def": "A multiple applied to a final year metric, often EBITDA, to estimate terminal value."
   },
   {
-   "term": "Implied terminal growth",
+   "term": "Implied terminal FCF growth",
    "def": "The long-run growth rate hidden inside a terminal multiple."
   },
   {
@@ -8266,6 +8268,22 @@
   {
    "term": "Reinvestment rate",
    "def": "The share of NOPAT put back into the business to fund growth."
+  },
+  {
+   "term": "Terminal FCF growth rate",
+   "def": "The rate at which free cash flow grows forever after the forecast. Keep it below the country's long-term GDP growth."
+  },
+  {
+   "term": "Normal discount period",
+   "def": "The plain year count (1, 2, 3) used for discounting. The mid-year convention subtracts half a year from it."
+  },
+  {
+   "term": "Implied equity value",
+   "def": "Implied enterprise value plus non-core-business assets, minus the claims of other investor groups."
+  },
+  {
+   "term": "Implied share price",
+   "def": "Implied equity value divided by diluted shares."
   }
  ],
  "formulas": [
@@ -8315,7 +8333,7 @@
    "note": "Always check the implied growth rate."
   },
   {
-   "name": "Implied terminal growth",
+   "name": "Implied terminal FCF growth",
    "formula": "g = (TV x WACC - Final year FCF) / (TV + Final year FCF)",
    "note": "Year-end convention. With mid-year cash flows, first multiply the FCF by (1 + WACC)^0.5."
   },
@@ -8342,7 +8360,7 @@
   {
    "name": "Reinvestment rate",
    "formula": "Reinvestment rate = Growth / ROIC",
-   "note": "Test whether terminal growth is paid for."
+   "note": "Test whether terminal FCF growth is paid for."
   },
   {
    "name": "Real discount rate",

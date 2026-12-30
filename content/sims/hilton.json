@@ -2,7 +2,7 @@
  "id": "hilton",
  "title": "Hilton: the best buyout, eventually",
  "year": 2007,
- "role": "Vice president on the sponsor deal team",
+ "role": "Vice president on the PE firm deal team",
  "intro": "You work for the private equity firm buying Hilton at the very top of the 2007 credit boom. For two years you will look like a fool. What you do in those years decides how the story ends.\n\nFacts are marked as history after each decision. Everything your choices cause is invented.",
  "units": [
   "lbo",
@@ -43,7 +43,7 @@
       "20.5"
      ],
      [
-      "Sponsor equity",
+      "Investor equity",
       "5.6"
      ],
      [
@@ -261,12 +261,12 @@
   },
   "n4": {
    "title": "Early 2010: buying your own debt",
-   "text": "Some of Hilton's junior lenders are tired. They need cash and they do not believe in the recovery. A block of mezzanine debt with a face value of $1.8 billion can be bought at a 54 percent discount.\n\nUsing cash now feels reckless. That is why the price is low.",
+   "text": "Some of Hilton's junior lenders are tired. They need cash and they do not believe in the recovery. A block of mezzanine debt with a par value of $1.8 billion can be bought at a 54 percent discount.\n\nUsing cash now feels reckless. That is why the price is low.",
    "exhibit": {
     "type": "bridge",
     "items": [
      {
-      "label": "Face value",
+      "label": "Par value",
       "value": 1800,
       "kind": "total"
      },
@@ -284,7 +284,7 @@
    },
    "ask": {
     "t": "num",
-    "q": "Face value is $1,800M and the discount is 54 percent. How much cash does the repurchase take, in $M?",
+    "q": "Par value is $1,800M and the discount is 54 percent. How much cash does the repurchase take, in $M?",
     "answer": 828,
     "tol": 10,
     "unit": "$M",
@@ -319,7 +319,7 @@
     },
     {
      "label": "Keep the cash and do nothing",
-     "result": "The discount closes over the following year. Your cash is safe and so is the full face value you still owe.",
+     "result": "The discount closes over the following year. Your cash is safe and so is the full par value you still owe.",
      "effects": {
       "equity": -10,
       "cash": 6
@@ -339,10 +339,10 @@
      "The mezzanine debt ranks behind the senior loans.",
      "If it trades at 46 cents, holders expect less than full recovery.",
      "Buying it at 46 cents raises the company's total debt.",
-     "Every dollar of face value retired moves the equity one dollar closer to being paid."
+     "Every dollar of par value retired moves the equity one dollar closer to being paid."
     ],
     "answer": 2,
-    "fix": "Buying debt back and cancelling it lowers total debt by the full face value.",
+    "fix": "Buying debt back and cancelling it lowers total debt by the full par value.",
     "why": "The cash paid is 46 cents, but the claim that disappears is a full dollar. That gap is why distressed repurchases help the owner.",
     "id": "sim-hilton-e6"
    },

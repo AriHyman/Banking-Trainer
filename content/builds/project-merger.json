@@ -4,7 +4,7 @@
  "unit": "merger",
  "title": "Cash, debt or stock?",
  "minutes": 20,
- "blurb": "One target, three ways to pay. Build all three side by side, then ask the question EPS cannot answer.",
+ "blurb": "One seller, three ways to pay. Build all three side by side, then ask the question EPS cannot answer.",
  "intro": "Summit Outdoor will pay a 30% premium for Trailhead, a boot maker worth $1,000M on its own. The CFO wants the option with the best EPS.\n\nBuild a column for each way to pay: all debt, all stock, or half and half. Then find out whether Summit's owners gain anything at all.",
  "rows": 31,
  "cols": 4,
@@ -270,7 +270,7 @@
     "follow": [
      {
       "q": "When is all stock the smart choice?",
-      "a": "When the buyer thinks its own shares are expensive, or when the target is large and risky. Investors know this, so the buyer's share price often falls."
+      "a": "When the buyer thinks its own shares are expensive, or when the seller is large and risky. Investors know this, so the buyer's share price often falls."
      },
      {
       "q": "What if the savings take three years to arrive?",

@@ -12,7 +12,7 @@
     {
      "t": "mcq",
      "id": "markets-1-e1",
-     "q": "Before any teaching: a hospital chain rated BB- wants $900M of notes to pay for a sponsor-backed takeover. Whose phone rings first?",
+     "q": "Before any teaching: a hospital chain rated BB- wants $900M of notes to pay for a PE firm-backed takeover. Whose phone rings first?",
      "choices": [
       "Debt Capital Markets, because any bond sold to outside investors is their product",
       "Equity Capital Markets, because a takeover changes who owns the shares",
@@ -421,12 +421,12 @@
   {
    "id": "markets-5",
    "title": "What is an IPO worth?",
-   "goal": "Go from forward multiples to post-money value, offer price, new shares and dilution.",
+   "goal": "Go from forward multiples to post-money value, offering price, new shares and dilution.",
    "steps": [
     {
      "t": "predict",
      "id": "markets-5-e1",
-     "q": "A company believes its stock should trade at $30. What offer price would a typical bank suggest, given a normal IPO discount?",
+     "q": "A company believes its stock should trade at $30. What offering price would a typical bank suggest, given a normal IPO discount?",
      "min": 20,
      "max": 32,
      "step": 0.5,
@@ -469,13 +469,13 @@
     {
      "t": "num",
      "id": "markets-5-e2",
-     "q": "Tidewell has 84M shares and will raise $396M by selling only new shares. Post-money value at pricing is $2,244M. What is the offer price per share?",
+     "q": "Tidewell has 84M shares and will raise $396M by selling only new shares. Post-money value at pricing is $2,244M. What is the offering price per share?",
      "answer": 22,
      "tol": 0.01,
      "unit": "$",
      "steps": [
       "Pre-money value = 2,244 - 396 = $1,848M",
-      "Offer price = 1,848 / 84 = $22.00"
+      "Offering price = 1,848 / 84 = $22.00"
      ],
      "why": "The old shares own what the company was worth before the new money. Dividing the post-money value by the old share count overstates the price."
     },
@@ -513,7 +513,7 @@
     {
      "t": "teach",
      "title": "Two ways to drive the model",
-     "body": "**Driven by multiples**: start from comps, back into price and shares. It stays tied to peers and raises a chosen amount, but the back-solving is harder to explain.\n\n**Driven by price and shares**: pick an offer price and a share count. Easy to follow, and percent sold stays constant. But proceeds move with price and nothing ties the price to peers.\n\nAlways show the implied multiples, whichever you use.",
+     "body": "**Driven by multiples**: start from comps, back into price and shares. It stays tied to peers and raises a chosen amount, but the back-solving is harder to explain.\n\n**Driven by price and shares**: pick an offering price and a share count. Easy to follow, and percent sold stays constant. But proceeds move with price and nothing ties the price to peers.\n\nAlways show the implied multiples, whichever you use.",
      "say": "A price means nothing until you see the multiple it implies."
     },
     {
@@ -530,7 +530,7 @@
        0
       ],
       [
-       "Dollars raised change with the offer price",
+       "Dollars raised change with the offering price",
        1
       ],
       [
@@ -699,13 +699,13 @@
     {
      "t": "teach",
      "title": "What a greenshoe really does",
-     "body": "Underwriters sell **115%** of the base deal on day one, so they are *short* the extra 15%.\n\n- **Price rises**: they exercise the option, buying the extra shares at the offer price. The deal ends up 15% bigger.\n- **Price falls**: they buy in the market instead. That demand supports the stock, and the option lapses.\n\nInterviewers may just say 'it lets the company sell more if demand is strong'. True, but only half.",
+     "body": "Underwriters sell **115%** of the base deal on day one, so they are *short* the extra 15%.\n\n- **Price rises**: they exercise the option, buying the extra shares at the offering price. The deal ends up 15% bigger.\n- **Price falls**: they buy in the market instead. That demand supports the stock, and the option lapses.\n\nInterviewers may just say 'it lets the company sell more if demand is strong'. True, but only half.",
      "say": "Up: exercise the option. Down: buy in the market and support the price."
     },
     {
      "t": "chain",
      "id": "markets-6-e7",
-     "q": "The stock slips below the offer price on day two. The underwriters are short 15% of the deal. What follows?",
+     "q": "The stock slips below the offering price on day two. The underwriters are short 15% of the deal. What follows?",
      "links": [
       {
        "label": "Underwriters' buying in the open market",
@@ -715,7 +715,7 @@
         "no change"
        ],
        "answer": 0,
-       "note": "They can cover the short more cheaply in the market than at the offer price."
+       "note": "They can cover the short more cheaply in the market than at the offering price."
       },
       {
        "label": "Support under the share price",
@@ -735,7 +735,7 @@
         "no change"
        ],
        "answer": 2,
-       "note": "Nobody pays the offer price when the market is cheaper."
+       "note": "Nobody pays the offering price when the market is cheaper."
       },
       {
        "label": "Company's extra cash from the greenshoe",
@@ -841,7 +841,7 @@
     {
      "t": "teach",
      "title": "Who carries the risk?",
-     "body": "In a **firm commitment** deal, the underwriters buy the shares at the offer price less a spread, then resell them. That is the normal US structure.\n\nThe risk is short because orders are gathered *before* pricing. It is much larger in a **bought deal** or block, where the bank buys first and finds buyers later.\n\nSome guides say banks no longer take risk. A sharper line: they still commit, but usually with the book already full.",
+     "body": "In a **firm commitment** deal, the underwriters buy the shares at the offering price less a spread, then resell them. That is the normal US structure.\n\nThe risk is short because orders are gathered *before* pricing. It is much larger in a **bought deal** or block, where the bank buys first and finds buyers later.\n\nSome guides say banks no longer take risk. A sharper line: they still commit, but usually with the book already full.",
      "say": "Firm commitment: the bank buys and resells, but usually with orders in hand."
     },
     {
@@ -906,7 +906,7 @@
      "steps": [
       "165.90 / 132.00 - 1 = 25.7%"
      ],
-     "why": "Do not call this underpricing. Nobody bought at $132: the reference is a guide, not an offer price, so no money was left on the table."
+     "why": "Do not call this underpricing. Nobody bought at $132: the reference is a guide, not an offering price, so no money was left on the table."
     },
     {
      "t": "bucket",
@@ -1050,7 +1050,7 @@
      "choices": [
       "We set realistic terms and place the stock with investors likely to hold it",
       "The SEC will not review a filing unless an investment bank has signed it",
-      "We can assure you the shares will trade above the offer price for a year",
+      "We can assure you the shares will trade above the offering price for a year",
       "We do the audit, which removes the cost of hiring separate accountants"
      ],
      "answer": 0,
@@ -1089,7 +1089,7 @@
      "tol": 0.02,
      "unit": "M shares",
      "steps": [
-      "Offer price = 40 x 0.90 = $36.00",
+      "Offering price = 40 x 0.90 = $36.00",
       "360 / 36 = 10.0M shares"
      ],
      "why": "The dollars are fixed, so the discount decides the share count. A deeper discount means more shares."
@@ -1113,7 +1113,7 @@
      "q": "Harborline must raise exactly $360M. The desk says the discount has to widen from 5% to 15%. What moves?",
      "links": [
       {
-       "label": "Offer price",
+       "label": "Offering price",
        "choices": [
         "up",
         "down",
@@ -1770,7 +1770,7 @@
     {
      "t": "predict",
      "id": "markets-9-e1",
-     "q": "A bond with $100 face value pays a 6% coupon and has 8 years left. Similar bonds now yield 7.5%. Guess its price.",
+     "q": "A bond with $100 par value pays a 6% coupon and has 8 years left. Similar bonds now yield 7.5%. Guess its price.",
      "min": 70,
      "max": 115,
      "step": 1,
@@ -1814,7 +1814,7 @@
       "Annual coupon = $6.50",
       "6.50 / 92 = 7.07%"
      ],
-     "why": "Current yield is coupon over *price*. Using face value just returns the coupon rate."
+     "why": "Current yield is coupon over *price*. Using par value just returns the coupon rate."
     },
     {
      "t": "teach",
@@ -2841,7 +2841,7 @@
     {
      "t": "teach",
      "title": "The older split method",
-     "body": "Interviewers trained before 2022 may expect this. IFRS still splits most converts.\n\n1. Discount the convert's cash flows at the **straight-debt rate**. That is the liability.\n2. Face value minus that is the **equity** component.\n3. The discount is amortized as extra non-cash interest.\n\nOld US GAAP did this only when the bond could be settled in **cash**. Say which rule set you are using.",
+     "body": "Interviewers trained before 2022 may expect this. IFRS still splits most converts.\n\n1. Discount the convert's cash flows at the **straight-debt rate**. That is the liability.\n2. Par value minus that is the **equity** component.\n3. The discount is amortized as extra non-cash interest.\n\nOld US GAAP did this only when the bond could be settled in **cash**. Say which rule set you are using.",
      "say": "Old method: debt at its straight value, the rest to equity."
     },
     {
@@ -3357,7 +3357,8 @@
       "pricing",
       "discount",
       "terms",
-      "how much to raise"
+      "how much to raise",
+      "offering price"
      ]
     },
     {
@@ -3380,7 +3381,7 @@
      ]
     }
    ],
-   "answer": "Four things. First, the bank runs the process, from due diligence and the SEC filing through the roadshow. Second, it advises on terms: how much to raise, the offer price, and the discount. Third, it shapes the story so investors understand why they should own the stock. Fourth, and probably most important, its sales force has relationships with institutional investors, so it can put shares with long-term holders. Underwriters also buy the shares and resell them, but since the book is usually full before pricing, that risk is normally short.",
+   "answer": "Four things. First, the bank runs the process, from due diligence and the SEC filing through the roadshow. Second, it advises on terms: how much to raise, the offering price, and the discount. Third, it shapes the story so investors understand why they should own the stock. Fourth, and probably most important, its sales force has relationships with institutional investors, so it can put shares with long-term holders. Underwriters also buy the shares and resell them, but since the book is usually full before pricing, that risk is normally short.",
    "follow": [
     {
      "q": "Do banks still take real risk?",
@@ -4474,7 +4475,7 @@
      ]
     }
    ],
-   "answer": "At issuance, cash goes up 485: 490 of proceeds less 5 of fees. On the other side, debt goes up by 485, because it is recorded net of the discount and fees. There is no income statement effect yet. In year one, interest expense is the cash coupon plus amortization of the 15 million gap. With an 8 percent coupon and 5 years straight-line, that is 40 plus 3, so 43. At a 25 percent tax rate, net income falls 32.25. On the cash flow statement I add back the 3 because it is non-cash, so cash falls 29.25. Debt rises by 3 toward its 500 face value, retained earnings fall 32.25, and it balances.",
+   "answer": "At issuance, cash goes up 485: 490 of proceeds less 5 of fees. On the other side, debt goes up by 485, because it is recorded net of the discount and fees. There is no income statement effect yet. In year one, interest expense is the cash coupon plus amortization of the 15 million gap. With an 8 percent coupon and 5 years straight-line, that is 40 plus 3, so 43. At a 25 percent tax rate, net income falls 32.25. On the cash flow statement I add back the 3 because it is non-cash, so cash falls 29.25. Debt rises by 3 toward its 500 par value, retained earnings fall 32.25, and it balances.",
    "follow": [
     {
      "q": "Straight-line or effective interest?",
@@ -4524,7 +4525,7 @@
      ]
     }
    ],
-   "answer": "The same way as any other company: public comps, precedent transactions and a DCF. What changes is the emphasis. IPO investors compare the new stock with ones they can already buy, so we focus on the forward multiples of public comps, often P/E, or EV to EBITDA or revenue if earnings are small. If peers trade around 22 times next year's earnings, we would center the range near there and adjust for growth and margins. That gives the value where we expect the stock to trade. The offer price is then set at a discount to that, often 10 to 15 percent.",
+   "answer": "The same way as any other company: public comps, precedent transactions and a DCF. What changes is the emphasis. IPO investors compare the new stock with ones they can already buy, so we focus on the forward multiples of public comps, often P/E, or EV to EBITDA or revenue if earnings are small. If peers trade around 22 times next year's earnings, we would center the range near there and adjust for growth and margins. That gives the value where we expect the stock to trade. The offering price is then set at a discount to that, often 10 to 15 percent.",
    "follow": [
     {
      "q": "Why forward and not trailing?",
@@ -4556,7 +4557,7 @@
      ]
     },
     {
-     "p": "Offer price from pre-money and existing shares",
+     "p": "Offering price from pre-money and existing shares",
      "k": [
       "existing shares",
       "current shares",
@@ -4583,7 +4584,7 @@
      ]
     }
    ],
-   "answer": "I start with a range of forward multiples from comps and apply them to projected earnings. That gives post-money equity value at trading. I take off the IPO discount, say 15 percent, to get value at pricing. Then I subtract the primary capital raised and divide by existing shares, which gives the offer price. Primary proceeds divided by that price gives the new shares. I add secondary shares and the greenshoe, then calculate net proceeds, which are primary proceeds less the spread and other fees. Finally I show the percent sold and the implied multiples at pricing and at trading, with net proceeds added to cash in enterprise value.",
+   "answer": "I start with a range of forward multiples from comps and apply them to projected earnings. That gives post-money equity value at trading. I take off the IPO discount, say 15 percent, to get value at pricing. Then I subtract the primary capital raised and divide by existing shares, which gives the offering price. Primary proceeds divided by that price gives the new shares. I add secondary shares and the greenshoe, then calculate net proceeds, which are primary proceeds less the spread and other fees. Finally I show the percent sold and the implied multiples at pricing and at trading, with net proceeds added to cash in enterprise value.",
    "follow": [
     {
      "q": "Post-money value is $2,244M, primary is $396M and there are 84M existing shares. What is the price?",
@@ -4597,7 +4598,7 @@
   },
   {
    "id": "markets-r25",
-   "q": "What are the pros and cons of driving an IPO model by valuation multiples rather than by share count and offer price?",
+   "q": "What are the pros and cons of driving an IPO model by valuation multiples rather than by share count and offering price?",
    "level": "advanced",
    "topic": "IPO model",
    "points": [
@@ -4640,15 +4641,15 @@
      ]
     }
    ],
-   "answer": "Driving it by multiples ties the deal to how peers trade, which is how investors will judge it, and it holds the capital raised at the target amount. The downside is that you back into the price and share count, so it is harder to explain to a client. Driving it by offer price and share count is easier to follow. The percent sold stays fixed and the deal size moves with the price. But then the capital raised changes at each price, and nothing links the price to comps unless you add the implied multiples. I would use the first and always display the second view.",
+   "answer": "Driving it by multiples ties the deal to how peers trade, which is how investors will judge it, and it holds the capital raised at the target amount. The downside is that you back into the price and share count, so it is harder to explain to a client. Driving it by offering price and share count is easier to follow. The percent sold stays fixed and the deal size moves with the price. But then the capital raised changes at each price, and nothing links the price to comps unless you add the implied multiples. I would use the first and always display the second view.",
    "follow": [
     {
      "q": "Which would you show a CFO?",
-     "a": "A simple grid: offer price across the top, then proceeds, percent sold and implied P/E beneath."
+     "a": "A simple grid: offering price across the top, then proceeds, percent sold and implied P/E beneath."
     },
     {
      "q": "What check catches errors?",
-     "a": "Post-IPO shares times the offer price should equal post-money equity value at pricing."
+     "a": "Post-IPO shares times the offering price should equal post-money equity value at pricing."
     }
    ]
   },
@@ -4881,8 +4882,8 @@
      "a": "Have holders keep most of their stake, agree to a lock-up, and explain clearly why the company does not need cash."
     },
     {
-     "q": "Is it common in sponsor-backed IPOs?",
-     "a": "Those are usually primary-heavy, with proceeds used to pay down debt. The sponsor sells later, in follow-ons."
+     "q": "Is it common in PE firm-backed IPOs?",
+     "a": "Those are usually primary-heavy, with proceeds used to pay down debt. The PE firm sells later, in follow-ons."
     }
    ]
   },
@@ -4931,7 +4932,7 @@
      ]
     }
    ],
-   "answer": "It is an overallotment option that lets underwriters buy up to 15 percent more shares at the offer price, usually for 30 days. On day one they sell 115 percent of the deal, so they are short the extra shares. If the stock rises, they exercise the option to cover, and the deal ends up larger. So a 40 million share deal at 15 dollars goes from 600 to 690 million. If the stock falls, they cover by buying in the market, which supports the price. So it does two jobs: extra size when demand is strong and stabilization when it is weak.",
+   "answer": "It is an overallotment option that lets underwriters buy up to 15 percent more shares at the offering price, usually for 30 days. On day one they sell 115 percent of the deal, so they are short the extra shares. If the stock rises, they exercise the option to cover, and the deal ends up larger. So a 40 million share deal at 15 dollars goes from 600 to 690 million. If the stock falls, they cover by buying in the market, which supports the price. So it does two jobs: extra size when demand is strong and stabilization when it is weak.",
    "follow": [
     {
      "q": "Does the company always get the extra cash?",
@@ -5010,7 +5011,7 @@
      ]
     },
     {
-     "p": "Shares issued = funds raised / offer price",
+     "p": "Shares issued = funds raised / offering price",
      "k": [
       "divide",
       "divided by",
@@ -5041,7 +5042,7 @@
      ]
     }
    ],
-   "answer": "The starting point is the current share price, not a multiple. I take a range of discounts, say 3, 5 and 10 percent, to get the offer price. The amount to raise is fixed, so shares issued equal that amount divided by the offer price, and a deeper discount means more shares. Then I add the greenshoe, split primary and secondary, and take fees off the primary dollars to get net proceeds. Finally I show the percent sold, the post-deal multiples, and the dilution against other funding options.",
+   "answer": "The starting point is the current share price, not a multiple. I take a range of discounts, say 3, 5 and 10 percent, to get the offering price. The amount to raise is fixed, so shares issued equal that amount divided by the offering price, and a deeper discount means more shares. Then I add the greenshoe, split primary and secondary, and take fees off the primary dollars to get net proceeds. Finally I show the percent sold, the post-deal multiples, and the dilution against other funding options.",
    "follow": [
     {
      "q": "Raise $360M at a 10% discount to $40. How many shares?",
@@ -6416,7 +6417,7 @@
    "follow": [
     {
      "q": "What are holders' shares worth if the stock is at $42?",
-     "a": "$630 million, the same as face value. Above 42, conversion is worth more than principal."
+     "a": "$630 million, the same as par value. Above 42, conversion is worth more than principal."
     },
     {
      "q": "Do they convert the day the stock hits $42?",
@@ -7010,7 +7011,7 @@
   },
   {
    "term": "Greenshoe",
-   "def": "Option for underwriters to buy up to 15% extra shares at the offer price."
+   "def": "Option for underwriters to buy up to 15% extra shares at the offering price."
   },
   {
    "term": "If-converted method",
@@ -7034,7 +7035,7 @@
   },
   {
    "term": "OID",
-   "def": "Original issue discount: the gap between face value and a lower issue price."
+   "def": "Original issue discount: the gap between par value and a lower issue price."
   },
   {
    "term": "PIK interest",
@@ -7071,6 +7072,26 @@
   {
    "term": "Yield to worst",
    "def": "The lowest of all yields to call and the yield to maturity."
+  },
+  {
+   "term": "Offering price",
+   "def": "The price per share at which new shares are sold to investors."
+  },
+  {
+   "term": "Par value",
+   "def": "The amount a bond's coupon is based on, usually repaid at maturity. Also called face value."
+  },
+  {
+   "term": "Redemption value",
+   "def": "What the investor receives when the bond is repaid, which can differ from par value."
+  },
+  {
+   "term": "Leverage ratio",
+   "def": "Debt / EBITDA. How much a company owes for each dollar of EBITDA."
+  },
+  {
+   "term": "Interest coverage ratio",
+   "def": "EBITDA / interest. How easily a company can pay its interest."
   }
  ],
  "formulas": [
@@ -7080,13 +7101,13 @@
    "note": "For equity multiples such as P/E"
   },
   {
-   "name": "IPO offer price",
+   "name": "IPO offering price",
    "formula": "(Post-money value at pricing - primary proceeds) / existing diluted shares",
    "note": "Subtract primary dollars only"
   },
   {
    "name": "New shares issued",
-   "formula": "Primary proceeds / offer price"
+   "formula": "Primary proceeds / offering price"
   },
   {
    "name": "Percent held by new investors",
@@ -7154,7 +7175,7 @@
   },
   {
    "name": "Conversion shares",
-   "formula": "Face value of issue / conversion price",
+   "formula": "Par value of issue / conversion price",
    "note": "Same as bonds x conversion ratio"
   },
   {

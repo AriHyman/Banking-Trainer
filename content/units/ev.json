@@ -556,7 +556,7 @@
     {
      "t": "predict",
      "id": "ev-3-e3",
-     "q": "A firm has $200M of convertible bonds. Each bond has a $1,000 face value and can convert at $25 a share. The stock trades at $40. How many million new shares?",
+     "q": "A firm has $200M of convertible bonds. Each bond has a $1,000 par value and can convert at $25 a share. The stock trades at $40. How many million new shares?",
      "min": 0,
      "max": 20,
      "step": 1,
@@ -582,7 +582,7 @@
      "sentences": [
       "The convert has a $30 conversion price and the stock trades at $45.",
       "It is in the money, so we count the underlying shares.",
-      "We also keep the bond's face value in debt to be conservative.",
+      "We also keep the bond's par value in debt to be conservative.",
       "No exercise cash comes in, so there is no buyback to model."
      ],
      "answer": 2,
@@ -659,7 +659,7 @@
       ],
       [
        "Convertible bonds",
-       "Counted as debt at face value"
+       "Counted as debt at par value"
       ],
       [
        "Convertible preferred",
@@ -1088,7 +1088,7 @@
      "id": "ev-5-e7",
      "q": "In theory every line in the bridge should be at market value, even though people usually take debt and preferred from the balance sheet.",
      "answer": true,
-     "why": "Market value is the ideal. Equity has a live price, but most of the rest does not, so book value is the practical stand-in. For distressed debt trading far below face value, that shortcut can mislead badly."
+     "why": "Market value is the ideal. Equity has a live price, but most of the rest does not, so book value is the practical stand-in. For distressed debt trading far below par value, that shortcut can mislead badly."
     },
     {
      "t": "num",
@@ -1576,7 +1576,7 @@
       "1,016,000 + 120,000 + 30,000 = 1,166,000",
       "1,166,000 - 50,000 = 1,116,000"
      ],
-     "why": "The convert is already counted as shares, so its $100,000 face value must not appear in debt."
+     "why": "The convert is already counted as shares, so its $100,000 par value must not appear in debt."
     },
     {
      "t": "chain",
@@ -1601,7 +1601,7 @@
         "no change"
        ],
        "answer": 0,
-       "note": "The $100,000 face value comes back as debt."
+       "note": "The $100,000 par value comes back as debt."
       },
       {
        "label": "Option dilution",
@@ -2143,7 +2143,7 @@
      ]
     }
    ],
-   "answer": "Nearly always, yes. Lenders are an investor group with a claim on the business, so leaving them out would only show the shareholders' part. There is a deal reason as well: most debt has to be repaid or refinanced when there is a change of control, so a buyer has to deal with it. And I add it for every company so the multiples stay comparable. The one refinement is that market value is better than book value. If bonds trade at 40 cents on the dollar, using face value overstates what those claims are worth.",
+   "answer": "Nearly always, yes. Lenders are an investor group with a claim on the business, so leaving them out would only show the shareholders' part. There is a deal reason as well: most debt has to be repaid or refinanced when there is a change of control, so a buyer has to deal with it. And I add it for every company so the multiples stay comparable. The one refinement is that market value is better than book value. If bonds trade at 40 cents on the dollar, using par value overstates what those claims are worth.",
    "follow": [
     {
      "q": "Does raising debt increase enterprise value then?",
@@ -2333,15 +2333,15 @@
      ]
     }
    ],
-   "answer": "I compare the current share price with the conversion price. If the stock is above the conversion price, the bond is in the money, so I assume holders convert and I count the shares in diluted equity value, with nothing in debt. If the stock is below, I treat it as debt at face value and add no shares. It is one or the other. Counting both would double count one claim. There is no treasury stock method either, because holders give up the bond instead of paying cash.",
+   "answer": "I compare the current share price with the conversion price. If the stock is above the conversion price, the bond is in the money, so I assume holders convert and I count the shares in diluted equity value, with nothing in debt. If the stock is below, I treat it as debt at par value and add no shares. It is one or the other. Counting both would double count one claim. There is no treasury stock method either, because holders give up the bond instead of paying cash.",
    "follow": [
     {
      "q": "Does the choice change enterprise value?",
-     "a": "Somewhat. Deep in the money the shares are worth more than the bond's face value, so the equity treatment gives a higher number. Near the conversion price they are about equal."
+     "a": "Somewhat. Deep in the money the shares are worth more than the bond's par value, so the equity treatment gives a higher number. Near the conversion price they are about equal."
     },
     {
      "q": "How do you get the number of shares?",
-     "a": "Total face value divided by par gives the number of bonds. Par divided by the conversion price gives shares per bond. Multiply the two."
+     "a": "Total par value divided by par gives the number of bonds. Par divided by the conversion price gives shares per bond. Multiply the two."
     }
    ]
   },
@@ -3073,7 +3073,7 @@
     },
     {
      "q": "A shortcut for the share count?",
-     "a": "Total face value over the conversion price: $30 million over $40 is 750,000."
+     "a": "Total par value over the conversion price: $30 million over $40 is 750,000."
     }
    ]
   },
@@ -3178,7 +3178,7 @@
      ]
     }
    ],
-   "answer": "I start from $242,500. I add debt of $45,000 and noncontrolling interests of $12,500, which takes me to $300,000. Then I subtract cash of $20,000, so enterprise value is $280,000. I would point out that the convertible bonds are already in the share count, so their $30,000 of face value should not also be in debt.",
+   "answer": "I start from $242,500. I add debt of $45,000 and noncontrolling interests of $12,500, which takes me to $300,000. Then I subtract cash of $20,000, so enterprise value is $280,000. I would point out that the convertible bonds are already in the share count, so their $30,000 of par value should not also be in debt.",
    "follow": [
     {
      "q": "What if the stock fell and the converts were out of the money?",

@@ -121,3 +121,6 @@ A build is `{id, kind, unit, title, minutes, blurb, intro, rows, cols, cells, fm
 - a spoken answer: `{say: <recite item>}`
 
 `js/core/model.js` compares the learner's formula with `f` on the real inputs and on three changed sets, so any correct formula passes and typed numbers do not. `tests/builds.test.js` runs every step.
+
+## Terms
+Explain in original words, but name things the way the source guides do: buyer and seller, PE firm, investor equity, exit equity proceeds, MoM multiple, core-business and non-core-business assets, associate company, terminal FCF growth rate, multiples method and Gordon Growth method, implied equity value and implied share price, offering price, par value, asking price and intrinsic (implied) value, potential returns, opportunity cost, targeted yield, cash flow growth rate. The first use may add the other common name (target, sponsor, MOIC). In unit one an idea is worked out first, then named, and the name is used from there on.

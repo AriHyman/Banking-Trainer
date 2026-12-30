@@ -5831,7 +5831,7 @@
    "follow": [
     {
      "q": "Where does this go in the EV bridge?",
-     "a": "It is a non-core asset, so you subtract it going from equity value to enterprise value, and add it going back."
+     "a": "It is a non-core-business asset, so you subtract it going from equity value to enterprise value, and add it going back."
     }
    ]
   },
@@ -6921,7 +6921,7 @@
    "def": "Market value of assets minus liabilities."
   },
   {
-   "term": "Liquidation value",
+   "term": "Liquidation valuation",
    "def": "What is left after selling all assets and paying all debts."
   },
   {
@@ -6963,6 +6963,14 @@
   {
    "term": "Tangible book value",
    "def": "Book equity minus goodwill and other intangible assets."
+  },
+  {
+   "term": "M&A premiums analysis",
+   "def": "Applying premiums paid in past deals to a listed company's share price."
+  },
+  {
+   "term": "Future share price analysis",
+   "def": "Applying a P / E multiple to forecast EPS, then discounting the price back at the cost of equity."
   }
  ],
  "formulas": [
@@ -6974,7 +6982,7 @@
   {
    "name": "Implied share price",
    "formula": "(Implied EV - Net debt - Other claims) / Diluted shares",
-   "note": "Other claims include preferred stock and noncontrolling interests. Add non-core assets."
+   "note": "Other claims include preferred stock and noncontrolling interests. Add non-core-business assets."
   },
   {
    "name": "Last twelve months",

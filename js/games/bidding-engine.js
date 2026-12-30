@@ -7,7 +7,7 @@ const between = (rng, lo, hi, step = 1) => Math.round((lo + rng() * (hi - lo)) /
 const noise = (rng, size) => (rng() + rng() - 1) * size;
 
 export const STYLES = {
-  strategic: { name: 'Strategic buyer', how: 'Owns a related business. When the target fits, cost savings let it pay more than any fund can. When it does not fit, it leaves early.', lines: ['Counters after a call with its operating team.', 'Asks for more time with plant managers, then bids.'] },
+  strategic: { name: 'Strategic buyer', how: 'Owns a related business. When the company fits, cost savings let it pay more than any fund can. When it does not fit, it leaves early.', lines: ['Counters after a call with its operating team.', 'Asks for more time with plant managers, then bids.'] },
   disciplined: { name: 'Strict fund', how: 'Needs about 25% a year. It always bids the smallest step and stops the moment the return is gone.', lines: ['Counters with the smallest step allowed.', 'Same day, same step size, no comment.'] },
   hungry: { name: 'Fund with cash to spend', how: 'Has raised more money than it has deals. It accepts a lower return than the others and jumps ahead to scare others off.', lines: ['Jumps the bid and asks for an answer tonight.', 'Offers to sign without more diligence.'] },
   bluffer: { name: 'Early bluffer', how: 'Bids big in the opening rounds to look serious, but its real limit is low. Loud early and gone soon.', lines: ['Makes a bold early jump.', 'Tells the banker money is no object.'] },

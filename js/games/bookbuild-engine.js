@@ -80,7 +80,7 @@ export function openTrading(ipo, price, weights) {
   const points = Math.round(clamp(popPts + clamp(quality, 0, 80) / 80 * 40, 0, 100));
   const kind = pop < -0.5 ? 'broken' : pop < 5 ? 'tight' : pop <= 15 ? 'clean' : 'hot';
   const text = {
-    broken: 'The stock closed below the offer price. The bank bought shares with the greenshoe to slow the fall, but new holders start with a loss and will remember it.',
+    broken: 'The stock closed below the offering price. The bank bought shares with the greenshoe to slow the fall, but new holders start with a loss and will remember it.',
     tight: 'The issuer got nearly full value. The thin first-day gain gives investors little reward for buying something with no trading history.',
     clean: 'A gain of 5% to 15% is what most banks aim for. Investors are paid for the risk, and the issuer did not give away too much.',
     hot: 'A big first-day jump makes headlines, but the issuer sold shares for far less than buyers would pay. That gap went to whoever got an allocation.',

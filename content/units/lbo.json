@@ -24,7 +24,7 @@
     {
      "t": "teach",
      "title": "The whole idea in one breath",
-     "body": "In a **leveraged buyout**, a private equity firm (a *sponsor*) buys a company using a lot of borrowed money and a smaller check of its own. The company's own cash flow pays the interest and chips away at the loans. A few years later the sponsor sells.\n\nBecause the check was small, a decent rise in value becomes a large gain on that check.",
+     "body": "In a **leveraged buyout**, a private equity firm (a *PE firm*, also called a financial sponsor) buys a company using a lot of borrowed money and a smaller check of its own. The company's own cash flow pays the interest and chips away at the loans. A few years later the PE firm sells.\n\nBecause the check was small, a decent rise in value becomes a large gain on that check.",
      "visual": {
       "type": "flow",
       "steps": [
@@ -33,19 +33,19 @@
        "Sell, repay lenders, keep the rest"
       ]
      },
-     "say": "A sponsor buys a company mostly with debt, lets the company's cash flow service that debt, and sells in about 3 to 7 years."
+     "say": "A PE firm buys a company mostly with debt, lets the company's cash flow service that debt, and sells in about 3 to 7 years."
     },
     {
      "t": "order",
      "id": "lbo-1-e2",
      "q": "Put the life of an LBO in order.",
      "items": [
-      "Sponsor sets up a new holding company",
-      "Holding company raises debt and takes in sponsor equity",
+      "PE firm sets up a new holding company",
+      "Holding company raises debt and takes in investor equity",
       "The cash pays the target's old shareholders",
       "The target's cash flow pays interest and principal",
       "The company is sold and lenders are repaid first",
-      "The sponsor keeps what is left"
+      "The PE firm keeps what is left"
      ],
      "why": "The money goes in before the old owners are paid, and at the end lenders always stand ahead of equity. That order is why equity takes both the big gains and the first losses."
     },
@@ -91,12 +91,12 @@
      "t": "intern",
      "id": "lbo-1-e4",
      "q": "What do you tell Sam?",
-     "claim": "Leverage increases returns, so the sponsor should always borrow as much as lenders will allow.",
+     "claim": "Leverage increases returns, so the PE firm should always borrow as much as lenders will allow.",
      "choices": [
       "Right, but only because interest is deductible, which is the reason the deal earns money.",
       "It magnifies good and bad results alike, and heavier debt leaves less room for a weak year.",
       "Not quite: more debt lowers returns, because interest eats the cash flow that would be paid out.",
-      "Right, as long as the sponsor plans to hold for more than five years before selling it."
+      "Right, as long as the PE firm plans to hold for more than five years before selling it."
      ],
      "answer": 1,
      "why": "Sam has the direction right for a good deal only. In a bad deal the same leverage turns a small loss of value into a large loss of equity, or a default."
@@ -104,12 +104,12 @@
     {
      "t": "teach",
      "title": "Who actually owes the money?",
-     "body": "The sponsor does not sign for the debt. It creates a **holding company** that borrows and buys the target. Lenders have a claim on the company and its assets, not on the fund.\n\nIn practice the acquisition vehicle usually merges into the target or the operating companies guarantee the loans, so the debt really does sit on the business. The sponsor can lose its check, and its reputation, but normally no more.",
+     "body": "The PE firm does not sign for the debt. It creates a **holding company** that borrows and buys the target. Lenders have a claim on the company and its assets, not on the fund.\n\nIn practice the acquisition vehicle usually merges into the target or the operating companies guarantee the loans, so the debt really does sit on the business. The PE firm can lose its check, and its reputation, but normally no more.",
      "visual": {
       "type": "flow",
       "steps": [
        "PE fund owns HoldCo",
-       "HoldCo borrows and holds sponsor plus management equity",
+       "HoldCo borrows and holds PE firm plus management equity",
        "HoldCo owns the operating company",
        "Operating company cash repays lenders"
       ]
@@ -132,10 +132,10 @@
     {
      "t": "multi",
      "id": "lbo-1-e6",
-     "q": "Why do sponsors use debt? Pick every good reason.",
+     "q": "Why do PE firms use debt? Pick every good reason.",
      "choices": [
       "It transfers all of the business risk to the lenders",
-      "It cuts the equity check, which raises IRR when a deal works",
+      "It cuts the investor equity, which raises IRR when a deal works",
       "It spreads the fund's capital across more companies",
       "It guarantees a floor under the exit price",
       "Interest reduces taxable income, a modest extra help"
@@ -176,7 +176,7 @@
     {
      "t": "chain",
      "id": "lbo-1-e8",
-     "q": "A sponsor swaps some equity for debt at a deal that is going well. Trace it.",
+     "q": "A PE firm swaps some equity for debt at a deal that is going well. Trace it.",
      "links": [
       {
        "label": "Equity check at closing",
@@ -186,7 +186,7 @@
         "no change"
        ],
        "answer": 1,
-       "note": "Debt fills part of the price, so the sponsor writes a smaller check."
+       "note": "Debt fills part of the price, so the PE firm writes a smaller check."
       },
       {
        "label": "Yearly interest expense",
@@ -209,7 +209,7 @@
        "note": "More debt to repay and less cash built up, so fewer dollars come back."
       },
       {
-       "label": "IRR to the sponsor",
+       "label": "IRR to the PE firm",
        "choices": [
         "up",
         "down",
@@ -235,7 +235,7 @@
      "t": "fill",
      "id": "lbo-1-e9",
      "q": "Finish the 15-second version.",
-     "text": "In an LBO a sponsor buys a company with a mix of {{0}} and equity, uses the company's {{1}} to pay it down, and earns its return at the {{2}}. Leverage {{3}} the result.",
+     "text": "In an LBO a PE firm buys a company with a mix of {{0}} and equity, uses the company's {{1}} to pay it down, and earns its return at the {{2}}. Leverage {{3}} the result.",
      "answers": [
       "debt",
       "cash flow",
@@ -400,7 +400,7 @@
      "t": "event",
      "title": "TXU: a giant bet on one price",
      "year": 2007,
-     "body": "KKR, TPG and Goldman Sachs led the $45 billion buyout of Texas power company TXU, the largest LBO ever at the time. Power prices in Texas tended to follow natural gas, and the sponsors needed gas to stay high. New drilling techniques created a glut, gas fell, and the renamed Energy Future Holdings was left with about $41.6 billion of debt. It filed for bankruptcy in April 2014.",
+     "body": "KKR, TPG and Goldman Sachs led the $45 billion buyout of Texas power company TXU, the largest LBO ever at the time. Power prices in Texas tended to follow natural gas, and the PE firms needed gas to stay high. New drilling techniques created a glut, gas fell, and the renamed Energy Future Holdings was left with about $41.6 billion of debt. It filed for bankruptcy in April 2014.",
      "point": "A company can look like a safe utility and still have cash flow tied to a commodity. Ask what single variable could break the debt.",
      "sources": [
       {
@@ -484,7 +484,7 @@
     {
      "t": "teach",
      "title": "What makes an industry attractive",
-     "body": "Sponsors like growing, **fragmented** industries where the target is already a leader. They can buy smaller rivals, spread costs, and sell a bigger company later.\n\nWarning signs: a few giants own the market, the industry is shrinking, technology keeps changing the product, or anyone can enter. Barriers to entry are valuable, but remember they are harder to find in very fragmented markets.",
+     "body": "PE firms like growing, **fragmented** industries where the target is already a leader. They can buy smaller rivals, spread costs, and sell a bigger company later.\n\nWarning signs: a few giants own the market, the industry is shrinking, technology keeps changing the product, or anyone can enter. Barriers to entry are valuable, but remember they are harder to find in very fragmented markets.",
      "say": "Fragmented, growing, and led by your target: that is the industry pitch."
     },
     {
@@ -499,7 +499,7 @@
       "No extra cost, so all 4 reaches EBITDA",
       "12 + 4 = 16"
      ],
-     "why": "Price drops straight to profit. That is why pricing power is the first thing a sponsor looks for."
+     "why": "Price drops straight to profit. That is why pricing power is the first thing a PE firm looks for."
     },
     {
      "t": "num",
@@ -534,12 +534,12 @@
   {
    "id": "lbo-3",
    "title": "LBO vs M&A vs DCF",
-   "goal": "Say how an LBO differs from a normal deal and use one to find the most a sponsor can pay.",
+   "goal": "Say how an LBO differs from a normal deal and use one to find the most a PE firm can pay.",
    "steps": [
     {
      "t": "teach",
      "title": "Same purchase, different buyer",
-     "body": "A company that buys a rival plans to keep it. A sponsor plans to sell from day one. That changes the scoreboard: **IRR and money multiple** instead of EPS accretion.\n\nIt also changes the wallet. A corporate buyer can pay with its own shares. A sponsor has no listed shares to offer, so it uses debt and cash equity.",
+     "body": "A company that buys a rival plans to keep it. A PE firm plans to sell from day one. That changes the scoreboard: **IRR and MoM multiple** instead of EPS accretion.\n\nIt also changes the wallet. A corporate buyer can pay with its own shares. A PE firm has no listed shares to offer, so it uses debt and cash equity.",
      "visual": {
       "type": "compare",
       "left": {
@@ -553,17 +553,17 @@
        ]
       },
       "right": {
-       "title": "Financial sponsor",
+       "title": "PE firm",
        "items": [
         "Exits in about 3 to 7 years",
         "Debt plus cash equity",
         "Few synergies, unless it owns a similar company",
-        "IRR and MOIC",
+        "IRR and MoM multiple",
         "Models the target only"
        ]
       }
      },
-     "say": "A strategic buyer asks whether EPS goes up. A sponsor asks what IRR it earns by the exit."
+     "say": "A strategic buyer asks whether EPS goes up. A PE firm asks what IRR it earns by the exit."
     },
     {
      "t": "bucket",
@@ -612,18 +612,18 @@
      "q": "What do you tell Sam?",
      "claim": "Corporate buyers like to pay with cash because debt is a cost. So a PE firm should also prefer to pay all cash.",
      "choices": [
-      "Correct, but sponsors cannot, because funds are legally barred from using all equity.",
-      "A sponsor uses debt because its cost of debt is lower than any corporate buyer's.",
-      "A sponsor sells soon and is judged on return per dollar, so it wants a small check.",
+      "Correct, but PE firms cannot, because funds are legally barred from using all equity.",
+      "A PE firm uses debt because its cost of debt is lower than any corporate buyer's.",
+      "A PE firm sells soon and is judged on return per dollar, so it wants a small check.",
       "Correct, and that is why the best LBOs have as little debt as the lenders accept."
      ],
      "answer": 2,
-     "why": "A corporate buyer owns the interest cost forever and carries the debt on its own balance sheet. The sponsor's debt sits on the target, and the interest is worth paying if it shrinks the equity check."
+     "why": "A corporate buyer owns the interest cost forever and carries the debt on its own balance sheet. The PE firm's debt sits on the company it buys, and the interest is worth paying if it shrinks the investor equity."
     },
     {
      "t": "predict",
      "id": "lbo-3-e3",
-     "q": "Guess first. A sponsor expects $900M of equity proceeds in 5 years and needs a 25% IRR. What is the largest equity check it can write today, in $M?",
+     "q": "Guess first. A PE firm expects $900M of equity proceeds in 5 years and needs a 25% IRR. What is the largest equity check it can write today, in $M?",
      "min": 100,
      "max": 800,
      "step": 10,
@@ -635,7 +635,7 @@
     {
      "t": "teach",
      "title": "Running the model backward",
-     "body": "Normally you enter a price and read off the IRR. Flip it: fix the IRR you need, and solve for the price. In Excel this is Goal Seek.\n\n- Forecast the exit equity\n- Discount it at the target IRR to get today's equity check\n- Add the debt lenders will provide\n- The sum is the most the sponsor can pay",
+     "body": "Normally you enter a price and read off the IRR. Flip it: fix the IRR you need, and solve for the price. In Excel this is Goal Seek.\n\n- Forecast the exit equity\n- Discount it at the target IRR to get today's equity check\n- Add the debt lenders will provide\n- The sum is the most the PE firm can pay",
      "visual": {
       "type": "formula",
       "text": "Max price = Debt + Exit equity / (1 + target IRR)^years"
@@ -645,7 +645,7 @@
     {
      "t": "num",
      "id": "lbo-3-e4",
-     "q": "Exit equity is $900M in 5 years and the target IRR is 25%. What is the maximum equity check?",
+     "q": "Exit equity is $900M in 5 years and the target IRR is 25%. What is the maximum investor equity?",
      "answer": 294.9,
      "tol": 3,
      "unit": "$M",
@@ -658,7 +658,7 @@
     {
      "t": "num",
      "id": "lbo-3-e5",
-     "q": "Lenders will provide $420M on the same deal. What is the most the sponsor can pay in total?",
+     "q": "Lenders will provide $420M on the same deal. What is the most the PE firm can pay in total?",
      "answer": 714.9,
      "tol": 6,
      "unit": "$M",
@@ -675,8 +675,8 @@
     {
      "t": "teach",
      "title": "Why people call it the floor",
-     "body": "An LBO value often lands at the low end of the football field. A sponsor needs 20% or more, far above a normal cost of capital, and cannot count on synergies. Lowering the return target raises the price.\n\nInterviewers expect the word **floor**. Add the nuance: it is the most a *sponsor* would pay, so it works as a floor for sellers. When debt is cheap, it can beat a DCF.",
-     "say": "LBO analysis gives the most a sponsor can pay, which is usually the low end of a valuation range."
+     "body": "An LBO value often lands at the low end of the football field. A PE firm needs 20% or more, far above a normal cost of capital, and cannot count on synergies. Lowering the return target raises the price.\n\nInterviewers expect the word **floor**. Add the nuance: it is the most a *PE firm* would pay, so it works as a floor for sellers. When debt is cheap, it can beat a DCF.",
+     "say": "LBO analysis gives the most a PE firm can pay, which is usually the low end of a valuation range."
     },
     {
      "t": "mcq",
@@ -694,7 +694,7 @@
     {
      "t": "chain",
      "id": "lbo-3-e8",
-     "q": "The sponsor drops its required IRR from 25% to 20%, with the same exit and debt.",
+     "q": "The PE firm drops its required IRR from 25% to 20%, with the same exit and debt.",
      "links": [
       {
        "label": "Discount applied to exit equity",
@@ -707,7 +707,7 @@
        "note": "A lower hurdle shrinks the future value less."
       },
       {
-       "label": "Maximum equity check",
+       "label": "Maximum investor equity",
        "choices": [
         "up",
         "down",
@@ -734,7 +734,7 @@
         "no change"
        ],
        "answer": 0,
-       "note": "The bar shifts right because a sponsor can now pay more."
+       "note": "The bar shifts right because a PE firm can now pay more."
       },
       {
        "label": "Purchase multiple on the same EBITDA",
@@ -755,43 +755,43 @@
      "q": "Tap the sentence that is wrong.",
      "sentences": [
       "The LBO model forecasts only the target, not a combined company.",
-      "The sponsor may back into its price from a required return.",
-      "EPS accretion decides whether the sponsor goes ahead.",
+      "The PE firm may back into its price from a required return.",
+      "EPS accretion decides whether the PE firm goes ahead.",
       "The buyer in both deal types often sets up a new legal entity.",
       "Sources and uses must balance in both."
      ],
      "answer": 2,
-     "fix": "IRR and MOIC decide whether the sponsor goes ahead",
-     "why": "A sponsor has no public EPS to protect. The word accretion in an LBO answer is a red flag to an interviewer."
+     "fix": "IRR and MoM multiple decide whether the PE firm goes ahead",
+     "why": "A PE firm has no public EPS to protect. The word accretion in an LBO answer is a red flag to an interviewer."
     },
     {
      "t": "num",
      "id": "lbo-3-e10",
-     "q": "A sponsor can pay $715M for a company with $65M of EBITDA. What purchase multiple is that?",
+     "q": "A PE firm can pay $715M for a company with $65M of EBITDA. What purchase multiple is that?",
      "answer": 11,
      "tol": 0.05,
      "unit": "x",
      "steps": [
       "715 / 65 = 11.0x"
      ],
-     "why": "Always translate the dollar price back into a multiple and check it against comparable deals. If peers sell for 13x, this sponsor will lose the auction."
+     "why": "Always translate the dollar price back into a multiple and check it against comparable deals. If peers sell for 13x, this PE firm will lose the auction."
     }
    ]
   },
   {
    "id": "lbo-4",
-   "title": "IRR and MOIC in your head",
-   "goal": "Turn any money multiple and holding period into an IRR within five seconds.",
+   "title": "IRR and MoM multiple in your head",
+   "goal": "Turn any MoM multiple and holding period into an IRR within five seconds.",
    "steps": [
     {
      "t": "teach",
      "title": "Two scores for one deal",
-     "body": "**MOIC** (also called MoM) is money out divided by money in. **IRR** is the yearly compound rate that turns one into the other.\n\nMOIC ignores time. IRR is obsessed with it. With one check in and one check out, the formula is short. If cash arrives along the way, use Excel's IRR with a zero in every empty year.",
+     "body": "**Money-on-Money (MoM) multiple**, also called MOIC, is money out divided by money in. **IRR** is the yearly compound rate that turns one into the other.\n\nMoM multiple ignores time. IRR is obsessed with it. With one check in and one check out, the formula is short. If cash arrives along the way, use Excel's IRR with a zero in every empty year.",
      "visual": {
       "type": "formula",
       "text": "IRR = (Exit equity / Entry equity)^(1 / years) - 1"
      },
-     "say": "MOIC says how much, IRR says how fast."
+     "say": "MoM multiple says how much, IRR says how fast."
     },
     {
      "t": "predict",
@@ -812,7 +812,7 @@
      "visual": {
       "type": "table",
       "head": [
-       "MOIC",
+       "MoM multiple",
        "2 yrs",
        "3 yrs",
        "4 yrs",
@@ -972,7 +972,7 @@
      "choices": [
       "Correct, since investors in the fund only ever look at the IRR of each single deal.",
       "Not clearly: A earns little money and must be reinvested, while B more than doubles it.",
-      "No, B is better, because a longer holding period always lowers risk for the sponsor.",
+      "No, B is better, because a longer holding period always lowers risk for the PE firm.",
       "Correct, and the multiple can be ignored whenever the holding period is under three years."
      ],
      "answer": 1,
@@ -980,9 +980,9 @@
     },
     {
      "t": "teach",
-     "title": "How the sponsor is really paid",
-     "body": "The fund's managers earn **carried interest**, usually about 20% of profits, once investors have cleared a preferred return, often 8% a year. That hurdle is an IRR test. Above it, carry is a share of dollars.\n\nSo sponsors need a solid IRR to get paid and to raise the next fund, then they care a lot about MOIC, because dollars of profit drive the check.",
-     "say": "Clear the hurdle on IRR, then get rich on MOIC."
+     "title": "How the PE firm is really paid",
+     "body": "The fund's managers earn **carried interest**, usually about 20% of profits, once investors have cleared a preferred return, often 8% a year. That hurdle is an IRR test. Above it, carry is a share of dollars.\n\nSo PE firms need a solid IRR to get paid and to raise the next fund, then they care a lot about MoM multiple, because dollars of profit drive the check.",
+     "say": "Clear the hurdle on IRR, then get rich on MoM multiple."
     },
     {
      "t": "tf",
@@ -994,7 +994,7 @@
     {
      "t": "num",
      "id": "lbo-4-e9",
-     "q": "To earn 20% a year for 5 years, what MOIC do you need?",
+     "q": "To earn 20% a year for 5 years, what MoM multiple do you need?",
      "answer": 2.49,
      "tol": 0.06,
      "unit": "x",
@@ -1009,7 +1009,7 @@
      "q": "A sale slips from year 4 to year 6. Exit proceeds stay the same.",
      "links": [
       {
-       "label": "MOIC",
+       "label": "MoM multiple",
        "choices": [
         "up",
         "down",
@@ -1061,13 +1061,13 @@
     {
      "t": "teach",
      "title": "One map for every puzzle",
-     "body": "Every puzzle uses the same six boxes. Fill in what you know and solve for the gap.\n\n1. Entry price = EBITDA x multiple\n2. Entry equity = price minus debt\n3. Exit value = exit EBITDA x exit multiple\n4. Exit equity = exit value minus remaining net debt\n5. MOIC = exit equity / entry equity\n6. IRR from the table",
+     "body": "Every puzzle uses the same six boxes. Fill in what you know and solve for the gap.\n\n1. Entry price = EBITDA x multiple\n2. Entry equity = price minus debt\n3. Exit value = exit EBITDA x exit multiple\n4. Exit equity = exit value minus remaining net debt\n5. MoM multiple = exit equity / entry equity\n6. IRR from the table",
      "say": "Price, equity, exit value, exit equity, multiple, IRR. In that order, out loud."
     },
     {
      "t": "num",
      "id": "lbo-5-e1",
-     "q": "**Puzzle 1.** A sponsor buys an $80M EBITDA business at 9x with 60% debt. What is the equity check?",
+     "q": "**Puzzle 1.** A PE firm buys an $80M EBITDA business at 9x with 60% debt. What is the investor equity?",
      "answer": 288,
      "tol": 1,
      "unit": "$M",
@@ -1141,7 +1141,7 @@
       "900 + 240 = 1,140",
       "1,140 / 12 = 95"
      ],
-     "why": "Work backward: IRR to MOIC, to exit equity, add remaining debt, then divide by the multiple. The trap is forgetting to *add* debt back."
+     "why": "Work backward: IRR to MoM multiple, to exit equity, add remaining debt, then divide by the multiple. The trap is forgetting to *add* debt back."
     },
     {
      "t": "num",
@@ -1161,7 +1161,7 @@
     {
      "t": "teach",
      "title": "When cash arrives in pieces",
-     "body": "For an IPO sold down over several years, use the **average year** in which cash arrives. If stakes are sold evenly in years 4, 5 and 6, treat it as year 5.\n\nFor a dividend along the way, add it to the proceeds for the MOIC, then nudge the IRR above the simple estimate, because some cash came early.",
+     "body": "For an IPO sold down over several years, use the **average year** in which cash arrives. If stakes are sold evenly in years 4, 5 and 6, treat it as year 5.\n\nFor a dividend along the way, add it to the proceeds for the MoM multiple, then nudge the IRR above the simple estimate, because some cash came early.",
      "visual": {
       "type": "timeline",
       "events": [
@@ -1184,7 +1184,7 @@
     {
      "t": "num",
      "id": "lbo-5-e7",
-     "q": "**Puzzle 5.** A sponsor invests $500M and sells $500M of stock in each of years 4, 5 and 6. Estimate the IRR.",
+     "q": "**Puzzle 5.** A PE firm invests $500M and sells $500M of stock in each of years 4, 5 and 6. Estimate the IRR.",
      "answer": 25,
      "tol": 1.5,
      "unit": "%",
@@ -1198,7 +1198,7 @@
     {
      "t": "predict",
      "id": "lbo-5-e8",
-     "q": "**Puzzle 6.** A sponsor invests $400M, takes a $200M dividend in year 2, and gets $800M in year 4. Without the early cash, 2.5x in 4 years would be 25.7%. What is the IRR with it?",
+     "q": "**Puzzle 6.** A PE firm invests $400M, takes a $200M dividend in year 2, and gets $800M in year 4. Without the early cash, 2.5x in 4 years would be 25.7%. What is the IRR with it?",
      "min": 20,
      "max": 45,
      "step": 1,
@@ -1244,7 +1244,7 @@
      "claim": "If we buy for $800M and sell for $800M five years later, our IRR has to be zero.",
      "choices": [
       "Correct, since no value was created, there is nothing for the equity to collect at the exit.",
-      "Not zero but negative, because interest was paid each year out of the sponsor's equity.",
+      "Not zero but negative, because interest was paid each year out of the PE firm's equity.",
       "Not if debt was repaid: with $480M of debt cleared by cash flow, $320M of equity becomes $800M.",
       "Correct, unless the company was bought at a lower multiple than it was sold for."
      ],
@@ -1256,7 +1256,7 @@
      "id": "lbo-5-e12",
      "q": "Backsolving a required exit multiple: order the steps.",
      "items": [
-      "Turn the target IRR into a MOIC",
+      "Turn the target IRR into a MoM multiple",
       "Multiply by entry equity to get exit equity",
       "Add the net debt left at exit",
       "Divide by exit EBITDA"
@@ -1273,7 +1273,7 @@
     {
      "t": "teach",
      "title": "The five-step walk",
-     "body": "A paper LBO is the interview version: a pen, round numbers, no Excel.\n\n1. Price and funding\n2. Income statement down to net income\n3. Free cash flow each year\n4. Exit value minus net debt\n5. MOIC, then IRR\n\nSay the steps before you calculate. Interviewers grade the structure as much as the answer.",
+     "body": "A paper LBO is the interview version: a pen, round numbers, no Excel.\n\n1. Price and funding\n2. Income statement down to net income\n3. Free cash flow each year\n4. Exit value minus net debt\n5. MoM multiple, then IRR\n\nSay the steps before you calculate. Interviewers grade the structure as much as the answer.",
      "visual": {
       "type": "flow",
       "steps": [
@@ -1281,7 +1281,7 @@
        "Net income",
        "Free cash flow",
        "Exit equity",
-       "MOIC and IRR"
+       "MoM multiple and IRR"
       ]
      },
      "say": "Price it, fund it, project cash, exit it, compute the return."
@@ -1295,7 +1295,7 @@
       "EBITDA less D&A and interest, then tax",
       "Add D&A, subtract CapEx and working capital",
       "Exit value less remaining net debt",
-      "MOIC, then IRR"
+      "MoM multiple, then IRR"
      ],
      "why": "Interest needs the debt amount, and cash flow needs net income. The order is forced by what depends on what."
     },
@@ -1332,7 +1332,7 @@
     {
      "t": "num",
      "id": "lbo-6-e4",
-     "q": "How much equity does the sponsor invest?",
+     "q": "How much equity does the PE firm invest?",
      "answer": 400,
      "tol": 0.5,
      "unit": "$M",
@@ -1421,7 +1421,7 @@
     {
      "t": "num",
      "id": "lbo-6-e11",
-     "q": "**Step 5.** What is the MOIC?",
+     "q": "**Step 5.** What is the MoM multiple?",
      "answer": 2.73,
      "tol": 0.03,
      "unit": "x",
@@ -1440,7 +1440,7 @@
      "steps": [
       "2.731^(1/5) - 1 = 22.3%"
      ],
-     "why": "Halfway between 20% and 25%. That beats most sponsors' 20% hurdle with no multiple expansion at all."
+     "why": "Halfway between 20% and 25%. That beats most PE firms' 20% hurdle with no multiple expansion at all."
     },
     {
      "t": "intern",
@@ -1519,12 +1519,12 @@
   {
    "id": "lbo-7",
    "title": "Purchase price and sources and uses",
-   "goal": "Find the sponsor's real check by building a sources and uses table that balances.",
+   "goal": "Find the PE firm's real check by building a sources and uses table that balances.",
    "steps": [
     {
      "t": "predict",
      "id": "lbo-7-e1",
-     "q": "A company's shares are bought for $1,300M in total, and its lenders are repaid another $200M. How big do you think the sponsor's own check is, in $M?",
+     "q": "A company's shares are bought for $1,300M in total, and its lenders are repaid another $200M. How big do you think the PE firm's own check is, in $M?",
      "min": 0,
      "max": 1600,
      "step": 10,
@@ -1542,7 +1542,7 @@
     {
      "t": "num",
      "id": "lbo-7-e2",
-     "q": "**Copperleaf Coffee Roasters** trades at $20 with 50M diluted shares. The sponsor offers a 30% premium. What is the equity purchase price?",
+     "q": "**Copperleaf Coffee Roasters** trades at $20 with 50M diluted shares. The PE firm offers a 30% premium. What is the equity purchase price?",
      "answer": 1300,
      "tol": 2,
      "unit": "$M",
@@ -1563,12 +1563,12 @@
       "1,300 + 200 - 80 = 1,420",
       "1,420 / 150 = 9.47x"
      ],
-     "why": "This is a sanity check, not the check amount. The sponsor's real cash cost comes from the next table."
+     "why": "This is a sanity check, not the check amount. The PE firm's real cash cost comes from the next table."
     },
     {
      "t": "teach",
      "title": "Two columns that must match",
-     "body": "**Uses** are everything that needs money: buying the shares, repaying old debt, and fees.\n\n**Sources** are where it comes from: new debt, spare cash in the target, shares that owners roll over, and last, **sponsor equity**, which is the plug.",
+     "body": "**Uses** are everything that needs money: buying the shares, repaying old debt, and fees.\n\n**Sources** are where it comes from: new debt, spare cash in the target, shares that owners roll over, and last, **investor equity**, which is the plug.",
      "visual": {
       "type": "table",
       "head": [
@@ -1597,7 +1597,7 @@
         "40"
        ],
        [
-        "Sponsor equity",
+        "Investor equity",
         "?",
         "",
         ""
@@ -1610,12 +1610,12 @@
        ]
       ]
      },
-     "say": "Uses first, then fund them. Sponsor equity is the plug."
+     "say": "Uses first, then fund them. Investor equity is the plug."
     },
     {
      "t": "num",
      "id": "lbo-7-e4",
-     "q": "Solve for the plug. What does the sponsor contribute?",
+     "q": "Solve for the plug. What does the PE firm contribute?",
      "answer": 610,
      "tol": 1,
      "unit": "$M",
@@ -1629,7 +1629,7 @@
     {
      "t": "num",
      "id": "lbo-7-e5",
-     "q": "Managers rolled $130M alongside the sponsor's $610M. What percent of the new company does the sponsor own?",
+     "q": "Managers rolled $130M alongside the PE firm's $610M. What percent of the new company does the PE firm own?",
      "answer": 82.4,
      "tol": 0.5,
      "unit": "%",
@@ -1679,7 +1679,7 @@
     {
      "t": "teach",
      "title": "Assume or refinance?",
-     "body": "Most loan agreements have a **change of control** clause: a new owner means repay, or offer to repay. So sponsors usually **refinance** old debt with fresh money.\n\nIf old debt stays, it is **assumed** and listed on both sides. It adds nothing to the sponsor's check, but it still counts toward total leverage.",
+     "body": "Most loan agreements have a **change of control** clause: a new owner means repay, or offer to repay. So PE firms usually **refinance** old debt with fresh money.\n\nIf old debt stays, it is **assumed** and listed on both sides. It adds nothing to the PE firm's check, but it still counts toward total leverage.",
      "say": "Refinanced debt is a use. Assumed debt is a use and a source."
     },
     {
@@ -1713,7 +1713,7 @@
         "40"
        ],
        [
-        "Sponsor equity",
+        "Investor equity",
         "740",
         "",
         ""
@@ -1730,13 +1730,13 @@
     {
      "t": "teach",
      "title": "Cash you may and may not use",
-     "body": "Spare cash can buy back some shares, which trims the sponsor's check. Old shareholders may object, feeling it was their cash all along.\n\nYou can never use all of it. Every business needs a **minimum cash balance** for payroll and suppliers. If it is not disclosed, look at the lowest historic balance, or cash as a share of total operating costs.",
+     "body": "Spare cash can buy back some shares, which trims the PE firm's check. Old shareholders may object, feeling it was their cash all along.\n\nYou can never use all of it. Every business needs a **minimum cash balance** for payroll and suppliers. If it is not disclosed, look at the lowest historic balance, or cash as a share of total operating costs.",
      "say": "Only cash above the minimum can fund a deal or repay debt."
     },
     {
      "t": "num",
      "id": "lbo-7-e10",
-     "q": "Copperleaf has $80M of cash. In the last recession its bank balance never fell below 4% of sales without missing a supplier payment. Sales are $900M. How much cash can the sponsor safely use for the deal, in $M?",
+     "q": "Copperleaf has $80M of cash. In the last recession its bank balance never fell below 4% of sales without missing a supplier payment. Sales are $900M. How much cash can the PE firm safely use for the deal, in $M?",
      "answer": 44,
      "tol": 0.5,
      "unit": "$M",
@@ -1789,7 +1789,7 @@
        "note": "From $130M to $230M."
       },
       {
-       "label": "Sponsor equity check",
+       "label": "Investor equity",
        "choices": [
         "up",
         "down",
@@ -1799,7 +1799,7 @@
        "note": "The plug falls from $610M to $510M."
       },
       {
-       "label": "Sponsor ownership",
+       "label": "PE firm ownership",
        "choices": [
         "up",
         "down",
@@ -1819,7 +1819,7 @@
        "note": "No debt changed."
       }
      ],
-     "why": "Rollover saves the fund cash but costs it ownership. At equal prices the IRR on what the sponsor does invest is not changed by the swap itself."
+     "why": "Rollover saves the fund cash but costs it ownership. At equal prices the IRR on what the PE firm does invest is not changed by the swap itself."
     },
     {
      "t": "gen",
@@ -1831,7 +1831,7 @@
   {
    "id": "lbo-8",
    "title": "The debt stack",
-   "goal": "Describe each layer of LBO debt from safest to riskiest and say why a sponsor would choose it.",
+   "goal": "Describe each layer of LBO debt from safest to riskiest and say why a PE firm would choose it.",
    "steps": [
     {
      "t": "mcq",
@@ -1902,7 +1902,7 @@
       "Senior unsecured notes",
       "Subordinated notes",
       "Mezzanine or preferred stock",
-      "Sponsor equity"
+      "Investor equity"
      ],
      "why": "Secured lenders are paid from their collateral first. Unsecured lenders are not left with nothing automatically: they share whatever remains."
     },
@@ -1964,7 +1964,7 @@
     {
      "t": "mcq",
      "id": "lbo-8-e5",
-     "q": "EBITDA is expected to dip for two years before recovering. Which feature worries the sponsor most?",
+     "q": "EBITDA is expected to dip for two years before recovering. Which feature worries the PE firm most?",
      "choices": [
       "A limit on paying dividends to the owners",
       "A 103% call price on the senior notes",
@@ -2133,7 +2133,7 @@
     {
      "t": "teach",
      "title": "An empty shell buys a company",
-     "body": "The buyer is a new shell, so there are no two balance sheets to combine. You take the target's balance sheet and rework it.\n\n- Wipe out old shareholders' equity\n- Bring in new sponsor equity and any rollover\n- Add new debt, remove repaid debt\n- Adjust assets to fair value, create goodwill\n- Reduce cash for whatever was spent",
+     "body": "The buyer is a new shell, so there are no two balance sheets to combine. You take the target's balance sheet and rework it.\n\n- Wipe out old shareholders' equity\n- Bring in new investor equity and any rollover\n- Add new debt, remove repaid debt\n- Adjust assets to fair value, create goodwill\n- Reduce cash for whatever was spent",
      "say": "Old equity out, new equity in, new debt on, goodwill as the plug."
     },
     {
@@ -2185,7 +2185,7 @@
     {
      "t": "num",
      "id": "lbo-9-e3",
-     "q": "A sponsor pays $500M for the equity. Book equity is $300M with no old goodwill. Assets are written up by $100M. Tax rate 25%. What is goodwill?",
+     "q": "A PE firm pays $500M for the equity. Book equity is $300M with no old goodwill. Assets are written up by $100M. Tax rate 25%. What is goodwill?",
      "answer": 125,
      "tol": 0.5,
      "unit": "$M",
@@ -2200,7 +2200,7 @@
     {
      "t": "stmt",
      "id": "lbo-9-e4",
-     "q": "Close that deal. Buy equity for 500, repay old debt of 100, advisory fees 10, financing fees 8. Funding: new debt 400, sponsor equity 198, company cash 20. PP&E is written up 40, intangibles 60, tax rate 25%. Enter each change in $M.",
+     "q": "Close that deal. Buy equity for 500, repay old debt of 100, advisory fees 10, financing fees 8. Funding: new debt 400, investor equity 198, company cash 20. PP&E is written up 40, intangibles 60, tax rate 25%. Enter each change in $M.",
      "lines": [
       {
        "s": "BS",
@@ -2369,7 +2369,7 @@
         "Reduced to zero"
        ],
        [
-        "Sponsor equity",
+        "Investor equity",
         "Added at the amount invested"
        ],
        [
@@ -2675,7 +2675,7 @@
        "note": "Roughly $30M more net debt, plus extra interest."
       }
      ],
-     "why": "EBITDA hid the problem completely. That is why sponsors watch cash conversion, not just EBITDA."
+     "why": "EBITDA hid the problem completely. That is why PE firms watch cash conversion, not just EBITDA."
     },
     {
      "t": "teach",
@@ -2689,7 +2689,7 @@
      "q": "A colleague asks why the deal is priced on EBITDA and not on free cash flow. What is the best answer?",
      "choices": [
       "Free cash flow cannot be calculated in a leveraged buyout because of the debt.",
-      "EBITDA ignores the debt the sponsor chooses, so it compares companies and lenders use it to set limits.",
+      "EBITDA ignores the debt the PE firm chooses, so it compares companies and lenders use it to set limits.",
       "EBITDA is always closer to real cash than free cash flow is.",
       "Accounting rules require buyout prices to be stated in EBITDA."
      ],
@@ -2699,7 +2699,7 @@
     {
      "t": "mcq",
      "id": "lbo-10-e9",
-     "q": "Debt / EBITDA falls from 5.5x to 3.0x in two years. What does that suggest to the sponsor?",
+     "q": "Debt / EBITDA falls from 5.5x to 3.0x in two years. What does that suggest to the PE firm?",
      "choices": [
       "The exit multiple should be raised by 2.5x",
       "The covenants have probably been breached",
@@ -2726,7 +2726,7 @@
      "t": "fill",
      "id": "lbo-11-e1",
      "q": "Before the numbers, plan the calculation.",
-     "text": "Free cash flow each year repays the {{0}}, because the {{1}} cannot be prepaid. Next year's interest is charged on the lower {{2}} balance. At exit, the sponsor shares equity with {{3}}.",
+     "text": "Free cash flow each year repays the {{0}}, because the {{1}} cannot be prepaid. Next year's interest is charged on the lower {{2}} balance. At exit, the PE firm shares equity with {{3}}.",
      "answers": [
       "term loan",
       "notes",
@@ -2752,12 +2752,12 @@
       "80 * 10 = 800",
       "800 + 20 + 10 = 830"
      ],
-     "why": "In a cash-free deal the sponsor must fund the starting cash. People forget this line constantly."
+     "why": "In a cash-free deal the PE firm must fund the starting cash. People forget this line constantly."
     },
     {
      "t": "num",
      "id": "lbo-11-e3",
-     "q": "**Sources.** What is the sponsor's equity check?",
+     "q": "**Sources.** What is the investor equity?",
      "answer": 350,
      "tol": 1,
      "unit": "$M",
@@ -2766,7 +2766,7 @@
       "80 * 1.5 = 120 of notes",
       "830 - 320 - 120 - 40 = 350"
      ],
-     "why": "Management's $40M rollover is a source too. Total equity is 390, so the sponsor owns 350 / 390 = 89.7%."
+     "why": "Management's $40M rollover is a source too. Total equity is 390, so the PE firm owns 350 / 390 = 89.7%."
     },
     {
      "t": "num",
@@ -2858,19 +2858,19 @@
     {
      "t": "num",
      "id": "lbo-11-e10",
-     "q": "What does the *sponsor* receive? It owns 89.7%.",
+     "q": "What does the *PE firm* receive? It owns 89.7%.",
      "answer": 715,
      "tol": 4,
      "unit": "$M",
      "steps": [
       "797 * 89.7% = 714.9"
      ],
-     "why": "Management's 10.3% gets the rest. Because everyone paid the same price per share, the MOIC is the same for both."
+     "why": "Management's 10.3% gets the rest. Because everyone paid the same price per share, the MoM multiple is the same for both."
     },
     {
      "t": "num",
      "id": "lbo-11-e11",
-     "q": "The sponsor turned $350M into $715M in 3 years. What is the IRR? Recall 2x in 3 years is 26%.",
+     "q": "The PE firm turned $350M into $715M in 3 years. What is the IRR? Recall 2x in 3 years is 26%.",
      "answer": 26.9,
      "tol": 1,
      "unit": "%",
@@ -2937,7 +2937,7 @@
         "797"
        ],
        [
-        "Sponsor share, 100%",
+        "PE firm share, 100%",
         "797"
        ]
       ]
@@ -2946,8 +2946,8 @@
       5,
       1
      ],
-     "fix": "715, because the sponsor owns 89.7%",
-     "why": "Management rolled $40M and owns 10.3%. The sponsor cannot claim their slice."
+     "fix": "715, because the PE firm owns 89.7%",
+     "why": "Management rolled $40M and owns 10.3%. The PE firm cannot claim their slice."
     },
     {
      "t": "bucket",
@@ -2997,7 +2997,7 @@
     {
      "t": "predict",
      "id": "lbo-12-e1",
-     "q": "A sponsor invests $400M. Selling the whole company in year 5 for $1,000M of equity gives 20%. Instead it goes public, collecting $300M in year 5, then $350M in each of years 6 and 7. Same 2.5x. What is the IRR now?",
+     "q": "A PE firm invests $400M. Selling the whole company in year 5 for $1,000M of equity gives 20%. Instead it goes public, collecting $300M in year 5, then $350M in each of years 6 and 7. Same 2.5x. What is the IRR now?",
      "min": 5,
      "max": 25,
      "step": 0.5,
@@ -3009,7 +3009,7 @@
     {
      "t": "teach",
      "title": "Three ways out",
-     "body": "- **Sale** to a company or another sponsor: all cash at once, clean break, usually the best IRR\n- **IPO**: sell perhaps 20% to 30% at first, the rest over years. Works for companies too large to buy, but leaves you exposed to the share price\n- **Dividend recap**: borrow or use cash to pay yourself. You still own the company, so it is only a partial exit",
+     "body": "- **Sale** to a company or another PE firm: all cash at once, clean break, usually the best IRR\n- **IPO**: sell perhaps 20% to 30% at first, the rest over years. Works for companies too large to buy, but leaves you exposed to the share price\n- **Dividend recap**: borrow or use cash to pay yourself. You still own the company, so it is only a partial exit",
      "say": "Sale for speed, IPO for size, recap for a partial payday."
     },
     {
@@ -3031,7 +3031,7 @@
        1
       ],
       [
-       "Sponsor wants to keep control and take cash out",
+       "PE firm wants to keep control and take cash out",
        2
       ],
       [
@@ -3053,11 +3053,11 @@
      "t": "intern",
      "id": "lbo-12-e3",
      "q": "What do you tell Sam?",
-     "claim": "In an IPO the sponsor sells its whole stake on day one, so the IRR should match a sale.",
+     "claim": "In an IPO the PE firm sells its whole stake on day one, so the IRR should match a sale.",
      "choices": [
       "Selling everything at once would alarm investors, so the stake is sold over years and the IRR usually drops.",
       "Right, although underwriting fees make the IPO slightly less attractive than a direct sale.",
-      "Not quite: the sponsor cannot sell any shares at all for five years after the listing.",
+      "Not quite: the PE firm cannot sell any shares at all for five years after the listing.",
       "Right, provided that the company uses all of the IPO money to repay the remaining debt."
      ],
      "answer": 0,
@@ -3067,7 +3067,7 @@
      "t": "event",
      "title": "HCA: paid before the exit",
      "year": 2010,
-     "body": "Bain, KKR, Merrill Lynch and the Frist family put about $5.3 billion of equity into the 2006 buyout of hospital operator HCA. In 2010 HCA borrowed to pay three dividends that returned around $4.35 billion to its owners. It then went public in March 2011, with the sponsors still holding much of their stake.",
+     "body": "Bain, KKR, Merrill Lynch and the Frist family put about $5.3 billion of equity into the 2006 buyout of hospital operator HCA. In 2010 HCA borrowed to pay three dividends that returned around $4.35 billion to its owners. It then went public in March 2011, with the PE firms still holding much of their stake.",
      "point": "Recaps can return most of a check before any exit. The price is more debt: HCA's rose from about $10.5 billion before the buyout to $28.2 billion in 2010.",
      "sources": [
       {
@@ -3122,7 +3122,7 @@
     {
      "t": "chain",
      "id": "lbo-12-e6",
-     "q": "Instead of paying $80M of debt early, the company pays the sponsor an $80M dividend in year 3. The deal is earning more than the debt costs.",
+     "q": "Instead of paying $80M of debt early, the company pays the PE firm an $80M dividend in year 3. The deal is earning more than the debt costs.",
      "links": [
       {
        "label": "Remaining debt at exit",
@@ -3145,7 +3145,7 @@
        "note": "A bigger balance costs more, so total dollars returned dip a little."
       },
       {
-       "label": "MOIC",
+       "label": "MoM multiple",
        "choices": [
         "up",
         "down",
@@ -3175,7 +3175,7 @@
        "note": "Cash left the company while debt stayed."
       }
      ],
-     "why": "Dividends usually beat paydown on IRR and slightly lose on MOIC. If the debt cost more than the deal earns, paydown would win."
+     "why": "Dividends usually beat paydown on IRR and slightly lose on MoM multiple. If the debt cost more than the deal earns, paydown would win."
     },
     {
      "t": "teach",
@@ -3224,7 +3224,7 @@
      "choices": [
       "The market has been rising, so buyers will probably pay more in five years.",
       "The company doubles in size and moves from one-time projects to yearly contracts.",
-      "The sponsor paid a high price, so it needs a high price back.",
+      "The PE firm paid a high price, so it needs a high price back.",
       "The model misses a 20% return without it."
      ],
      "answer": 1,
@@ -3250,7 +3250,7 @@
     {
      "t": "num",
      "id": "lbo-12-e9",
-     "q": "Hilton: about $6.5B of equity and $14B of profit. What MOIC is that?",
+     "q": "Hilton: about $6.5B of equity and $14B of profit. What MoM multiple is that?",
      "answer": 3.15,
      "tol": 0.06,
      "unit": "x",
@@ -3263,13 +3263,13 @@
     {
      "t": "teach",
      "title": "Two exit details",
-     "body": "**Cash:** models usually subtract net debt, so the sponsor gets credit for cash. If only the minimum balance is left, a buyer will expect it to stay, so count just the excess.\n\n**A dollar of EBITDA beats a dollar of paydown.** Paydown adds $1 to exit equity. EBITDA adds the *exit multiple*, plus the cash it earned along the way.",
+     "body": "**Cash:** models usually subtract net debt, so the PE firm gets credit for cash. If only the minimum balance is left, a buyer will expect it to stay, so count just the excess.\n\n**A dollar of EBITDA beats a dollar of paydown.** Paydown adds $1 to exit equity. EBITDA adds the *exit multiple*, plus the cash it earned along the way.",
      "say": "One dollar of paydown is one dollar. One dollar of EBITDA is nine or ten."
     },
     {
      "t": "num",
      "id": "lbo-12-e13",
-     "q": "Exit at 9x on $120M of EBITDA. Debt is $400M. Cash is $70M, but the business needs $20M of it to operate and the buyer will only pay for the rest. What does the sponsor receive, in $M?",
+     "q": "Exit at 9x on $120M of EBITDA. Debt is $400M. Cash is $70M, but the business needs $20M of it to operate and the buyer will only pay for the rest. What does the PE firm receive, in $M?",
      "answer": 730,
      "tol": 0.5,
      "unit": "$M",
@@ -3339,7 +3339,7 @@
       "head": [
        "Exit multiple",
        "Exit equity ($M)",
-       "MOIC",
+       "MoM multiple",
        "IRR"
       ],
       "rows": [
@@ -3379,7 +3379,7 @@
     {
      "t": "num",
      "id": "lbo-13-e4",
-     "q": "In that deal, how low can the exit multiple go before the sponsor loses money?",
+     "q": "In that deal, how low can the exit multiple go before the PE firm loses money?",
      "answer": 5.6,
      "tol": 0.1,
      "unit": "x",
@@ -3514,9 +3514,9 @@
     },
     {
      "t": "teach",
-     "title": "Bankers and sponsors use the same model differently",
-     "body": "A **banker** uses an LBO to show what a sponsor could pay, to pitch a sale, or to argue for a higher price. A **sponsor** uses it to screen and kill deals.\n\nWinning over management takes more than price: freedom from quarterly earnings pressure, a rollover plus options that could be worth far more, and the board's duty to weigh a serious offer.",
-     "say": "Bankers defend the forecast. Sponsors attack it."
+     "title": "Bankers and PE firms use the same model differently",
+     "body": "A **banker** uses an LBO to show what a PE firm could pay, to pitch a sale, or to argue for a higher price. A **PE firm** uses it to screen and kill deals.\n\nWinning over management takes more than price: freedom from quarterly earnings pressure, a rollover plus options that could be worth far more, and the board's duty to weigh a serious offer.",
+     "say": "Bankers defend the forecast. PE firms attack it."
     },
     {
      "t": "fill",
@@ -3547,19 +3547,19 @@
     {
      "t": "predict",
      "id": "lbo-14-e1",
-     "q": "A sponsor invests $200M and exits with $500M of equity after 5 years, a 20.1% IRR. It had promised managers options over 8% of the company, with a strike at the entry price. What is the sponsor's IRR after the options?",
+     "q": "A PE firm invests $200M and exits with $500M of equity after 5 years, a 20.1% IRR. It had promised managers options over 8% of the company, with a strike at the entry price. What is the PE firm's IRR after the options?",
      "min": 10,
      "max": 20,
      "step": 0.5,
      "unit": "%",
      "answer": 19,
      "close": 0.7,
-     "reveal": "About **19.0%**. It costs the sponsor one point, and managers collect $22M they did not have. That is why nearly every deal has one."
+     "reveal": "About **19.0%**. It costs the PE firm one point, and managers collect $22M they did not have. That is why nearly every deal has one."
     },
     {
      "t": "teach",
      "title": "Option pool maths",
-     "body": "Managers get options struck at the entry equity value. If exit equity is higher, they exercise.\n\n- Cash paid in = pool % x entry equity\n- Their share = pool % / (100% + pool %)\n- Their payout = share x (exit equity + cash paid in)\n\nIf the deal flops, the options expire and cost the sponsor nothing.",
+     "body": "Managers get options struck at the entry equity value. If exit equity is higher, they exercise.\n\n- Cash paid in = pool % x entry equity\n- Their share = pool % / (100% + pool %)\n- Their payout = share x (exit equity + cash paid in)\n\nIf the deal flops, the options expire and cost the PE firm nothing.",
      "say": "Options pay managers only if equity grew."
     },
     {
@@ -3575,7 +3575,7 @@
       "500 + 16 = 516",
       "516 * 8 / 108 = 38.2"
      ],
-     "why": "Net of the 16 they paid, they gain 22.2. The sponsor ends with 516 - 38.2 = 477.8."
+     "why": "Net of the 16 they paid, they gain 22.2. The PE firm ends with 516 - 38.2 = 477.8."
     },
     {
      "t": "teach",
@@ -3602,7 +3602,7 @@
     {
      "t": "teach",
      "title": "Add-on acquisitions",
-     "body": "A sponsor buys a **platform**, then bolts on smaller rivals. Small companies often sell at lower multiples, so EBITDA bought at 6x may be valued at 10x inside the platform. That gap is called multiple arbitrage.\n\nIn the model: add each deal's purchase cost, debt, equity and EBITDA. Extra sponsor checks are new negative cash flows in the IRR.",
+     "body": "A PE firm buys a **platform**, then bolts on smaller rivals. Small companies often sell at lower multiples, so EBITDA bought at 6x may be valued at 10x inside the platform. That gap is called multiple arbitrage.\n\nIn the model: add each deal's purchase cost, debt, equity and EBITDA. Extra PE firm checks are new negative cash flows in the IRR.",
      "say": "Buy small at a low multiple, sell big at a higher one."
     },
     {
@@ -3622,7 +3622,7 @@
     {
      "t": "teach",
      "title": "Shareholder loans",
-     "body": "Common in Europe: the sponsor puts in part of its money as a **loan** at, say, 10% PIK. The interest may be deductible, so the company pays less tax. At exit it ranks behind all real debt, so it still behaves like equity.\n\nToday the benefit is limited. Many countries cap interest deductions near 30% of EBITDA, and tax authorities can treat such loans as equity.",
+     "body": "Common in Europe: the PE firm puts in part of its money as a **loan** at, say, 10% PIK. The interest may be deductible, so the company pays less tax. At exit it ranks behind all real debt, so it still behaves like equity.\n\nToday the benefit is limited. Many countries cap interest deductions near 30% of EBITDA, and tax authorities can treat such loans as equity.",
      "say": "A shareholder loan is equity dressed as debt to save tax."
     },
     {
@@ -3678,7 +3678,7 @@
        "note": "300 * 104% = 312."
       },
       {
-       "label": "Sponsor's exit equity",
+       "label": "PE firm's exit equity",
        "choices": [
         "up",
         "down",
@@ -3702,8 +3702,8 @@
     },
     {
      "t": "teach",
-     "title": "Losses, stubs and sponsor fees",
-     "body": "- **NOLs**: a loss brings no refund. It is carried forward. US losses from 2018 on can offset only 80% of taxable income, and a change of ownership caps yearly use (Section 382)\n- **Stub period**: a mid-year close needs a rolled-forward balance sheet, part-year cash flow, and XIRR\n- **Sponsor fees**: a yearly charge that lowers EBITDA, often added back in marketing figures",
+     "title": "Losses, stubs and PE firm fees",
+     "body": "- **NOLs**: a loss brings no refund. It is carried forward. US losses from 2018 on can offset only 80% of taxable income, and a change of ownership caps yearly use (Section 382)\n- **Stub period**: a mid-year close needs a rolled-forward balance sheet, part-year cash flow, and XIRR\n- **PE firm fees**: a yearly charge that lowers EBITDA, often added back in marketing figures",
      "say": "Losses carry forward, stubs need XIRR, and adjusted EBITDA needs checking."
     },
     {
@@ -3738,12 +3738,12 @@
      "t": "intern",
      "id": "lbo-14-e9",
      "q": "What do you tell Sam?",
-     "claim": "Management rolled 15% and the sponsor holds 85%, so management must earn a lower IRR.",
+     "claim": "Management rolled 15% and the PE firm holds 85%, so management must earn a lower IRR.",
      "choices": [
       "Same price in and same day out means the same IRR; only dollars differ, unless options or dividends are uneven.",
-      "Right, because the sponsor's larger stake lets it collect a control premium at the exit date.",
+      "Right, because the PE firm's larger stake lets it collect a control premium at the exit date.",
       "No, management earns more, since rolled shares are always valued below the offer price.",
-      "Right, because rolled shares are ranked below the sponsor's shares when the firm is sold."
+      "Right, because rolled shares are ranked below the PE firm's shares when the firm is sold."
      ],
      "answer": 0,
      "why": "IRR is about price and timing, not stake size. Options, a waterfall, a different entry price or special dividends are what break the tie."
@@ -3753,7 +3753,7 @@
      "id": "lbo-14-e10",
      "q": "Cost savings belong in many LBO models, but revenue synergies usually do not.",
      "answer": true,
-     "why": "A stand-alone company can close a weak unit or trim overhead. Revenue synergies need two businesses to combine, so they appear only when the sponsor merges portfolio companies."
+     "why": "A stand-alone company can close a weak unit or trim overhead. Revenue synergies need two businesses to combine, so they appear only when the PE firm merges portfolio companies."
     }
    ]
   }
@@ -3766,7 +3766,7 @@
    "topic": "Concept",
    "points": [
     {
-     "p": "Sponsor buys with mostly debt plus equity",
+     "p": "PE firm buys with mostly debt plus equity",
      "k": [
       "mix of debt",
       "mostly debt",
@@ -3806,7 +3806,7 @@
      ]
     }
    ],
-   "answer": "A private equity firm buys a company with a mix of debt and its own equity, usually more debt than it could justify if it meant to hold forever. The company's own cash flow pays the interest and reduces the loans. After roughly three to seven years the firm sells and keeps what is left after lenders. It works because the equity check is small compared with the value being controlled, so gains are large relative to that check. But leverage only amplifies. If the business disappoints, the loss on equity is much worse than it would have been without debt.",
+   "answer": "A private equity firm buys a company with a mix of debt and its own equity, usually more debt than it could justify if it meant to hold forever. The company's own cash flow pays the interest and reduces the loans. After roughly three to seven years the firm sells and keeps what is left after lenders. It works because the investor equity is small compared with the value being controlled, so gains are large relative to that check. But leverage only amplifies. If the business disappoints, the loss on equity is much worse than it would have been without debt.",
    "follow": [
     {
      "q": "Why does paying down debt help if the company's value stays the same?",
@@ -3906,16 +3906,17 @@
      ]
     },
     {
-     "p": "Exit and compute IRR and MOIC",
+     "p": "Exit and compute IRR and MoM multiple",
      "k": [
       "exit multiple",
       "irr",
       "moic",
-      "money multiple"
+      "money multiple",
+      "mom multiple"
      ]
     }
    ],
-   "answer": "First, I set the transaction assumptions: purchase price, how much debt and equity, interest rates, and operating forecasts. Second, I build sources and uses to find exactly how much equity the sponsor puts in. Third, I adjust the balance sheet for the new debt and equity and create goodwill. Fourth, I project the financial statements, and each year I use free cash flow to repay debt, following the terms of each tranche. Fifth, I assume an exit, usually an EBITDA multiple in year five, subtract net debt to get exit equity, and calculate the IRR and the money multiple. Then I run sensitivities.",
+   "answer": "First, I set the transaction assumptions: purchase price, how much debt and equity, interest rates, and operating forecasts. Second, I build sources and uses to find exactly how much equity the PE firm puts in. Third, I adjust the balance sheet for the new debt and equity and create goodwill. Fourth, I project the financial statements, and each year I use free cash flow to repay debt, following the terms of each tranche. Fifth, I assume an exit, usually an EBITDA multiple in year five, subtract net debt to get exit equity, and calculate the IRR and the MoM multiple. Then I run sensitivities.",
    "follow": [
     {
      "q": "Which step can you skip in a quick version?",
@@ -3929,12 +3930,12 @@
   },
   {
    "id": "lbo-r4",
-   "q": "Explain the legal structure of an LBO and why it benefits the sponsor.",
+   "q": "Explain the legal structure of an LBO and why it benefits the PE firm.",
    "level": "basic",
    "topic": "Structure",
    "points": [
     {
-     "p": "Sponsor creates a holding company",
+     "p": "PE firm creates a holding company",
      "k": [
       "holding company",
       "holdco",
@@ -4169,12 +4170,13 @@
      ]
     },
     {
-     "p": "Shows the most a sponsor can pay",
+     "p": "Shows the most a PE firm can pay",
      "k": [
       "most a sponsor",
       "maximum",
       "could pay",
-      "can pay"
+      "can pay",
+      "most a pe firm"
      ]
     },
     {
@@ -4187,7 +4189,7 @@
      ]
     }
    ],
-   "answer": "I flip the model around. I pick a target IRR, say 25% over five years, forecast the exit equity, and discount it back at that rate to find the largest equity check. For example, $900M of exit equity supports about $295M today. Then I add the debt the company can carry, and that is the maximum purchase price. In Excel it is a goal seek. People call it a floor because sponsors need high returns and cannot count on synergies, so the answer is often the low end of the range. It shows what a financial buyer could pay, so a seller should not accept much less.",
+   "answer": "I flip the model around. I pick a target IRR, say 25% over five years, forecast the exit equity, and discount it back at that rate to find the largest equity check. For example, $900M of exit equity supports about $295M today. Then I add the debt the company can carry, and that is the maximum purchase price. In Excel it is a goal seek. People call it a floor because PE firms need high returns and cannot count on synergies, so the answer is often the low end of the range. It shows what a financial buyer could pay, so a seller should not accept much less.",
    "follow": [
     {
      "q": "Is it always the lowest value?",
@@ -4241,7 +4243,7 @@
    "follow": [
     {
      "q": "Which one would you trust more?",
-     "a": "A DCF for intrinsic value, an LBO for what a sponsor will bid. I would show both."
+     "a": "A DCF for intrinsic value, an LBO for what a PE firm will bid. I would show both."
     }
    ]
   },
@@ -4252,7 +4254,7 @@
    "topic": "LBO vs M&A",
    "points": [
     {
-     "p": "Planned exit, so IRR and MOIC",
+     "p": "Planned exit, so IRR and MoM multiple",
      "k": [
       "irr",
       "exit",
@@ -4288,11 +4290,11 @@
      ]
     }
    ],
-   "answer": "The buyer in an LBO intends to sell, typically in three to seven years, so the main outputs are IRR and money multiple. A strategic buyer plans to keep the business, so it cares about EPS accretion and synergies. Funding differs too. A strategic can use cash, debt or its own shares, while a sponsor uses debt and cash equity. In the model I project only the target, because the buyer is an empty shell. The purchase price starts the same way, with a premium or a multiple, but in an LBO I may also work backward from the return I need.",
+   "answer": "The buyer in an LBO intends to sell, typically in three to seven years, so the main outputs are IRR and MoM multiple. A strategic buyer plans to keep the business, so it cares about EPS accretion and synergies. Funding differs too. A strategic can use cash, debt or its own shares, while a PE firm uses debt and cash equity. In the model I project only the target, because the buyer is an empty shell. The purchase price starts the same way, with a premium or a multiple, but in an LBO I may also work backward from the return I need.",
    "follow": [
     {
      "q": "Are synergies always zero in an LBO?",
-     "a": "No. If the sponsor merges it with a company it already owns, cost synergies can be real."
+     "a": "No. If the PE firm merges it with a company it already owns, cost synergies can be real."
     }
    ]
   },
@@ -4303,7 +4305,7 @@
    "topic": "LBO vs M&A",
    "points": [
     {
-     "p": "Sponsor sells soon, cares about return on small check",
+     "p": "PE firm sells soon, cares about return on small check",
      "k": [
       "in a few years",
       "plans to sell",
@@ -4333,7 +4335,7 @@
      ]
     }
    ],
-   "answer": "They have different goals. A corporate buyer with spare cash compares the after-tax cost of cash with the after-tax cost of debt, and cash is usually cheaper, so it helps earnings per share. A sponsor is not managing EPS. It plans to sell in a few years and is judged on return on the equity invested, so a smaller check is worth the interest cost. The risk also falls differently. In an LBO the debt sits on the target, and the fund's loss is limited to its equity. In a corporate deal the buyer's own balance sheet carries it.",
+   "answer": "They have different goals. A corporate buyer with spare cash compares the after-tax cost of cash with the after-tax cost of debt, and cash is usually cheaper, so it helps earnings per share. A PE firm is not managing EPS. It plans to sell in a few years and is judged on return on the equity invested, so a smaller check is worth the interest cost. The risk also falls differently. In an LBO the debt sits on the company it buys, and the fund's loss is limited to its equity. In a corporate deal the buyer's own balance sheet carries it.",
    "follow": [
     {
      "q": "So why not use 95% debt?",
@@ -4387,7 +4389,7 @@
      ]
     }
    ],
-   "answer": "There are three drivers. First, multiples: pay less going in, or position the company to deserve a higher multiple at exit. Second, EBITDA growth: raise prices, sell more, cut costs, or buy smaller rivals. Third, debt paydown and cash generation: trim CapEx and working capital so more cash goes to lenders. On top of that, the sponsor can change the structure, with more leverage at the start, a dividend recap midway, or an earlier exit. More debt is the quickest lever to pull in a model, but also the one that adds the most risk. I would lead with EBITDA growth.",
+   "answer": "There are three drivers. First, multiples: pay less going in, or position the company to deserve a higher multiple at exit. Second, EBITDA growth: raise prices, sell more, cut costs, or buy smaller rivals. Third, debt paydown and cash generation: trim CapEx and working capital so more cash goes to lenders. On top of that, the PE firm can change the structure, with more leverage at the start, a dividend recap midway, or an earlier exit. More debt is the quickest lever to pull in a model, but also the one that adds the most risk. I would lead with EBITDA growth.",
    "follow": [
     {
      "q": "Which one do you trust least?",
@@ -4437,7 +4439,7 @@
      ]
     }
    ],
-   "answer": "IRR is the compound annual rate that turns the sponsor's equity check into what it gets back. Put another way, it is the discount rate that makes the deal's net present value zero. I list the equity investment as a negative, any dividends and the exit proceeds as positives, and zeros in empty years, then use the IRR function in Excel. If the dates are irregular I use XIRR. If there is one check in and one check out, I can do it by hand: exit equity divided by entry equity, to the power of one over the number of years, minus one.",
+   "answer": "IRR is the compound annual rate that turns the investor equity into what it gets back. Put another way, it is the discount rate that makes the deal's net present value zero. I list the equity investment as a negative, any dividends and the exit proceeds as positives, and zeros in empty years, then use the IRR function in Excel. If the dates are irregular I use XIRR. If there is one check in and one check out, I can do it by hand: exit equity divided by entry equity, to the power of one over the number of years, minus one.",
    "follow": [
     {
      "q": "What is a weakness of IRR?",
@@ -4499,7 +4501,7 @@
   },
   {
    "id": "lbo-r15",
-   "q": "A sponsor buys a $50M EBITDA company at 10x with 60% debt. In year 5 EBITDA is $70M, the exit multiple is 9x, and $120M of debt has been repaid. Estimate the IRR.",
+   "q": "A PE firm buys a $50M EBITDA company at 10x with 60% debt. In year 5 EBITDA is $70M, the exit multiple is 9x, and $120M of debt has been repaid. Estimate the IRR.",
    "level": "basic",
    "topic": "IRR maths",
    "points": [
@@ -4522,7 +4524,7 @@
      ]
     },
     {
-     "p": "MOIC 2.25x",
+     "p": "MoM multiple 2.25x",
      "k": [
       "2.25",
       "two and a quarter"
@@ -4647,7 +4649,7 @@
    "topic": "IRR maths",
    "points": [
     {
-     "p": "Target IRR to MOIC, 25% for 5 years is about 3x",
+     "p": "Target IRR to MoM multiple, 25% for 5 years is about 3x",
      "k": [
       "3x",
       "three times",
@@ -4705,11 +4707,12 @@
    "topic": "IRR maths",
    "points": [
     {
-     "p": "Total proceeds over equity for MOIC",
+     "p": "Total proceeds over equity for MoM multiple",
      "k": [
       "multiple",
       "times my money",
-      "moic"
+      "moic",
+      "mom multiple"
      ]
     },
     {
@@ -4735,7 +4738,7 @@
      ]
     }
    ],
-   "answer": "I add up all the sale proceeds to get the multiple, then use the average year in which the cash arrives. For example, a sponsor invests $500M and sells $500M of stock in each of years four, five and six. That is three times the money at an average of five years, so about 25%. If the share price declines 10% a year after the first sale, proceeds become 500, 450 and 405. The multiple drops to 2.7x and the IRR to roughly 23%. The average-year method is an approximation, so I would check it in Excel.",
+   "answer": "I add up all the sale proceeds to get the multiple, then use the average year in which the cash arrives. For example, a PE firm invests $500M and sells $500M of stock in each of years four, five and six. That is three times the money at an average of five years, so about 25%. If the share price declines 10% a year after the first sale, proceeds become 500, 450 and 405. The multiple drops to 2.7x and the IRR to roughly 23%. The average-year method is an approximation, so I would check it in Excel.",
    "follow": [
     {
      "q": "Why not sell it all at the IPO?",
@@ -4745,7 +4748,7 @@
   },
   {
    "id": "lbo-r20",
-   "q": "A sponsor invests $400M, receives a $200M dividend in year 2 and $800M in year 4. What is the approximate IRR?",
+   "q": "A PE firm invests $400M, receives a $200M dividend in year 2 and $800M in year 4. What is the approximate IRR?",
    "level": "advanced",
    "topic": "IRR maths",
    "points": [
@@ -4828,7 +4831,7 @@
      ]
     }
    ],
-   "answer": "The exit value is 100 times 9, or $900M, and after $180M of net debt the equity is $720M. Next I need the multiple for 10% over seven years. The rule of 72 says money doubles in about seven years at 10%, so it is roughly 2x. That means the sponsor put in $360M. Adding the $340M of debt gives a price of $700M. On $70M of EBITDA, that is 10x. So the multiple fell from 10x to 9x, which partly explains the weak return.",
+   "answer": "The exit value is 100 times 9, or $900M, and after $180M of net debt the equity is $720M. Next I need the multiple for 10% over seven years. The rule of 72 says money doubles in about seven years at 10%, so it is roughly 2x. That means the PE firm put in $360M. Adding the $340M of debt gives a price of $700M. On $70M of EBITDA, that is 10x. So the multiple fell from 10x to 9x, which partly explains the weak return.",
    "follow": [
     {
      "q": "What was the main problem with this deal?",
@@ -4838,7 +4841,7 @@
   },
   {
    "id": "lbo-r22",
-   "q": "Could a sponsor earn 20% if it buys a company for $800M and sells it for $800M five years later?",
+   "q": "Could a PE firm earn 20% if it buys a company for $800M and sells it for $800M five years later?",
    "level": "advanced",
    "topic": "IRR maths",
    "points": [
@@ -4873,7 +4876,7 @@
      ]
     }
    ],
-   "answer": "Yes. A 20% IRR over five years means about 2.5 times the equity. If the sponsor funds the deal with 60% debt, that is $480M of debt and $320M of equity. If the company repays all $480M from its own cash flow, the sponsor receives the full $800M at exit. 800 divided by 320 is 2.5 times, so about 20%. The company did not become more valuable. Its cash flow bought out the lenders on behalf of the owner.",
+   "answer": "Yes. A 20% IRR over five years means about 2.5 times the equity. If the PE firm funds the deal with 60% debt, that is $480M of debt and $320M of equity. If the company repays all $480M from its own cash flow, the PE firm receives the full $800M at exit. 800 divided by 320 is 2.5 times, so about 20%. The company did not become more valuable. Its cash flow bought out the lenders on behalf of the owner.",
    "follow": [
     {
      "q": "Is that realistic?",
@@ -4883,7 +4886,7 @@
   },
   {
    "id": "lbo-r23",
-   "q": "Could a sponsor earn 20% if it invests $1 billion of equity and receives exactly $1 billion of exit equity after 5 years?",
+   "q": "Could a PE firm earn 20% if it invests $1 billion of equity and receives exactly $1 billion of exit equity after 5 years?",
    "level": "advanced",
    "topic": "IRR maths",
    "points": [
@@ -4926,7 +4929,7 @@
   },
   {
    "id": "lbo-r24",
-   "q": "What does the sponsor really pay in an LBO?",
+   "q": "What does the PE firm really pay in an LBO?",
    "level": "advanced",
    "topic": "Sources and uses",
    "points": [
@@ -4958,16 +4961,18 @@
      ]
     },
     {
-     "p": "Sources and uses gives sponsor equity",
+     "p": "Sources and uses gives investor equity",
      "k": [
       "sources and uses",
       "plug",
       "sponsors check",
-      "sponsors real"
+      "sponsors real",
+      "pe firms check",
+      "pe firms real"
      ]
     }
    ],
-   "answer": "I begin with the equity price, meaning what it costs to buy all the shares. Then I adjust for what the deal really involves. Debt that must be refinanced and fees add to the total. The target's excess cash and any management rollover reduce what the sponsor has to find. Debt that stays in place appears on both sides, so it is neutral. The sources and uses table pulls this together, and the plug is the sponsor's real check. The total is usually close to purchase enterprise value plus fees, but the fund's own cost can be much smaller.",
+   "answer": "I begin with the equity price, meaning what it costs to buy all the shares. Then I adjust for what the deal really involves. Debt that must be refinanced and fees add to the total. The target's excess cash and any management rollover reduce what the PE firm has to find. Debt that stays in place appears on both sides, so it is neutral. The sources and uses table pulls this together, and the plug is the PE firm's real check. The total is usually close to purchase enterprise value plus fees, but the fund's own cost can be much smaller.",
    "follow": [
     {
      "q": "Why isn't purchase enterprise value the exact answer?",
@@ -5133,7 +5138,7 @@
    "follow": [
     {
      "q": "Does prepayment lower a lender's IRR?",
-     "a": "Not at par, but it cuts the money multiple and forces the lender to reinvest. That is why junior debt has call protection."
+     "a": "Not at par, but it cuts the MoM multiple and forces the lender to reinvest. That is why junior debt has call protection."
     }
    ]
   },
@@ -5182,7 +5187,7 @@
   },
   {
    "id": "lbo-r29",
-   "q": "Why might a sponsor choose subordinated notes even though they cost more?",
+   "q": "Why might a PE firm choose subordinated notes even though they cost more?",
    "level": "advanced",
    "topic": "Debt",
    "points": [
@@ -5241,7 +5246,7 @@
      ]
     },
     {
-     "p": "Lowers the sponsor's check, raises rollover share",
+     "p": "Lowers the PE firm's check, raises rollover share",
      "k": [
       "lowers",
       "reduces",
@@ -5264,7 +5269,7 @@
      ]
     }
    ],
-   "answer": "The target can use its own cash to retire some of its shares at closing. It shows up as a source, so it reduces the equity the sponsor needs, and anyone rolling over ends up with a larger share. The sponsor is not taking the cash first. The company is spending it as part of the deal. It is controversial because existing shareholders may say that cash already belonged to them and should have been paid as a dividend. Also, only cash above the minimum operating balance can be used.",
+   "answer": "The target can use its own cash to retire some of its shares at closing. It shows up as a source, so it reduces the equity the PE firm needs, and anyone rolling over ends up with a larger share. The PE firm is not taking the cash first. The company is spending it as part of the deal. It is controversial because existing shareholders may say that cash already belonged to them and should have been paid as a dividend. Also, only cash above the minimum operating balance can be used.",
    "follow": [
     {
      "q": "Does it change enterprise value?",
@@ -5338,7 +5343,7 @@
      ]
     },
     {
-     "p": "Reduces sponsor equity needed",
+     "p": "Reduces investor equity needed",
      "k": [
       "reduces",
       "lowers",
@@ -5347,7 +5352,7 @@
      ]
     },
     {
-     "p": "Dilutes sponsor ownership",
+     "p": "Dilutes PE firm ownership",
      "k": [
       "ownership",
       "own",
@@ -5363,7 +5368,7 @@
      ]
     }
    ],
-   "answer": "A rollover is a source of funds. The uses side still shows the price for 100% of the shares, and the rolled shares fund part of that, so the sponsor writes a smaller check. In exchange, those holders own part of the new company. And their stake usually goes up: if managers roll $130M next to $610M from the sponsor, they own about 18% of the new equity, even if they owned only 10% before, because debt replaced much of the old equity. Sponsors like rollovers as a sign that managers believe in the plan.",
+   "answer": "A rollover is a source of funds. The uses side still shows the price for 100% of the shares, and the rolled shares fund part of that, so the PE firm writes a smaller check. In exchange, those holders own part of the new company. And their stake usually goes up: if managers roll $130M next to $610M from the PE firm, they own about 18% of the new equity, even if they owned only 10% before, because debt replaced much of the old equity. PE firms like rollovers as a sign that managers believe in the plan.",
    "follow": [
     {
      "q": "Is the rollover taxed?",
@@ -5436,7 +5441,7 @@
      ]
     },
     {
-     "p": "Assumed is neutral to sponsor equity but counts in leverage",
+     "p": "Assumed is neutral to investor equity but counts in leverage",
      "k": [
       "neutral",
       "no effect",
@@ -5446,7 +5451,7 @@
      ]
     }
    ],
-   "answer": "Most debt has a change of control clause, so it has to be repaid or offered repayment when the company is sold. Refinancing means repaying that old debt with new money from lenders and the sponsor. It appears only in uses, so new sources have to cover it. Assuming debt means it stays in place, or is swapped for identical debt. It then appears on both sides of sources and uses and has no net effect on the sponsor's check. It still counts in total leverage. Most sponsors refinance, because the old terms rarely suit the new capital structure.",
+   "answer": "Most debt has a change of control clause, so it has to be repaid or offered repayment when the company is sold. Refinancing means repaying that old debt with new money from lenders and the PE firm. It appears only in uses, so new sources have to cover it. Assuming debt means it stays in place, or is swapped for identical debt. It then appears on both sides of sources and uses and has no net effect on the PE firm's check. It still counts in total leverage. Most PE firms refinance, because the old terms rarely suit the new capital structure.",
    "follow": [
     {
      "q": "When would you want to keep old debt?",
@@ -5519,7 +5524,7 @@
      ]
     },
     {
-     "p": "Eliminate old equity, add sponsor equity",
+     "p": "Eliminate old equity, add investor equity",
      "k": [
       "wipe out",
       "eliminate",
@@ -5550,7 +5555,7 @@
      ]
     }
    ],
-   "answer": "The buyer is an empty shell, so there is nothing to combine. I adjust the target's own balance sheet. On the liabilities and equity side, I eliminate the old equity, add the sponsor's equity and any rollover, remove repaid debt, and add new debt net of financing fees. On the asset side, I reduce cash for whatever was used, write assets up to fair value, and create goodwill. Write-ups usually bring a deferred tax liability in a stock deal. Advisory fees reduce cash and equity. Then I check that both sides move by the same amount.",
+   "answer": "The buyer is an empty shell, so there is nothing to combine. I adjust the target's own balance sheet. On the liabilities and equity side, I eliminate the old equity, add the PE firm's equity and any rollover, remove repaid debt, and add new debt net of financing fees. On the asset side, I reduce cash for whatever was used, write assets up to fair value, and create goodwill. Write-ups usually bring a deferred tax liability in a stock deal. Advisory fees reduce cash and equity. Then I check that both sides move by the same amount.",
    "follow": [
     {
      "q": "Which number is the plug?",
@@ -5800,7 +5805,7 @@
      "a": "Small businesses under a gross receipts threshold, about $31M for 2025, plus some regulated utilities and electing real estate and farm businesses."
     },
     {
-     "q": "Why does the base matter to sponsors?",
+     "q": "Why does the base matter to PE firms?",
      "a": "Depreciation-heavy companies get much more deductible interest under an EBITDA base than an EBIT base."
     }
    ]
@@ -5889,7 +5894,7 @@
    "answer": "The revolver is a standby credit line. If available cash cannot cover mandatory debt payments, the company draws the shortfall. If it owes $60M and has $42M, it draws $18M. As soon as it has spare cash, it repays the revolver before any optional payments on other debt. It pays a floating rate on what it has drawn and a small commitment fee on the unused part. In the model, the draw is the larger of zero and mandatory payments minus available cash. It is usually undrawn at closing and is mainly there for seasonal swings and safety.",
    "follow": [
     {
-     "q": "Why might a sponsor worry if it stays drawn?",
+     "q": "Why might a PE firm worry if it stays drawn?",
      "a": "It suggests the business does not generate enough cash, and the safety net is gone if things worsen."
     }
    ]
@@ -6000,12 +6005,13 @@
    "topic": "Exits",
    "points": [
     {
-     "p": "Sale to a strategic or another sponsor",
+     "p": "Sale to a strategic or another PE firm",
      "k": [
       "sale",
       "sell the company",
       "strategic",
-      "another sponsor"
+      "another sponsor",
+      "another pe firm"
      ]
     },
     {
@@ -6032,21 +6038,21 @@
      ]
     }
    ],
-   "answer": "There are three. First, a sale to a strategic buyer or another sponsor. It is the cleanest: all the cash comes at once, so it normally gives the best IRR. Second, an IPO. It works for companies too big for a buyer, and the sponsor can share in later gains, but it sells down over years and carries share price risk. Third, a dividend recap, where the company borrows to pay the owners. It returns money early and keeps control, but it is only a partial exit, and dividends alone rarely reach a 20% return.",
+   "answer": "There are three. First, a sale to a strategic buyer or another PE firm. It is the cleanest: all the cash comes at once, so it normally gives the best IRR. Second, an IPO. It works for companies too big for a buyer, and the PE firm can share in later gains, but it sells down over years and carries share price risk. Third, a dividend recap, where the company borrows to pay the owners. It returns money early and keeps control, but it is only a partial exit, and dividends alone rarely reach a 20% return.",
    "follow": [
     {
      "q": "Which is most common?",
-     "a": "Sales, either to companies or to other sponsors."
+     "a": "Sales, either to companies or to other PE firms."
     },
     {
      "q": "Anything newer?",
-     "a": "Continuation funds, where the sponsor moves a company into a new vehicle and lets investors cash out or roll."
+     "a": "Continuation funds, where the PE firm moves a company into a new vehicle and lets investors cash out or roll."
     }
    ]
   },
   {
    "id": "lbo-r47",
-   "q": "What IRR and multiple do sponsors usually target?",
+   "q": "What IRR and multiple do PE firms usually target?",
    "level": "basic",
    "topic": "Returns",
    "points": [
@@ -6093,7 +6099,7 @@
   },
   {
    "id": "lbo-r48",
-   "q": "Would you rather have a high IRR or a high money multiple?",
+   "q": "Would you rather have a high IRR or a high MoM multiple?",
    "level": "basic",
    "topic": "Returns",
    "points": [
@@ -6133,7 +6139,7 @@
      ]
     }
    ],
-   "answer": "It depends on the holding period. A 40% IRR over six months is only about 1.2 times my money, so on a quick deal I care more about the multiple. On a ten-year hold, 3x sounds great but is only about 12% a year, so there I care more about IRR. Investors in the fund look at both, and the hurdle for earning carried interest is IRR-based. Once past the hurdle, carry is a share of dollar profits, so a sponsor starts to favor the multiple. For a normal five-year deal I want both: 20% and at least 2.5x.",
+   "answer": "It depends on the holding period. A 40% IRR over six months is only about 1.2 times my money, so on a quick deal I care more about the multiple. On a ten-year hold, 3x sounds great but is only about 12% a year, so there I care more about IRR. Investors in the fund look at both, and the hurdle for earning carried interest is IRR-based. Once past the hurdle, carry is a share of dollar profits, so a PE firm starts to favor the multiple. For a normal five-year deal I want both: 20% and at least 2.5x.",
    "follow": [
     {
      "q": "Fund managers can boost IRR artificially. How?",
@@ -6143,7 +6149,7 @@
   },
   {
    "id": "lbo-r49",
-   "q": "When would a sponsor exit through an IPO, and how does it differ from a sale?",
+   "q": "When would a PE firm exit through an IPO, and how does it differ from a sale?",
    "level": "advanced",
    "topic": "Exits",
    "points": [
@@ -6195,7 +6201,7 @@
      ]
     }
    ],
-   "answer": "A sponsor chooses an IPO when the company is too large for any single buyer, or when acquirers will not pay the price it wants. The big difference is timing. In a sale, it gets everything at once. In an IPO, it might sell 20% to 30% at first and the rest over several years, because dumping the whole stake would scare investors. So it stays exposed to the share price, and even with a similar multiple the IRR is usually lower. IPOs also tend to be priced on forward earnings, and some of the debt can stay in place.",
+   "answer": "A PE firm chooses an IPO when the company is too large for any single buyer, or when acquirers will not pay the price it wants. The big difference is timing. In a sale, it gets everything at once. In an IPO, it might sell 20% to 30% at first and the rest over several years, because dumping the whole stake would scare investors. So it stays exposed to the share price, and even with a similar multiple the IRR is usually lower. IPOs also tend to be priced on forward earnings, and some of the debt can stay in place.",
    "follow": [
     {
      "q": "Can the IPO beat a sale?",
@@ -6205,7 +6211,7 @@
   },
   {
    "id": "lbo-r50",
-   "q": "When would a sponsor rely on a dividend recap as its exit, and what are the drawbacks?",
+   "q": "When would a PE firm rely on a dividend recap as its exit, and what are the drawbacks?",
    "level": "advanced",
    "topic": "Exits",
    "points": [
@@ -6248,7 +6254,7 @@
      ]
     }
    ],
-   "answer": "Only when a sale or an IPO is not possible. That can happen in countries with thin capital markets, when the company is too small to list, or when regulation or reputation puts off buyers. The advantage is that any company with steady cash flow or spare debt capacity can do it, and nobody else has to agree. The drawback is that it is very hard to reach a 20% return from dividends alone, since even generous public companies yield only a few percent. The sponsor also still owns the company and all its risks. As a mid-hold boost it is much more common.",
+   "answer": "Only when a sale or an IPO is not possible. That can happen in countries with thin capital markets, when the company is too small to list, or when regulation or reputation puts off buyers. The advantage is that any company with steady cash flow or spare debt capacity can do it, and nobody else has to agree. The drawback is that it is very hard to reach a 20% return from dividends alone, since even generous public companies yield only a few percent. The PE firm also still owns the company and all its risks. As a mid-hold boost it is much more common.",
    "follow": [
     {
      "q": "What is the difference between a leveraged and unleveraged recap?",
@@ -6258,7 +6264,7 @@
   },
   {
    "id": "lbo-r51",
-   "q": "A portfolio company has spare cash. Pay down debt, or pay a dividend to the sponsor?",
+   "q": "A portfolio company has spare cash. Pay down debt, or pay a dividend to the PE firm?",
    "level": "advanced",
    "topic": "Returns",
    "points": [
@@ -6272,10 +6278,11 @@
      ]
     },
     {
-     "p": "MOIC roughly same, slightly lower from extra interest",
+     "p": "MoM multiple roughly same, slightly lower from extra interest",
      "k": [
       "multiple",
-      "moic"
+      "moic",
+      "mom multiple"
      ]
     },
     {
@@ -6297,7 +6304,7 @@
      ]
     }
    ],
-   "answer": "Dividends usually give a higher IRR because the sponsor receives cash earlier. The multiple is about the same: a dollar paid out is a dollar of debt that remains at exit. It is actually slightly lower, because the unpaid debt keeps charging interest. The rule is that dividends win on IRR as long as the deal's return is higher than the after-tax cost of the debt, which is nearly always the plan. Against that, paying dividends keeps leverage high, and the loan documents often restrict it. In a shaky business I would pay down debt.",
+   "answer": "Dividends usually give a higher IRR because the PE firm receives cash earlier. The multiple is about the same: a dollar paid out is a dollar of debt that remains at exit. It is actually slightly lower, because the unpaid debt keeps charging interest. The rule is that dividends win on IRR as long as the deal's return is higher than the after-tax cost of the debt, which is nearly always the plan. Against that, paying dividends keeps leverage high, and the loan documents often restrict it. In a shaky business I would pay down debt.",
    "follow": [
     {
      "q": "When is repaying clearly better?",
@@ -6357,7 +6364,7 @@
   },
   {
    "id": "lbo-r53",
-   "q": "Can management who rolled over earn a different IRR from the sponsor?",
+   "q": "Can management who rolled over earn a different IRR from the PE firm?",
    "level": "advanced",
    "topic": "Management",
    "points": [
@@ -6397,17 +6404,17 @@
      ]
     }
    ],
-   "answer": "If managers roll in at the same price per share as the sponsor, and everyone is paid at the same time, they earn the same IRR. The size of the stake does not matter, only what goes in and what comes out per share. The returns differ if something breaks that symmetry. Managers might get options or a waterfall that pays them more above certain hurdles, or roll in at a different price, or one group might receive a dividend the other does not. In practice, incentive plans mean managers often earn a much higher percentage return.",
+   "answer": "If managers roll in at the same price per share as the PE firm, and everyone is paid at the same time, they earn the same IRR. The size of the stake does not matter, only what goes in and what comes out per share. The returns differ if something breaks that symmetry. Managers might get options or a waterfall that pays them more above certain hurdles, or roll in at a different price, or one group might receive a dividend the other does not. In practice, incentive plans mean managers often earn a much higher percentage return.",
    "follow": [
     {
-     "q": "Does that hurt the sponsor much?",
+     "q": "Does that hurt the PE firm much?",
      "a": "No. A typical 5% to 10% pool costs about a point of IRR or less."
     }
    ]
   },
   {
    "id": "lbo-r54",
-   "q": "At exit, should you always add cash and subtract debt to get the sponsor's proceeds?",
+   "q": "At exit, should you always add cash and subtract debt to get the PE firm's proceeds?",
    "level": "advanced",
    "topic": "Exits",
    "points": [
@@ -6445,7 +6452,7 @@
      ]
     }
    ],
-   "answer": "It is the standard assumption, and it is fine for most sales, but it is not always right. The debt normally has to be repaid when the company is sold, so subtracting it is safe. Cash is less certain. If the balance is only the minimum the business needs to operate, a buyer will expect it to stay, so counting it overstates proceeds. A careful model adds only the excess above that minimum. In an IPO, some debt can also remain in place, so the sponsor's stake is based on market value and not on a full payoff.",
+   "answer": "It is the standard assumption, and it is fine for most sales, but it is not always right. The debt normally has to be repaid when the company is sold, so subtracting it is safe. Cash is less certain. If the balance is only the minimum the business needs to operate, a buyer will expect it to stay, so counting it overstates proceeds. A careful model adds only the excess above that minimum. In an IPO, some debt can also remain in place, so the PE firm's stake is based on market value and not on a full payoff.",
    "follow": [
     {
      "q": "How much does it matter?",
@@ -6455,7 +6462,7 @@
   },
   {
    "id": "lbo-r55",
-   "q": "Which helps the sponsor more: one more dollar of EBITDA or one more dollar of debt repaid?",
+   "q": "Which helps the PE firm more: one more dollar of EBITDA or one more dollar of debt repaid?",
    "level": "basic",
    "topic": "Returns",
    "points": [
@@ -6708,7 +6715,7 @@
   },
   {
    "id": "lbo-r60",
-   "q": "What makes an industry attractive or unattractive to a sponsor?",
+   "q": "What makes an industry attractive or unattractive to a PE firm?",
    "level": "basic",
    "topic": "Candidates",
    "points": [
@@ -6807,7 +6814,7 @@
   },
   {
    "id": "lbo-r62",
-   "q": "How can a sponsor reduce the downside risk of an LBO?",
+   "q": "How can a PE firm reduce the downside risk of an LBO?",
    "level": "advanced",
    "topic": "Decision",
    "points": [
@@ -6847,10 +6854,10 @@
      ]
     }
    ],
-   "answer": "Most of it happens before signing. The biggest risk is paying a high multiple and selling at a lower one, so the best protection is a sensible entry price. Next, I like companies with assets or divisions that could be sold if things go wrong. I would also keep leverage modest, with covenants loose enough to survive a dip, and hedge floating rates. The sponsor can limit exposure with a smaller stake or a preferred security. After closing, it can cut costs and close weak units, but that only goes so far if the market collapses.",
+   "answer": "Most of it happens before signing. The biggest risk is paying a high multiple and selling at a lower one, so the best protection is a sensible entry price. Next, I like companies with assets or divisions that could be sold if things go wrong. I would also keep leverage modest, with covenants loose enough to survive a dip, and hedge floating rates. The PE firm can limit exposure with a smaller stake or a preferred security. After closing, it can cut costs and close weak units, but that only goes so far if the market collapses.",
    "follow": [
     {
-     "q": "Does using more debt lower the sponsor's risk?",
+     "q": "Does using more debt lower the PE firm's risk?",
      "a": "It lowers the dollars at stake but raises the chance of losing all of them. I would not call that risk reduction."
     }
    ]
@@ -7067,7 +7074,7 @@
   },
   {
    "id": "lbo-r67",
-   "q": "When would a sponsor do a leveraged dividend recap during the holding period?",
+   "q": "When would a PE firm do a leveraged dividend recap during the holding period?",
    "level": "advanced",
    "topic": "Recaps",
    "points": [
@@ -7096,7 +7103,7 @@
      ]
     },
     {
-     "p": "MOIC barely changes, more risk",
+     "p": "MoM multiple barely changes, more risk",
      "k": [
       "multiple dips",
       "multiple barely",
@@ -7105,11 +7112,12 @@
       "companys risk",
       "raises the companys",
       "more risk",
-      "riskier"
+      "riskier",
+      "mom multiple"
      ]
     }
    ],
-   "answer": "When the company has more debt capacity than it is using. Usually that means it has paid down a good part of the original debt, or EBITDA has grown, so leverage has dropped from perhaps 5x to 3x. The company borrows another turn or two and pays it to the owners. The IRR rises because cash comes back early, while the multiple dips slightly because of the added interest. It also lowers the sponsor's risk, since money is off the table, but raises the company's risk. HCA in 2010 is a famous example, returning about $4.35 billion before its IPO.",
+   "answer": "When the company has more debt capacity than it is using. Usually that means it has paid down a good part of the original debt, or EBITDA has grown, so leverage has dropped from perhaps 5x to 3x. The company borrows another turn or two and pays it to the owners. The IRR rises because cash comes back early, while the multiple dips slightly because of the added interest. It also lowers the PE firm's risk, since money is off the table, but raises the company's risk. HCA in 2010 is a famous example, returning about $4.35 billion before its IPO.",
    "follow": [
     {
      "q": "Can a recap rescue a weak deal?",
@@ -7252,7 +7260,7 @@
      ]
     },
     {
-     "p": "Sponsor gets about 478, small IRR hit",
+     "p": "PE firm gets about 478, small IRR hit",
      "k": [
       "478",
       "one point",
@@ -7261,7 +7269,7 @@
      ]
     }
    ],
-   "answer": "It motivates managers to grow the equity, and it is cheap for the sponsor because the options pay out only if the value rises above the entry price. Here, the strike value is 8% of $200M, so managers pay in $16M. Total equity becomes $516M, and their share is 8 divided by 108, about 7.4%, which is $38M. Net, they gain $22M. The sponsor ends up with about $478M instead of $500M, so its IRR over five years falls from about 20% to 19%, around one point. If equity had ended below $200M, managers would get nothing.",
+   "answer": "It motivates managers to grow the equity, and it is cheap for the PE firm because the options pay out only if the value rises above the entry price. Here, the strike value is 8% of $200M, so managers pay in $16M. Total equity becomes $516M, and their share is 8 divided by 108, about 7.4%, which is $38M. Net, they gain $22M. The PE firm ends up with about $478M instead of $500M, so its IRR over five years falls from about 20% to 19%, around one point. If equity had ended below $200M, managers would get nothing.",
    "follow": [
     {
      "q": "Why 8 over 108 and not 8 over 100?",
@@ -7309,7 +7317,7 @@
      ]
     }
    ],
-   "answer": "The sponsor buys smaller companies and folds them into the platform. In the model I add the purchase cost, the new debt and equity that fund it, and the acquired EBITDA, cash flow and working capital. Any extra equity is another outflow in the IRR. Whether it helps depends on price and funding. If the platform is worth 10x and I buy a small rival at 6x, $10M of EBITDA costs $60M and may be worth $100M at exit. That is multiple arbitrage. It works best funded with debt or existing cash, and badly when the add-on is expensive.",
+   "answer": "The PE firm buys smaller companies and folds them into the platform. In the model I add the purchase cost, the new debt and equity that fund it, and the acquired EBITDA, cash flow and working capital. Any extra equity is another outflow in the IRR. Whether it helps depends on price and funding. If the platform is worth 10x and I buy a small rival at 6x, $10M of EBITDA costs $60M and may be worth $100M at exit. That is multiple arbitrage. It works best funded with debt or existing cash, and badly when the add-on is expensive.",
    "follow": [
     {
      "q": "What can go wrong?",
@@ -7372,12 +7380,13 @@
    "topic": "Mechanics",
    "points": [
     {
-     "p": "Sponsor labels part of equity as a loan",
+     "p": "PE firm labels part of equity as a loan",
      "k": [
       "sponsor",
       "part of its equity",
       "labels",
-      "equity as a loan"
+      "equity as a loan",
+      "pe firm"
      ]
     },
     {
@@ -7414,11 +7423,11 @@
      ]
     }
    ],
-   "answer": "The sponsor puts in part of its equity as a loan from shareholders. With $200M at 10% paid in kind, year one interest is $20M. It lowers pre-tax income, saves $5M of tax at 25%, and is added back in cash flow because no cash is paid. The balance grows to $220M, so year two interest is $22M. At exit, it ranks behind all the real debt, so economically it is still equity. It is more common in Europe. Today the benefit is limited, because many countries cap interest deductions and tax authorities may treat the loan as equity.",
+   "answer": "The PE firm puts in part of its equity as a loan from shareholders. With $200M at 10% paid in kind, year one interest is $20M. It lowers pre-tax income, saves $5M of tax at 25%, and is added back in cash flow because no cash is paid. The balance grows to $220M, so year two interest is $22M. At exit, it ranks behind all the real debt, so economically it is still equity. It is more common in Europe. Today the benefit is limited, because many countries cap interest deductions and tax authorities may treat the loan as equity.",
    "follow": [
     {
      "q": "How does it differ from mezzanine PIK?",
-     "a": "Mezzanine belongs to an outside lender and must be repaid before the sponsor gets anything."
+     "a": "Mezzanine belongs to an outside lender and must be repaid before the PE firm gets anything."
     }
    ]
   },
@@ -7476,7 +7485,7 @@
   },
   {
    "id": "lbo-r75",
-   "q": "How do call premiums on notes affect a sponsor's exit?",
+   "q": "How do call premiums on notes affect a PE firm's exit?",
    "level": "advanced",
    "topic": "Debt",
    "points": [
@@ -7716,7 +7725,7 @@
    "answer": "PIK, or paid in kind, means interest is added to the loan balance instead of being paid in cash. On the income statement it is still an expense, so with $20M of PIK interest at a 25% tax rate, net income falls by $15M. In cash flow I add back the $20M, so cash is actually up $5M from the tax saving, assuming it is deductible. On the balance sheet the debt grows by $20M. The catch is compounding: $100M at 12% becomes $176M in five years. The lender's IRR is the same 12% either way. Only the timing differs.",
    "follow": [
     {
-     "q": "Why would a sponsor use it?",
+     "q": "Why would a PE firm use it?",
      "a": "To protect cash in the early years, or to borrow more than cash interest coverage would allow."
     }
    ]
@@ -7842,8 +7851,8 @@
    "def": "Buying a company mostly with borrowed money that the company itself will service."
   },
   {
-   "term": "Financial sponsor",
-   "def": "The private equity firm behind an LBO."
+   "term": "PE firm",
+   "def": "The private equity firm behind an LBO. Also called the financial sponsor."
   },
   {
    "term": "HoldCo",
@@ -7854,7 +7863,7 @@
    "def": "The compound annual rate that turns money invested into money received."
   },
   {
-   "term": "MOIC / MoM",
+   "term": "Money-on-Money (MoM) multiple",
    "def": "Total money received divided by money invested."
   },
   {
@@ -7870,7 +7879,7 @@
    "def": "A table of where the deal money comes from and what it pays for. Both sides must match."
   },
   {
-   "term": "Sponsor equity",
+   "term": "Investor equity",
    "def": "The fund's own check, the plug in sources and uses."
   },
   {
@@ -7983,7 +7992,7 @@
   },
   {
    "term": "Add-on acquisition",
-   "def": "A smaller company bought by one the sponsor already owns, the platform."
+   "def": "A smaller company bought by one the PE firm already owns, the platform."
   },
   {
    "term": "Option pool",
@@ -7995,7 +8004,7 @@
   },
   {
    "term": "Shareholder loan",
-   "def": "Sponsor equity structured as a loan, mainly to deduct interest."
+   "def": "Investor equity structured as a loan, mainly to deduct interest."
   },
   {
    "term": "Equity kicker",
@@ -8008,11 +8017,19 @@
   {
    "term": "CIM",
    "def": "Confidential information memorandum, the seller's marketing document."
+  },
+  {
+   "term": "Exit equity proceeds",
+   "def": "What the PE firm receives when it sells: exit enterprise value less remaining debt, plus cash."
+  },
+  {
+   "term": "Optional repayment",
+   "def": "Debt repaid early from spare cash, after mandatory repayments. Also called a cash sweep."
   }
  ],
  "formulas": [
   {
-   "name": "MOIC",
+   "name": "MoM multiple",
    "formula": "Exit equity / Entry equity",
    "note": "Add dividends to exit equity if there were any."
   },
@@ -8037,7 +8054,7 @@
    "note": "Interpolate between them."
   },
   {
-   "name": "Sponsor equity",
+   "name": "Investor equity",
    "formula": "Total uses - new debt - assumed debt - rollover - excess cash",
    "note": "The plug."
   },

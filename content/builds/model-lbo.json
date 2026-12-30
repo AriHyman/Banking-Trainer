@@ -37,7 +37,7 @@
   "B13": "10.0",
   "A15": "Purchase price",
   "A16": "Total uses",
-  "A17": "Sponsor equity",
+  "A17": "Investor equity",
   "A19": "Year",
   "B19": "0",
   "C19": "1",
@@ -56,7 +56,7 @@
   "A28": "Bonds",
   "A29": "Cash",
   "A31": "Exit value",
-  "A32": "Sponsor gets",
+  "A32": "PE firm gets",
   "A33": "Multiple of money",
   "A34": "IRR",
   "A35": "Value from EBITDA growth",
@@ -93,7 +93,7 @@
   {
    "at": "B17",
    "f": "=B16-B1*(B3+B4)",
-   "title": "Sponsor equity is the plug",
+   "title": "Investor equity is the plug",
    "teach": "Lenders decide how many turns of EBITDA they will lend. The firm pays the rest.",
    "do": "uses less all of the debt.",
    "hint": "B16 − B1*(B3+B4).",
@@ -263,7 +263,7 @@
   {
    "at": "B32",
    "f": "=B31-G27-G28+G29",
-   "title": "What the sponsor keeps",
+   "title": "What the PE firm keeps",
    "teach": "Lenders are paid first. Then the firm gets what is left, including the cash in the company.",
    "do": "exit value less both debts plus cash.",
    "hint": "B31 − G27 − G28 + G29.",
@@ -317,7 +317,7 @@
    "teach": "Third, selling at a higher multiple than you paid. You assumed none.",
    "do": "change in multiple times final EBITDA.",
    "hint": "(B13 − B2) times G20.",
-   "why": "Zero. Add the three pieces and subtract the $20M of fees, and you get exactly the sponsor's gain.",
+   "why": "Zero. Add the three pieces and subtract the $20M of fees, and you get exactly the PE firm's gain.",
    "fmt": "n0"
   }
  ],

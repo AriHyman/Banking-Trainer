@@ -11,7 +11,7 @@
  "cells": {
   "A1": "WACC",
   "B1": "10%",
-  "A2": "Terminal growth",
+  "A2": "Terminal FCF growth",
   "B2": "3%",
   "A3": "Tax rate",
   "B3": "25%",
@@ -83,7 +83,7 @@
   "B20": "=B19+B4",
   "A21": "Price per share, $",
   "B21": "=B20/B5",
-  "A22": "Exit multiple implied",
+  "A22": "Terminal multiple implied",
   "A23": "Terminal value, % of EV"
  },
  "fmt": {
@@ -180,7 +180,7 @@
    "at": "B22",
    "f": "=B17/(F8+F11)",
    "title": "Now test your own work",
-   "teach": "A reviewer checks the fix too. What exit multiple does your terminal value imply?",
+   "teach": "A reviewer checks the fix too. What terminal multiple does your terminal value imply?",
    "do": "terminal value over year 5 EBITDA.",
    "hint": "EBITDA is EBIT plus D&A.",
    "why": "7.7 times. Similar companies trade at 7.5 to 9, so it is believable.",
@@ -257,7 +257,7 @@
       ]
      },
      {
-      "p": "Sanity check the exit multiple",
+      "p": "Sanity check the terminal multiple",
       "k": [
        "multiple",
        "sanity",

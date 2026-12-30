@@ -149,7 +149,7 @@ export function football(s) {
     mult('Comparable companies', 8, 10, '8.0x to 10.0x EBITDA, no control premium'),
     mult('Precedent deals', 9.5, 12, '9.5x to 12.0x EBITDA, control premium included'),
     { label: 'DCF', lo: d(s.wacc + 1), hi: d(s.wacc - 1), note: `WACC ${s.wacc - 1}% to ${s.wacc + 1}%` },
-    { label: 'LBO ability to pay', lo: l(25), hi: l(20), note: 'sponsor needs 20% to 25% a year' },
+    { label: 'LBO ability to pay', lo: l(25), hi: l(20), note: 'PE firm needs 20% to 25% a year' },
   ].map(b => ({ ...b, inside: s.offer >= b.lo && s.offer <= b.hi, below: s.offer < b.lo }));
   const equity = s.offer * s.shares, ev = equity + s.netDebt;
   return { bars, inside: bars.filter(b => b.inside).length, premium: (s.offer / s.current - 1) * 100, equity, ev, multiple: ev / s.ebitda, base, deal };

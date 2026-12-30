@@ -77,7 +77,7 @@
    "at": "B17",
    "f": "=IF(B1>B8,B7/B8,0)",
    "title": "The convertible bond",
-   "teach": "If the share price is above the conversion price, holders would rather have shares. Shares created are face value over the conversion price.",
+   "teach": "If the share price is above the conversion price, holders would rather have shares. Shares created are par value over the conversion price.",
    "do": "shares if it converts, otherwise zero.",
    "hint": "IF(price > conversion price, face / conversion price, 0).",
    "why": "8M shares. It now counts as stock.",
@@ -109,7 +109,7 @@
    "title": "How much debt?",
    "teach": "The convertible is either stock or debt. Counting it as both is a double count.",
    "do": "bank debt, plus the convertible only if it does not convert.",
-   "hint": "B9 + IF(it converts, 0, face value).",
+   "hint": "B9 + IF(it converts, 0, par value).",
    "why": "Just the bank debt this time.",
    "fmt": "n0"
   },
