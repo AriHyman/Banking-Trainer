@@ -3334,6 +3334,322 @@
    ]
   },
   {
+   "id": "merger-14",
+   "title": "Deal structure, tax and odd-shaped deals",
+   "goal": "Handle asset versus stock deals, 338(h)(10), NOLs, partial stakes and awkward closing dates.",
+   "steps": [
+    {
+     "t": "predict",
+     "id": "merger-14-e1",
+     "q": "A buyer pays $300M for goodwill in an asset purchase. Tax is 25%. Goodwill is written off over 15 years on the tax return. How much cash tax does it save per year?",
+     "min": 0,
+     "max": 30,
+     "step": 0.5,
+     "unit": "$M",
+     "answer": 5,
+     "close": 1.5,
+     "reveal": "$5M a year: 300 / 15 = $20M deduction, x 25%. In a normal stock purchase the answer is zero. Same business, same price, different paperwork. That is why structure is worth arguing about."
+    },
+    {
+     "t": "teach",
+     "title": "Stock purchase or asset purchase",
+     "body": "This is about **what is bought**, not how it is paid for. Either one can be paid in cash.\n\n- **Stock purchase**: buy the shares, get the whole company, including debts nobody told you about. Tax values carry over.\n- **Asset purchase**: pick assets, and take only the liabilities you agree to. Tax values step up to the price.\n\nLarge public companies are nearly always bought through their shares.",
+     "visual": {
+      "type": "compare",
+      "left": {
+       "title": "Buyer likes assets",
+       "items": [
+        "Chooses liabilities",
+        "Deducts write-ups",
+        "15-year tax goodwill"
+       ]
+      },
+      "right": {
+       "title": "Seller likes stock",
+       "items": [
+        "One layer of tax",
+        "Clean exit",
+        "Fewer transfers to sign"
+       ]
+      }
+     },
+     "say": "Stock purchase takes everything. Asset purchase picks and chooses, and steps up the tax basis."
+    },
+    {
+     "t": "teach",
+     "title": "Why sellers resist asset deals",
+     "body": "If a regular corporation sells its assets, the **company** pays tax on the gain over each asset's tax basis. Then the **owners** pay tax again when the cash is paid out to them. Two layers.\n\nSelling shares means one layer: the owners' gain on their stock.\n\nThe seller also keeps the leftover liabilities, and every contract and permit may need its own transfer. So sellers want stock deals, or a higher price.",
+     "say": "Asset sale by a regular corporation: tax at the company, then again at the owner."
+    },
+    {
+     "t": "tf",
+     "id": "merger-14-e2",
+     "q": "A buyer issues its own shares and uses them to buy only two factories and a brand from the seller. This is an asset purchase.",
+     "answer": true,
+     "why": "The label follows **what is bought**, not the currency. 'Stock purchase' means the target's shares changed hands, even if the buyer pays in cash."
+    },
+    {
+     "t": "teach",
+     "title": "338(h)(10): the hybrid",
+     "body": "Legally a stock purchase, but treated as an asset purchase **for US tax**. The buyer gets the whole company **and** the step-up.\n\nConditions: the buyer is a corporation getting at least **80%** within 12 months, both sides agree, and the target is an **S corporation** or a **subsidiary** of a US corporate group. A listed regular corporation does not qualify.\n\nThe seller usually already faces one layer of tax, which is why it may agree, for a price.",
+     "visual": {
+      "type": "table",
+      "head": [
+       "",
+       "Stock",
+       "Asset",
+       "338(h)(10)"
+      ],
+      "rows": [
+       [
+        "Buyer gets",
+        "Whole company",
+        "Chosen items",
+        "Whole company"
+       ],
+       [
+        "Tax step-up",
+        "No",
+        "Yes",
+        "Yes"
+       ],
+       [
+        "Day-one DTL on write-ups",
+        "Yes",
+        "No",
+        "No"
+       ],
+       [
+        "Target's NOLs",
+        "Limited use",
+        "Stay with seller",
+        "Lost to buyer"
+       ]
+      ]
+     },
+     "say": "A 338(h)(10) is a stock deal for lawyers and an asset deal for the tax return."
+    },
+    {
+     "t": "bucket",
+     "id": "merger-14-e3",
+     "q": "Sort each statement.",
+     "buckets": [
+      "Stock purchase",
+      "Asset purchase",
+      "338(h)(10)"
+     ],
+     "items": [
+      [
+       "Buyer inherits an unknown lawsuit and gets no tax step-up",
+       0
+      ],
+      [
+       "Buyer leaves an old pension plan behind with the seller",
+       1
+      ],
+      [
+       "Buyer gets every contract and also a tax step-up",
+       2
+      ],
+      [
+       "New DTL is booked on the write-ups",
+       0
+      ],
+      [
+       "Used for an S corporation when both sides sign an election",
+       2
+      ],
+      [
+       "Factory is bought, the rest of the division stays",
+       1
+      ]
+     ],
+     "why": "Ask two questions: does the buyer get the whole company, and does the tax basis step up?"
+    },
+    {
+     "t": "mcq",
+     "id": "merger-14-e4",
+     "q": "A company has $400M of tax losses it has never used and few assets to write up. Which structure should a buyer lean toward?",
+     "choices": [
+      "An asset purchase, since the tax step-up also carries over the seller's unused losses",
+      "A 338(h)(10) election, since it combines full use of losses with a step-up in basis",
+      "A stock purchase, since the losses come with the company, though with a yearly cap on use",
+      "Any of them, since tax losses are wiped out in every change of control in the US"
+     ],
+     "answer": 2,
+     "why": "In an asset deal the losses stay with the seller. In a 338(h)(10) they do not reach the buyer. Weigh the value of capped losses against the value of a step-up."
+    },
+    {
+     "t": "teach",
+     "title": "NOLs after a change of control",
+     "body": "Section 382 caps how much of a target's old losses the buyer can use each year.\n\n**Annual cap** = target's equity value x long-term tax-exempt rate (highest of the last three months).\n\nLosses from before 2018 expire after 20 years. Newer ones do not expire, but can offset only 80% of taxable income. If some will expire unused, write that part off at closing, together with its share of the DTA.",
+     "visual": {
+      "type": "formula",
+      "text": "Annual NOL limit = Equity purchase price x Long-term tax-exempt rate"
+     },
+     "say": "Yearly NOL use is capped at the equity price times the long-term tax-exempt rate."
+    },
+    {
+     "t": "num",
+     "id": "merger-14-e5",
+     "q": "Stock purchase for $800M. The rate is 3.5%. The target has $150M of old NOLs that expire in 4 years. How much of the NOL balance must be written off at closing?",
+     "answer": 38.0,
+     "tol": 0.5,
+     "unit": "$M",
+     "steps": [
+      "Annual cap = 800 x 3.5% = $28M",
+      "Usable = 28 x 4 = $112M",
+      "Write off 150 - 112 = $38M"
+     ],
+     "why": "The matching DTA write-off is 38 x 25% = $9.5M. If the losses never expired, there would be no write-off, just slow use."
+    },
+    {
+     "t": "teach",
+     "title": "Buying less than 100%",
+     "body": "- **Under about 20%**, no influence: an investment, usually at fair value through income.\n- **20% to 50%**, significant influence: **equity method**. One line on the balance sheet. No consolidation, no goodwill line.\n- **Over 50%**, control: **consolidate 100%**, do a full price allocation, and show the part you do not own as **noncontrolling interest (NCI)**.\n\nThe percentages are guides. Influence and control are the real tests.",
+     "say": "Influence means one line. Control means consolidate everything and show NCI."
+    },
+    {
+     "t": "stmt",
+     "id": "merger-14-e6",
+     "q": "You buy 30% of a company for $90M in cash. In year one it earns $40M and pays $10M of dividends. Enter the changes for **both** events together (ignore tax).",
+     "lines": [
+      {
+       "s": "IS",
+       "label": "Income from equity investment",
+       "answer": 12
+      },
+      {
+       "s": "CFS",
+       "label": "Net income",
+       "answer": 12
+      },
+      {
+       "s": "CFS",
+       "label": "Reverse non-cash equity income",
+       "answer": -12
+      },
+      {
+       "s": "CFS",
+       "label": "Dividends received",
+       "answer": 3
+      },
+      {
+       "s": "CFS",
+       "label": "Purchase of investment",
+       "answer": -90
+      },
+      {
+       "s": "CFS",
+       "label": "Net change in cash",
+       "answer": -87
+      },
+      {
+       "s": "BS",
+       "label": "Cash",
+       "answer": -87,
+       "side": "A"
+      },
+      {
+       "s": "BS",
+       "label": "Equity investment",
+       "answer": 99,
+       "side": "A"
+      },
+      {
+       "s": "BS",
+       "label": "Retained earnings",
+       "answer": 12,
+       "side": "LE"
+      }
+     ],
+     "check": "Assets (-87 + 99 = 12) = L+E 12",
+     "why": "Your share of profit is 30% x 40 = $12M, but only 30% x 10 = $3M arrives in cash. The investment grows by the $9M left behind."
+    },
+    {
+     "t": "num",
+     "id": "merger-14-e7",
+     "q": "You buy 80% of a company for $400M, no control premium. Its book equity is $300M with no write-ups. Under US GAAP, how much goodwill appears?",
+     "answer": 200,
+     "tol": 0.5,
+     "unit": "$M",
+     "steps": [
+      "Implied value of 100% = 400 / 80% = $500M",
+      "Goodwill = 500 - 300 = $200M",
+      "NCI = 20% x 500 = $100M"
+     ],
+     "why": "Goodwill is based on 100% of the company, with the outsiders' share in NCI. IFRS also lets the buyer book only its own share. If you already held a stake, it is first remeasured to fair value through income."
+    },
+    {
+     "t": "teach",
+     "title": "Mismatched calendars",
+     "body": "Always convert the target to the **buyer's fiscal year**. If your buyer ends in June and the target in December, the buyer's year is the second half of one target year plus the first half of the next.\n\nIf closing falls mid-period, roll both balance sheets forward to that date, and build a **stub period** to the next period end.\n\nStill quote accretion on the first **full** year. A stub tells investors little.",
+     "say": "Use the buyer's fiscal year, add a stub, and judge accretion on the first full year."
+    },
+    {
+     "t": "num",
+     "id": "merger-14-e8",
+     "q": "The buyer's year ends June 30, 2027. The target's calendar-year revenue is $400M in 2026 and $460M in 2027, spread evenly. What target revenue goes into the buyer's fiscal 2027?",
+     "answer": 430.0,
+     "tol": 0.5,
+     "unit": "$M",
+     "steps": [
+      "July to December 2026 = 400 / 2 = $200M",
+      "January to June 2027 = 460 / 2 = $230M",
+      "Total = $430M"
+     ],
+     "why": "Taking the 2026 or 2027 figure whole mismatches six months. For seasonal businesses, use actual quarters instead of halves."
+    },
+    {
+     "t": "spot",
+     "id": "merger-14-e9",
+     "q": "A deal closes on August 15. One modeling choice is wrong.",
+     "sentences": [
+      "Roll both June 30 balance sheets forward to August 15.",
+      "Halve the third-quarter income statement to fill the stub.",
+      "Halve the June 30 balance sheet as well, to match the stub.",
+      "Date the sources and uses table August 15.",
+      "Report accretion on the first full year."
+     ],
+     "answer": 2,
+     "fix": "A balance sheet is a **snapshot**. Roll it forward with the period's activity; never prorate it.",
+     "why": "Income and cash flow cover a stretch of time, so you can take half. Balances exist at a single moment."
+    },
+    {
+     "t": "teach",
+     "title": "Moving the address: inversions",
+     "body": "In a **tax inversion**, a company buys a foreign one and puts the combined parent in the lower-tax country. The factories and managers often stay put. Only the legal home moves.\n\nIn 2016 the US Treasury tightened its rules, and Pfizer and Allergan dropped their $160 billion merger two days later. The US also cut its corporate rate from 35% to 21% from 2018, which removed much of the reason to leave.\n\nUnder US rules, if the old US owners hold 80% or more of the new company, it is still taxed as American. Between 60% and 80%, other limits apply."
+    },
+    {
+     "t": "mcq",
+     "id": "merger-14-e11",
+     "q": "A US company worth $9B buys an Irish company worth $1B with stock and moves its legal home to Ireland. What do you flag first?",
+     "choices": [
+      "Nothing. The parent is now Irish, so Irish tax applies.",
+      "The US owners would hold about 90%, so the US would still tax it as an American company.",
+      "The Irish company is too small to have goodwill.",
+      "Stock deals cannot be used to move a company's legal home."
+     ],
+     "answer": 1,
+     "why": "9 / 10 is 90%, above the 80% line. For an inversion to work, the foreign company has to be large, and tax alone is a weak reason for a deal."
+    },
+    {
+     "t": "intern",
+     "id": "merger-14-e10",
+     "q": "Sam, a summer analyst, says this. What is the best reply?",
+     "claim": "We are buying 60% of a company, so I only added 60% of its revenue to ours.",
+     "choices": [
+      "Add 100% of it. Control means full consolidation, and the outsiders' 40% of profit comes out near the bottom",
+      "Right, revenue should always be weighted by the percentage of shares that the buyer has acquired",
+      "Add none of it, and show 60% of the target's net income as a single line instead",
+      "Add 100% of revenue but only 60% of costs, since the outsiders are responsible for the rest"
+     ],
+     "answer": 0,
+     "why": "Noncontrolling interest gets its share of net income after the full consolidation. The single-line approach is for stakes with influence but no control."
+    }
+   ]
+  },
+  {
    "id": "merger-13",
    "title": "Exchange ratios, collars and earn-outs",
    "goal": "Price a stock deal, decide who carries the share price risk, and bridge a price gap with an earn-out.",
@@ -3665,304 +3981,6 @@
      "t": "gen",
      "id": "merger-13-e10",
      "gen": "exchange-ratio"
-    }
-   ]
-  },
-  {
-   "id": "merger-14",
-   "title": "Deal structure, tax and odd-shaped deals",
-   "goal": "Handle asset versus stock deals, 338(h)(10), NOLs, partial stakes and awkward closing dates.",
-   "steps": [
-    {
-     "t": "predict",
-     "id": "merger-14-e1",
-     "q": "A buyer pays $300M for goodwill in an asset purchase. Tax is 25%. Goodwill is written off over 15 years on the tax return. How much cash tax does it save per year?",
-     "min": 0,
-     "max": 30,
-     "step": 0.5,
-     "unit": "$M",
-     "answer": 5,
-     "close": 1.5,
-     "reveal": "$5M a year: 300 / 15 = $20M deduction, x 25%. In a normal stock purchase the answer is zero. Same business, same price, different paperwork. That is why structure is worth arguing about."
-    },
-    {
-     "t": "teach",
-     "title": "Stock purchase or asset purchase",
-     "body": "This is about **what is bought**, not how it is paid for. Either one can be paid in cash.\n\n- **Stock purchase**: buy the shares, get the whole company, including debts nobody told you about. Tax values carry over.\n- **Asset purchase**: pick assets, and take only the liabilities you agree to. Tax values step up to the price.\n\nLarge public companies are nearly always bought through their shares.",
-     "visual": {
-      "type": "compare",
-      "left": {
-       "title": "Buyer likes assets",
-       "items": [
-        "Chooses liabilities",
-        "Deducts write-ups",
-        "15-year tax goodwill"
-       ]
-      },
-      "right": {
-       "title": "Seller likes stock",
-       "items": [
-        "One layer of tax",
-        "Clean exit",
-        "Fewer transfers to sign"
-       ]
-      }
-     },
-     "say": "Stock purchase takes everything. Asset purchase picks and chooses, and steps up the tax basis."
-    },
-    {
-     "t": "teach",
-     "title": "Why sellers resist asset deals",
-     "body": "If a regular corporation sells its assets, the **company** pays tax on the gain over each asset's tax basis. Then the **owners** pay tax again when the cash is paid out to them. Two layers.\n\nSelling shares means one layer: the owners' gain on their stock.\n\nThe seller also keeps the leftover liabilities, and every contract and permit may need its own transfer. So sellers want stock deals, or a higher price.",
-     "say": "Asset sale by a regular corporation: tax at the company, then again at the owner."
-    },
-    {
-     "t": "tf",
-     "id": "merger-14-e2",
-     "q": "A buyer issues its own shares and uses them to buy only two factories and a brand from the seller. This is an asset purchase.",
-     "answer": true,
-     "why": "The label follows **what is bought**, not the currency. 'Stock purchase' means the target's shares changed hands, even if the buyer pays in cash."
-    },
-    {
-     "t": "teach",
-     "title": "338(h)(10): the hybrid",
-     "body": "Legally a stock purchase, but treated as an asset purchase **for US tax**. The buyer gets the whole company **and** the step-up.\n\nConditions: the buyer is a corporation getting at least **80%** within 12 months, both sides agree, and the target is an **S corporation** or a **subsidiary** of a US corporate group. A listed regular corporation does not qualify.\n\nThe seller usually already faces one layer of tax, which is why it may agree, for a price.",
-     "visual": {
-      "type": "table",
-      "head": [
-       "",
-       "Stock",
-       "Asset",
-       "338(h)(10)"
-      ],
-      "rows": [
-       [
-        "Buyer gets",
-        "Whole company",
-        "Chosen items",
-        "Whole company"
-       ],
-       [
-        "Tax step-up",
-        "No",
-        "Yes",
-        "Yes"
-       ],
-       [
-        "Day-one DTL on write-ups",
-        "Yes",
-        "No",
-        "No"
-       ],
-       [
-        "Target's NOLs",
-        "Limited use",
-        "Stay with seller",
-        "Lost to buyer"
-       ]
-      ]
-     },
-     "say": "A 338(h)(10) is a stock deal for lawyers and an asset deal for the tax return."
-    },
-    {
-     "t": "bucket",
-     "id": "merger-14-e3",
-     "q": "Sort each statement.",
-     "buckets": [
-      "Stock purchase",
-      "Asset purchase",
-      "338(h)(10)"
-     ],
-     "items": [
-      [
-       "Buyer inherits an unknown lawsuit and gets no tax step-up",
-       0
-      ],
-      [
-       "Buyer leaves an old pension plan behind with the seller",
-       1
-      ],
-      [
-       "Buyer gets every contract and also a tax step-up",
-       2
-      ],
-      [
-       "New DTL is booked on the write-ups",
-       0
-      ],
-      [
-       "Used for an S corporation when both sides sign an election",
-       2
-      ],
-      [
-       "Factory is bought, the rest of the division stays",
-       1
-      ]
-     ],
-     "why": "Ask two questions: does the buyer get the whole company, and does the tax basis step up?"
-    },
-    {
-     "t": "mcq",
-     "id": "merger-14-e4",
-     "q": "A company has $400M of tax losses it has never used and few assets to write up. Which structure should a buyer lean toward?",
-     "choices": [
-      "An asset purchase, since the tax step-up also carries over the seller's unused losses",
-      "A 338(h)(10) election, since it combines full use of losses with a step-up in basis",
-      "A stock purchase, since the losses come with the company, though with a yearly cap on use",
-      "Any of them, since tax losses are wiped out in every change of control in the US"
-     ],
-     "answer": 2,
-     "why": "In an asset deal the losses stay with the seller. In a 338(h)(10) they do not reach the buyer. Weigh the value of capped losses against the value of a step-up."
-    },
-    {
-     "t": "teach",
-     "title": "NOLs after a change of control",
-     "body": "Section 382 caps how much of a target's old losses the buyer can use each year.\n\n**Annual cap** = target's equity value x long-term tax-exempt rate (highest of the last three months).\n\nLosses from before 2018 expire after 20 years. Newer ones do not expire, but can offset only 80% of taxable income. If some will expire unused, write that part off at closing, together with its share of the DTA.",
-     "visual": {
-      "type": "formula",
-      "text": "Annual NOL limit = Equity purchase price x Long-term tax-exempt rate"
-     },
-     "say": "Yearly NOL use is capped at the equity price times the long-term tax-exempt rate."
-    },
-    {
-     "t": "num",
-     "id": "merger-14-e5",
-     "q": "Stock purchase for $800M. The rate is 3.5%. The target has $150M of old NOLs that expire in 4 years. How much of the NOL balance must be written off at closing?",
-     "answer": 38.0,
-     "tol": 0.5,
-     "unit": "$M",
-     "steps": [
-      "Annual cap = 800 x 3.5% = $28M",
-      "Usable = 28 x 4 = $112M",
-      "Write off 150 - 112 = $38M"
-     ],
-     "why": "The matching DTA write-off is 38 x 25% = $9.5M. If the losses never expired, there would be no write-off, just slow use."
-    },
-    {
-     "t": "teach",
-     "title": "Buying less than 100%",
-     "body": "- **Under about 20%**, no influence: an investment, usually at fair value through income.\n- **20% to 50%**, significant influence: **equity method**. One line on the balance sheet. No consolidation, no goodwill line.\n- **Over 50%**, control: **consolidate 100%**, do a full price allocation, and show the part you do not own as **noncontrolling interest (NCI)**.\n\nThe percentages are guides. Influence and control are the real tests.",
-     "say": "Influence means one line. Control means consolidate everything and show NCI."
-    },
-    {
-     "t": "stmt",
-     "id": "merger-14-e6",
-     "q": "You buy 30% of a company for $90M in cash. In year one it earns $40M and pays $10M of dividends. Enter the changes for **both** events together (ignore tax).",
-     "lines": [
-      {
-       "s": "IS",
-       "label": "Income from equity investment",
-       "answer": 12
-      },
-      {
-       "s": "CFS",
-       "label": "Net income",
-       "answer": 12
-      },
-      {
-       "s": "CFS",
-       "label": "Reverse non-cash equity income",
-       "answer": -12
-      },
-      {
-       "s": "CFS",
-       "label": "Dividends received",
-       "answer": 3
-      },
-      {
-       "s": "CFS",
-       "label": "Purchase of investment",
-       "answer": -90
-      },
-      {
-       "s": "CFS",
-       "label": "Net change in cash",
-       "answer": -87
-      },
-      {
-       "s": "BS",
-       "label": "Cash",
-       "answer": -87,
-       "side": "A"
-      },
-      {
-       "s": "BS",
-       "label": "Equity investment",
-       "answer": 99,
-       "side": "A"
-      },
-      {
-       "s": "BS",
-       "label": "Retained earnings",
-       "answer": 12,
-       "side": "LE"
-      }
-     ],
-     "check": "Assets (-87 + 99 = 12) = L+E 12",
-     "why": "Your share of profit is 30% x 40 = $12M, but only 30% x 10 = $3M arrives in cash. The investment grows by the $9M left behind."
-    },
-    {
-     "t": "num",
-     "id": "merger-14-e7",
-     "q": "You buy 80% of a company for $400M, no control premium. Its book equity is $300M with no write-ups. Under US GAAP, how much goodwill appears?",
-     "answer": 200,
-     "tol": 0.5,
-     "unit": "$M",
-     "steps": [
-      "Implied value of 100% = 400 / 80% = $500M",
-      "Goodwill = 500 - 300 = $200M",
-      "NCI = 20% x 500 = $100M"
-     ],
-     "why": "Goodwill is based on 100% of the company, with the outsiders' share in NCI. IFRS also lets the buyer book only its own share. If you already held a stake, it is first remeasured to fair value through income."
-    },
-    {
-     "t": "teach",
-     "title": "Mismatched calendars",
-     "body": "Always convert the target to the **buyer's fiscal year**. If your buyer ends in June and the target in December, the buyer's year is the second half of one target year plus the first half of the next.\n\nIf closing falls mid-period, roll both balance sheets forward to that date, and build a **stub period** to the next period end.\n\nStill quote accretion on the first **full** year. A stub tells investors little.",
-     "say": "Use the buyer's fiscal year, add a stub, and judge accretion on the first full year."
-    },
-    {
-     "t": "num",
-     "id": "merger-14-e8",
-     "q": "The buyer's year ends June 30, 2027. The target's calendar-year revenue is $400M in 2026 and $460M in 2027, spread evenly. What target revenue goes into the buyer's fiscal 2027?",
-     "answer": 430.0,
-     "tol": 0.5,
-     "unit": "$M",
-     "steps": [
-      "July to December 2026 = 400 / 2 = $200M",
-      "January to June 2027 = 460 / 2 = $230M",
-      "Total = $430M"
-     ],
-     "why": "Taking the 2026 or 2027 figure whole mismatches six months. For seasonal businesses, use actual quarters instead of halves."
-    },
-    {
-     "t": "spot",
-     "id": "merger-14-e9",
-     "q": "A deal closes on August 15. One modeling choice is wrong.",
-     "sentences": [
-      "Roll both June 30 balance sheets forward to August 15.",
-      "Halve the third-quarter income statement to fill the stub.",
-      "Halve the June 30 balance sheet as well, to match the stub.",
-      "Date the sources and uses table August 15.",
-      "Report accretion on the first full year."
-     ],
-     "answer": 2,
-     "fix": "A balance sheet is a **snapshot**. Roll it forward with the period's activity; never prorate it.",
-     "why": "Income and cash flow cover a stretch of time, so you can take half. Balances exist at a single moment."
-    },
-    {
-     "t": "intern",
-     "id": "merger-14-e10",
-     "q": "Sam, a summer analyst, says this. What is the best reply?",
-     "claim": "We are buying 60% of a company, so I only added 60% of its revenue to ours.",
-     "choices": [
-      "Add 100% of it. Control means full consolidation, and the outsiders' 40% of profit comes out near the bottom",
-      "Right, revenue should always be weighted by the percentage of shares that the buyer has acquired",
-      "Add none of it, and show 60% of the target's net income as a single line instead",
-      "Add 100% of revenue but only 60% of costs, since the outsiders are responsible for the rest"
-     ],
-     "answer": 0,
-     "why": "Noncontrolling interest gets its share of net income after the full consolidation. The single-line approach is for stakes with influence but no control."
     }
    ]
   }

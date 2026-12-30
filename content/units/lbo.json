@@ -1734,6 +1734,19 @@
      "say": "Only cash above the minimum can fund a deal or repay debt."
     },
     {
+     "t": "num",
+     "id": "lbo-7-e10",
+     "q": "Copperleaf has $80M of cash. In the last recession its bank balance never fell below 4% of sales without missing a supplier payment. Sales are $900M. How much cash can the sponsor safely use for the deal, in $M?",
+     "answer": 44,
+     "tol": 0.5,
+     "unit": "$M",
+     "steps": [
+      "Minimum cash: 4% × 900 = 36",
+      "Cash it can use: 80 - 36 = 44"
+     ],
+     "why": "Take only the cash above what the business needs in a bad month. Drain more and the company starts its new life short."
+    },
+    {
      "t": "event",
      "title": "Dell: the founder rolls his stake",
      "year": 2013,
@@ -2071,6 +2084,24 @@
      "title": "Sizing and pricing the debt",
      "body": "How much? Look at recent LBOs of similar companies. If they used 4x of term loans and 1.5x of notes, start there. Then test your forecast: does debt / EBITDA fall, and does EBITDA cover interest by a healthy margin, say 2x or more?\n\nWhat rate? With no comps, estimate a credit rating from leverage and coverage, then add its spread to a government bond yield.",
      "say": "Copy the market, then stress test the coverage."
+    },
+    {
+     "t": "teach",
+     "title": "No debt comps? Build the rate",
+     "body": "Sometimes you cannot find recent loans to similar companies. You still need a rate.\n\n- Look at what the company **pays today**, then add more for the extra debt.\n- Look at the yield on bonds with the **same credit rating** the company will have after the deal.\n- Start from the base rate and add a spread. Safer debt gets the smaller one.\n\nThen check: can EBITDA cover the interest about 2 times?"
+    },
+    {
+     "t": "num",
+     "id": "lbo-8-e11",
+     "q": "No comps exist. The company pays 6% now at 3x leverage. In your data, each extra turn of debt adds about 0.75 points. The deal takes it to 5x. Estimate the new rate.",
+     "answer": 7.5,
+     "tol": 0.05,
+     "unit": "%",
+     "steps": [
+      "Extra turns: 5 - 3 = 2",
+      "6% + 2 × 0.75% = 7.5%"
+     ],
+     "why": "Start from what lenders charge today and add for the extra risk. Say it is an estimate, and test a rate one point higher."
     },
     {
      "t": "gen",
@@ -2654,6 +2685,19 @@
     },
     {
      "t": "mcq",
+     "id": "lbo-10-e10",
+     "q": "A colleague asks why the deal is priced on EBITDA and not on free cash flow. What is the best answer?",
+     "choices": [
+      "Free cash flow cannot be calculated in a leveraged buyout because of the debt.",
+      "EBITDA ignores the debt the sponsor chooses, so it compares companies and lenders use it to set limits.",
+      "EBITDA is always closer to real cash than free cash flow is.",
+      "Accounting rules require buyout prices to be stated in EBITDA."
+     ],
+     "answer": 1,
+     "why": "Free cash flow after interest depends on how the deal is funded. EBITDA does not. It is still a rough measure, so check capex and working capital before you trust it."
+    },
+    {
+     "t": "mcq",
      "id": "lbo-10-e9",
      "q": "Debt / EBITDA falls from 5.5x to 3.0x in two years. What does that suggest to the sponsor?",
      "choices": [
@@ -3174,6 +3218,19 @@
      "say": "Base case: exit multiple no higher than entry."
     },
     {
+     "t": "mcq",
+     "id": "lbo-12-e12",
+     "q": "Which plan gives the best reason to assume a higher exit multiple?",
+     "choices": [
+      "The market has been rising, so buyers will probably pay more in five years.",
+      "The company doubles in size and moves from one-time projects to yearly contracts.",
+      "The sponsor paid a high price, so it needs a high price back.",
+      "The model misses a 20% return without it."
+     ],
+     "answer": 1,
+     "why": "A bigger company with steadier revenue is a different, better business, so a higher multiple can be earned. The others are hopes. Even with a good reason, show the return without expansion first."
+    },
+    {
      "t": "event",
      "title": "Hilton: patience and a painful middle",
      "year": 2007,
@@ -3208,6 +3265,21 @@
      "title": "Two exit details",
      "body": "**Cash:** models usually subtract net debt, so the sponsor gets credit for cash. If only the minimum balance is left, a buyer will expect it to stay, so count just the excess.\n\n**A dollar of EBITDA beats a dollar of paydown.** Paydown adds $1 to exit equity. EBITDA adds the *exit multiple*, plus the cash it earned along the way.",
      "say": "One dollar of paydown is one dollar. One dollar of EBITDA is nine or ten."
+    },
+    {
+     "t": "num",
+     "id": "lbo-12-e13",
+     "q": "Exit at 9x on $120M of EBITDA. Debt is $400M. Cash is $70M, but the business needs $20M of it to operate and the buyer will only pay for the rest. What does the sponsor receive, in $M?",
+     "answer": 730,
+     "tol": 0.5,
+     "unit": "$M",
+     "steps": [
+      "Exit value: 9 × 120 = 1,080",
+      "Less debt: 1,080 - 400 = 680",
+      "Plus cash the buyer pays for: 70 - 20 = 50",
+      "Total: 730"
+     ],
+     "why": "Usually you add cash and subtract debt at exit. Cash the business needs to run stays behind, so the seller does not get paid for it."
     },
     {
      "t": "lab",

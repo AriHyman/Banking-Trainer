@@ -419,475 +419,6 @@
    ]
   },
   {
-   "id": "markets-3",
-   "title": "Build the bad day",
-   "goal": "Create base, downside and extreme downside cases that make sense for the industry, and use them to test a financing.",
-   "steps": [
-    {
-     "t": "mcq",
-     "id": "markets-3-e1",
-     "q": "Before we start: a bank lends at a fixed 7% and holds no equity. The borrower's profit triples. What does the bank gain?",
-     "choices": [
-      "Triple the interest, since coverage is now three times as high",
-      "Its 7% and a safer loan, but no share of the extra profit",
-      "A higher coupon, because lenders reset rates when earnings grow",
-      "A slice of net income, because lenders rank ahead of shareholders"
-     ],
-     "answer": 1,
-     "why": "Upside for a plain lender is capped at interest and principal. That one fact explains why credit work obsesses over what goes wrong."
-    },
-    {
-     "t": "teach",
-     "title": "Lenders live in the downside",
-     "body": "A shareholder can make ten times their money. A lender can make the coupon. Both can lose everything.\n\nWith payoffs like that, the base case is background. The downside case decides whether the loan is made.\n\nThe exception is debt that comes with **warrants or equity**. Then a strong base case can pay for some extra risk.",
-     "say": "Capped upside, full downside, so lenders underwrite the bad case."
-    },
-    {
-     "t": "teach",
-     "title": "Four cases, one model",
-     "body": "- **Upside**: management's hopes.\n- **Base**: close to consensus.\n- **Downside**: a real stumble.\n- **Extreme downside**: a severe but believable shock.\n\nYou only need cash flow, not a full three-statement build. Feed each case through a **debt schedule**: interest, required repayments, optional sweep, ending cash and debt. Then read the ratios year by year.",
-     "visual": {
-      "type": "flow",
-      "steps": [
-       "Pick case",
-       "Project cash flow",
-       "Run debt schedule",
-       "Compute ratios",
-       "Compare with covenants"
-      ]
-     }
-    },
-    {
-     "t": "bucket",
-     "id": "markets-3-e2",
-     "q": "In a downside case, which way should each input move relative to base?",
-     "buckets": [
-      "Lower than base",
-      "Higher than base"
-     ],
-     "items": [
-      [
-       "Year-to-year volatility",
-       1
-      ],
-      [
-       "Borrowing under the revolver",
-       1
-      ],
-      [
-       "EBITDA margin",
-       0
-      ],
-      [
-       "Capex, in the standard interview answer",
-       1
-      ],
-      [
-       "Free cash flow",
-       0
-      ],
-      [
-       "Revenue growth",
-       0
-      ]
-     ],
-     "why": "The usual interview answer: lower growth and margins, higher capex, weaker and choppier cash flow. In practice a firm may *cut* capex to save cash, so say why you moved it."
-    },
-    {
-     "t": "predict",
-     "id": "markets-3-e3",
-     "q": "Leisure cruises are a famous boom-and-bust business. In 2020, after sailings stopped in mid-March, roughly how much do you think a cruise operator's yearly revenue could fall?",
-     "min": 0,
-     "max": 100,
-     "step": 5,
-     "unit": "%",
-     "answer": 73,
-     "close": 15,
-     "reveal": "Carnival's revenue fell from about $20.8 billion in fiscal 2019 to about $5.6 billion in fiscal 2020, a drop of roughly **73%**. An 'extreme downside' of -20% would have been far too kind for this industry."
-    },
-    {
-     "t": "teach",
-     "title": "Where downside numbers come from",
-     "body": "Three places, in order:\n\n- **The company's own past**: what happened to sales, margins and capex in the last two recessions?\n- **Peers that failed or stalled**: did they collapse or just stop growing?\n- **Industry and maturity**: fixed costs, contract length, discretionary demand.\n\nA struggling software firm often **stagnates**. A struggling airline can **crash**. The case must fit the business.",
-     "say": "History, weak peers, industry structure."
-    },
-    {
-     "t": "spot",
-     "id": "markets-3-e4",
-     "q": "One entry in this set of extreme-downside assumptions is not credible. Tap it.",
-     "table": {
-      "head": [
-       "Borrower",
-       "Base growth",
-       "Extreme downside growth"
-      ],
-      "rows": [
-       [
-        "Discount grocer",
-        "3%",
-        "-2%"
-       ],
-       [
-        "Subscription software",
-        "18%",
-        "2%"
-       ],
-       [
-        "Regulated water utility",
-        "2%",
-        "-45%"
-       ],
-       [
-        "Luxury cruise line",
-        "6%",
-        "-60%"
-       ]
-      ]
-     },
-     "answer": [
-      2,
-      2
-     ],
-     "fix": "A regulated water utility might see growth near zero or a small dip, not a 45% collapse.",
-     "why": "People keep using water and prices are set by regulators. Cruise demand, by contrast, can vanish. Severity has to match the business."
-    },
-    {
-     "t": "mcq",
-     "id": "markets-3-e5",
-     "q": "You are modeling three borrowers: a self-storage landlord, a home-improvement retailer and an upscale cruise line. Which needs the harshest downside?",
-     "choices": [
-      "The landlord, because property is always the first sector to fall in recessions",
-      "The retailer, because thin margins matter far more than falling demand does",
-      "The cruise line, because trips are discretionary and ships carry heavy fixed costs",
-      "None of them, because every case should use the same percentage shock"
-     ],
-     "answer": 2,
-     "why": "Luxury travel is easy to postpone, while storage units and home repairs hold up better. A uniform shock is easy to build and tells you nothing."
-    },
-    {
-     "t": "teach",
-     "title": "The sweep and the required payment",
-     "body": "Debt schedules split repayments in two.\n\n- **Mandatory**: scheduled amortization and maturities. Miss one and you default.\n- **Optional**: often a **cash flow sweep**, such as 50% of excess cash. No excess cash, no sweep.\n\nOnly mandatory payments sit in the debt service ratio. Floating loans charge a spread over **SOFR**, sometimes with a floor. Older materials say LIBOR, which has been retired."
-    },
-    {
-     "t": "num",
-     "id": "markets-3-e6",
-     "q": "A loan has a 50% excess cash flow sweep. Cash flow available after interest is $130M. Mandatory amortization is $40M. How much is swept?",
-     "answer": 45.0,
-     "tol": 0.5,
-     "unit": "$M",
-     "steps": [
-      "Cash after mandatory payments = 130 - 40 = $90M",
-      "Sweep = 50% x 90 = $45M"
-     ],
-     "why": "The sweep applies to what is left after required payments. Taking 50% of $130M double-counts cash already promised."
-    },
-    {
-     "t": "chain",
-     "id": "markets-3-e7",
-     "q": "Recession hits a cyclical borrower with a floating-rate term loan. Rates stay put. Trace the credit.",
-     "links": [
-      {
-       "label": "EBITDA",
-       "choices": [
-        "up",
-        "down",
-        "no change"
-       ],
-       "answer": 1,
-       "note": "Sales fall while fixed costs stay."
-      },
-      {
-       "label": "Debt / EBITDA with debt unchanged",
-       "choices": [
-        "up",
-        "down",
-        "no change"
-       ],
-       "answer": 0,
-       "note": "Same debt over a smaller base."
-      },
-      {
-       "label": "EBITDA / interest",
-       "choices": [
-        "up",
-        "down",
-        "no change"
-       ],
-       "answer": 1,
-       "note": "Same interest bill, less earnings to cover it."
-      },
-      {
-       "label": "Cash available for the sweep",
-       "choices": [
-        "up",
-        "down",
-        "no change"
-       ],
-       "answer": 1,
-       "note": "There may be none, so debt stops falling."
-      },
-      {
-       "label": "Chance of tripping a maintenance covenant",
-       "choices": [
-        "up",
-        "down",
-        "no change"
-       ],
-       "answer": 0,
-       "note": "Both ratios move the wrong way together."
-      }
-     ],
-     "why": "One shock to EBITDA hits leverage, coverage and repayment at the same time. That is why covenants tend to break in clusters."
-    },
-    {
-     "t": "intern",
-     "id": "markets-3-e8",
-     "q": "What do you tell Sam?",
-     "claim": "I made the downside by taking 10% off every line of the base case, including interest expense.",
-     "choices": [
-      "Shock sales, margins and capex, then let interest follow from the debt",
-      "Good, a uniform haircut is the standard and keeps every ratio exactly comparable",
-      "Close, but the haircut should be 20% because lenders always use a one-fifth shock",
-      "Close, but only revenue should change since costs stay fixed in any recession"
-     ],
-     "answer": 0,
-     "why": "Interest is contractual, so it does not shrink because sales did. If everything falls 10%, coverage never changes and the test is useless."
-    },
-    {
-     "t": "multi",
-     "id": "markets-3-e9",
-     "q": "When would a lender care about the base or upside case as well?",
-     "choices": [
-      "The debt includes warrants on the borrower's stock",
-      "The loan is senior and secured with a fixed coupon",
-      "The lender will receive a small equity stake at maturity",
-      "The borrower is a mature utility with a plain bond"
-     ],
-     "answers": [
-      0,
-      2
-     ],
-     "why": "Equity features let the lender share in success, so a good outcome can lift its overall return. A plain loan pays the same in the base and upside cases."
-    }
-   ]
-  },
-  {
-   "id": "markets-4",
-   "title": "Ratios, covenants and cushion",
-   "goal": "Compute leverage, coverage, DSCR and covenant cushion, and say what a breach means.",
-   "steps": [
-    {
-     "t": "spot",
-     "id": "markets-4-e1",
-     "q": "A colleague's covenant sheet has one test pointing the wrong way. Tap the bad cell.",
-     "table": {
-      "head": [
-       "Test",
-       "Limit"
-      ],
-      "rows": [
-       [
-        "Debt / EBITDA",
-        "Maximum 4.5x"
-       ],
-       [
-        "EBITDA / interest",
-        "Maximum 2.5x"
-       ],
-       [
-        "DSCR",
-        "Minimum 1.15x"
-       ],
-       [
-        "Senior debt / EBITDA",
-        "Maximum 3.0x"
-       ]
-      ]
-     },
-     "answer": [
-      1,
-      1
-     ],
-     "fix": "EBITDA / interest should be a **minimum** of 2.5x.",
-     "why": "Leverage has a ceiling because more debt is worse. Coverage has a floor because more earnings per dollar of interest is better."
-    },
-    {
-     "t": "teach",
-     "title": "Two families of ratios",
-     "body": "**Leverage** asks how much debt sits on the earnings: Debt / EBITDA, Net Debt / EBITDA, Senior Debt / EBITDA. Lenders set a *maximum*.\n\n**Coverage** asks how easily the firm pays: EBITDA / interest, DSCR, fixed charge coverage. Lenders set a *minimum*.\n\nVariants subtract capex, count only cash interest, or add leases and use EBITDAR. Same two questions, different definitions.",
-     "say": "Leverage gets a ceiling, coverage gets a floor."
-    },
-    {
-     "t": "gen",
-     "id": "markets-4-e2",
-     "gen": "credit-stats"
-    },
-    {
-     "t": "teach",
-     "title": "The debt service coverage ratio",
-     "body": "`DSCR = cash flow available for debt service / (mandatory principal + interest)`\n\nIf your cash flow figure is after interest, add interest back so it is not counted twice. Many models also take dividends out first.\n\nAt **1.0x**, every available dollar goes to lenders. Below that, the firm must draw cash or borrow. Lenders usually want headroom, such as 1.1x to 1.3x."
-    },
-    {
-     "t": "num",
-     "id": "markets-4-e3",
-     "q": "Free cash flow after interest and dividends is $90M. Interest is $60M. Mandatory amortization is $80M. What is the DSCR?",
-     "answer": 1.0714,
-     "tol": 0.01,
-     "unit": "x",
-     "steps": [
-      "Cash available = 90 + 60 = $150M",
-      "Debt service = 80 + 60 = $140M",
-      "150 / 140 = 1.07x"
-     ],
-     "why": "Interest goes back into the numerator because you want cash *before* serving debt. Using 90 / 140 would wrongly show a shortfall."
-    },
-    {
-     "t": "mcq",
-     "id": "markets-4-e4",
-     "q": "That borrower must keep DSCR at 1.15x or more, and it would breach. Which fix attacks the real problem at the lowest likely cost?",
-     "choices": [
-      "Move at once to common equity for the whole amount",
-      "Raise the coupon in return for a shorter loan maturity",
-      "Pay a larger dividend so that the equity looks healthier",
-      "Ask for a loan with 1% amortization, such as a Term Loan B"
-     ],
-     "answer": 3,
-     "why": "Required principal of $80M is the squeeze. Cut it and DSCR recovers. Notes with no amortization also work but at a higher rate. Going straight to equity skips cheaper rungs."
-    },
-    {
-     "t": "teach",
-     "title": "Maintenance or incurrence?",
-     "body": "**Maintenance covenants** are tested every quarter, whatever you do. They are typical of revolvers and bank-held term loans.\n\n**Incurrence covenants** are tested only when you *act*: take on debt, pay a dividend, sell assets. They are typical of bonds and covenant-lite Term Loan B.\n\nA bad quarter can break the first. It cannot by itself break the second.",
-     "visual": {
-      "type": "compare",
-      "left": {
-       "title": "Maintenance",
-       "items": [
-        "Checked each quarter",
-        "Revolver, Term Loan A",
-        "Weak EBITDA can breach"
-       ]
-      },
-      "right": {
-       "title": "Incurrence",
-       "items": [
-        "Checked when you act",
-        "Bonds, most Term Loan B",
-        "Blocks new debt or payouts"
-       ]
-      }
-     },
-     "say": "Maintenance tests your condition; incurrence tests your actions."
-    },
-    {
-     "t": "bucket",
-     "id": "markets-4-e5",
-     "q": "Which kind of covenant is each one?",
-     "buckets": [
-      "Maintenance",
-      "Incurrence"
-     ],
-     "items": [
-      [
-       "Debt / EBITDA must stay under 5.0x each quarter",
-       0
-      ],
-      [
-       "No new debt if leverage would top 4.0x",
-       1
-      ],
-      [
-       "No asset sales unless proceeds repay debt",
-       1
-      ],
-      [
-       "Interest coverage tested every quarter-end",
-       0
-      ],
-      [
-       "Minimum cash of $50M at all times",
-       0
-      ],
-      [
-       "Dividends allowed only under a set ratio",
-       1
-      ]
-     ],
-     "why": "Look for the trigger. If time alone triggers the test, it is maintenance. If a company action does, it is incurrence."
-    },
-    {
-     "t": "teach",
-     "title": "Cushion",
-     "body": "Cushion is how far EBITDA can fall before a covenant breaks.\n\n**Leverage test**: minimum EBITDA = debt / maximum multiple.\n\n**Coverage test**: minimum EBITDA = interest x minimum multiple.\n\nThen `cushion = 1 - minimum EBITDA / actual EBITDA`.\n\nThe smallest cushion is the binding test. Run it in the downside, where it matters."
-    },
-    {
-     "t": "num",
-     "id": "markets-4-e6",
-     "q": "Debt is $900M, EBITDA is $225M, and maximum Debt / EBITDA is 5.0x. What is the EBITDA cushion?",
-     "answer": 20,
-     "tol": 0.2,
-     "unit": "%",
-     "steps": [
-      "Minimum EBITDA = 900 / 5.0 = $180M",
-      "Cushion = 1 - 180 / 225 = 20%"
-     ],
-     "why": "The question is how far *EBITDA* can fall, not how many turns remain. The gap between 4.0x and 5.0x is 25% of today's multiple, which is a different number."
-    },
-    {
-     "t": "num",
-     "id": "markets-4-e7",
-     "q": "The same borrower pays $81M of interest and must keep EBITDA / interest at 2.5x or more. What is the cushion on this test?",
-     "answer": 10.0,
-     "tol": 0.2,
-     "unit": "%",
-     "steps": [
-      "Minimum EBITDA = 81 x 2.5 = $202.5M",
-      "Cushion = 1 - 202.5 / 225 = 10%"
-     ],
-     "why": "Coverage breaks first: 10% versus 20%. So the bigger worry is the interest bill, not the debt total."
-    },
-    {
-     "t": "intern",
-     "id": "markets-4-e8",
-     "q": "What do you tell Sam?",
-     "claim": "Leverage has a 50% cushion and coverage has 10%. On average that is 30%, so we are comfortable.",
-     "choices": [
-      "Agreed, since lenders average the cushions when they judge how safe a borrower is",
-      "Leverage is the one to watch, because a large cushion means a large likely move",
-      "One failed test is a breach, so the 10% on coverage is what matters",
-      "Neither matters, since covenants only apply when the firm is already in default"
-     ],
-     "answer": 2,
-     "why": "Covenants are separate tripwires. To widen the thin one, cut the coupon, reduce floating exposure, or borrow without maintenance tests."
-    },
-    {
-     "t": "teach",
-     "title": "A breach is not an explosion",
-     "body": "A breach is a default under the agreement, but lenders rarely demand all their money the next day. They negotiate a **waiver or amendment**: a fee, a wider margin, tighter terms, perhaps new equity from the owner.\n\nEven without maintenance tests, the ratios matter. Rating agencies and new lenders still read them. A downgrade raises the cost of the *next* borrowing.",
-     "say": "No covenant does not mean no consequence."
-    },
-    {
-     "t": "fill",
-     "id": "markets-4-e9",
-     "q": "Complete the logic lenders use.",
-     "text": "If Debt / EBITDA rises well above the {{0}} for its rating, the company risks a {{1}}, which raises the cost of {{2}} debt but does not change a {{3}} coupon already issued.",
-     "answers": [
-      "peer range",
-      "downgrade",
-      "new",
-      "fixed"
-     ],
-     "distractors": [
-      "floating",
-      "dividend",
-      "upgrade"
-     ],
-     "why": "Existing fixed-rate coupons stay put unless they contain a step-up clause. The pain arrives at the next refinancing."
-    }
-   ]
-  },
-  {
    "id": "markets-5",
    "title": "What is an IPO worth?",
    "goal": "Go from forward multiples to post-money value, offer price, new shares and dilution.",
@@ -1759,6 +1290,475 @@
      ],
      "answer": 3,
      "why": "New shares add to the count. Old shares just change hands. A discount makes primary dilution somewhat worse."
+    }
+   ]
+  },
+  {
+   "id": "markets-3",
+   "title": "Build the bad day",
+   "goal": "Create base, downside and extreme downside cases that make sense for the industry, and use them to test a financing.",
+   "steps": [
+    {
+     "t": "mcq",
+     "id": "markets-3-e1",
+     "q": "Before we start: a bank lends at a fixed 7% and holds no equity. The borrower's profit triples. What does the bank gain?",
+     "choices": [
+      "Triple the interest, since coverage is now three times as high",
+      "Its 7% and a safer loan, but no share of the extra profit",
+      "A higher coupon, because lenders reset rates when earnings grow",
+      "A slice of net income, because lenders rank ahead of shareholders"
+     ],
+     "answer": 1,
+     "why": "Upside for a plain lender is capped at interest and principal. That one fact explains why credit work obsesses over what goes wrong."
+    },
+    {
+     "t": "teach",
+     "title": "Lenders live in the downside",
+     "body": "A shareholder can make ten times their money. A lender can make the coupon. Both can lose everything.\n\nWith payoffs like that, the base case is background. The downside case decides whether the loan is made.\n\nThe exception is debt that comes with **warrants or equity**. Then a strong base case can pay for some extra risk.",
+     "say": "Capped upside, full downside, so lenders underwrite the bad case."
+    },
+    {
+     "t": "teach",
+     "title": "Four cases, one model",
+     "body": "- **Upside**: management's hopes.\n- **Base**: close to consensus.\n- **Downside**: a real stumble.\n- **Extreme downside**: a severe but believable shock.\n\nYou only need cash flow, not a full three-statement build. Feed each case through a **debt schedule**: interest, required repayments, optional sweep, ending cash and debt. Then read the ratios year by year.",
+     "visual": {
+      "type": "flow",
+      "steps": [
+       "Pick case",
+       "Project cash flow",
+       "Run debt schedule",
+       "Compute ratios",
+       "Compare with covenants"
+      ]
+     }
+    },
+    {
+     "t": "bucket",
+     "id": "markets-3-e2",
+     "q": "In a downside case, which way should each input move relative to base?",
+     "buckets": [
+      "Lower than base",
+      "Higher than base"
+     ],
+     "items": [
+      [
+       "Year-to-year volatility",
+       1
+      ],
+      [
+       "Borrowing under the revolver",
+       1
+      ],
+      [
+       "EBITDA margin",
+       0
+      ],
+      [
+       "Capex, in the standard interview answer",
+       1
+      ],
+      [
+       "Free cash flow",
+       0
+      ],
+      [
+       "Revenue growth",
+       0
+      ]
+     ],
+     "why": "The usual interview answer: lower growth and margins, higher capex, weaker and choppier cash flow. In practice a firm may *cut* capex to save cash, so say why you moved it."
+    },
+    {
+     "t": "predict",
+     "id": "markets-3-e3",
+     "q": "Leisure cruises are a famous boom-and-bust business. In 2020, after sailings stopped in mid-March, roughly how much do you think a cruise operator's yearly revenue could fall?",
+     "min": 0,
+     "max": 100,
+     "step": 5,
+     "unit": "%",
+     "answer": 73,
+     "close": 15,
+     "reveal": "Carnival's revenue fell from about $20.8 billion in fiscal 2019 to about $5.6 billion in fiscal 2020, a drop of roughly **73%**. An 'extreme downside' of -20% would have been far too kind for this industry."
+    },
+    {
+     "t": "teach",
+     "title": "Where downside numbers come from",
+     "body": "Three places, in order:\n\n- **The company's own past**: what happened to sales, margins and capex in the last two recessions?\n- **Peers that failed or stalled**: did they collapse or just stop growing?\n- **Industry and maturity**: fixed costs, contract length, discretionary demand.\n\nA struggling software firm often **stagnates**. A struggling airline can **crash**. The case must fit the business.",
+     "say": "History, weak peers, industry structure."
+    },
+    {
+     "t": "spot",
+     "id": "markets-3-e4",
+     "q": "One entry in this set of extreme-downside assumptions is not credible. Tap it.",
+     "table": {
+      "head": [
+       "Borrower",
+       "Base growth",
+       "Extreme downside growth"
+      ],
+      "rows": [
+       [
+        "Discount grocer",
+        "3%",
+        "-2%"
+       ],
+       [
+        "Subscription software",
+        "18%",
+        "2%"
+       ],
+       [
+        "Regulated water utility",
+        "2%",
+        "-45%"
+       ],
+       [
+        "Luxury cruise line",
+        "6%",
+        "-60%"
+       ]
+      ]
+     },
+     "answer": [
+      2,
+      2
+     ],
+     "fix": "A regulated water utility might see growth near zero or a small dip, not a 45% collapse.",
+     "why": "People keep using water and prices are set by regulators. Cruise demand, by contrast, can vanish. Severity has to match the business."
+    },
+    {
+     "t": "mcq",
+     "id": "markets-3-e5",
+     "q": "You are modeling three borrowers: a self-storage landlord, a home-improvement retailer and an upscale cruise line. Which needs the harshest downside?",
+     "choices": [
+      "The landlord, because property is always the first sector to fall in recessions",
+      "The retailer, because thin margins matter far more than falling demand does",
+      "The cruise line, because trips are discretionary and ships carry heavy fixed costs",
+      "None of them, because every case should use the same percentage shock"
+     ],
+     "answer": 2,
+     "why": "Luxury travel is easy to postpone, while storage units and home repairs hold up better. A uniform shock is easy to build and tells you nothing."
+    },
+    {
+     "t": "teach",
+     "title": "The sweep and the required payment",
+     "body": "Debt schedules split repayments in two.\n\n- **Mandatory**: scheduled amortization and maturities. Miss one and you default.\n- **Optional**: often a **cash flow sweep**, such as 50% of excess cash. No excess cash, no sweep.\n\nOnly mandatory payments sit in the debt service ratio. Floating loans charge a spread over **SOFR**, sometimes with a floor. Older materials say LIBOR, which has been retired."
+    },
+    {
+     "t": "num",
+     "id": "markets-3-e6",
+     "q": "A loan has a 50% excess cash flow sweep. Cash flow available after interest is $130M. Mandatory amortization is $40M. How much is swept?",
+     "answer": 45.0,
+     "tol": 0.5,
+     "unit": "$M",
+     "steps": [
+      "Cash after mandatory payments = 130 - 40 = $90M",
+      "Sweep = 50% x 90 = $45M"
+     ],
+     "why": "The sweep applies to what is left after required payments. Taking 50% of $130M double-counts cash already promised."
+    },
+    {
+     "t": "chain",
+     "id": "markets-3-e7",
+     "q": "Recession hits a cyclical borrower with a floating-rate term loan. Rates stay put. Trace the credit.",
+     "links": [
+      {
+       "label": "EBITDA",
+       "choices": [
+        "up",
+        "down",
+        "no change"
+       ],
+       "answer": 1,
+       "note": "Sales fall while fixed costs stay."
+      },
+      {
+       "label": "Debt / EBITDA with debt unchanged",
+       "choices": [
+        "up",
+        "down",
+        "no change"
+       ],
+       "answer": 0,
+       "note": "Same debt over a smaller base."
+      },
+      {
+       "label": "EBITDA / interest",
+       "choices": [
+        "up",
+        "down",
+        "no change"
+       ],
+       "answer": 1,
+       "note": "Same interest bill, less earnings to cover it."
+      },
+      {
+       "label": "Cash available for the sweep",
+       "choices": [
+        "up",
+        "down",
+        "no change"
+       ],
+       "answer": 1,
+       "note": "There may be none, so debt stops falling."
+      },
+      {
+       "label": "Chance of tripping a maintenance covenant",
+       "choices": [
+        "up",
+        "down",
+        "no change"
+       ],
+       "answer": 0,
+       "note": "Both ratios move the wrong way together."
+      }
+     ],
+     "why": "One shock to EBITDA hits leverage, coverage and repayment at the same time. That is why covenants tend to break in clusters."
+    },
+    {
+     "t": "intern",
+     "id": "markets-3-e8",
+     "q": "What do you tell Sam?",
+     "claim": "I made the downside by taking 10% off every line of the base case, including interest expense.",
+     "choices": [
+      "Shock sales, margins and capex, then let interest follow from the debt",
+      "Good, a uniform haircut is the standard and keeps every ratio exactly comparable",
+      "Close, but the haircut should be 20% because lenders always use a one-fifth shock",
+      "Close, but only revenue should change since costs stay fixed in any recession"
+     ],
+     "answer": 0,
+     "why": "Interest is contractual, so it does not shrink because sales did. If everything falls 10%, coverage never changes and the test is useless."
+    },
+    {
+     "t": "multi",
+     "id": "markets-3-e9",
+     "q": "When would a lender care about the base or upside case as well?",
+     "choices": [
+      "The debt includes warrants on the borrower's stock",
+      "The loan is senior and secured with a fixed coupon",
+      "The lender will receive a small equity stake at maturity",
+      "The borrower is a mature utility with a plain bond"
+     ],
+     "answers": [
+      0,
+      2
+     ],
+     "why": "Equity features let the lender share in success, so a good outcome can lift its overall return. A plain loan pays the same in the base and upside cases."
+    }
+   ]
+  },
+  {
+   "id": "markets-4",
+   "title": "Ratios, covenants and cushion",
+   "goal": "Compute leverage, coverage, DSCR and covenant cushion, and say what a breach means.",
+   "steps": [
+    {
+     "t": "spot",
+     "id": "markets-4-e1",
+     "q": "A colleague's covenant sheet has one test pointing the wrong way. Tap the bad cell.",
+     "table": {
+      "head": [
+       "Test",
+       "Limit"
+      ],
+      "rows": [
+       [
+        "Debt / EBITDA",
+        "Maximum 4.5x"
+       ],
+       [
+        "EBITDA / interest",
+        "Maximum 2.5x"
+       ],
+       [
+        "DSCR",
+        "Minimum 1.15x"
+       ],
+       [
+        "Senior debt / EBITDA",
+        "Maximum 3.0x"
+       ]
+      ]
+     },
+     "answer": [
+      1,
+      1
+     ],
+     "fix": "EBITDA / interest should be a **minimum** of 2.5x.",
+     "why": "Leverage has a ceiling because more debt is worse. Coverage has a floor because more earnings per dollar of interest is better."
+    },
+    {
+     "t": "teach",
+     "title": "Two families of ratios",
+     "body": "**Leverage** asks how much debt sits on the earnings: Debt / EBITDA, Net Debt / EBITDA, Senior Debt / EBITDA. Lenders set a *maximum*.\n\n**Coverage** asks how easily the firm pays: EBITDA / interest, DSCR, fixed charge coverage. Lenders set a *minimum*.\n\nVariants subtract capex, count only cash interest, or add leases and use EBITDAR. Same two questions, different definitions.",
+     "say": "Leverage gets a ceiling, coverage gets a floor."
+    },
+    {
+     "t": "gen",
+     "id": "markets-4-e2",
+     "gen": "credit-stats"
+    },
+    {
+     "t": "teach",
+     "title": "The debt service coverage ratio",
+     "body": "`DSCR = cash flow available for debt service / (mandatory principal + interest)`\n\nIf your cash flow figure is after interest, add interest back so it is not counted twice. Many models also take dividends out first.\n\nAt **1.0x**, every available dollar goes to lenders. Below that, the firm must draw cash or borrow. Lenders usually want headroom, such as 1.1x to 1.3x."
+    },
+    {
+     "t": "num",
+     "id": "markets-4-e3",
+     "q": "Free cash flow after interest and dividends is $90M. Interest is $60M. Mandatory amortization is $80M. What is the DSCR?",
+     "answer": 1.0714,
+     "tol": 0.01,
+     "unit": "x",
+     "steps": [
+      "Cash available = 90 + 60 = $150M",
+      "Debt service = 80 + 60 = $140M",
+      "150 / 140 = 1.07x"
+     ],
+     "why": "Interest goes back into the numerator because you want cash *before* serving debt. Using 90 / 140 would wrongly show a shortfall."
+    },
+    {
+     "t": "mcq",
+     "id": "markets-4-e4",
+     "q": "That borrower must keep DSCR at 1.15x or more, and it would breach. Which fix attacks the real problem at the lowest likely cost?",
+     "choices": [
+      "Move at once to common equity for the whole amount",
+      "Raise the coupon in return for a shorter loan maturity",
+      "Pay a larger dividend so that the equity looks healthier",
+      "Ask for a loan with 1% amortization, such as a Term Loan B"
+     ],
+     "answer": 3,
+     "why": "Required principal of $80M is the squeeze. Cut it and DSCR recovers. Notes with no amortization also work but at a higher rate. Going straight to equity skips cheaper rungs."
+    },
+    {
+     "t": "teach",
+     "title": "Maintenance or incurrence?",
+     "body": "**Maintenance covenants** are tested every quarter, whatever you do. They are typical of revolvers and bank-held term loans.\n\n**Incurrence covenants** are tested only when you *act*: take on debt, pay a dividend, sell assets. They are typical of bonds and covenant-lite Term Loan B.\n\nA bad quarter can break the first. It cannot by itself break the second.",
+     "visual": {
+      "type": "compare",
+      "left": {
+       "title": "Maintenance",
+       "items": [
+        "Checked each quarter",
+        "Revolver, Term Loan A",
+        "Weak EBITDA can breach"
+       ]
+      },
+      "right": {
+       "title": "Incurrence",
+       "items": [
+        "Checked when you act",
+        "Bonds, most Term Loan B",
+        "Blocks new debt or payouts"
+       ]
+      }
+     },
+     "say": "Maintenance tests your condition; incurrence tests your actions."
+    },
+    {
+     "t": "bucket",
+     "id": "markets-4-e5",
+     "q": "Which kind of covenant is each one?",
+     "buckets": [
+      "Maintenance",
+      "Incurrence"
+     ],
+     "items": [
+      [
+       "Debt / EBITDA must stay under 5.0x each quarter",
+       0
+      ],
+      [
+       "No new debt if leverage would top 4.0x",
+       1
+      ],
+      [
+       "No asset sales unless proceeds repay debt",
+       1
+      ],
+      [
+       "Interest coverage tested every quarter-end",
+       0
+      ],
+      [
+       "Minimum cash of $50M at all times",
+       0
+      ],
+      [
+       "Dividends allowed only under a set ratio",
+       1
+      ]
+     ],
+     "why": "Look for the trigger. If time alone triggers the test, it is maintenance. If a company action does, it is incurrence."
+    },
+    {
+     "t": "teach",
+     "title": "Cushion",
+     "body": "Cushion is how far EBITDA can fall before a covenant breaks.\n\n**Leverage test**: minimum EBITDA = debt / maximum multiple.\n\n**Coverage test**: minimum EBITDA = interest x minimum multiple.\n\nThen `cushion = 1 - minimum EBITDA / actual EBITDA`.\n\nThe smallest cushion is the binding test. Run it in the downside, where it matters."
+    },
+    {
+     "t": "num",
+     "id": "markets-4-e6",
+     "q": "Debt is $900M, EBITDA is $225M, and maximum Debt / EBITDA is 5.0x. What is the EBITDA cushion?",
+     "answer": 20,
+     "tol": 0.2,
+     "unit": "%",
+     "steps": [
+      "Minimum EBITDA = 900 / 5.0 = $180M",
+      "Cushion = 1 - 180 / 225 = 20%"
+     ],
+     "why": "The question is how far *EBITDA* can fall, not how many turns remain. The gap between 4.0x and 5.0x is 25% of today's multiple, which is a different number."
+    },
+    {
+     "t": "num",
+     "id": "markets-4-e7",
+     "q": "The same borrower pays $81M of interest and must keep EBITDA / interest at 2.5x or more. What is the cushion on this test?",
+     "answer": 10.0,
+     "tol": 0.2,
+     "unit": "%",
+     "steps": [
+      "Minimum EBITDA = 81 x 2.5 = $202.5M",
+      "Cushion = 1 - 202.5 / 225 = 10%"
+     ],
+     "why": "Coverage breaks first: 10% versus 20%. So the bigger worry is the interest bill, not the debt total."
+    },
+    {
+     "t": "intern",
+     "id": "markets-4-e8",
+     "q": "What do you tell Sam?",
+     "claim": "Leverage has a 50% cushion and coverage has 10%. On average that is 30%, so we are comfortable.",
+     "choices": [
+      "Agreed, since lenders average the cushions when they judge how safe a borrower is",
+      "Leverage is the one to watch, because a large cushion means a large likely move",
+      "One failed test is a breach, so the 10% on coverage is what matters",
+      "Neither matters, since covenants only apply when the firm is already in default"
+     ],
+     "answer": 2,
+     "why": "Covenants are separate tripwires. To widen the thin one, cut the coupon, reduce floating exposure, or borrow without maintenance tests."
+    },
+    {
+     "t": "teach",
+     "title": "A breach is not an explosion",
+     "body": "A breach is a default under the agreement, but lenders rarely demand all their money the next day. They negotiate a **waiver or amendment**: a fee, a wider margin, tighter terms, perhaps new equity from the owner.\n\nEven without maintenance tests, the ratios matter. Rating agencies and new lenders still read them. A downgrade raises the cost of the *next* borrowing.",
+     "say": "No covenant does not mean no consequence."
+    },
+    {
+     "t": "fill",
+     "id": "markets-4-e9",
+     "q": "Complete the logic lenders use.",
+     "text": "If Debt / EBITDA rises well above the {{0}} for its rating, the company risks a {{1}}, which raises the cost of {{2}} debt but does not change a {{3}} coupon already issued.",
+     "answers": [
+      "peer range",
+      "downgrade",
+      "new",
+      "fixed"
+     ],
+     "distractors": [
+      "floating",
+      "dividend",
+      "upgrade"
+     ],
+     "why": "Existing fixed-rate coupons stay put unless they contain a step-up clause. The pain arrives at the next refinancing."
     }
    ]
   },
@@ -3001,6 +3001,73 @@
       "text": "Call = S x N(d1) - X x e^(-rT) x N(d2)"
      },
      "say": "Straight bond plus call option, whatever the accounting says."
+    },
+    {
+     "t": "teach",
+     "title": "Black-Scholes without the fear",
+     "body": "A call option is worth two things put together:\n\n**Call = S × N(d1) − K × e^(−rT) × N(d2)**\n\n- S is the share price and K is the price you may buy at.\n- N(d2) is roughly the chance the option ends up worth using.\n- The second half is what you expect to **pay**, in today's money.\n- The first half is what you expect to **receive**.\n\nNobody works out d1 by hand in an interview. Know what goes in and which way each input pushes. The one people forget is **volatility**: more swing means a more valuable option, because your loss is capped."
+    },
+    {
+     "t": "num",
+     "id": "markets-14-e10",
+     "q": "A share trades at $50. You may buy it at $52 in one year. A computer gives N(d1) = 0.56 and N(d2) = 0.48. The $52 is worth $50 in today's money. What is the call worth?",
+     "answer": 4,
+     "tol": 0.02,
+     "unit": "$",
+     "steps": [
+      "Expect to receive: 50 × 0.56 = 28",
+      "Expect to pay: 50 × 0.48 = 24",
+      "Call value: 28 - 24 = $4.00"
+     ],
+     "why": "What you expect to receive less what you expect to pay, both in today's money."
+    },
+    {
+     "t": "chain",
+     "id": "markets-14-e11",
+     "q": "The share price starts swinging twice as much. Nothing else changes. Trace a convertible bond.",
+     "links": [
+      {
+       "label": "Value of the option inside it",
+       "choices": [
+        "up",
+        "down",
+        "no change"
+       ],
+       "answer": 0,
+       "note": "More swing helps a holder whose loss is capped."
+      },
+      {
+       "label": "Value of the plain bond part",
+       "choices": [
+        "up",
+        "down",
+        "no change"
+       ],
+       "answer": 2,
+       "note": "With the credit risk held fixed, the fixed payments are worth the same."
+      },
+      {
+       "label": "Value of the whole convertible",
+       "choices": [
+        "up",
+        "down",
+        "no change"
+       ],
+       "answer": 0,
+       "note": "It is the bond plus the option."
+      },
+      {
+       "label": "Coupon the company must offer on a new one",
+       "choices": [
+        "up",
+        "down",
+        "no change"
+       ],
+       "answer": 1,
+       "note": "Buyers accept less interest when the option is worth more. That is why volatile companies like convertibles."
+      }
+     ],
+     "why": "Volatility helps the holder of an option. A convertible holder is partly an option holder."
     },
     {
      "t": "bucket",

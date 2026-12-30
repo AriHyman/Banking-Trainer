@@ -5,6 +5,134 @@
  "blurb": "Why money has a clock, how to turn future cash into a price today, and the one formula behind every valuation.",
  "lessons": [
   {
+   "id": "core-8",
+   "title": "What a model is for",
+   "goal": "Say what a financial model does and the six steps to build one.",
+   "steps": [
+    {
+     "t": "mcq",
+     "id": "core-8-e1",
+     "q": "Maya says a $60 stock is worth $90. Theo says $45. What is a financial model best at settling?",
+     "why": "A model turns opinions into assumptions you can compare. It does not see the future, but it shows whose story asks for more.",
+     "choices": [
+      "Which of them is right, since the maths gives one correct price.",
+      "Whether the stock will reach $90 or $45 first over the next year.",
+      "What each of them must believe about growth and margins to be right.",
+      "Whether $60 was a fair price on the day the company was founded."
+     ],
+     "answer": 2
+    },
+    {
+     "t": "teach",
+     "title": "A map, not the territory",
+     "body": "A **financial model** is a simplified picture of a business in numbers. A map leaves out most of what is there, and that is why it is useful.\n\nIts job is to help with a **decision**: buy, sell, lend, merge, list. It shows what has to be true for the decision to work.",
+     "say": "A model does not tell you the answer. It tells you what you have to believe."
+    },
+    {
+     "t": "predict",
+     "id": "core-8-e2",
+     "q": "To be worth $90, the stock needs cash to grow 24% a year for 10 years. It has been growing 9%. How many times bigger would its yearly cash have to be by year 10?",
+     "min": 1,
+     "max": 20,
+     "step": 0.5,
+     "unit": "x",
+     "answer": 8.5944,
+     "close": 1,
+     "reveal": "About 8.6 times bigger. At 9% growth it would be about 2.4 times. Growth usually slows with size, so Maya needs a very good story. The model turned \"I like it\" into something you can judge."
+    },
+    {
+     "t": "teach",
+     "title": "Six steps to any model",
+     "body": "- Decide the **purpose**\n- Do the **research**: filings, presentations, industry reports\n- Find the few **drivers** that matter\n- Collect **peer data** if you need a comparison\n- **Build** the forecast of revenue, costs and cash\n- **Present** one clear recommendation\n\nThe first and last steps take the least time and matter most.",
+     "visual": {
+      "type": "flow",
+      "steps": [
+       "Purpose",
+       "Research",
+       "Drivers",
+       "Peer data",
+       "Build",
+       "Recommend"
+      ]
+     }
+    },
+    {
+     "t": "order",
+     "id": "core-8-e3",
+     "q": "A client wants to know if it should buy a rival. Order the work.",
+     "items": [
+      "Agree on the question the analysis must answer",
+      "Read filings and industry research on both companies",
+      "Pick the handful of drivers that move the result",
+      "Forecast revenue, costs and cash flow",
+      "Give one clear recommendation, with the main risks"
+     ],
+     "why": "Building before you know the question is how teams end up with a beautiful model nobody can use."
+    },
+    {
+     "t": "match",
+     "id": "core-8-e4",
+     "q": "Match the business to its most telling drivers.",
+     "pairs": [
+      [
+       "Movie theater chain",
+       "Screens, seats filled, spend per visitor"
+      ],
+      [
+       "Streaming service",
+       "Subscribers, monthly price, cancellations"
+      ],
+      [
+       "Toll road",
+       "Vehicles per day, price per trip"
+      ],
+      [
+       "Drug maker",
+       "Patients treated, price per patient, trial spend"
+      ]
+     ],
+     "why": "Good drivers are things managers can count. \"Revenue grows 6%\" is a result, not a driver."
+    },
+    {
+     "t": "bucket",
+     "id": "core-8-e5",
+     "q": "Which analysis fits the question?",
+     "buckets": [
+      "Valuation",
+      "Merger model",
+      "Buyout model"
+     ],
+     "items": [
+      [
+       "Is this listed company cheap at $42 a share?",
+       0
+      ],
+      [
+       "Will buying a rival raise our earnings per share?",
+       1
+      ],
+      [
+       "Can a private equity firm earn 20% if it sells in five years?",
+       2
+      ],
+      [
+       "What price range should a founder expect if she sells?",
+       0
+      ],
+      [
+       "How much new debt could the combined company carry?",
+       1
+      ],
+      [
+       "What is the most a fund can pay and still hit its target return?",
+       2
+      ]
+     ],
+     "why": "All three need a forecast of the business. They differ in the question asked of it."
+    }
+   ]
+  },
+  {
    "id": "core-1",
    "title": "Money has a clock",
    "goal": "Explain why a dollar today beats a dollar later, and what opportunity cost means.",
@@ -1557,130 +1685,9 @@
   },
   {
    "id": "core-7",
-   "title": "What a model is for",
-   "goal": "Say what a financial model does, how it is built, and how to use its answer.",
+   "title": "Two ways to say yes",
+   "goal": "Turn any investment decision into two equal tests, value and return, and pitch the answer.",
    "steps": [
-    {
-     "t": "mcq",
-     "id": "core-7-e1",
-     "q": "Maya says a $60 stock is worth $90. Theo says $45. What is a financial model best at settling?",
-     "why": "A model turns opinions into assumptions you can compare. It does not see the future, but it shows whose story asks for more.",
-     "choices": [
-      "Which of them is right, since the maths gives one correct price.",
-      "Whether the stock will reach $90 or $45 first over the next year.",
-      "What each of them must believe about growth and margins to be right.",
-      "Whether $60 was a fair price on the day the company was founded."
-     ],
-     "answer": 2
-    },
-    {
-     "t": "teach",
-     "title": "A map, not the territory",
-     "body": "A **financial model** is a simplified picture of a business in numbers. A map leaves out most of what is there, and that is why it is useful.\n\nIts job is to help with a **decision**: buy, sell, lend, merge, list. It shows what has to be true for the decision to work.",
-     "say": "A model does not tell you the answer. It tells you what you have to believe."
-    },
-    {
-     "t": "predict",
-     "id": "core-7-e2",
-     "q": "To be worth $90, the stock needs cash to grow 24% a year for 10 years. It has been growing 9%. How many times bigger would its yearly cash have to be by year 10?",
-     "min": 1,
-     "max": 20,
-     "step": 0.5,
-     "unit": "x",
-     "answer": 8.5944,
-     "close": 1,
-     "reveal": "About 8.6 times bigger. At 9% growth it would be about 2.4 times. Growth usually slows with size, so Maya needs a very good story. The model turned \"I like it\" into something you can judge."
-    },
-    {
-     "t": "teach",
-     "title": "Six steps to any model",
-     "body": "- Decide the **purpose**\n- Do the **research**: filings, presentations, industry reports\n- Find the few **drivers** that matter\n- Collect **peer data** if you need a comparison\n- **Build** the forecast of revenue, costs and cash\n- **Present** one clear recommendation\n\nThe first and last steps take the least time and matter most.",
-     "visual": {
-      "type": "flow",
-      "steps": [
-       "Purpose",
-       "Research",
-       "Drivers",
-       "Peer data",
-       "Build",
-       "Recommend"
-      ]
-     }
-    },
-    {
-     "t": "order",
-     "id": "core-7-e3",
-     "q": "A client wants to know if it should buy a rival. Order the work.",
-     "items": [
-      "Agree on the question the analysis must answer",
-      "Read filings and industry research on both companies",
-      "Pick the handful of drivers that move the result",
-      "Forecast revenue, costs and cash flow",
-      "Give one clear recommendation, with the main risks"
-     ],
-     "why": "Building before you know the question is how teams end up with a beautiful model nobody can use."
-    },
-    {
-     "t": "match",
-     "id": "core-7-e4",
-     "q": "Match the business to its most telling drivers.",
-     "pairs": [
-      [
-       "Movie theater chain",
-       "Screens, seats filled, spend per visitor"
-      ],
-      [
-       "Streaming service",
-       "Subscribers, monthly price, cancellations"
-      ],
-      [
-       "Toll road",
-       "Vehicles per day, price per trip"
-      ],
-      [
-       "Drug maker",
-       "Patients treated, price per patient, trial spend"
-      ]
-     ],
-     "why": "Good drivers are things managers can count. \"Revenue grows 6%\" is a result, not a driver."
-    },
-    {
-     "t": "bucket",
-     "id": "core-7-e5",
-     "q": "Which analysis fits the question?",
-     "buckets": [
-      "Valuation",
-      "Merger model",
-      "Buyout model"
-     ],
-     "items": [
-      [
-       "Is this listed company cheap at $42 a share?",
-       0
-      ],
-      [
-       "Will buying a rival raise our earnings per share?",
-       1
-      ],
-      [
-       "Can a private equity firm earn 20% if it sells in five years?",
-       2
-      ],
-      [
-       "What price range should a founder expect if she sells?",
-       0
-      ],
-      [
-       "How much new debt could the combined company carry?",
-       1
-      ],
-      [
-       "What is the most a fund can pay and still hit its target return?",
-       2
-      ]
-     ],
-     "why": "All three need a forecast of the business. They differ in the question asked of it."
-    },
     {
      "t": "teach",
      "title": "Two ways to say yes",
@@ -1702,6 +1709,11 @@
        ]
       }
      }
+    },
+    {
+     "t": "teach",
+     "title": "The same deal, both ways",
+     "body": "A kiosk pays you $11,000 next year, growing 1% forever. You could earn 12% elsewhere. The price is $90,000.\n\n- **Value test:** 11,000 / (12% − 1%) = $100,000. You pay $90,000, so you gain $10,000.\n- **Return test:** 11,000 / 90,000 + 1% = about 13.2% a year. That beats 12%.\n\nBoth say yes, and they always will for the same cash and the same rate. Give the answer first, then the test, then the risk: \"I would buy it. It is worth $100,000 and costs $90,000. My worry is the growth.\""
     },
     {
      "t": "spot",

@@ -4,12 +4,8 @@ Status 2026-12-30: nine units, short lessons before practice, a calculator and s
 
 ## To do, in order
 1. ~~Projects and capstone~~ done, in `content/builds`.
-2. **Follow the guides' own order.** Units already run 1 to 9. Inside each unit, compare the lesson order with the source order and move lessons to match. Lesson ids are saved in learners' progress, so keep ids when moving.
-3. **Teach all of it.** Audit every heading and question in the guides against lessons, not only recite items. Known thin spots:
-   - lbo: minimum cash, estimating interest rates, why EBITDA multiples, multiple expansion, cash at exit have no exercise.
-   - dcf: out-of-the-money options and the pros and cons question have no exercise.
-   - valuation: calendarizing precedents is only a follow-up; embedded value for insurers is left out.
-   - merger: tax inversions left out. markets: Black-Scholes has no drill.
+2. ~~Follow the guides' order~~ done. A few lessons sit where their prerequisites need them (paper LBOs after IRR, IFRS after the statements).
+3. ~~Teach all of it~~ done. Every guide question maps to a lesson or recite item.
 4. **Deal library**: about 30 full deal stories in `content/deals.json` (shape in CONTRACT.md), 8 to 10 from 2025 and 2026. The screen is built and appears as soon as the file has entries. Add wider market history to the timeline.
 5. **Five more simulations**: RJR Nabisco, AOL/Time Warner, Bear Stearns weekend, an IPO pricing night, Silicon Valley Bank.
 6. **Independent review**: second pair of eyes on every unit's finance, and on facts the writers marked as from general knowledge (tax-loss limits, 338(h)(10), rules of thumb for premiums and discounts).

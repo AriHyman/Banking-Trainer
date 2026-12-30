@@ -983,6 +983,38 @@
      "why": "A DCF values the future, not this year. It breaks down only when there is no believable route to positive cash, or no way to forecast it. Zeroing out the losses would hide the funding the company needs."
     },
     {
+     "t": "bucket",
+     "id": "dcf-4-e10",
+     "q": "You need one method to lead with. Sort each situation.",
+     "buckets": [
+      "Lead with a DCF",
+      "Lead with comps or deals"
+     ],
+     "items": [
+      [
+       "A pipeline company with 20-year contracts",
+       0
+      ],
+      [
+       "A start-up with no profit and no forecast anyone believes",
+       1
+      ],
+      [
+       "A one-of-a-kind toll road with no listed peers",
+       0
+      ],
+      [
+       "A regional bank among forty similar listed banks",
+       1
+      ],
+      [
+       "A client who asks what a buyer would pay this month",
+       1
+      ]
+     ],
+     "why": "A DCF needs cash you can forecast and helps most when there is nothing similar to compare. Market methods need good peers and tell you what people pay now."
+    },
+    {
      "t": "gen",
      "id": "dcf-4-e9",
      "gen": "ufcf"
@@ -3010,319 +3042,6 @@
    ]
   },
   {
-   "id": "dcf-12",
-   "title": "What moves a DCF",
-   "goal": "Rank the assumptions by impact and explain the ranking.",
-   "steps": [
-    {
-     "t": "predict",
-     "id": "dcf-12-e1",
-     "q": "Our model company: $1 billion of revenue, 10-year forecast, 9% WACC, 2.5% terminal growth. Raise WACC from 9% to 10%. By what percent does enterprise value change?",
-     "min": -40,
-     "max": 10,
-     "step": 1,
-     "unit": "%",
-     "answer": -13.9727,
-     "close": 4,
-     "reveal": "It falls about 14%. One point on the discount rate hits every cash flow and hits the terminal value twice: a bigger denominator and heavier discounting."
-    },
-    {
-     "t": "predict",
-     "id": "dcf-12-e2",
-     "q": "Same company. Now leave WACC at 9% and raise starting revenue growth from 9% to 10%, still fading to 3% by Year 10. By what percent does value change?",
-     "min": -20,
-     "max": 40,
-     "step": 1,
-     "unit": "%",
-     "answer": 4.0191,
-     "close": 4,
-     "reveal": "It rises about 4%. One point of growth is worth less than a third of one point of WACC here, partly because extra growth also needs extra CapEx and working capital."
-    },
-    {
-     "t": "teach",
-     "title": "The ranking",
-     "body": "Every row below changes one input in the same model company.\n\nThe **discount rate** and the **terminal assumption** dominate, because the discount rate touches everything and the terminal value is 57% of the total. Growth and margins come next. CapEx is smaller and working capital barely registers.\n\nThese are typical, not universal. In a thin-margin business, one margin point is huge.",
-     "visual": {
-      "type": "bars",
-      "unit": "% move in value, either way",
-      "items": [
-       {
-        "label": "WACC -1 pt",
-        "value": 19.1
-       },
-       {
-        "label": "Terminal growth +1 pt",
-        "value": 11.08
-       },
-       {
-        "label": "EBIT margin +1 pt",
-        "value": 5.52
-       },
-       {
-        "label": "Starting growth +1 pt",
-        "value": 4.02
-       },
-       {
-        "label": "CapEx +0.5% of revenue",
-        "value": 3.68
-       },
-       {
-        "label": "NWC need 10% to 12% of added revenue",
-        "value": 0.61
-       }
-      ]
-     },
-     "say": "Discount rate and terminal value first, growth and margins second, everything else a distant third."
-    },
-    {
-     "t": "order",
-     "id": "dcf-12-e3",
-     "q": "Rank these changes to the model company from largest effect on value to smallest.",
-     "items": [
-      "WACC falls from 9% to 8%",
-      "Terminal growth rises from 2.5% to 3.5%",
-      "EBIT margin rises from 20% to 21%",
-      "Starting growth rises from 9% to 10%",
-      "Working capital need rises from 10% to 12% of added revenue"
-     ],
-     "why": "In our model: +19%, +11%, +5.5%, +4.0% and -0.6%. The order of the top two and of the bottom one is reliable. Growth and margin can swap places in other companies."
-    },
-    {
-     "t": "mcq",
-     "id": "dcf-12-e4",
-     "q": "Which has more effect: revenue growth going from 9% to 20%, or WACC going from 9% to 10%?",
-     "choices": [
-      "WACC always wins, since it affects every single cash flow",
-      "Growth always wins, since it compounds during the forecast",
-      "They cancel out, since both of them are percentages of value",
-      "You have to run it, since the growth change is so much larger"
-     ],
-     "answer": 3,
-     "why": "In our model the growth jump adds 53% and the WACC change removes 14%, but that depends on forecast length, margins and reinvestment. One point against one point has a clear answer. Eleven points against one does not."
-    },
-    {
-     "t": "teach",
-     "title": "Why far-off cash is so sensitive",
-     "body": "A cash flow due in 2 years is discounted twice. One due in 15 years is discounted fifteen times, so a higher rate bites fifteen times.\n\nThis is **duration**, the same idea as in bonds. A company whose profits are mostly years away is a long-duration asset. A mature cash payer is a short-duration one.\n\nThat explains why growth stocks react hardest to interest rates.",
-     "say": "The further away the cash, the more the discount rate matters."
-    },
-    {
-     "t": "num",
-     "id": "dcf-12-e5",
-     "q": "A payment is due in 15 years. Your discount rate goes from 8% to 10%. By what percent does its present value change? Use a negative number for a fall.",
-     "answer": -24.0608,
-     "tol": 0.4,
-     "unit": "%",
-     "steps": [
-      "Value now / value before = (1.08 / 1.10) ^ 15",
-      "0.98182 ^ 15 = 0.759",
-      "Change = -24.1%"
-     ],
-     "why": "The same rate change takes only 3.6% off a payment due in 2 years. Same shock, very different damage."
-    },
-    {
-     "t": "event",
-     "title": "The year rates hit growth stocks",
-     "year": "2022",
-     "body": "The 10-year Treasury yield started 2022 near 1.5% and was close to 3.5% by late September. The Fed lifted its policy rate from near zero to a range of 4.25% to 4.5% by December.\n\nThe Nasdaq Composite, heavy with companies whose profits were years away, fell 33%. That was its worst year since 2008. Rates were the main driver, though not the only one: the crypto bust and the collapse of SPACs also hurt.",
-     "point": "A higher discount rate hurts distant cash flows most. You can see it in a DCF, and you could see it in the market.",
-     "sources": [
-      {
-       "title": "NBC New York / CNBC: Nasdaq closes out first four-quarter slump since dot-com crash",
-       "url": "https://www.nbcnewyork.com/news/business/money-report/nasdaq-closes-out-its-first-four-quarter-slump-since-dot-com-crash/4021198/"
-      },
-      {
-       "title": "Axios: What is behind the collapse of growth stocks",
-       "url": "https://www.axios.com/2022/09/20/collapse-growth-stocks"
-      }
-     ]
-    },
-    {
-     "t": "teach",
-     "title": "Early cash or lasting cash?",
-     "body": "Two companies each produce $100M over 10 years. **Ember** makes $90M in Year 1 and spreads $10M over the other nine. **Tide** makes $10M every year.\n\nCount only those ten years and Ember wins, because money sooner is worth more.\n\nAdd a terminal value and it flips. Tide is still making $10M in Year 10. Ember is making about $1M. The terminal value is built on that last number."
-    },
-    {
-     "t": "num",
-     "id": "dcf-12-e6",
-     "q": "Tide makes $10M a year for 10 years. At a 10% discount rate, what are those ten payments worth today, before any terminal value?",
-     "answer": 61.4457,
-     "tol": 0.3,
-     "unit": "$M",
-     "steps": [
-      "Annuity factor = (1 - 1 / 1.10^10) / 10% = 6.1446",
-      "10 x 6.1446 = 61.4"
-     ],
-     "why": "Ember's ten years are worth $87.6M. Adding a terminal value at 2% growth makes it $93.1M for Ember and $110.6M for Tide."
-    },
-    {
-     "t": "chain",
-     "id": "dcf-12-e7",
-     "q": "Same company, but you move its operations from the US to a country with an unstable government.",
-     "links": [
-      {
-       "label": "Risk premium investors ask for",
-       "choices": [
-        "up",
-        "down",
-        "no change"
-       ],
-       "answer": 0,
-       "note": "Political and currency risk get priced."
-      },
-      {
-       "label": "Cost of debt",
-       "choices": [
-        "up",
-        "down",
-        "no change"
-       ],
-       "answer": 0,
-       "note": "Lenders there charge more too."
-      },
-      {
-       "label": "WACC",
-       "choices": [
-        "up",
-        "down",
-        "no change"
-       ],
-       "answer": 0,
-       "note": "Both components rose."
-      },
-      {
-       "label": "Present value of the same cash flows",
-       "choices": [
-        "up",
-        "down",
-        "no change"
-       ],
-       "answer": 1,
-       "note": "Heavier discounting."
-      },
-      {
-       "label": "Potential growth in the forecast",
-       "choices": [
-        "up",
-        "down",
-        "no change"
-       ],
-       "answer": 0,
-       "note": "Often higher, and it can offset part of the hit."
-      }
-     ],
-     "why": "The honest answer is: higher WACC, lower value for the same cash flows, with higher growth pulling the other way."
-    },
-    {
-     "t": "multi",
-     "id": "dcf-12-e8",
-     "q": "You can show the client three inputs in sensitivity tables. Which deserve a place?",
-     "choices": [
-      "The deferred tax percentage",
-      "Terminal growth rate or terminal multiple",
-      "Revenue growth and operating margin",
-      "The number of days in the stub period",
-      "Working capital as a percent of revenue",
-      "WACC"
-     ],
-     "answers": [
-      1,
-      2,
-      5
-     ],
-     "why": "Show the inputs that move value **and** that are uncertain. Industry drivers can earn a place too, such as a patent expiry date for a drug company or an oil price for a producer."
-    },
-    {
-     "t": "spot",
-     "id": "dcf-12-e9",
-     "q": "This table shows implied share price. One cell cannot be right.",
-     "table": {
-      "head": [
-       "WACC",
-       "g = 2.0%",
-       "g = 2.5%",
-       "g = 3.0%"
-      ],
-      "rows": [
-       [
-        "8.5%",
-        "$41",
-        "$44",
-        "$48"
-       ],
-       [
-        "9.0%",
-        "$37",
-        "$40",
-        "$43"
-       ],
-       [
-        "9.5%",
-        "$34",
-        "$39",
-        "$38"
-       ],
-       [
-        "10.0%",
-        "$31",
-        "$33",
-        "$35"
-       ]
-      ]
-     },
-     "answer": [
-      2,
-      2
-     ],
-     "fix": "Between $34 and $38, so about $36.",
-     "why": "Read across: price must rise with growth. Read down: it must fall as WACC rises. $39 is above its neighbor to the right, so something is broken. You can find most table errors without rebuilding anything."
-    },
-    {
-     "t": "intern",
-     "id": "dcf-12-e10",
-     "claim": "Both changes are one percentage point, so moving WACC from 9% to 10% matters as much as moving growth from 9% to 10%.",
-     "q": "Sam, summer analyst, says this. What is your best reply?",
-     "choices": [
-      "Right, since a DCF treats every percentage input the same way in its formulas.",
-      "No. WACC hits every cash flow and the terminal value. One growth point adds only a little cash.",
-      "No. Growth matters more, since it compounds while the discount rate stays flat.",
-      "Right, but only when the starting level of both of the inputs is exactly 9%."
-     ],
-     "answer": 1,
-     "why": "The discount rate compounds as well, over every year. In our model it was 14% against 4%."
-    },
-    {
-     "t": "event",
-     "title": "Two experts, one company, two answers",
-     "year": "2017",
-     "body": "Michael Dell's group took Dell private in 2013 for $13.75 a share. Some shareholders sued, saying it was worth more. Their expert's DCF said **$28.61**. Dell's expert's DCF said **$12.68**.\n\nThe trial judge built his own DCF and got $17.62. In 2017 the Delaware Supreme Court reversed him, saying the deal price and stock price should not have been ignored.",
-     "point": "Two capable people can get answers more than twice as far apart from the same company. Show ranges, and check against real prices.",
-     "sources": [
-      {
-       "title": "Stout: Delaware Supreme Court Reverses Dell Appraisal Ruling",
-       "url": "https://www.stout.com/en/insights/article/delaware-supreme-court-reverses-dell-appraisal-ruling"
-      },
-      {
-       "title": "Harvard Law School Forum: Analysis of the Dell Appraisal Decision",
-       "url": "https://corpgov.law.harvard.edu/2017/12/19/analysis-of-delaware-supreme-courts-dell-appraisal-decision/"
-      }
-     ]
-    },
-    {
-     "t": "lab",
-     "id": "dcf-12-e11",
-     "lab": "dcf",
-     "q": "Break the company three ways",
-     "task": "Write down the starting value. Move WACC up one point, reset, then find how many points of starting growth you must remove for the same damage. Do the same with margin."
-    },
-    {
-     "t": "gen",
-     "id": "dcf-12-e12",
-     "gen": "mini-dcf"
-    }
-   ]
-  },
-  {
    "id": "dcf-13",
    "title": "Timing: mid-year, stubs and the final year",
    "goal": "Put cash flows on the right dates and clean up the last year before you capitalize it.",
@@ -3650,6 +3369,319 @@
    ]
   },
   {
+   "id": "dcf-12",
+   "title": "What moves a DCF",
+   "goal": "Rank the assumptions by impact and explain the ranking.",
+   "steps": [
+    {
+     "t": "predict",
+     "id": "dcf-12-e1",
+     "q": "Our model company: $1 billion of revenue, 10-year forecast, 9% WACC, 2.5% terminal growth. Raise WACC from 9% to 10%. By what percent does enterprise value change?",
+     "min": -40,
+     "max": 10,
+     "step": 1,
+     "unit": "%",
+     "answer": -13.9727,
+     "close": 4,
+     "reveal": "It falls about 14%. One point on the discount rate hits every cash flow and hits the terminal value twice: a bigger denominator and heavier discounting."
+    },
+    {
+     "t": "predict",
+     "id": "dcf-12-e2",
+     "q": "Same company. Now leave WACC at 9% and raise starting revenue growth from 9% to 10%, still fading to 3% by Year 10. By what percent does value change?",
+     "min": -20,
+     "max": 40,
+     "step": 1,
+     "unit": "%",
+     "answer": 4.0191,
+     "close": 4,
+     "reveal": "It rises about 4%. One point of growth is worth less than a third of one point of WACC here, partly because extra growth also needs extra CapEx and working capital."
+    },
+    {
+     "t": "teach",
+     "title": "The ranking",
+     "body": "Every row below changes one input in the same model company.\n\nThe **discount rate** and the **terminal assumption** dominate, because the discount rate touches everything and the terminal value is 57% of the total. Growth and margins come next. CapEx is smaller and working capital barely registers.\n\nThese are typical, not universal. In a thin-margin business, one margin point is huge.",
+     "visual": {
+      "type": "bars",
+      "unit": "% move in value, either way",
+      "items": [
+       {
+        "label": "WACC -1 pt",
+        "value": 19.1
+       },
+       {
+        "label": "Terminal growth +1 pt",
+        "value": 11.08
+       },
+       {
+        "label": "EBIT margin +1 pt",
+        "value": 5.52
+       },
+       {
+        "label": "Starting growth +1 pt",
+        "value": 4.02
+       },
+       {
+        "label": "CapEx +0.5% of revenue",
+        "value": 3.68
+       },
+       {
+        "label": "NWC need 10% to 12% of added revenue",
+        "value": 0.61
+       }
+      ]
+     },
+     "say": "Discount rate and terminal value first, growth and margins second, everything else a distant third."
+    },
+    {
+     "t": "order",
+     "id": "dcf-12-e3",
+     "q": "Rank these changes to the model company from largest effect on value to smallest.",
+     "items": [
+      "WACC falls from 9% to 8%",
+      "Terminal growth rises from 2.5% to 3.5%",
+      "EBIT margin rises from 20% to 21%",
+      "Starting growth rises from 9% to 10%",
+      "Working capital need rises from 10% to 12% of added revenue"
+     ],
+     "why": "In our model: +19%, +11%, +5.5%, +4.0% and -0.6%. The order of the top two and of the bottom one is reliable. Growth and margin can swap places in other companies."
+    },
+    {
+     "t": "mcq",
+     "id": "dcf-12-e4",
+     "q": "Which has more effect: revenue growth going from 9% to 20%, or WACC going from 9% to 10%?",
+     "choices": [
+      "WACC always wins, since it affects every single cash flow",
+      "Growth always wins, since it compounds during the forecast",
+      "They cancel out, since both of them are percentages of value",
+      "You have to run it, since the growth change is so much larger"
+     ],
+     "answer": 3,
+     "why": "In our model the growth jump adds 53% and the WACC change removes 14%, but that depends on forecast length, margins and reinvestment. One point against one point has a clear answer. Eleven points against one does not."
+    },
+    {
+     "t": "teach",
+     "title": "Why far-off cash is so sensitive",
+     "body": "A cash flow due in 2 years is discounted twice. One due in 15 years is discounted fifteen times, so a higher rate bites fifteen times.\n\nThis is **duration**, the same idea as in bonds. A company whose profits are mostly years away is a long-duration asset. A mature cash payer is a short-duration one.\n\nThat explains why growth stocks react hardest to interest rates.",
+     "say": "The further away the cash, the more the discount rate matters."
+    },
+    {
+     "t": "num",
+     "id": "dcf-12-e5",
+     "q": "A payment is due in 15 years. Your discount rate goes from 8% to 10%. By what percent does its present value change? Use a negative number for a fall.",
+     "answer": -24.0608,
+     "tol": 0.4,
+     "unit": "%",
+     "steps": [
+      "Value now / value before = (1.08 / 1.10) ^ 15",
+      "0.98182 ^ 15 = 0.759",
+      "Change = -24.1%"
+     ],
+     "why": "The same rate change takes only 3.6% off a payment due in 2 years. Same shock, very different damage."
+    },
+    {
+     "t": "event",
+     "title": "The year rates hit growth stocks",
+     "year": "2022",
+     "body": "The 10-year Treasury yield started 2022 near 1.5% and was close to 3.5% by late September. The Fed lifted its policy rate from near zero to a range of 4.25% to 4.5% by December.\n\nThe Nasdaq Composite, heavy with companies whose profits were years away, fell 33%. That was its worst year since 2008. Rates were the main driver, though not the only one: the crypto bust and the collapse of SPACs also hurt.",
+     "point": "A higher discount rate hurts distant cash flows most. You can see it in a DCF, and you could see it in the market.",
+     "sources": [
+      {
+       "title": "NBC New York / CNBC: Nasdaq closes out first four-quarter slump since dot-com crash",
+       "url": "https://www.nbcnewyork.com/news/business/money-report/nasdaq-closes-out-its-first-four-quarter-slump-since-dot-com-crash/4021198/"
+      },
+      {
+       "title": "Axios: What is behind the collapse of growth stocks",
+       "url": "https://www.axios.com/2022/09/20/collapse-growth-stocks"
+      }
+     ]
+    },
+    {
+     "t": "teach",
+     "title": "Early cash or lasting cash?",
+     "body": "Two companies each produce $100M over 10 years. **Ember** makes $90M in Year 1 and spreads $10M over the other nine. **Tide** makes $10M every year.\n\nCount only those ten years and Ember wins, because money sooner is worth more.\n\nAdd a terminal value and it flips. Tide is still making $10M in Year 10. Ember is making about $1M. The terminal value is built on that last number."
+    },
+    {
+     "t": "num",
+     "id": "dcf-12-e6",
+     "q": "Tide makes $10M a year for 10 years. At a 10% discount rate, what are those ten payments worth today, before any terminal value?",
+     "answer": 61.4457,
+     "tol": 0.3,
+     "unit": "$M",
+     "steps": [
+      "Annuity factor = (1 - 1 / 1.10^10) / 10% = 6.1446",
+      "10 x 6.1446 = 61.4"
+     ],
+     "why": "Ember's ten years are worth $87.6M. Adding a terminal value at 2% growth makes it $93.1M for Ember and $110.6M for Tide."
+    },
+    {
+     "t": "chain",
+     "id": "dcf-12-e7",
+     "q": "Same company, but you move its operations from the US to a country with an unstable government.",
+     "links": [
+      {
+       "label": "Risk premium investors ask for",
+       "choices": [
+        "up",
+        "down",
+        "no change"
+       ],
+       "answer": 0,
+       "note": "Political and currency risk get priced."
+      },
+      {
+       "label": "Cost of debt",
+       "choices": [
+        "up",
+        "down",
+        "no change"
+       ],
+       "answer": 0,
+       "note": "Lenders there charge more too."
+      },
+      {
+       "label": "WACC",
+       "choices": [
+        "up",
+        "down",
+        "no change"
+       ],
+       "answer": 0,
+       "note": "Both components rose."
+      },
+      {
+       "label": "Present value of the same cash flows",
+       "choices": [
+        "up",
+        "down",
+        "no change"
+       ],
+       "answer": 1,
+       "note": "Heavier discounting."
+      },
+      {
+       "label": "Potential growth in the forecast",
+       "choices": [
+        "up",
+        "down",
+        "no change"
+       ],
+       "answer": 0,
+       "note": "Often higher, and it can offset part of the hit."
+      }
+     ],
+     "why": "The honest answer is: higher WACC, lower value for the same cash flows, with higher growth pulling the other way."
+    },
+    {
+     "t": "multi",
+     "id": "dcf-12-e8",
+     "q": "You can show the client three inputs in sensitivity tables. Which deserve a place?",
+     "choices": [
+      "The deferred tax percentage",
+      "Terminal growth rate or terminal multiple",
+      "Revenue growth and operating margin",
+      "The number of days in the stub period",
+      "Working capital as a percent of revenue",
+      "WACC"
+     ],
+     "answers": [
+      1,
+      2,
+      5
+     ],
+     "why": "Show the inputs that move value **and** that are uncertain. Industry drivers can earn a place too, such as a patent expiry date for a drug company or an oil price for a producer."
+    },
+    {
+     "t": "spot",
+     "id": "dcf-12-e9",
+     "q": "This table shows implied share price. One cell cannot be right.",
+     "table": {
+      "head": [
+       "WACC",
+       "g = 2.0%",
+       "g = 2.5%",
+       "g = 3.0%"
+      ],
+      "rows": [
+       [
+        "8.5%",
+        "$41",
+        "$44",
+        "$48"
+       ],
+       [
+        "9.0%",
+        "$37",
+        "$40",
+        "$43"
+       ],
+       [
+        "9.5%",
+        "$34",
+        "$39",
+        "$38"
+       ],
+       [
+        "10.0%",
+        "$31",
+        "$33",
+        "$35"
+       ]
+      ]
+     },
+     "answer": [
+      2,
+      2
+     ],
+     "fix": "Between $34 and $38, so about $36.",
+     "why": "Read across: price must rise with growth. Read down: it must fall as WACC rises. $39 is above its neighbor to the right, so something is broken. You can find most table errors without rebuilding anything."
+    },
+    {
+     "t": "intern",
+     "id": "dcf-12-e10",
+     "claim": "Both changes are one percentage point, so moving WACC from 9% to 10% matters as much as moving growth from 9% to 10%.",
+     "q": "Sam, summer analyst, says this. What is your best reply?",
+     "choices": [
+      "Right, since a DCF treats every percentage input the same way in its formulas.",
+      "No. WACC hits every cash flow and the terminal value. One growth point adds only a little cash.",
+      "No. Growth matters more, since it compounds while the discount rate stays flat.",
+      "Right, but only when the starting level of both of the inputs is exactly 9%."
+     ],
+     "answer": 1,
+     "why": "The discount rate compounds as well, over every year. In our model it was 14% against 4%."
+    },
+    {
+     "t": "event",
+     "title": "Two experts, one company, two answers",
+     "year": "2017",
+     "body": "Michael Dell's group took Dell private in 2013 for $13.75 a share. Some shareholders sued, saying it was worth more. Their expert's DCF said **$28.61**. Dell's expert's DCF said **$12.68**.\n\nThe trial judge built his own DCF and got $17.62. In 2017 the Delaware Supreme Court reversed him, saying the deal price and stock price should not have been ignored.",
+     "point": "Two capable people can get answers more than twice as far apart from the same company. Show ranges, and check against real prices.",
+     "sources": [
+      {
+       "title": "Stout: Delaware Supreme Court Reverses Dell Appraisal Ruling",
+       "url": "https://www.stout.com/en/insights/article/delaware-supreme-court-reverses-dell-appraisal-ruling"
+      },
+      {
+       "title": "Harvard Law School Forum: Analysis of the Dell Appraisal Decision",
+       "url": "https://corpgov.law.harvard.edu/2017/12/19/analysis-of-delaware-supreme-courts-dell-appraisal-decision/"
+      }
+     ]
+    },
+    {
+     "t": "lab",
+     "id": "dcf-12-e11",
+     "lab": "dcf",
+     "q": "Break the company three ways",
+     "task": "Write down the starting value. Move WACC up one point, reset, then find how many points of starting growth you must remove for the same damage. Do the same with margin."
+    },
+    {
+     "t": "gen",
+     "id": "dcf-12-e12",
+     "gen": "mini-dcf"
+    }
+   ]
+  },
+  {
    "id": "dcf-14",
    "title": "Beyond the standard DCF",
    "goal": "Explain levered DCFs and APV, and handle tax losses, risky countries and private companies.",
@@ -3846,6 +3878,21 @@
      "answer": 2,
      "fix": "Convert the WACC to a reais rate using the inflation gap, or convert the cash flows to dollars.",
      "why": "Reais cash flows carry higher expected inflation. Discounting them at a dollar rate treats that inflation as real value."
+    },
+    {
+     "t": "num",
+     "id": "dcf-14-e11",
+     "q": "Your DCF gives equity value of $1,200M. There are 50M basic shares and 6M options with a $30 strike. The market price is $22. Work out the implied price per share. Try it first without the options, then decide if they count.",
+     "answer": 24,
+     "tol": 0.05,
+     "unit": "$",
+     "steps": [
+      "Without options: 1,200 / 50 = $24.00",
+      "The options cost $30 to use, more than the $24 the DCF implies, so nobody uses them",
+      "Check against the DCF price, not the $22 market price",
+      "Answer: $24.00"
+     ],
+     "why": "In a DCF, test options against the price the DCF implies. At $24 nobody pays $30, so they add no shares."
     },
     {
      "t": "mcq",

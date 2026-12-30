@@ -743,6 +743,19 @@
      "gen": "implied-price"
     },
     {
+     "t": "mcq",
+     "q": "Your peers have different year ends, so you calendarize them. A colleague asks if past deals need the same treatment. What do you say?",
+     "choices": [
+      "Yes. Every multiple in the book must run to the same December.",
+      "No. Each deal uses the last twelve months before it was announced, so the date is already right.",
+      "No, because past deals only use revenue, which does not depend on dates.",
+      "Yes, but only for deals paid in stock."
+     ],
+     "answer": 1,
+     "why": "You compare peers with each other at one moment, so their periods must line up. Each past deal happened at its own moment, and the last twelve months at that date is what the buyer saw.",
+     "id": "valuation-3-e10"
+    },
+    {
      "t": "spot",
      "id": "valuation-3-e9",
      "q": "Tap the wrong sentence in this explanation of comps.",
@@ -1681,6 +1694,25 @@
       }
      },
      "say": "For a bank, debt is raw material, so I use equity-based metrics."
+    },
+    {
+     "t": "teach",
+     "title": "Life insurers: embedded value",
+     "body": "A life insurer sells a policy today and collects premiums for thirty years. This year's profit says little about what it has built.\n\n**Embedded value** adds two things:\n\n- the net assets it holds now\n- the present value of future profit from policies **already sold**\n\nNew policies it might sell later are left out. Analysts then look at price to embedded value, the way they look at price to book for a bank."
+    },
+    {
+     "t": "num",
+     "id": "valuation-7-e10",
+     "q": "An insurer holds $600M of adjusted net assets. Policies already sold should bring profit worth $900M today. Its market value is $1,800M. What is price to embedded value?",
+     "answer": 1.2,
+     "tol": 0.01,
+     "unit": "x",
+     "steps": [
+      "Embedded value: 600 + 900 = 1,500",
+      "1,800 / 1,500 = 1.2x",
+      "Above 1.0x means investors expect value from policies it has not sold yet"
+     ],
+     "why": "Embedded value counts policies already sold. A price above it pays for policies the insurer has yet to sell."
     },
     {
      "t": "intern",
