@@ -55,7 +55,7 @@ Text supports only: `**bold**`, `*italic*`, `` `formula` ``, blank line = new pa
 Visual: `{"type":"table","head":[],"rows":[[]]}` | `{"type":"bridge","items":[{"label","value","kind":"total|add|sub"}]}` (positive values; kind gives direction) |
 `{"type":"flow","steps":[]}` | `{"type":"formula","text"}` | `{"type":"bars","unit","items":[{"label","value"}]}` | `{"type":"compare","left":{"title","items":[]},"right":{...}}` | `{"type":"timeline","events":[{"year","text"}]}`
 
-`{"type":"tvm", ...setting}` shows a solved TVM Solver screen.
+`{"type":"statement","title","rows":[[label, value, note, "total"?]]}` shows a statement whose rows open to explain themselves. `{"type":"tvm", ...setting}` shows a solved TVM Solver screen.
 
 **TVM Solver.** A step may carry `"tvm":{"n","i","pv","pmt","fv","py"?,"cy"?,"begin"?,"note"?}`, all strings, with exactly one of the first five empty: that is the line to solve for. Money paid out is negative. `num` steps then show a TVM Solver button, and the result shows the filled-in screen. The solved size must match the answer unless `note` explains the difference.
 
@@ -89,7 +89,7 @@ Keywords are lower-case, matched on word starts after punctuation is stripped, s
 ```
 
 ## Generators (`js/core/generators.js`), ids fixed
-pv fv npv moic-irr perpetuity | dep-flow nwc-cash ufcf lfcf | tsm ev-bridge implied-price ev-multiple if-converted |
+pv fv npv moic-irr perpetuity | dep-flow row-impact nwc-cash ufcf lfcf | tsm ev-bridge implied-price ev-multiple if-converted |
 capm wacc relever-beta tv-growth tv-multiple implied-growth mini-dcf comps-median | premium pe-accretion mixed-accretion
 synergies-breakeven goodwill exchange-ratio | sources-uses paper-lbo lbo-irr credit-stats max-price |
 ipo-proceeds ipo-dilution bond-price approx-ytm duration-move conversion-premium follow-on

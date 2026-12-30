@@ -45,6 +45,11 @@ const Compare = ({ left, right }) => html`<div class="compare">${[left, right].m
 export const Timeline = ({ events = [] }) => html`<ol class="plain tl">${events.map((e) => html`<li>
   <span class="mono">${e.year}</span><span>${inline(e.text)}</span></li>`)}</ol>`;
 
+/** A financial statement whose rows open to say what they hold and what moves them. */
+const Statement = ({ rows = [] }) => html`<ol class="plain stmtrows">${rows.map(([label, value, note, kind]) => html`<li class=${kind || ''}>${note
+  ? html`<details><summary><span>${inline(label)}</span><span class="mono">${value}</span></summary><p>${inline(note)}</p></details>`
+  : html`<div class="srow"><span>${inline(label)}</span><span class="mono">${value}</span></div>`}</li>`)}</ol>`;
+
 export function Visual({ visual, ...rest }) {
   const v = visual || rest;
   if (!v?.type) return null;
@@ -56,6 +61,7 @@ export function Visual({ visual, ...rest }) {
     formula: () => html`<p class="formula">${inline(v.text)}</p>`,
     compare: () => html`<${Compare} ...${v} />`,
     tvm: () => html`<${TvmScreen} set=${v} />`,
+    statement: () => html`<${Statement} ...${v} />`,
     timeline: () => html`<${Timeline} ...${v} />`,
   }[v.type];
   return body ? html`<figure class="visual">${v.title && html`<figcaption>${v.title}</figcaption>`}${body()}</figure>` : null;

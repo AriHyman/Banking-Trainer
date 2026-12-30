@@ -424,3 +424,8 @@ dialog.sheet::backdrop{background:rgba(14,15,12,.45)}
 .lcd .ends{display:flex;gap:6px;grid-column:2/4}.lcd .ends button{font:inherit;min-height:44px;padding:0 12px;border:0;border-radius:6px;background:none;color:inherit}.lcd .ends .on,.lcd.still b.on{background:#16201a;color:#dfe6d5}
 .lcd.still{max-width:20rem;font-size:1rem}.lcd.still li{display:flex;min-height:0;gap:4px;line-height:1.65}.lcd.still li>span:first-child{width:1em;flex:none}.lcd.still li.solved{font-weight:600}.lcd.still b{font-weight:500;padding:0 5px;border-radius:3px}
 .gloss2{display:grid;gap:6px;margin-top:8px}.gloss2 div{display:grid;grid-template-columns:4rem 1fr;gap:8px}.gloss2 dd{margin:0}
+
+/* A statement whose rows open */
+.stmtrows li{border-bottom:1px solid var(--line)}.stmtrows li:last-child{border-bottom:0}.stmtrows summary,.stmtrows .srow{display:grid;grid-template-columns:1fr auto;gap:12px;align-items:center;min-height:46px;padding:6px 0;cursor:pointer;list-style:none;font-weight:400}.stmtrows .srow{cursor:default}
+.stmtrows summary::-webkit-details-marker{display:none}.stmtrows summary::before{content:none}.stmtrows summary>span:first-child{text-decoration:underline;text-decoration-color:var(--control);text-decoration-thickness:1px;text-underline-offset:4px}.stmtrows .total summary,.stmtrows .total .srow{font-weight:600}
+.stmtrows details p{margin:0 0 12px;color:var(--graphite);font-size:1rem;line-height:1.5}

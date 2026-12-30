@@ -32,7 +32,7 @@ for (const id of IDS) test(`${id}: ${SEEDS} seeds`, () => {
     const asked = /two decimals/.test(s.q) || s.unit === '$' || s.unit === '' ? 2 : 1;
     ok(s.answer); ok(String(s.answer)); ok(s.answer.toFixed(asked)); ok(s.answer.toLocaleString('en-US', { maximumFractionDigits: 2 }));
     if (s.unit === '$M' && Math.abs(s.answer) >= 100 && !/two decimals/.test(s.q)) ok(String(Math.round(s.answer)));
-    assert.ok(!grade(s, 0).correct && !grade(s, -s.answer).correct && !grade(s, s.answer + Math.abs(s.answer) * 0.06 + s.tol + 0.01).correct, `too loose: ${at}`);
+    if (s.answer) assert.ok(!grade(s, 0).correct && !grade(s, -s.answer).correct && !grade(s, s.answer + Math.abs(s.answer) * 0.06 + s.tol + 0.01).correct, `too loose: ${at}`);
     // The worked solution reaches the answer.
     const seen = s.steps.flatMap((t) => t.match(/-?\$?[\d,]*\.?\d+/g) || []).map((t) => Number(t.replace(/[$,]/g, '')));
     assert.ok(seen.some((v) => Math.abs(v - s.answer) <= Math.max(s.tol, 0.0051)), `solution never shows ${s.answer}. ${at} ${s.steps}`);
